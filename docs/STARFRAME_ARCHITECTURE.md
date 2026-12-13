@@ -7,6 +7,9 @@ gate that only the Director can open.
  BRIEF (Director's words) ─► PLAN (cinematic-director)
         │
         ▼
+   (added 13 Dec 2026) trace the logo ─► STORYBOARD ◄── GATE: Director chooses a direction
+        │              ─► SCENE (assets, sets, light, cameras) ◄── GATE: Director approves the built scene, then blocking
+        ▼
  1 AUTHORITATIVE ASSETS ── studio-identity-typography (trace ≥ 0.99, logo_to_3d, silhouette_compare)
    identity-critical │      3d-modeling-materials (mesh_integrity)
    creative          │      rights.json (owner / source / usage per class)

@@ -41,21 +41,28 @@ the work on screen consistently gets better.
    words, camera, motion verb, governing recipe, proving checks, open questions.
 4. **Identity first**: trace (`logo_reconstruct.py`, fidelity ≥ 0.99), build, lock-up camera,
    `silhouette_compare.py` on the last frame. The end frame must match the logo before any polish.
-5. **Blocking proof** (320x180, clay) → **motion proof** (480x270, blur), every Nth frame first.
-6. **Measure**: camera_qc, motion_qc / contact_qc, mesh_integrity, light_qc, silhouette, media,
+5. **Storyboard** (Director, 13 Dec 2026) → `storyboard/STORYBOARD.md`: 2–3 directions (or the one the Director
+   asked for), each one idea in a sentence, a panel for every beat, cast, risks. Panels are Cycles CPU stills (≤ 960 px wide) built from the
+   traced logo, never from an image model. Sheets → critic → the Director chooses a direction
+   (`gate.py approve PROD storyboard`). No scene is built before that.
+6. **Scene** (Director, 13 Dec 2026) → `scene/SCENE.md`: the chosen direction's real assets, sets, light states and
+   cameras, rebuilt by script; `mesh_integrity`, `silhouette_compare`, `light_qc`; one still per panel beside the
+   board. The Director approves it (`gate.py approve PROD scene`) before blocking.
+7. **Blocking proof** (320x180, clay) → **motion proof** (480x270, blur), every Nth frame first.
+8. **Measure**: camera_qc, motion_qc / contact_qc, mesh_integrity, light_qc, silhouette, media,
    video_motion, render cost (`film-qc` agent) → `gate.py record-qc`.
-7. **Review at normal speed**: `review_pack.py` (review.mp4, strips of every frame, compare with
+9. **Review at normal speed**: `review_pack.py` (review.mp4, strips of every frame, compare with
    the previous version); `zero-context-critic` agents read only the CRITIC_BRIEF → `record-critic`.
    This is COOK's loop (`~/.claude/skills/cook`, used as-is; see
    `film-quality-production/references/cook-extension.md`).
-8. **Director decision**: show `review.mp4`, `compare.mp4`, `DIRECTOR_REVIEW.md`. Only when the
+10. **Director decision**: show `review.mp4`, `compare.mp4`, `DIRECTOR_REVIEW.md`. Only when the
    Director says so in their own message: `gate.py approve PROD STAGE --quote "<their words>" --source "..."`.
-9. **Look-dev stills** → same loop. **Production render** only after `gate.py can-start PROD final`.
+11. **Look-dev stills** → same loop. **Production render** only after `gate.py can-start PROD final`.
    **Hybrid shots** (Director, 22 Nov 2026): after the Director approves keyframes and blocking, `build_kit.py` makes
    the shot's reference kit and `seedance_task.py` a validated, costed plan; ONE paid Seedance task only after the
    Director's recorded authorisation; then `hybrid_qc.py`, `composite_identity.py` (identity pixels always from
    Blender) and EffectCraft finishing (skill `blender-seedance-cinematic-pipeline`, `docs/STARFRAME_ARCHITECTURE.md`).
-10. **Lessons**: every failure that cost time → `lessons.py add` (cause verified or suspected).
+12. **Lessons**: every failure that cost time → `lessons.py add` (cause verified or suspected).
 
 ## Where things are
 | Path | What |
@@ -67,7 +74,7 @@ the work on screen consistently gets better.
 | `audit/` | STARBOY and HOME MADE audits (with errata), citation check, evidence images |
 | `case_studies/` | six failure case studies: evidence, criticism, likely causes, tests |
 | `lessons/` | lessons library (`INDEX.md`, `entries/`) |
-| `productions/_TEMPLATE` | start of every production |
+| `productions/_TEMPLATE` | start of every production (brief, plan, storyboard, scene, stages). Gates run storyboard → scene → blocking → motion → lookdev → final; productions started before 13 Dec 2026 keep the four-stage order in their `gates.json` |
 | `demos/renders/` | demo outputs + `manifest.json`; index in `docs/DEMO_INDEX.md` |
 | `library/` | media kept for reuse at the Director's request (`LIBRARY.md`); each entry has a README (status, provenance, usage rights) and a sha256 `manifest.json`. Kept is not approved. First entry: `sound/micaf_sound` (3 Dec 2026) |
 | `references/SOURCES.md` | every external source with URL, version and fetch status |

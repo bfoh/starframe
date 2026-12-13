@@ -17,9 +17,12 @@ Three kinds of evidence, never mixed:
 3. **DIRECTOR** — only the Director's own words approve a stage, recorded verbatim.
 
 ## Stage gates (cheapest picture that can answer the question)
-`blocking` 320x180 4 spp clay → `motion` 480x270 12 spp blur → `lookdev` 960x540 96 spp
+`storyboard` stills ≤ 960 px wide, rough scene, the Director chooses a direction → `scene` the
+chosen direction's real assets, sets, light and cameras → `blocking` 320x180 4 spp clay → `motion` 480x270 12 spp blur → `lookdev` 960x540 96 spp
 → `final` 1920x1080 256 spp. A stage starts only when the previous one is
-approved by the Director. `final` and any render ≥ 1920 px are refused by
+approved by the Director. Templates: `productions/_TEMPLATE/storyboard/STORYBOARD.md` and
+`scene/SCENE.md`. Productions started before 13 Dec 2026 keep the order in their own
+`gates.json` (no storyboard or scene gate). `final` and any render ≥ 1920 px are refused by
 `bl.set_stage` and the render-guard hook without a recorded approval.
 ```
 python3 ${CLAUDE_SKILL_DIR}/scripts/gate.py init PROD --title "..."

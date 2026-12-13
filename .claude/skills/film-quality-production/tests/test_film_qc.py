@@ -32,6 +32,15 @@ class Gates(unittest.TestCase):
             prod = pathlib.Path(d) / "prod"
             self.assertEqual(gate("init", prod, "--title", "test")[0], 0)
             self.assertNotEqual(gate("init", prod)[0], 0, "init must not overwrite")
+            # storyboard opens; scene waits for the chosen board; blocking waits for the approved scene
+            self.assertEqual(gate("can-start", prod, "storyboard")[0], 0)
+            self.assertNotEqual(gate("can-start", prod, "scene")[0], 0)
+            self.assertNotEqual(gate("can-start", prod, "blocking")[0], 0)
+            self.assertNotEqual(gate("approve", prod, "scene", "--quote", "yes")[0], 0)
+            self.assertEqual(gate("approve", prod, "storyboard", "--quote", "develop A")[0], 0)
+            self.assertEqual(gate("can-start", prod, "scene")[0], 0)
+            self.assertNotEqual(gate("can-start", prod, "blocking")[0], 0)
+            self.assertEqual(gate("approve", prod, "scene", "--quote", "good")[0], 0)
             self.assertEqual(gate("can-start", prod, "blocking")[0], 0)
             self.assertNotEqual(gate("can-start", prod, "motion")[0], 0)
             self.assertNotEqual(gate("approve", prod, "blocking", "--quote", " ")[0], 0, "empty quote refused")
@@ -51,6 +60,23 @@ class Gates(unittest.TestCase):
             self.assertNotEqual(gate("can-start", prod, "final")[0], 0, "final needs its own approval")
             self.assertEqual(gate("revoke", prod, "blocking", "--reason", "test")[0], 0)
             self.assertNotEqual(gate("can-start", prod, "motion")[0], 0)
+
+    def test_production_without_board_gates(self):
+        """gates.json files from before the storyboard and scene stages keep their own order."""
+        with tempfile.TemporaryDirectory() as d:
+            prod = pathlib.Path(d) / "prod"
+            gate("init", prod)
+            p = prod / "gates.json"
+            g = json.loads(p.read_text())
+            g["order"] = ["blocking", "motion", "lookdev", "final"]
+            del g["stages"]["storyboard"], g["stages"]["scene"]
+            p.write_text(json.dumps(g))
+            self.assertEqual(gate("status", prod)[0], 0)
+            self.assertEqual(gate("can-start", prod, "blocking")[0], 0)
+            self.assertNotEqual(gate("can-start", prod, "motion")[0], 0)
+            code, out = gate("approve", prod, "storyboard", "--quote", "yes")
+            self.assertNotEqual(code, 0)
+            self.assertIn("no storyboard gate", out)
 
 
 class Lessons(unittest.TestCase):

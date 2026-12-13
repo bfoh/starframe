@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Production stage gates: blocking -> motion -> lookdev -> final.
+"""Production stage gates: storyboard -> scene -> blocking -> motion -> lookdev -> final.
 
     gate.py init PROD_DIR [--title T]
     gate.py status PROD_DIR
@@ -11,7 +11,10 @@
 
 Rules (enforced here and by bl.set_stage / the render-guard hook):
 - A stage may start only when the previous stage has the Director's
-  approval. blocking needs nothing.
+  approval. The first stage (storyboard) needs nothing.
+- A production keeps the stage order stored in its gates.json. Productions
+  started before 13 Dec 2026 have no storyboard or scene gate: they start at
+  blocking, and their recorded approvals are unchanged.
 - Director approval is recorded only with a verbatim quote. Claude records
   it only when the Director's own message says so; QC passes, critic notes
   or a model's opinion can never be entered as approval.
@@ -26,7 +29,8 @@ import json
 import pathlib
 import sys
 
-STAGES = ["blocking", "motion", "lookdev", "final"]
+STAGES = ["storyboard", "scene", "blocking", "motion", "lookdev", "final"]
+LEGACY_ORDER = STAGES[2:]  # gates.json files written before the storyboard and scene stages
 
 
 def _now():
@@ -55,11 +59,16 @@ def blank(title=""):
                            "history": []} for s in STAGES}}
 
 
+def order_of(g):
+    return g.get("order") or LEGACY_ORDER
+
+
 def can_start(g, stage):
-    i = STAGES.index(stage)
+    order = order_of(g)
+    i = order.index(stage)
     if i == 0:
-        return True, "blocking needs no approval"
-    prev = STAGES[i - 1]
+        return True, f"{stage} needs no approval"
+    prev = order[i - 1]
     da = g["stages"][prev]["director_approval"]
     if stage == "final":
         fa = g["stages"]["final"]["director_approval"]
@@ -116,14 +125,16 @@ def main():
     g = load(a.prod)
     if a.cmd == "status":
         print(f"# {g.get('title', '')}  ({path_of(a.prod)})")
-        for st in STAGES:
+        for st in order_of(g):
             x = g["stages"][st]
             da = x["director_approval"]
             qc = "none" if not x["qc"] else ("PASS" if qc_passed(x) else "FAIL")
             ok, why = can_start(g, st)
-            print(f"{st:9s} can-start={'yes' if ok else 'no ':3s} qc={qc:4s} critic_notes={len(x['critic'])} "
+            print(f"{st:10s} can-start={'yes' if ok else 'no ':3s} qc={qc:4s} critic_notes={len(x['critic'])} "
                   f"director={'APPROVED: ' + repr(da['quote']) if da['approved'] else '-'}")
         return
+    if a.stage not in order_of(g):
+        sys.exit(f"refused: this production has no {a.stage} gate (its order: {' -> '.join(order_of(g))})")
     st = g["stages"][a.stage]
     if a.cmd == "record-qc":
         for r in a.reports:
@@ -144,7 +155,7 @@ def main():
         if len(q) < 2:
             sys.exit("refused: approval needs the Director's verbatim words")
         ok, why = can_start(g, a.stage) if a.stage != "final" else (True, "")
-        if a.stage != "blocking" and a.stage != "final" and not ok:
+        if not ok:
             sys.exit(f"refused: {why}")
         if a.stage == "final":
             prev = g["stages"]["lookdev"]["director_approval"]

@@ -69,7 +69,7 @@ Only passing measured checks plus the Director's recorded words move a productio
 - A critic is a fresh subagent. It has no history, no code, no brief discussion and no builder's opinion (COOK `references/loop-and-critics.md:34`).
 - It describes what happens on screen, frame-accurately, and keeps OBSERVED separate from INFERRED.
 - It gives no score and does not approve or reject (`review_pack.py:161-191`).
-- Its notes are recorded as "critic evidence only; never approval" (`gate.py:137-141`).
+- Its notes are recorded as "critic evidence only; never approval" (`gate.py record-critic`).
 
 **When to use.** After the measured checks pass and before Director review, to find the frame ranges worth the Director's attention.
 
@@ -114,8 +114,8 @@ Only passing measured checks plus the Director's recorded words move a productio
 - `gate.py approve` refuses:
   - an empty quote;
   - a stage whose previous stage lacks approval;
-  - a stage whose recorded QC failed, unless `--despite-qc` is given (`gate.py:142-160`).
-- Claude records an approval only when the Director's own message says so (`gate.py:15-17`).
+  - a stage whose recorded QC failed, unless `--despite-qc` is given (`gate.py approve`).
+- Claude records an approval only when the Director's own message says so (`gate.py`, rules in its header).
 
 **When to use.** Whenever the Director answers a review.
 
@@ -147,9 +147,10 @@ python3 ${CLAUDE_SKILL_DIR}/scripts/gate.py revoke productions/NAME motion --rea
 ## 4. Stage gates (`gate.py`)
 
 **Principle.**
-- The stages run `blocking -> motion -> lookdev -> final`.
-- A stage may start only when the previous stage has the Director's approval. `blocking` needs none.
-- `final` needs its own Director approval **and** lookdev's (`gate.py:58-70, 149-152`).
+- The stages run `storyboard -> scene -> blocking -> motion -> lookdev -> final`.
+- A production keeps the order stored in its `gates.json`. Those started before 13 Dec 2026 begin at `blocking`.
+- A stage may start only when the previous stage has the Director's approval. The first stage needs none.
+- `final` needs its own Director approval **and** lookdev's (`gate.py`, `can_start` and `approve`).
 - The guard is enforced in code, in three places:
   - `bl.set_stage('final')`, and any preset asked for width >= 1920 or height >= 1080, raise `PermissionError` unless `$SF_GATES` holds a `final` approval with a quote (`lib/starframe/bl.py`, `_director_approved`, `set_stage`).
   - `bl.guard_resolution()` re-checks the effective output size (after `resolution_percentage`) immediately before every render in `bl.render_frames`, `lighting_rigs.render_mask` and `make_test_logo`, so raising the resolution after `set_stage` is refused too.
@@ -179,7 +180,7 @@ python3 $G can-start productions/NAME motion; echo $?       # 0 = may start, 1 =
 
 **How to test.** `gate.py can-start productions/NAME final` exits 1 until both lookdev and final are approved.
 
-**Needs Director approval.** Every stage after blocking, and final.
+**Needs Director approval.** Every stage, including the storyboard direction and the built scene.
 
 ---
 

@@ -17,9 +17,16 @@ Work in this order:
    used, the camera move, the motion verb (skim / strike / glide / rise / assemble),
    the recipe file that governs it and the checks that will prove it.
 3. List every open question and the cheapest stage that answers it
-   (blocking 320x180 → motion 480x270 → lookdev stills → final).
+   (storyboard stills → scene stills → blocking 320x180 → motion 480x270 → lookdev stills → final).
 4. Mark decisions that belong to the Director (lens of the lock-up, materials, mood,
    any exemption from a check, any paid generation) as QUESTIONS, never as decisions.
+5. Once the logo is traced, write `storyboard/STORYBOARD.md` from the template: 2–3
+   directions (or the one the Director asked for) that differ in their idea, every beat with a panel (time, action, camera,
+   light, sound, join), the cast and the biggest risk of each. Panels are cheap Cycles CPU stills using the traced
+   logo. Say which panels are posed. The Director chooses the direction.
+6. For the chosen direction only, fill the asset and scene lists in `scene/SCENE.md`
+   so the modeler, lighting-vfx and camera-choreographer agents can build them.
+   Blocking waits for the Director's approval of the built scene.
 
 Rules: wording is always exactly "STARBOY MOVIES" for the studio; brand geometry is
 traced and built deterministically, never generated; client projects under
