@@ -1,0 +1,51 @@
+{
+ "example": "handoff",
+ "stage": "blocking",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   320,
+   180
+  ],
+  "samples": 4,
+  "bounces": [
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "denoise": true,
+  "blur": false,
+  "clay": true,
+  "volume_step": 4.0,
+  "stage": "blocking",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  192
+ ],
+ "build_seconds": 10.99,
+ "blender": "3.6.23",
+ "qc": [
+  "camera_qc.py {out}/track.json --out {out}/qc_camera --ease-ends --subject Monolith --static MidPost04 FarPost06"
+ ],
+ "render": {
+  "total_seconds": 754.58,
+  "median_s_per_frame": 3.872,
+  "first_frame_s": 10.036,
+  "stopped": null,
+  "load_start": [
+   195.62109375,
+   238.25244140625,
+   214.3701171875
+  ],
+  "load_end": [
+   215.193359375,
+   235.8681640625,
+   226.78857421875
+  ],
+  "frames_rendered": 192
+ }
+}

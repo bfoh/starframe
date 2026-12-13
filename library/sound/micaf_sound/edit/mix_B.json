@@ -1,0 +1,148 @@
+{
+ "take": "B",
+ "music": "M2b_drums_trumpet",
+ "why": "two bars out: raw 18.52 (its final hit) lands on the resolve",
+ "downbeat_phase_raw_s": 0.518,
+ "delay_s": 0.2737,
+ "bars_removed_raw_s": [
+  [
+   4.52,
+   8.52
+  ]
+ ],
+ "removed_s": 4.0,
+ "effects": [
+  {
+   "file": "S1_spark",
+   "segment": [
+    0.0,
+    1.0
+   ],
+   "film_t0": 0.502,
+   "target_peak_rms_db": -34,
+   "gain_db": -10.6,
+   "fade": null
+  },
+  {
+   "file": "S2_tear",
+   "segment": [
+    1.2,
+    1.7
+   ],
+   "film_t0": 0.912,
+   "target_peak_rms_db": -29,
+   "gain_db": -12.9,
+   "fade": null
+  },
+  {
+   "file": "S3_bloom",
+   "segment": [
+    0.0,
+    4.0
+   ],
+   "film_t0": 8.682,
+   "target_peak_rms_db": -30,
+   "gain_db": -18.6,
+   "fade": [
+    9.6,
+    11.0
+   ]
+  },
+  {
+   "file": "S4_line",
+   "segment": [
+    0.0,
+    3.0
+   ],
+   "film_t0": 12.75,
+   "target_peak_rms_db": -34,
+   "gain_db": 7.9,
+   "fade": [
+    14.2,
+    14.7
+   ]
+  },
+  {
+   "file": "S5_resolve",
+   "segment": [
+    0.0,
+    3.0
+   ],
+   "film_t0": 14.772,
+   "target_peak_rms_db": -32,
+   "gain_db": 8.7,
+   "fade": null
+  },
+  {
+   "file": "S6_glint",
+   "segment": [
+    0.4,
+    2.0
+   ],
+   "film_t0": 16.283,
+   "target_peak_rms_db": -32,
+   "gain_db": -1.8,
+   "fade": null
+  },
+  {
+   "file": "S6_glint",
+   "segment": [
+    0.4,
+    2.0
+   ],
+   "film_t0": 17.242,
+   "target_peak_rms_db": -38,
+   "gain_db": -7.8,
+   "fade": null
+  },
+  {
+   "file": "S1_spark",
+   "segment": [
+    0.0,
+    1.0
+   ],
+   "film_t0": 18.96,
+   "target_peak_rms_db": -38,
+   "gain_db": -14.6,
+   "fade": null
+  }
+ ],
+ "d1": [
+  {
+   "t": 8.792,
+   "what": "burst f212",
+   "music_local_peak_rms_db": -14.1,
+   "gain_db": -8.3
+  },
+  {
+   "t": 12.792,
+   "what": "cut f307 (music downbeat, +42 ms)",
+   "music_local_peak_rms_db": -10.2,
+   "gain_db": -4.3
+  },
+  {
+   "t": 14.792,
+   "what": "resolve f356",
+   "music_local_peak_rms_db": -11.0,
+   "gain_db": -3.2
+  }
+ ],
+ "stems": {
+  "dir": "mix/stems_B",
+  "note": "same gain as the mix; music + drum_hits_D1 + light_effects = mix"
+ },
+ "prenorm_I_LUFS": -17.7,
+ "norm_gain_db": -5.3,
+ "I_LUFS": -23.0,
+ "true_peak_dBTP": -2.5,
+ "LRA_LU": 12.0,
+ "landmarks": {
+  "raw 0.52": 0.794,
+  "raw 8.52": 4.794,
+  "raw 10.52": 6.794,
+  "raw 12.52": 8.794,
+  "raw 14.52": 10.794,
+  "raw 16.52": 12.794,
+  "raw 18.52": 14.794
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "rig": "truck_alongside",
+ "variant": null,
+ "name": "truck_alongside",
+ "stage": "blocking",
+ "render": 1,
+ "blender_exit": 0,
+ "blender_seconds": 609.24,
+ "render_log": {
+  "total_seconds": 562.65,
+  "median_s_per_frame": 4.432,
+  "first_frame_s": 17.368,
+  "stopped": null,
+  "load_start": [
+   266.5771484375,
+   248.4423828125,
+   229.81005859375
+  ],
+  "load_end": [
+   333.51953125,
+   321.8681640625,
+   277.267578125
+  ],
+  "frames_rendered": 120
+ },
+ "camera_qc": "PASS /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/truck_alongside/qc_camera.md",
+ "review_exit": 0,
+ "review_seconds": 74.65
+}

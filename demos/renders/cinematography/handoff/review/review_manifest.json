@@ -1,0 +1,28 @@
+{
+ "src": "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/handoff/frames/f%04d.png",
+ "fps": 24.0,
+ "frames": 192,
+ "title": "handoff blocking 320x180",
+ "strips": [
+  "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/handoff/review/strips/strip_01.png",
+  "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/handoff/review/strips/strip_02.png"
+ ],
+ "onion_frames": [
+  1,
+  22,
+  43,
+  65,
+  86,
+  107,
+  128,
+  150,
+  171,
+  192
+ ],
+ "cuts": [],
+ "qc": [
+  "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/handoff/qc_camera.json",
+  "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/handoff/qc_cuts.json"
+ ],
+ "compare": null
+}

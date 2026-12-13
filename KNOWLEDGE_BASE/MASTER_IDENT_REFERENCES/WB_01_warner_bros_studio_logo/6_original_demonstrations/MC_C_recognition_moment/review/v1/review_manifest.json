@@ -1,0 +1,25 @@
+{
+ "src": "MC_C_recognition_moment/renders/motion_eevee_v1/f%04d.png",
+ "fps": 24.0,
+ "frames": 168,
+ "title": "WB_01 MC-C The Recognition Moment v1 (EEVEE blocking 480x270)",
+ "strips": [
+  "MC_C_recognition_moment/review/v1/strips/strip_01.png",
+  "MC_C_recognition_moment/review/v1/strips/strip_02.png"
+ ],
+ "onion_frames": [
+  1,
+  20,
+  38,
+  57,
+  75,
+  94,
+  112,
+  131,
+  149,
+  168
+ ],
+ "cuts": [],
+ "qc": [],
+ "compare": null
+}

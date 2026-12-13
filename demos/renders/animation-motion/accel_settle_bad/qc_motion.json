@@ -1,0 +1,76 @@
+{
+ "title": "Object motion QC",
+ "subject": "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/animation-motion/accel_settle_bad/track.json",
+ "created": "2026-11-20T17:43:28",
+ "passed": false,
+ "checks": [
+  {
+   "id": "MOT-FINAL-POS:Block",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-ROT:Block",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK:Block",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jump outside a designed impact",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-PENETRATION:Block",
+   "value": -0.05476343631744385,
+   "op": ">=",
+   "threshold": -0.001,
+   "passed": false,
+   "severity": "fail",
+   "why": "an overshoot must never push a solid through its support",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-HOVER:Block",
+   "value": [
+    1,
+    2,
+    3,
+    39
+   ],
+   "op": "empty",
+   "threshold": null,
+   "passed": false,
+   "severity": "fail",
+   "why": "resting above the support reads as floating, not placed",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-DEPTH-SHARE:Block",
+   "value": 0.064,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "warn",
+   "why": "travel along the lens axis reads as a lift / scale change",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "settle frames (within 1 % of travel): {\"Block\": 41}"
+ ]
+}

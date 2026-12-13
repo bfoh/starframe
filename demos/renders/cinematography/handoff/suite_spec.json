@@ -1,0 +1,15 @@
+{
+ "name": "handoff",
+ "qc_args": [
+  "--ease-ends",
+  "--subject",
+  "Monolith",
+  "--static",
+  "MidPost04",
+  "FarPost06"
+ ],
+ "intent": "one continuous move: track along the front, then swing round the monolith without a bump",
+ "qc_args_b": null,
+ "rig": "handoff",
+ "variant": null
+}

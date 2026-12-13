@@ -1,0 +1,28 @@
+{
+ "src": "MC_B_monumental_camera/renders/motion_eevee_v2/f%04d.png",
+ "fps": 24.0,
+ "frames": 192,
+ "title": "WB_01 MC-B The Monumental Camera v2 eased (EEVEE blocking 480x270)",
+ "strips": [
+  "MC_B_monumental_camera/review/v2/strips/strip_01.png",
+  "MC_B_monumental_camera/review/v2/strips/strip_02.png"
+ ],
+ "onion_frames": [
+  1,
+  22,
+  43,
+  65,
+  86,
+  107,
+  128,
+  150,
+  171,
+  192
+ ],
+ "cuts": [],
+ "qc": [
+  "MC_B_monumental_camera/qc/track_v2_camera_qc.json",
+  "MC_B_monumental_camera/qc/video_motion_v2.json"
+ ],
+ "compare": "MC_B_monumental_camera/review/v1_linear/review.mp4"
+}

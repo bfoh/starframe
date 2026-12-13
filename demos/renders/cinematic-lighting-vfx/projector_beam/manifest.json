@@ -1,0 +1,50 @@
+{
+ "example": "projector_beam",
+ "stage": "blocking",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   320,
+   180
+  ],
+  "samples": 4,
+  "bounces": [
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "denoise": true,
+  "blur": false,
+  "clay": false,
+  "volume_step": 4.0,
+  "note": "volumes present: clay override disabled",
+  "stage": "blocking",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  24
+ ],
+ "build_seconds": 0.27,
+ "blender": "3.6.23",
+ "qc": [],
+ "render": {
+  "total_seconds": 117.81,
+  "median_s_per_frame": 4.791,
+  "first_frame_s": 9.252,
+  "stopped": null,
+  "load_start": [
+   263.33203125,
+   243.138671875,
+   210.50732421875
+  ],
+  "load_end": [
+   217.75732421875,
+   244.48876953125,
+   216.1015625
+  ],
+  "frames_rendered": 24
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "title": "Object motion QC",
+ "subject": "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/animation-motion/coordinated/track.json",
+ "created": "2026-11-20T17:51:57",
+ "passed": true,
+ "checks": [
+  {
+   "id": "MOT-FINAL-POS:Arc0",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-ROT:Arc0",
+   "value": 5.122641877509565e-06,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK:Arc0",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jump outside a designed impact",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-DEPTH-SHARE:Arc0",
+   "value": 0.018,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "warn",
+   "why": "travel along the lens axis reads as a lift / scale change",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-POS:Arc1",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-ROT:Arc1",
+   "value": 5.122641877509565e-06,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK:Arc1",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jump outside a designed impact",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-DEPTH-SHARE:Arc1",
+   "value": 0.028,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "warn",
+   "why": "travel along the lens axis reads as a lift / scale change",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-POS:Arc2",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-ROT:Arc2",
+   "value": 5.122641877509565e-06,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK:Arc2",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jump outside a designed impact",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-DEPTH-SHARE:Arc2",
+   "value": 0.018,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "warn",
+   "why": "travel along the lens axis reads as a lift / scale change",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ORDER",
+   "value": true,
+   "op": "==",
+   "threshold": true,
+   "passed": true,
+   "severity": "fail",
+   "why": "settle frames {'Arc0': 44, 'Arc1': 56, 'Arc2': 66} must follow ['Arc0', 'Arc1', 'Arc2']",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-CLEARANCE",
+   "value": 0.01323,
+   "op": ">=",
+   "threshold": 0.005,
+   "passed": true,
+   "severity": "fail",
+   "why": "closest in motion: Arc0/Arc1 at frame 69 (final distance 13.01 mm; includes overshoot)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LAYOUT-CLEARANCE",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "warn",
+   "why": "pairs closer than 5.0 mm in the final layout (touching bevels / kerning)",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "settle frames (within 1 % of travel): {\"Arc0\": 44, \"Arc1\": 56, \"Arc2\": 66}"
+ ]
+}

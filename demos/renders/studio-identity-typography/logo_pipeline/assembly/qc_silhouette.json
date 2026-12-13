@@ -1,0 +1,51 @@
+{
+ "title": "Final-frame silhouette vs authoritative logo",
+ "subject": "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/studio-identity-typography/logo_pipeline/assembly/final_mask.png vs /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/studio-identity-typography/logo_pipeline/test_logo.png",
+ "created": "2026-11-20T19:20:06",
+ "passed": true,
+ "checks": [
+  {
+   "id": "SIL-IOU",
+   "value": 0.99236,
+   "op": ">=",
+   "threshold": 0.98,
+   "passed": true,
+   "severity": "fail",
+   "why": "final frame must reproduce the approved silhouette",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SIL-BOUNDARY-P95",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "fail",
+   "why": "95 % of the outline within 0.5 % of logo height (0.00 px)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SIL-PRECISION",
+   "value": 0.99379,
+   "op": ">=",
+   "threshold": 0.98,
+   "passed": true,
+   "severity": "fail",
+   "why": "extra pixels: visible extrusion sides, glow, bloom",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SIL-RECALL",
+   "value": 0.99856,
+   "op": ">=",
+   "threshold": 0.98,
+   "passed": true,
+   "severity": "fail",
+   "why": "missing pixels: bevel rounding, occlusion, wrong pose",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "boundary px: mean 0.04, p95 0.00, max (Hausdorff) 1.00; logo height 170 px"
+ ]
+}

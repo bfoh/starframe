@@ -1,0 +1,31 @@
+{
+ "rig": "cut_match",
+ "variant": null,
+ "name": "cut_match",
+ "stage": "blocking",
+ "render": 1,
+ "blender_exit": 0,
+ "blender_seconds": 719.04,
+ "render_log": {
+  "total_seconds": 679.75,
+  "median_s_per_frame": 4.622,
+  "first_frame_s": 17.152,
+  "stopped": null,
+  "load_start": [
+   336.08251953125,
+   275.93359375,
+   244.38330078125
+  ],
+  "load_end": [
+   221.625,
+   260.29345703125,
+   264.39599609375
+  ],
+  "frames_rendered": 144
+ },
+ "camera_qc": "PASS /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/cut_match/qc_camera.md",
+ "camera_qc_B": "PASS /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/cut_match/qc_camera_B.md",
+ "cut_qc": "PASS /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/cut_match/qc_cuts.md",
+ "review_exit": 0,
+ "review_seconds": 70.88
+}

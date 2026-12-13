@@ -1,0 +1,24 @@
+{
+ "recipe": "R05",
+ "name": "grade",
+ "doc": "Colour and contrast finishing on an adjustment layer; brand swatches graded too, to measure the shift.",
+ "build_ok": true,
+ "render": {
+  "mp4_seconds": 2.46,
+  "png_seconds": 1.5,
+  "ok": true,
+  "stderr": "R05_grade \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R05_grade/preview.mp4 (960\u00d7540, 48 frames, H.264 - Match Render Settings - 15 Mbps)\ndone: R05_grade \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R05_grade/preview.mp4 in 2.21s\nR05_grade \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R05_grade/frames/R05.png (960\u00d7540, 48 frames, PNG Sequence \u00b7 RGB)\ndone: R05_grade \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R05_grade/frames/R05_00000.png in 1.31s\n"
+ },
+ "qc": {
+  "frames": 48,
+  "mean_change_outside_object_levels": 2.936,
+  "max_clipped_share_inside_object": 0.0,
+  "subject_contrast_ratio_vs_source": 0.943,
+  "brand_swatch_deltaE2000": {
+   "SwRed": 2.08,
+   "SwGold": 1.77,
+   "SwWhite": 1.25,
+   "SwNavy": 1.3
+  }
+ }
+}

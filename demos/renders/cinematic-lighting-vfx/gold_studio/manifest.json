@@ -1,0 +1,49 @@
+{
+ "example": "gold_lighting_studio",
+ "stage": "lookdev",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   480,
+   270
+  ],
+  "samples": 48,
+  "bounces": [
+   8,
+   3,
+   4,
+   4,
+   1
+  ],
+  "denoise": true,
+  "blur": true,
+  "clay": false,
+  "volume_step": 1.0,
+  "stage": "lookdev",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  1
+ ],
+ "build_seconds": 0.14,
+ "blender": "3.6.23",
+ "qc": [],
+ "render": {
+  "total_seconds": 22.25,
+  "median_s_per_frame": 22.244,
+  "first_frame_s": 22.244,
+  "stopped": null,
+  "load_start": [
+   218.39501953125,
+   240.9345703125,
+   205.4794921875
+  ],
+  "load_end": [
+   210.06787109375,
+   237.75048828125,
+   205.17138671875
+  ],
+  "frames_rendered": 1
+ }
+}

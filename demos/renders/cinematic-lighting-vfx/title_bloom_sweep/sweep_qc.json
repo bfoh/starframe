@@ -1,0 +1,341 @@
+{
+ "source": "title_bloom raw0001.exr recomposited (title_comp.recomposite), QC vs title_bloom/reference/f0001.png, 20 Nov 2026; overglow_v1 = the preset now called halo",
+ "results": {
+  "controlled": {
+   "LIGHT-CLIP": {
+    "value": 0.0026,
+    "passed": true
+   },
+   "LIGHT-HIGHLIGHTS": {
+    "value": 0.1505,
+    "passed": true
+   },
+   "LIGHT-FORM-RANGE": {
+    "value": 0.7144,
+    "passed": true
+   },
+   "LIGHT-SEPARATION": {
+    "value": 0.3701,
+    "passed": true
+   },
+   "GOLD-HUE": {
+    "value": 46.1,
+    "passed": true
+   },
+   "GOLD-SAT": {
+    "value": 0.471,
+    "passed": true
+   },
+   "GLOW-HALO": {
+    "value": 0.0602,
+    "passed": true
+   },
+   "EDGE-CONTRAST": {
+    "value": 0.4261,
+    "passed": true
+   },
+   "LEGIBILITY": {
+    "value": 0.9908,
+    "passed": true
+   },
+   "SURROUND-CRUSH": {
+    "value": 0.086,
+    "passed": true
+   }
+  },
+  "off": {
+   "LIGHT-CLIP": {
+    "value": 0.0018,
+    "passed": true
+   },
+   "LIGHT-HIGHLIGHTS": {
+    "value": 0.1497,
+    "passed": true
+   },
+   "LIGHT-FORM-RANGE": {
+    "value": 0.7128,
+    "passed": true
+   },
+   "LIGHT-SEPARATION": {
+    "value": 0.3696,
+    "passed": true
+   },
+   "GOLD-HUE": {
+    "value": 46.1,
+    "passed": true
+   },
+   "GOLD-SAT": {
+    "value": 0.471,
+    "passed": true
+   },
+   "GLOW-HALO": {
+    "value": 0.0496,
+    "passed": true
+   },
+   "EDGE-CONTRAST": {
+    "value": 0.4281,
+    "passed": true
+   },
+   "LEGIBILITY": {
+    "value": 1.0,
+    "passed": true
+   },
+   "SURROUND-CRUSH": {
+    "value": 0.0864,
+    "passed": true
+   }
+  },
+  "overglow_v1": {
+   "LIGHT-CLIP": {
+    "value": 0.0047,
+    "passed": true
+   },
+   "LIGHT-HIGHLIGHTS": {
+    "value": 0.232,
+    "passed": true
+   },
+   "LIGHT-FORM-RANGE": {
+    "value": 0.668,
+    "passed": true
+   },
+   "LIGHT-SEPARATION": {
+    "value": 0.385,
+    "passed": true
+   },
+   "GOLD-HUE": {
+    "value": 46.3,
+    "passed": true
+   },
+   "GOLD-SAT": {
+    "value": 0.513,
+    "passed": true
+   },
+   "GLOW-HALO": {
+    "value": 0.2212,
+    "passed": true
+   },
+   "EDGE-CONTRAST": {
+    "value": 0.3556,
+    "passed": true
+   },
+   "LEGIBILITY": {
+    "value": 0.8457,
+    "passed": true
+   },
+   "SURROUND-CRUSH": {
+    "value": 0.0,
+    "passed": true
+   }
+  },
+  "t0.0_m0.5_s9": {
+   "LIGHT-CLIP": {
+    "value": 0.0013,
+    "passed": true
+   },
+   "LIGHT-HIGHLIGHTS": {
+    "value": 0.1751,
+    "passed": true
+   },
+   "LIGHT-FORM-RANGE": {
+    "value": 0.5765,
+    "passed": true
+   },
+   "LIGHT-SEPARATION": {
+    "value": 0.3406,
+    "passed": true
+   },
+   "GOLD-HUE": {
+    "value": 46.2,
+    "passed": true
+   },
+   "GOLD-SAT": {
+    "value": 0.435,
+    "passed": true
+   },
+   "GLOW-HALO": {
+    "value": 0.2969,
+    "passed": false
+   },
+   "EDGE-CONTRAST": {
+    "value": 0.2816,
+    "passed": true
+   },
+   "LEGIBILITY": {
+    "value": 0.6649,
+    "passed": false
+   },
+   "SURROUND-CRUSH": {
+    "value": 0.0,
+    "passed": true
+   }
+  },
+  "t0.0_m0.8_s9": {
+   "LIGHT-CLIP": {
+    "value": 0.0008,
+    "passed": true
+   },
+   "LIGHT-HIGHLIGHTS": {
+    "value": 0.1379,
+    "passed": true
+   },
+   "LIGHT-FORM-RANGE": {
+    "value": 0.5695,
+    "passed": true
+   },
+   "LIGHT-SEPARATION": {
+    "value": 0.3142,
+    "passed": true
+   },
+   "GOLD-HUE": {
+    "value": 45.5,
+    "passed": true
+   },
+   "GOLD-SAT": {
+    "value": 0.462,
+    "passed": true
+   },
+   "GLOW-HALO": {
+    "value": 0.3318,
+    "passed": false
+   },
+   "EDGE-CONTRAST": {
+    "value": 0.2495,
+    "passed": true
+   },
+   "LEGIBILITY": {
+    "value": 0.5848,
+    "passed": false
+   },
+   "SURROUND-CRUSH": {
+    "value": 0.0,
+    "passed": true
+   }
+  },
+  "t0.0_m0_s9": {
+   "LIGHT-CLIP": {
+    "value": 0.0047,
+    "passed": true
+   },
+   "LIGHT-HIGHLIGHTS": {
+    "value": 0.4003,
+    "passed": false
+   },
+   "LIGHT-FORM-RANGE": {
+    "value": 0.5718,
+    "passed": true
+   },
+   "LIGHT-SEPARATION": {
+    "value": 0.3657,
+    "passed": true
+   },
+   "GOLD-HUE": {
+    "value": 47.0,
+    "passed": true
+   },
+   "GOLD-SAT": {
+    "value": 0.393,
+    "passed": true
+   },
+   "GLOW-HALO": {
+    "value": 0.2648,
+    "passed": false
+   },
+   "EDGE-CONTRAST": {
+    "value": 0.3118,
+    "passed": true
+   },
+   "LEGIBILITY": {
+    "value": 0.7416,
+    "passed": false
+   },
+   "SURROUND-CRUSH": {
+    "value": 0.0,
+    "passed": true
+   }
+  },
+  "t0.5_m0_s8": {
+   "LIGHT-CLIP": {
+    "value": 0.006,
+    "passed": true
+   },
+   "LIGHT-HIGHLIGHTS": {
+    "value": 0.1601,
+    "passed": true
+   },
+   "LIGHT-FORM-RANGE": {
+    "value": 0.7081,
+    "passed": true
+   },
+   "LIGHT-SEPARATION": {
+    "value": 0.3712,
+    "passed": true
+   },
+   "GOLD-HUE": {
+    "value": 46.1,
+    "passed": true
+   },
+   "GOLD-SAT": {
+    "value": 0.472,
+    "passed": true
+   },
+   "GLOW-HALO": {
+    "value": 0.14,
+    "passed": true
+   },
+   "EDGE-CONTRAST": {
+    "value": 0.398,
+    "passed": true
+   },
+   "LEGIBILITY": {
+    "value": 0.9143,
+    "passed": true
+   },
+   "SURROUND-CRUSH": {
+    "value": 0.0662,
+    "passed": true
+   }
+  },
+  "t1.0_m-0.5_s8": {
+   "LIGHT-CLIP": {
+    "value": 0.0031,
+    "passed": true
+   },
+   "LIGHT-HIGHLIGHTS": {
+    "value": 0.1528,
+    "passed": true
+   },
+   "LIGHT-FORM-RANGE": {
+    "value": 0.7093,
+    "passed": true
+   },
+   "LIGHT-SEPARATION": {
+    "value": 0.3696,
+    "passed": true
+   },
+   "GOLD-HUE": {
+    "value": 46.1,
+    "passed": true
+   },
+   "GOLD-SAT": {
+    "value": 0.472,
+    "passed": true
+   },
+   "GLOW-HALO": {
+    "value": 0.0871,
+    "passed": true
+   },
+   "EDGE-CONTRAST": {
+    "value": 0.4203,
+    "passed": true
+   },
+   "LEGIBILITY": {
+    "value": 0.9625,
+    "passed": true
+   },
+   "SURROUND-CRUSH": {
+    "value": 0.0828,
+    "passed": true
+   }
+  }
+ }
+}

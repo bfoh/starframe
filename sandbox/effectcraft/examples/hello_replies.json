@@ -1,0 +1,102 @@
+[
+ {
+  "tool": "open_project",
+  "args": {
+   "new": true
+  },
+  "seconds": 0.001,
+  "ok": true,
+  "result": "{\"activeComp\":null,\"bitDepth\":\"8 bpc\",\"dirty\":false,\"items\":[],\"path\":null,\"renderer\":{\"active\":\"cpu\",\"adapter\":null,\"gpuAcceleration\":true,\"renderer\":\"GPU Acceleration\",\"why\":\"headless: renders on the CPU unless started with --gpu\"},\"selectedLayers\":[],\"time\":0.0,\"undo\":[]}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "comp.new",
+   "params": {
+    "name": "Hello",
+    "width": 960,
+    "height": 540,
+    "frameRate": 24,
+    "duration": 2,
+    "background": "#080E27",
+    "open": true
+   }
+  },
+  "seconds": 0.0,
+  "ok": true,
+  "result": "{\"comp\":1}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "layer.newText",
+   "params": {
+    "text": "HELLO",
+    "name": "Title",
+    "position": [
+     480,
+     290
+    ],
+    "size": 96,
+    "fill": "#F7F6F2",
+    "tracking": 120
+   }
+  },
+  "seconds": 0.0,
+  "ok": true,
+  "result": "{\"layer\":2}"
+ },
+ {
+  "tool": "add_keyframe",
+  "args": {
+   "layer": "Title",
+   "path": "transform/opacity",
+   "interpolation": "easyEase",
+   "keys": [
+    {
+     "time": 0,
+     "value": 0
+    },
+    {
+     "time": 1,
+     "value": 100
+    }
+   ]
+  },
+  "seconds": 0.001,
+  "ok": true,
+  "result": "{\"animated\":true,\"expression\":null,\"keys\":[{\"compTime\":0.0,\"in\":\"Bezier\",\"layerTime\":0.0,\"out\":\"Bezier\",\"time\":0.0,\"value\":0.0},{\"compTime\":1.0,\"in\":\"Bezier\",\"layerTime\":1.0,\"out\":\"Bezier\",\"time\":1.0,\"value\":100.0}],\"layer\":2,\"match\":\"opacity\",\"name\":\"Opacity\",\"time\":0.0,\"type\":\"scalar\",\"uid\":29,\"value\":0.0}"
+ },
+ {
+  "tool": "get_property",
+  "args": {
+   "layer": "Title",
+   "path": "transform/opacity",
+   "time": 0.5
+  },
+  "seconds": 0.0,
+  "ok": true,
+  "result": "{\"animated\":true,\"expression\":null,\"keys\":[{\"compTime\":0.0,\"in\":\"Bezier\",\"layerTime\":0.0,\"out\":\"Bezier\",\"time\":0.0,\"value\":0.0},{\"compTime\":1.0,\"in\":\"Bezier\",\"layerTime\":1.0,\"out\":\"Bezier\",\"time\":1.0,\"value\":100.0}],\"layer\":2,\"match\":\"opacity\",\"name\":\"Opacity\",\"time\":0.5,\"type\":\"scalar\",\"uid\":29,\"value\":50.0}"
+ },
+ {
+  "tool": "render_frame",
+  "args": {
+   "time": 0.5,
+   "inline": false,
+   "max_side": 0,
+   "path": "/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/examples/hello_t050.png"
+  },
+  "seconds": 0.015,
+  "ok": true,
+  "result": "{\"comp\":1,\"height\":540,\"path\":\"/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/examples/hello_t050.png\",\"time\":0.5,\"width\":960}"
+ },
+ {
+  "tool": "save_project",
+  "args": {
+   "path": "/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/examples/hello.ecproj"
+  },
+  "seconds": 0.005,
+  "ok": true,
+  "result": "{\"dirty\":false,\"path\":\"/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/examples/hello.ecproj\"}"
+ }
+]

@@ -1,0 +1,31 @@
+{
+ "title": "Logo trace fidelity (trace rasterised back vs source mask)",
+ "subject": "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/studio-identity-typography/logo_pipeline/test_logo.png",
+ "created": "2026-11-20T18:50:39",
+ "passed": true,
+ "checks": [
+  {
+   "id": "TRACE-IOU",
+   "value": 0.9905,
+   "op": ">=",
+   "threshold": 0.99,
+   "passed": true,
+   "severity": "fail",
+   "why": "the trace must reproduce its own source",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "TRACE-BOUNDARY-P95-PX",
+   "value": 1.0,
+   "op": "<=",
+   "threshold": 1.0,
+   "passed": true,
+   "severity": "fail",
+   "why": "95 % of the outline within 1 source pixel",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "11 glyph groups, 5 holes, 652 vertices; image 1600x900 (upscale 1)"
+ ]
+}

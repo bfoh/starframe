@@ -1,0 +1,21 @@
+{
+ "params": {
+  "bloom": null,
+  "vignette": {
+   "amount": 0.18,
+   "start": 0.55
+  },
+  "grain": {
+   "amount": 0.0,
+   "size_px": 1.0,
+   "seed": 7
+  },
+  "overlay": null
+ },
+ "branches": {},
+ "added_glow": 0.0,
+ "resolution": [
+  480,
+  270
+ ]
+}

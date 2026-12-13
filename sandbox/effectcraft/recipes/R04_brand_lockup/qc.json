@@ -1,0 +1,97 @@
+{
+ "recipe": "R04",
+ "name": "brand_lockup",
+ "doc": "Precision brand lockup: emblem, wordmark, supporting line, final highlight; exact end positions.",
+ "end_values": {
+  "Emblem": {
+   "transform/position": [
+    480.0,
+    150.0,
+    0.0
+   ],
+   "transform/scale": [
+    100.0,
+    100.0,
+    0.0
+   ],
+   "transform/opacity": 100.0
+  },
+  "Wordmark_pre": {
+   "transform/position": [
+    480.0,
+    270.0,
+    0.0
+   ],
+   "transform/scale": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "transform/opacity": 100.0
+  },
+  "Support": {
+   "transform/position": [
+    480.0,
+    425.0,
+    0.0
+   ],
+   "transform/scale": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "transform/opacity": 100.0
+  }
+ },
+ "build_ok": true,
+ "render": {
+  "mp4_seconds": 2.05,
+  "png_seconds": 1.56,
+  "ok": true,
+  "stderr": "kup \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R04_brand_lockup/preview.mp4 (960\u00d7540, 72 frames, H.264 - Match Render Settings - 15 Mbps)\ndone: R04_brand_lockup \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R04_brand_lockup/preview.mp4 in 1.91s\nR04_brand_lockup \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R04_brand_lockup/frames/R04.png (960\u00d7540, 72 frames, PNG Sequence \u00b7 RGB)\ndone: R04_brand_lockup \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R04_brand_lockup/frames/R04_00000.png in 1.38s\n"
+ },
+ "qc": {
+  "frames": 72,
+  "end_values": {
+   "Emblem": {
+    "transform/position": [
+     480.0,
+     150.0,
+     0.0
+    ],
+    "transform/scale": [
+     100.0,
+     100.0,
+     0.0
+    ],
+    "transform/opacity": 100.0
+   },
+   "Wordmark_pre": {
+    "transform/position": [
+     480.0,
+     270.0,
+     0.0
+    ],
+    "transform/scale": [
+     100.0,
+     100.0,
+     100.0
+    ],
+    "transform/opacity": 100.0
+   },
+   "Support": {
+    "transform/position": [
+     480.0,
+     425.0,
+     0.0
+    ],
+    "transform/scale": [
+     100.0,
+     100.0,
+     100.0
+    ],
+    "transform/opacity": 100.0
+   }
+  }
+ }
+}

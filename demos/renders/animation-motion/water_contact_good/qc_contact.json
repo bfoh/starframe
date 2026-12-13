@@ -1,0 +1,165 @@
+{
+ "title": "Water-contact choreography",
+ "subject": "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/animation-motion/water_contact_good/track.json :: Emblem",
+ "created": "2026-11-20T18:01:21",
+ "passed": true,
+ "checks": [
+  {
+   "id": "CONTACT-TOUCH:0@f44",
+   "value": -0.0236,
+   "op": "in",
+   "threshold": [
+    -0.08,
+    0.01
+   ],
+   "passed": true,
+   "severity": "fail",
+   "why": "the lowest point must meet the water on the contact frame (hover = no contact, deep = plunge)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CONTACT-TOUCH:1@f72",
+   "value": -0.0288,
+   "op": "in",
+   "threshold": [
+    -0.08,
+    0.01
+   ],
+   "passed": true,
+   "severity": "fail",
+   "why": "the lowest point must meet the water on the contact frame (hover = no contact, deep = plunge)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CONTACT-MEASURED",
+   "value": {
+    "missing": [],
+    "unplanned": []
+   },
+   "op": "==",
+   "threshold": {
+    "missing": [],
+    "unplanned": []
+   },
+   "passed": true,
+   "severity": "fail",
+   "why": "measured touches must be exactly the planned ones",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CONTACT-NO-PENETRATION",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "the object passes through the surface away from a contact",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "RIPPLE-SYNC-TIME:0@f44",
+   "value": 0,
+   "op": "in",
+   "threshold": [
+    -1,
+    1
+   ],
+   "passed": true,
+   "severity": "fail",
+   "why": "ripple onset frame minus measured contact frame",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "RIPPLE-SYNC-PLACE:0@f44",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.15,
+   "passed": true,
+   "severity": "fail",
+   "why": "ripple source distance from the measured touch point (m)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CONTACT-MOMENTUM:0@f44",
+   "value": 0.092,
+   "op": "in",
+   "threshold": [
+    0.03,
+    0.3
+   ],
+   "passed": true,
+   "severity": "fail",
+   "why": "horizontal speed must drop at the contact: the water takes momentum",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CONTACT-REBOUND:0@f44",
+   "value": true,
+   "op": "==",
+   "threshold": true,
+   "passed": true,
+   "severity": "fail",
+   "why": "vertical velocity reverses at the contact (before -1.35, after +0.86 m/s)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "RIPPLE-SYNC-TIME:1@f72",
+   "value": 0,
+   "op": "in",
+   "threshold": [
+    -1,
+    1
+   ],
+   "passed": true,
+   "severity": "fail",
+   "why": "ripple onset frame minus measured contact frame",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "RIPPLE-SYNC-PLACE:1@f72",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.15,
+   "passed": true,
+   "severity": "fail",
+   "why": "ripple source distance from the measured touch point (m)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CONTACT-MOMENTUM:1@f72",
+   "value": 0.092,
+   "op": "in",
+   "threshold": [
+    0.03,
+    0.3
+   ],
+   "passed": true,
+   "severity": "fail",
+   "why": "horizontal speed must drop at the contact: the water takes momentum",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CONTACT-REBOUND:1@f72",
+   "value": true,
+   "op": "==",
+   "threshold": true,
+   "passed": true,
+   "severity": "fail",
+   "why": "vertical velocity reverses at the contact (before -0.73, after +0.69 m/s)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jumps outside the designed contacts",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "measured contact frames [44, 72]; planned [44, 72]; min gap -0.0288 m at frame 72"
+ ]
+}

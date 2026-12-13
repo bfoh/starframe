@@ -1,0 +1,8 @@
+[{"tool":"describe_command","args":{"command":"layer.addItem"}},
+ {"tool":"describe_command","args":{"command":"layer.setTrackMatte"}},
+ {"tool":"command_list","args":{"compact":true,"filter":"matte"}},
+ {"tool":"describe_command","args":{"command":"layer.newShape"}},
+ {"tool":"list_effects","args":{"filter":"curves"}},
+ {"tool":"list_effects","args":{"filter":"levels"}},
+ {"tool":"list_effects","args":{"filter":"vignette"}},
+ {"tool":"list_effects","args":{"filter":"glow"}}]

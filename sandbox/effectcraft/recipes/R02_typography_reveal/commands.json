@@ -1,0 +1,192 @@
+[
+ {
+  "tool": "open_project",
+  "args": {
+   "new": true
+  },
+  "seconds": 0.001,
+  "is_error": false,
+  "reply": "{\"activeComp\":null,\"bitDepth\":\"8 bpc\",\"dirty\":false,\"items\":[],\"path\":null,\"renderer\":{\"active\":\"cpu\",\"adapter\":null,\"gpuAcceleration\":true,\"renderer\":\"GPU Acceleration\",\"why\":\"headless: renders on the CPU unless started with --gpu\"},\"selectedLayers\":[],\"time\":0.0,\"undo\":[]}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "comp.new",
+   "params": {
+    "name": "R02_typography_reveal",
+    "width": 960,
+    "height": 540,
+    "frameRate": 24,
+    "duration": 2.5,
+    "background": "#080E27",
+    "open": true
+   }
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"comp\":1}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "layer.newText",
+   "params": {
+    "text": "WORDMARK",
+    "name": "Wordmark",
+    "position": [
+     480,
+     290
+    ],
+    "size": 96,
+    "fill": "#F7F6F2",
+    "tracking": 120
+   }
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"layer\":2}"
+ },
+ {
+  "tool": "add_effect",
+  "args": {
+   "layer": "Wordmark",
+   "effect": "ec.transition.linearwipe",
+   "values": {
+    "angle": 270.0,
+    "feather": 60.0
+   }
+  },
+  "seconds": 0.003,
+  "is_error": false,
+  "reply": "{\"index\":1,\"layer\":2,\"name\":\"Linear Wipe\",\"params\":[{\"path\":\"effects/#1/completion\",\"type\":\"scalar\",\"value\":0.0},{\"path\":\"effects/#1/angle\",\"type\":\"scalar\",\"value\":270.0},{\"path\":\"effects/#1/feather\",\"type\":\"scalar\",\"value\":60.0},{\"path\":\"effects/#1/legacyFeather\",\"type\":\"bool\",\"value\":false}],\"path\":\"effects/#1\",\"set\":[\"effects/#1/angle\",\"effects/#1/feather\"]}"
+ },
+ {
+  "tool": "add_keyframe",
+  "args": {
+   "layer": "Wordmark",
+   "path": "effects/#1/completion",
+   "interpolation": "easyEase",
+   "keys": [
+    {
+     "time": 0.2,
+     "value": 100
+    },
+    {
+     "time": 1.3,
+     "value": 0
+    }
+   ]
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"animated\":true,\"expression\":null,\"keys\":[{\"compTime\":0.20833333333333334,\"in\":\"Bezier\",\"layerTime\":0.20833333333333334,\"out\":\"Bezier\",\"time\":0.20833333333333334,\"value\":100.0},{\"compTime\":1.2916666666666667,\"in\":\"Bezier\",\"layerTime\":1.2916666666666667,\"out\":\"Bezier\",\"time\":1.2916666666666667,\"value\":0.0}],\"layer\":2,\"match\":\"completion\",\"name\":\"Transition Completion\",\"time\":0.0,\"type\":\"scalar\",\"uid\":42,\"value\":100.0}"
+ },
+ {
+  "tool": "add_keyframe",
+  "args": {
+   "layer": "Wordmark",
+   "path": "transform/opacity",
+   "interpolation": "easyEase",
+   "keys": [
+    {
+     "time": 0.2,
+     "value": 0
+    },
+    {
+     "time": 0.9,
+     "value": 100
+    }
+   ]
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"animated\":true,\"expression\":null,\"keys\":[{\"compTime\":0.20833333333333334,\"in\":\"Bezier\",\"layerTime\":0.20833333333333334,\"out\":\"Bezier\",\"time\":0.20833333333333334,\"value\":0.0},{\"compTime\":0.9166666666666666,\"in\":\"Bezier\",\"layerTime\":0.9166666666666666,\"out\":\"Bezier\",\"time\":0.9166666666666666,\"value\":100.0}],\"layer\":2,\"match\":\"opacity\",\"name\":\"Opacity\",\"time\":0.0,\"type\":\"scalar\",\"uid\":29,\"value\":0.0}"
+ },
+ {
+  "tool": "add_keyframe",
+  "args": {
+   "layer": "Wordmark",
+   "path": "transform/position",
+   "interpolation": "easyEaseOut",
+   "keys": [
+    {
+     "time": 0.2,
+     "value": [
+      480,
+      298
+     ]
+    },
+    {
+     "time": 1.4,
+     "value": [
+      480,
+      290
+     ]
+    }
+   ]
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"animated\":true,\"expression\":null,\"keys\":[{\"compTime\":0.20833333333333334,\"in\":\"Linear\",\"layerTime\":0.20833333333333334,\"out\":\"Bezier\",\"time\":0.20833333333333334,\"value\":[480.0,298.0,0.0]},{\"compTime\":1.4166666666666667,\"in\":\"Linear\",\"layerTime\":1.4166666666666667,\"out\":\"Bezier\",\"time\":1.4166666666666667,\"value\":[480.0,290.0,0.0]}],\"layer\":2,\"match\":\"position\",\"name\":\"Position\",\"time\":0.0,\"type\":\"vec3\",\"uid\":23,\"value\":[480.0,298.0,0.0]}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "comp.new",
+   "params": {
+    "name": "R02_static_reference",
+    "width": 960,
+    "height": 540,
+    "frameRate": 24,
+    "duration": 2.5,
+    "background": "#080E27",
+    "open": true
+   }
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"comp\":46}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "layer.newText",
+   "params": {
+    "text": "WORDMARK",
+    "name": "Wordmark",
+    "position": [
+     480,
+     290
+    ],
+    "size": 96,
+    "fill": "#F7F6F2",
+    "tracking": 120
+   }
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"layer\":47}"
+ },
+ {
+  "tool": "render_frame",
+  "args": {
+   "comp": "R02_static_reference",
+   "time": 2.49,
+   "inline": false,
+   "max_side": 0,
+   "path": "/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R02_typography_reveal/static_end.png"
+  },
+  "seconds": 0.02,
+  "is_error": false,
+  "reply": "{\"comp\":46,\"height\":540,\"path\":\"/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R02_typography_reveal/static_end.png\",\"time\":2.49,\"width\":960}"
+ },
+ {
+  "tool": "save_project",
+  "args": {
+   "path": "/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R02_typography_reveal/project.ecproj"
+  },
+  "seconds": 0.007,
+  "is_error": false,
+  "reply": "{\"dirty\":false,\"path\":\"/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R02_typography_reveal/project.ecproj\"}"
+ }
+]

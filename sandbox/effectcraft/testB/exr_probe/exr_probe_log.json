@@ -1,0 +1,115 @@
+[
+ {
+  "tool": "open_project",
+  "args": {
+   "new": true
+  },
+  "err": false,
+  "reply": "{\"activeComp\":null,\"bitDepth\":\"8 bpc\",\"dirty\":false,\"items\":[],\"path\":null,\"renderer\":{\"active\":\"cpu\",\"adapter\":null,\"gpuAcceleration\":true,\"renderer\":\"GPU Acceleration\",\"why\":\"headless: renders on the CPU unless started with --gpu\"},\"selectedLayers\":[],\"time\":0.0,\"undo\":[]}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "file.import",
+   "params": {
+    "paths": [
+     "/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/testB/exr_probe/f0024.exr"
+    ],
+    "sequence": false
+   }
+  },
+  "err": false,
+  "reply": "{\"comps\":[],\"errors\":[],\"items\":[1],\"unlabeledAlpha\":[],\"warnings\":[]}"
+ },
+ {
+  "tool": "get_project",
+  "args": {},
+  "err": false,
+  "reply": "{\"activeComp\":null,\"bitDepth\":\"8 bpc\",\"dirty\":true,\"items\":[{\"id\":1,\"label\":\"Lavender\",\"missing\":false,\"name\":\"f0024.exr\",\"parent\":null,\"size\":[960,540],\"type\":\"Image\"}],\"path\":null,\"renderer\":{\"active\":\"cpu\",\"adapter\":null,\"gpuAcceleration\":true,\"renderer\":\"GPU Acceleration\",\"why\":\"headless: renders on the CPU unless started with --gpu\"},\"selectedLayers\":[],\"time\":0.0,\"undo\":[\"Import\"]}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "comp.new",
+   "params": {
+    "name": "EXR",
+    "width": 960,
+    "height": 540,
+    "frameRate": 24,
+    "duration": 1,
+    "background": "#080E27",
+    "open": true
+   }
+  },
+  "err": false,
+  "reply": "{\"comp\":2}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "layer.addItem",
+   "params": {
+    "item": 1
+   }
+  },
+  "err": false,
+  "reply": "{\"layer\":3}"
+ },
+ {
+  "tool": "render_frame",
+  "args": {
+   "time": 0,
+   "inline": false,
+   "max_side": 0,
+   "path": "/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/testB/exr_probe/exr_auto.png"
+  },
+  "err": false,
+  "reply": "{\"comp\":2,\"height\":540,\"path\":\"/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/testB/exr_probe/exr_auto.png\",\"time\":0.0,\"width\":960}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "file.interpretFootage",
+   "params": {
+    "item": 1,
+    "alpha": "straight"
+   }
+  },
+  "err": false,
+  "reply": "{\"items\":[{\"alpha\":\"Straight\",\"cineon\":null,\"fields\":\"Off\",\"frameRate\":30.0,\"frames\":0,\"invertAlpha\":false,\"item\":1,\"linearLight\":false,\"loop\":1,\"matteColor\":[0.0,0.0,0.0],\"overrideStart\":false,\"pixelAspect\":1.0,\"preserveRgb\":false,\"startTimecode\":\"0:00:00:00\"}]}"
+ },
+ {
+  "tool": "render_frame",
+  "args": {
+   "time": 0,
+   "inline": false,
+   "max_side": 0,
+   "path": "/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/testB/exr_probe/exr_straight.png"
+  },
+  "err": false,
+  "reply": "{\"comp\":2,\"height\":540,\"path\":\"/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/testB/exr_probe/exr_straight.png\",\"time\":0.0,\"width\":960}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "file.interpretFootage",
+   "params": {
+    "item": 1,
+    "alpha": "premultiplied"
+   }
+  },
+  "err": false,
+  "reply": "{\"items\":[{\"alpha\":\"Premultiplied\",\"cineon\":null,\"fields\":\"Off\",\"frameRate\":30.0,\"frames\":0,\"invertAlpha\":false,\"item\":1,\"linearLight\":false,\"loop\":1,\"matteColor\":[0.0,0.0,0.0],\"overrideStart\":false,\"pixelAspect\":1.0,\"preserveRgb\":false,\"startTimecode\":\"0:00:00:00\"}]}"
+ },
+ {
+  "tool": "render_frame",
+  "args": {
+   "time": 0,
+   "inline": false,
+   "max_side": 0,
+   "path": "/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/testB/exr_probe/exr_premultiplied.png"
+  },
+  "err": false,
+  "reply": "{\"comp\":2,\"height\":540,\"path\":\"/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/testB/exr_probe/exr_premultiplied.png\",\"time\":0.0,\"width\":960}"
+ }
+]

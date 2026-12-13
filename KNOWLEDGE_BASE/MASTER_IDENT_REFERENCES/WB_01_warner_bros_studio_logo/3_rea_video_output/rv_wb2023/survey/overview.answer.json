@@ -1,0 +1,2 @@
+{"filled": true, "shots_estimate": {"answer": 2, "range": [1, 3]},
+ "gaps": {"g00": "busy .85", "g01": "transition wipe .7", "g02": "unsure", "g03": "unsure", "g04": "busy .85", "g05": "busy .9", "g06": "busy .6"}}

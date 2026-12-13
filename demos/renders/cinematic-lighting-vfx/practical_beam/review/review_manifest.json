@@ -1,0 +1,27 @@
+{
+ "src": "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematic-lighting-vfx/practical_beam/frames/f%04d.png",
+ "fps": 24.0,
+ "frames": 48,
+ "title": "practical beam v1 (blocking, generic mark)",
+ "strips": [
+  "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematic-lighting-vfx/practical_beam/review/strips/strip_01.png"
+ ],
+ "onion_frames": [
+  1,
+  6,
+  11,
+  17,
+  22,
+  27,
+  32,
+  38,
+  43,
+  48
+ ],
+ "cuts": [],
+ "qc": [
+  "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematic-lighting-vfx/practical_beam/qc_light.json",
+  "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematic-lighting-vfx/practical_beam_still/qc_light.json"
+ ],
+ "compare": null
+}

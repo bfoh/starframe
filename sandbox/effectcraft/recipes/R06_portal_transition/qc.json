@@ -1,0 +1,32 @@
+{
+ "recipe": "R06",
+ "name": "portal_transition",
+ "doc": "Motion-graphics transition: clip B opens through a rounded 'portal' rectangle that grows from centre.",
+ "build_ok": true,
+ "render": {
+  "mp4_seconds": 2.13,
+  "png_seconds": 1.51,
+  "ok": true,
+  "stderr": "p/STARFRAME/sandbox/effectcraft/recipes/R06_portal_transition/preview.mp4 (960\u00d7540, 48 frames, H.264 - Match Render Settings - 15 Mbps)\ndone: R06_portal_transition \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R06_portal_transition/preview.mp4 in 1.94s\nR06_portal_transition \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R06_portal_transition/frames/R06.png (960\u00d7540, 48 frames, PNG Sequence \u00b7 RGB)\ndone: R06_portal_transition \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R06_portal_transition/frames/R06_00000.png in 1.31s\n"
+ },
+ "qc": {
+  "frames": 48,
+  "mean_change_outside_object_levels": 4.585,
+  "max_clipped_share_inside_object": 0.0,
+  "subject_contrast_ratio_vs_source": 0.0,
+  "mean_luma_by_frame": [
+   53.4,
+   54.4,
+   57.5,
+   62.2,
+   64.3,
+   31.5,
+   11.4,
+   9.4,
+   9.4,
+   9.4,
+   9.4,
+   9.4
+  ]
+ }
+}

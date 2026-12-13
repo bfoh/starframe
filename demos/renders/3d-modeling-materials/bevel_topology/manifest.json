@@ -1,0 +1,49 @@
+{
+ "example": "bevel_topology",
+ "stage": "lookdev",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   480,
+   270
+  ],
+  "samples": 32,
+  "bounces": [
+   8,
+   3,
+   4,
+   4,
+   1
+  ],
+  "denoise": true,
+  "blur": true,
+  "clay": false,
+  "volume_step": 1.0,
+  "stage": "lookdev",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  1
+ ],
+ "build_seconds": 0.77,
+ "blender": "3.6.23",
+ "qc": [],
+ "render": {
+  "total_seconds": 16.38,
+  "median_s_per_frame": 16.377,
+  "first_frame_s": 16.377,
+  "stopped": null,
+  "load_start": [
+   298.3505859375,
+   246.21728515625,
+   221.83251953125
+  ],
+  "load_end": [
+   277.5302734375,
+   243.90478515625,
+   221.41796875
+  ],
+  "frames_rendered": 1
+ }
+}

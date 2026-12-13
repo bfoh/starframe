@@ -1,0 +1,7 @@
+[{"tool":"describe_command","args":{"command":"layer.addMask"}},
+ {"tool":"describe_command","args":{"command":"layer.setBlendMode"}},
+ {"tool":"describe_command","args":{"command":"layer.precompose"}},
+ {"tool":"list_effects","args":{"filter":"Light Sweep"}},
+ {"tool":"list_effects","args":{"filter":"Linear Wipe"}},
+ {"tool":"list_effects","args":{"filter":"Gradient Ramp"}},
+ {"tool":"list_effects","args":{"filter":"Add Grain"}}]

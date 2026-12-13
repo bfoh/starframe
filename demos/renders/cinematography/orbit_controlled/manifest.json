@@ -1,0 +1,51 @@
+{
+ "example": "orbit_controlled",
+ "stage": "blocking",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   320,
+   180
+  ],
+  "samples": 4,
+  "bounces": [
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "denoise": true,
+  "blur": false,
+  "clay": true,
+  "volume_step": 4.0,
+  "stage": "blocking",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  120
+ ],
+ "build_seconds": 1.85,
+ "blender": "3.6.23",
+ "qc": [
+  "camera_qc.py {out}/track.json --out {out}/qc_camera --ease-ends --subject Monolith"
+ ],
+ "render": {
+  "total_seconds": 445.82,
+  "median_s_per_frame": 3.523,
+  "first_frame_s": 12.245,
+  "stopped": null,
+  "load_start": [
+   260.4208984375,
+   301.74755859375,
+   276.18896484375
+  ],
+  "load_end": [
+   201.1455078125,
+   244.4619140625,
+   258.1650390625
+  ],
+  "frames_rendered": 120
+ }
+}

@@ -1,0 +1,307 @@
+{
+ "by": "Claude (STARFRAME), visual review of the rebuilt 24 fps clip",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-3.71",
+   "label_probs": {
+    "cg_3d": 0.93,
+    "live_action": 0.04,
+    "ai_video": 0.03
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Documented by the maker: the lot was reconstructed in CG from drone footage, blueprints and photography (devastudios.com, 2020 page); sky in Terragen",
+    "Geometry is rigid and stable through the whole move: roof lines, the water tower's emblem and lettering keep exact shape and register frame to frame (no boiling, no warping)",
+    "Sun flare and lens artefacts move consistently with the sun position",
+    "Source: Director's screen recording of the official Vimeo player, rebuilt to the 24 fps source grid; 17 of 338 frames repeat their predecessor because the recording missed them, so the tool's duplicate-frame pattern comes from the capture, not the film."
+   ],
+   "description": "Fade up from black (first frame dark) into a magic-hour aerial over a studio backlot below hills; low sun in the frame, upper right. The camera flies laterally past a large foreground water tower that enters from frame left (about 1.0 s), crosses to centre (about 2.5 s) and passes right; the tower carries the studio emblem. From about 3.5 s a dark gold surface enters from frame left in the near foreground.",
+   "narrative": {
+    "role": "context",
+    "point": "Establish a real, detailed, sunlit place before showing the mark"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "3.71-4.54",
+   "label_probs": {
+    "cg_3d": 0.9,
+    "ai_video": 0.05,
+    "live_action": 0.05
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Documented: 'the lot transforms into a reflection in the side of the famous shield emblem' (devastudios.com 2020 page) and 'Multiple reflection maps were tested and then blended together to have the shield reflect the lot' (making-of)",
+    "Frame-by-frame (4.29-4.50 s) the reflection is continuous and a prismatic flare grows smoothly; no shape morphing, no texture boiling",
+    "Source: Director's screen recording of the official Vimeo player, rebuilt to the 24 fps source grid; 17 of 338 frames repeat their predecessor because the recording missed them, so the tool's duplicate-frame pattern comes from the capture, not the film."
+   ],
+   "description": "The foreground gold surface (the emblem's side) fills the frame and carries a warm reflection of the sunlit lot and hills; a prismatic (rainbow) lens flare blooms over it around 4.3-4.5 s. Acts as a wipe from the place to the mark.",
+   "narrative": {
+    "role": "turn",
+    "point": "Carry the place into the mark through a reflection: the world becomes the logo's surface"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "4.54-14.08",
+   "label_probs": {
+    "cg_3d": 0.95,
+    "ai_video": 0.03,
+    "live_action": 0.02
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Documented: modelled and shaded shield, gold with 'just a touch of roughness', ACES pipeline (2023 page); bevel studies for glints (making-of)",
+    "Lettering on the sash is crisp, correctly spelled and keeps exact shape in every frame while the camera moves: rigid 3D geometry",
+    "Clouds keep their shapes during the pull-back (parallax only)",
+    "Source: Director's screen recording of the official Vimeo player, rebuilt to the 24 fps source grid; 17 of 338 frames repeat their predecessor because the recording missed them, so the tool's duplicate-frame pattern comes from the capture, not the film."
+   ],
+   "description": "Macro passes over gold extrusions and deep bevels against a blue sky with white clouds (about 4.75-5.75 s); the camera pulls back and swings round from a low three-quarter angle; partial sash lettering becomes readable (about 5.5-7 s); the whole emblem reads from about 7.5 s, slightly cropped; it settles centred and frontal, small in frame, with a flat tagline below (first OCR detection 9.5 s); slow settling motion continues to the end (14.08 s).",
+   "narrative": {
+    "role": "payoff",
+    "point": "Abstract metal close-ups resolve into the complete mark, which settles into a calm centred hold"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "A WARNER BROS. DISCOVERY COMPANY"
+   ]
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "One continuous virtual-camera journey (no hard cuts found): aerial fly-past, foreground wipe through the emblem's reflective side, macro bevel passes, pull-back to a centred frontal hold",
+   "gear_guess": "CG virtual camera (documented CG production); lens and rig not documented"
+  },
+  "lighting": {
+   "lighting_overall": "Part 1 magic-hour backlight with the sun in frame (documented 'warm magic hour glow'); part 2 daylight blue sky with white clouds, gold reflecting sky and studio light (documented reflection-map blend)"
+  },
+  "grade": {
+   "grade_overall": "Warm amber first third, cool blue sky after the transition; saturated gold; ACES pipeline documented"
+  },
+  "editing": {
+   "editing": "Single continuous move; transitions are in-camera (foreground wipe, reflection, flare)"
+  },
+  "format": {
+   "format": "2.40:1 studio ident, about 14 s, CG"
+  }
+ },
+ "story": {
+  "summary": "A studio ident that travels from a real-looking place to the mark itself in one unbroken camera journey, and ends in a calm centred hold.",
+  "hook": "0-1 s: fade up into a backlit magic-hour aerial with the sun in frame; a huge foreground object enters at 1 s, giving immediate scale and parallax.",
+  "highlights": [
+   "3.5-4.5 s: the place is carried into the mark by reflection, a foreground object wipes the frame and its surface shows the world just left: no cut is needed",
+   "4.75-7 s: the mark is first shown as abstract gold bevels in macro, so recognition is delayed and earned",
+   "7.5-14 s: a long decelerating pull-back to a small centred mark with generous sky around it; the hold is about half the film"
+  ]
+ },
+ "cast": {
+  "style": "Photoreal CG: warm magic hour turning to cool daylight sky; gold metal with soft roughness",
+  "characters": [],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "aerial over a studio backlot and hills",
+    "when": "magic hour, low sun",
+    "look": "warm, backlit, hazy hills",
+    "shots": [
+     1,
+     2
+    ]
+   },
+   {
+    "id": "S2",
+    "where": "sky above clouds",
+    "when": "daylight",
+    "look": "deep blue sky, white cumulus",
+    "shots": [
+     3
+    ]
+   }
+  ],
+  "props": [
+   {
+    "name": "studio emblem (Warner Bros. shield) - protected brand element, not for reuse",
+    "note": "gold extruded emblem with blue inset and a lettered sash",
+    "shots": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "water tower carrying the emblem - protected/distinctive",
+    "note": "",
+    "shots": [
+     1
+    ]
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": "scene"
+   },
+   {
+    "id": "text_002",
+    "kind": "scene"
+   },
+   {
+    "id": "text_003",
+    "kind": "scene"
+   },
+   {
+    "id": "text_004",
+    "kind": "scene"
+   },
+   {
+    "id": "text_005",
+    "kind": "scene"
+   },
+   {
+    "id": "text_006",
+    "kind": "scene"
+   },
+   {
+    "id": "text_007",
+    "kind": "scene"
+   },
+   {
+    "id": "text_008",
+    "kind": "title"
+   },
+   {
+    "id": "text_009",
+    "kind": "scene"
+   },
+   {
+    "id": "text_010",
+    "kind": "scene"
+   }
+  ],
+  "missed": []
+ }
+}

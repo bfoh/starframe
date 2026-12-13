@@ -1,0 +1,79 @@
+{
+ "params": {
+  "bloom": {
+   "type": "FOG_GLOW",
+   "threshold": 1.0,
+   "mix": -0.8,
+   "size": 7,
+   "quality": "HIGH"
+  },
+  "vignette": {
+   "amount": 0.18,
+   "start": 0.55
+  },
+  "grain": {
+   "amount": 0.0,
+   "size_px": 1.0,
+   "seed": 7
+  },
+  "overlay": null
+ },
+ "branches": {
+  "reference": {
+   "bloom": null,
+   "vignette": {
+    "amount": 0.18,
+    "start": 0.55
+   },
+   "grain": {
+    "amount": 0.0,
+    "size_px": 1.0,
+    "seed": 7
+   },
+   "overlay": null
+  },
+  "halo": {
+   "bloom": {
+    "type": "FOG_GLOW",
+    "threshold": 0.15,
+    "mix": 0.0,
+    "size": 9,
+    "quality": "HIGH"
+   },
+   "vignette": {
+    "amount": 0.18,
+    "start": 0.55
+   },
+   "grain": {
+    "amount": 0.0,
+    "size_px": 1.0,
+    "seed": 7
+   },
+   "overlay": null
+  },
+  "overglow": {
+   "bloom": {
+    "type": "FOG_GLOW",
+    "threshold": 0.0,
+    "mix": 0.0,
+    "size": 9,
+    "quality": "HIGH"
+   },
+   "vignette": {
+    "amount": 0.18,
+    "start": 0.55
+   },
+   "grain": {
+    "amount": 0.0,
+    "size_px": 1.0,
+    "seed": 7
+   },
+   "overlay": null
+  }
+ },
+ "added_glow": 0.19999999999999996,
+ "resolution": [
+  480,
+  270
+ ]
+}

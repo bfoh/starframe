@@ -1,0 +1,231 @@
+[
+ {
+  "tool": "open_project",
+  "args": {
+   "new": true
+  },
+  "seconds": 0.001,
+  "is_error": false,
+  "reply": "{\"activeComp\":null,\"bitDepth\":\"8 bpc\",\"dirty\":false,\"items\":[],\"path\":null,\"renderer\":{\"active\":\"cpu\",\"adapter\":null,\"gpuAcceleration\":true,\"renderer\":\"GPU Acceleration\",\"why\":\"headless: renders on the CPU unless started with --gpu\"},\"selectedLayers\":[],\"time\":0.0,\"undo\":[]}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "file.import",
+   "params": {
+    "paths": [
+     "/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/testB/src/beauty/f0001.png"
+    ],
+    "sequence": true,
+    "frameRate": 24
+   }
+  },
+  "seconds": 0.002,
+  "is_error": false,
+  "reply": "{\"comps\":[],\"errors\":[],\"items\":[1],\"unlabeledAlpha\":[],\"warnings\":[]}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "file.interpretFootage",
+   "params": {
+    "item": 1,
+    "alpha": "straight"
+   }
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"items\":[{\"alpha\":\"Straight\",\"cineon\":null,\"fields\":\"Off\",\"frameRate\":24.0,\"frames\":48,\"invertAlpha\":false,\"item\":1,\"linearLight\":false,\"loop\":1,\"matteColor\":[0.0,0.0,0.0],\"overrideStart\":false,\"pixelAspect\":1.0,\"preserveRgb\":false,\"startTimecode\":\"0:00:00:00\"}]}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "comp.new",
+   "params": {
+    "name": "R05_grade",
+    "width": 960,
+    "height": 540,
+    "frameRate": 24,
+    "duration": 2,
+    "background": "#080E27",
+    "open": true
+   }
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"comp\":2}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "layer.addItem",
+   "params": {
+    "item": 1
+   }
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"layer\":3}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "layer.newSolid",
+   "params": {
+    "name": "SwRed",
+    "color": "#E82236",
+    "width": 60,
+    "height": 40
+   }
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"layer\":28}"
+ },
+ {
+  "tool": "set_property",
+  "args": {
+   "layer": "SwRed",
+   "path": "transform/position",
+   "value": [
+    60,
+    500
+   ]
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"animated\":false,\"expression\":null,\"keys\":[],\"layer\":28,\"match\":\"position\",\"name\":\"Position\",\"time\":0.0,\"type\":\"vec3\",\"uid\":33,\"value\":[60.0,500.0,0.0]}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "layer.newSolid",
+   "params": {
+    "name": "SwGold",
+    "color": "#E7AF55",
+    "width": 60,
+    "height": 40
+   }
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"layer\":52}"
+ },
+ {
+  "tool": "set_property",
+  "args": {
+   "layer": "SwGold",
+   "path": "transform/position",
+   "value": [
+    140,
+    500
+   ]
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"animated\":false,\"expression\":null,\"keys\":[],\"layer\":52,\"match\":\"position\",\"name\":\"Position\",\"time\":0.0,\"type\":\"vec3\",\"uid\":57,\"value\":[140.0,500.0,0.0]}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "layer.newSolid",
+   "params": {
+    "name": "SwWhite",
+    "color": "#F7F6F2",
+    "width": 60,
+    "height": 40
+   }
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"layer\":76}"
+ },
+ {
+  "tool": "set_property",
+  "args": {
+   "layer": "SwWhite",
+   "path": "transform/position",
+   "value": [
+    220,
+    500
+   ]
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"animated\":false,\"expression\":null,\"keys\":[],\"layer\":76,\"match\":\"position\",\"name\":\"Position\",\"time\":0.0,\"type\":\"vec3\",\"uid\":81,\"value\":[220.0,500.0,0.0]}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "layer.newSolid",
+   "params": {
+    "name": "SwNavy",
+    "color": "#101A40",
+    "width": 60,
+    "height": 40
+   }
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"layer\":100}"
+ },
+ {
+  "tool": "set_property",
+  "args": {
+   "layer": "SwNavy",
+   "path": "transform/position",
+   "value": [
+    300,
+    500
+   ]
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"animated\":false,\"expression\":null,\"keys\":[],\"layer\":100,\"match\":\"position\",\"name\":\"Position\",\"time\":0.0,\"type\":\"vec3\",\"uid\":105,\"value\":[300.0,500.0,0.0]}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "layer.newAdjustment",
+   "params": {}
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"layer\":124}"
+ },
+ {
+  "tool": "add_effect",
+  "args": {
+   "layer": "#1",
+   "effect": "ec.color.curves",
+   "values": {
+    "rgb": "0,0 0.2,0.18 0.8,0.82 1,1"
+   }
+  },
+  "seconds": 0.003,
+  "is_error": false,
+  "reply": "{\"index\":1,\"layer\":124,\"name\":\"Curves\",\"params\":[{\"path\":\"effects/#1/channel\",\"type\":\"enum\",\"value\":0},{\"path\":\"effects/#1/rgb\",\"type\":\"string\",\"value\":\"0,0 0.2,0.18 0.8,0.82 1,1\"},{\"path\":\"effects/#1/red\",\"type\":\"string\",\"value\":\"0,0 1,1\"},{\"path\":\"effects/#1/green\",\"type\":\"string\",\"value\":\"0,0 1,1\"},{\"path\":\"effects/#1/blue\",\"type\":\"string\",\"value\":\"0,0 1,1\"},{\"path\":\"effects/#1/alpha\",\"type\":\"string\",\"value\":\"0,0 1,1\"}],\"path\":\"effects/#1\",\"set\":[\"effects/#1/rgb\"]}"
+ },
+ {
+  "tool": "add_effect",
+  "args": {
+   "layer": "#1",
+   "effect": "ec.stylize.ccvignette",
+   "values": {
+    "amount": 12
+   }
+  },
+  "seconds": 0.001,
+  "is_error": false,
+  "reply": "{\"index\":2,\"layer\":124,\"name\":\"Vignette\",\"params\":[{\"path\":\"effects/#2/amount\",\"type\":\"scalar\",\"value\":12.0},{\"path\":\"effects/#2/angleOfView\",\"type\":\"scalar\",\"value\":60.0},{\"path\":\"effects/#2/center\",\"type\":\"vec2\",\"value\":[480.0,270.0]},{\"path\":\"effects/#2/pinHighlights\",\"type\":\"scalar\",\"value\":0.0}],\"path\":\"effects/#2\",\"set\":[\"effects/#2/amount\"]}"
+ },
+ {
+  "tool": "save_project",
+  "args": {
+   "path": "/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R05_grade/project.ecproj"
+  },
+  "seconds": 0.075,
+  "is_error": false,
+  "reply": "{\"dirty\":false,\"path\":\"/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R05_grade/project.ecproj\"}"
+ }
+]

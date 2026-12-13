@@ -1,0 +1,211 @@
+{
+ "server": {
+  "_meta": {
+   "effectcraftAutoSave": {
+    "enabled": false
+   }
+  },
+  "capabilities": {
+   "resources": {
+    "listChanged": false,
+    "subscribe": false
+   },
+   "tools": {
+    "listChanged": false
+   }
+  },
+  "instructions": "EffectCraft is an After Effects-class motion graphics compositor. Everything is an engine command: command_list discovers ids and params, command_run {id, params} runs them (undoable; command_batch runs several in order). Typical flow: command_run comp.new -> command_run layer.newText / layer.newSolid (returns the layer id) -> set_property / add_keyframe -> command_run effect.apply -> render_preview to look at the result. Inspect with doc_inspect, get_project, get_comp and get_layer (every property node carries its `path`, e.g. `transform/position`, `effects/#1/blurriness`). Times are seconds. In bridge mode (app started with `--control <port>`) screenshot and the ui_* tools show and operate the live window.",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": {
+   "name": "effectcraft",
+   "title": "EffectCraft (headless)",
+   "version": "0.24.1"
+  }
+ },
+ "steps": [
+  {
+   "tool": "open_project",
+   "args": {
+    "new": true
+   },
+   "seconds": 0.046,
+   "is_error": false,
+   "text": "{\"activeComp\":null,\"bitDepth\":\"8 bpc\",\"dirty\":false,\"items\":[],\"path\":null,\"renderer\":{\"active\":\"cpu\",\"adapter\":null,\"gpuAcceleration\":true,\"renderer\":\"GPU Acceleration\",\"why\":\"headless: renders on the CPU unless started with --gpu\"},\"selectedLayers\":[],\"time\":0.0,\"undo\":[]}"
+  },
+  {
+   "tool": "execute_command",
+   "args": {
+    "command": "comp.new",
+    "params": {
+     "name": "SF_TestA",
+     "width": 960,
+     "height": 540,
+     "frameRate": 24,
+     "duration": 2,
+     "background": "#080E27",
+     "open": true
+    }
+   },
+   "seconds": 0.011,
+   "is_error": false,
+   "text": "{\"comp\":1}"
+  },
+  {
+   "tool": "execute_command",
+   "args": {
+    "command": "layer.newText",
+    "params": {
+     "text": "STARFRAME SANDBOX",
+     "position": [
+      480,
+      270
+     ],
+     "size": 48,
+     "fill": "#F7F6F2"
+    }
+   },
+   "seconds": 0.01,
+   "is_error": false,
+   "text": "{\"layer\":2}"
+  },
+  {
+   "tool": "get_comp",
+   "args": {},
+   "seconds": 0.002,
+   "is_error": false,
+   "text": "{\"background\":[0.0313725508749485,0.054901961237192154,0.15294118225574493],\"duration\":2.0,\"frameRate\":24.0,\"height\":540,\"id\":1,\"layers\":[{\"blendMode\":\"Normal\",\"id\":2,\"in\":0.0,\"index\":1,\"label\":\"Red\",\"name\":\"STARFRAME SANDBOX\",\"out\":2.0,\"parent\":null,\"start\":0.0,\"stretch\":100.0,\"switches\":{\"adjustment\":false,\"audio\":true,\"collapse\":false,\"effects\":true,\"frame_blend\":\"Off\",\"guide\":false,\"locked\":false,\"motion_blur\":false,\"quality\":\"Best\",\"sampling\":\"Bilinear\",\"shy\":false,\"solo\":false,\"three_d\":false,\"video\":true},\"trackMatte\":null,\"type\":\"Text\"}],\"name\":\"SF_TestA\",\"preserveFrameRate\":false,\"preserveResolution\":false,\"resolution\":\"Auto\",\"resolutionFactor\":null,\"width\":960,\"workArea\":[0.0,2.0]}"
+  },
+  {
+   "tool": "add_keyframe",
+   "args": {
+    "layer": "#1",
+    "path": "transform/opacity",
+    "interpolation": "easyEase",
+    "keys": [
+     {
+      "time": 0.0,
+      "value": 0
+     },
+     {
+      "time": 1.0,
+      "value": 100
+     }
+    ]
+   },
+   "seconds": 0.007,
+   "is_error": false,
+   "text": "{\"animated\":true,\"expression\":null,\"keys\":[{\"compTime\":0.0,\"in\":\"Bezier\",\"layerTime\":0.0,\"out\":\"Bezier\",\"time\":0.0,\"value\":0.0},{\"compTime\":1.0,\"in\":\"Bezier\",\"layerTime\":1.0,\"out\":\"Bezier\",\"time\":1.0,\"value\":100.0}],\"layer\":2,\"match\":\"opacity\",\"name\":\"Opacity\",\"time\":0.0,\"type\":\"scalar\",\"uid\":29,\"value\":0.0}"
+  },
+  {
+   "tool": "get_property",
+   "args": {
+    "layer": "#1",
+    "path": "transform/opacity",
+    "time": 0.5
+   },
+   "seconds": 0.001,
+   "is_error": false,
+   "text": "{\"animated\":true,\"expression\":null,\"keys\":[{\"compTime\":0.0,\"in\":\"Bezier\",\"layerTime\":0.0,\"out\":\"Bezier\",\"time\":0.0,\"value\":0.0},{\"compTime\":1.0,\"in\":\"Bezier\",\"layerTime\":1.0,\"out\":\"Bezier\",\"time\":1.0,\"value\":100.0}],\"layer\":2,\"match\":\"opacity\",\"name\":\"Opacity\",\"time\":0.5,\"type\":\"scalar\",\"uid\":29,\"value\":50.0}"
+  },
+  {
+   "tool": "render_frame",
+   "args": {
+    "time": 0.0,
+    "inline": false,
+    "max_side": 0,
+    "path": "/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/testA/testA_t0.00.png"
+   },
+   "seconds": 0.03,
+   "is_error": false,
+   "text": "{\"comp\":1,\"height\":540,\"path\":\"/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/testA/testA_t0.00.png\",\"time\":0.0,\"width\":960}"
+  },
+  {
+   "tool": "render_frame",
+   "args": {
+    "time": 0.5,
+    "inline": false,
+    "max_side": 0,
+    "path": "/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/testA/testA_t0.50.png"
+   },
+   "seconds": 0.065,
+   "is_error": false,
+   "text": "{\"comp\":1,\"height\":540,\"path\":\"/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/testA/testA_t0.50.png\",\"time\":0.5,\"width\":960}"
+  },
+  {
+   "tool": "render_frame",
+   "args": {
+    "time": 1.5,
+    "inline": false,
+    "max_side": 0,
+    "path": "/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/testA/testA_t1.50.png"
+   },
+   "seconds": 0.009,
+   "is_error": false,
+   "text": "{\"comp\":1,\"height\":540,\"path\":\"/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/testA/testA_t1.50.png\",\"time\":1.5,\"width\":960}"
+  },
+  {
+   "tool": "history",
+   "args": {},
+   "seconds": 0.005,
+   "is_error": false,
+   "text": "{\"branches\":0,\"current\":5,\"states\":[{\"current\":false,\"depth\":0,\"future\":false,\"id\":\"s7fa1d0805f00\",\"index\":0,\"label\":\"Original\",\"line\":true,\"parent\":null},{\"current\":false,\"depth\":0,\"future\":false,\"id\":\"s7fa1d0a15710\",\"index\":1,\"label\":\"New Composition\",\"line\":true,\"parent\":0},{\"current\":false,\"depth\":0,\"future\":false,\"id\":\"s7fa1d0a140e0\",\"index\":2,\"label\":\"New Text Layer\",\"line\":true,\"parent\":1},{\"current\":false,\"depth\":0,\"future\":false,\"id\":\"s7fa1d0a13610\",\"index\":3,\"label\":\"Add Keyframe\",\"line\":true,\"parent\":2},{\"current\":false,\"depth\":0,\"future\":false,\"id\":\"s7fa1d0a16bb0\",\"index\":4,\"label\":\"Add Keyframe\",\"line\":true,\"parent\":3},{\"current\":true,\"depth\":0,\"future\":false,\"id\":\"s7fa1d080d9a0\",\"index\":5,\"label\":\"Easy Ease\",\"line\":true,\"parent\":4}]}"
+  },
+  {
+   "tool": "undo",
+   "args": {},
+   "seconds": 0.004,
+   "is_error": false,
+   "text": "{\"steps\":1,\"undoStack\":[\"New Composition\",\"New Text Layer\",\"Add Keyframe\",\"Add Keyframe\"]}"
+  },
+  {
+   "tool": "get_property",
+   "args": {
+    "layer": "#1",
+    "path": "transform/opacity",
+    "time": 0.5
+   },
+   "seconds": 0.001,
+   "is_error": false,
+   "text": "{\"animated\":true,\"expression\":null,\"keys\":[{\"compTime\":0.0,\"in\":\"Linear\",\"layerTime\":0.0,\"out\":\"Linear\",\"time\":0.0,\"value\":0.0},{\"compTime\":1.0,\"in\":\"Linear\",\"layerTime\":1.0,\"out\":\"Linear\",\"time\":1.0,\"value\":100.0}],\"layer\":2,\"match\":\"opacity\",\"name\":\"Opacity\",\"time\":0.5,\"type\":\"scalar\",\"uid\":29,\"value\":50.0}"
+  },
+  {
+   "tool": "redo",
+   "args": {},
+   "seconds": 0.001,
+   "is_error": false,
+   "text": "{\"steps\":1,\"undoStack\":[\"New Composition\",\"New Text Layer\",\"Add Keyframe\",\"Add Keyframe\",\"Easy Ease\"]}"
+  },
+  {
+   "tool": "get_property",
+   "args": {
+    "layer": "#1",
+    "path": "transform/opacity",
+    "time": 0.5
+   },
+   "seconds": 0.001,
+   "is_error": false,
+   "text": "{\"animated\":true,\"expression\":null,\"keys\":[{\"compTime\":0.0,\"in\":\"Bezier\",\"layerTime\":0.0,\"out\":\"Bezier\",\"time\":0.0,\"value\":0.0},{\"compTime\":1.0,\"in\":\"Bezier\",\"layerTime\":1.0,\"out\":\"Bezier\",\"time\":1.0,\"value\":100.0}],\"layer\":2,\"match\":\"opacity\",\"name\":\"Opacity\",\"time\":0.5,\"type\":\"scalar\",\"uid\":29,\"value\":50.0}"
+  },
+  {
+   "tool": "save_project",
+   "args": {
+    "path": "/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/testA/SF_TestA.ecproj"
+   },
+   "seconds": 0.013,
+   "is_error": false,
+   "text": "{\"dirty\":false,\"path\":\"/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/testA/SF_TestA.ecproj\"}"
+  },
+  {
+   "tool": "render_frame",
+   "args": {
+    "time": 0.5,
+    "inline": false,
+    "path": "/Users/ebenezerbarning/Desktop/STARFRAME/docs/ec_confinement_probe.png"
+   },
+   "seconds": 0.0,
+   "is_error": true,
+   "text": "ISERROR cannot write `/Users/ebenezerbarning/Desktop/STARFRAME/docs/ec_confinement_probe.png`: it is outside the automation roots (automation write roots: /Users/ebenezerbarning/Desktop/STARFRAME/sandbox, /Users/ebenezerbarning/Desktop/STARFRAME/productions)"
+  }
+ ],
+ "total_seconds": 0.22
+}

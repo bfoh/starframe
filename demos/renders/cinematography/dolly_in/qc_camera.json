@@ -1,0 +1,123 @@
+{
+ "title": "Camera path QC",
+ "subject": "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/dolly_in/track.json",
+ "created": "2026-11-20T18:26:22",
+ "passed": true,
+ "checks": [
+  {
+   "id": "CAM-ACCEL-KICK",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "isolated acceleration spike = velocity jump (mismatched keys, uneven path points)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-STEP-JUMP",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "per-frame move changes > 2x between frames while moving: frozen/duplicated frame or teleport",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-JERK-KICK",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "isolated jerk spike = acceleration jump (linear key meets eased key)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-ANG-KICK",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "aim whips: the view direction changes speed abruptly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-ROLL",
+   "value": 3.1699811942738524e-06,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "fail",
+   "why": "unintended roll tilts the horizon",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-EASE-ENDS-START",
+   "value": 5.851547175212369e-05,
+   "op": "<=",
+   "threshold": 0.02,
+   "passed": true,
+   "severity": "fail",
+   "why": "move should start from rest",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-EASE-ENDS-END",
+   "value": 4.9389911074951726e-05,
+   "op": "<=",
+   "threshold": 0.02,
+   "passed": true,
+   "severity": "fail",
+   "why": "move should land at rest",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-CROSSING",
+   "value": 291.06942051219653,
+   "op": ">=",
+   "threshold": 7.0,
+   "passed": true,
+   "severity": "warn",
+   "why": "RED rule of thumb: <= 1 frame width per 7 s at 24 fps/180 deg; rotation-only estimate",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SUBJ-IN-FRAME",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "subject leaves the frame",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SUBJ-IN-SAFE",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "subject centre outside the 90 % safe box",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PARALLAX-CROSSING",
+   "value": 26.31177258897888,
+   "op": ">=",
+   "threshold": 7.0,
+   "passed": true,
+   "severity": "warn",
+   "why": "static layers crossing the frame faster than 1 width per 7 s judder like a fast pan (RED rule applied to screen motion; foreground layers are expected to be faster)",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "layer MidPost04: max 3.80 %W/s, crossing 26.31 s (120 frames in frame)",
+  "layer FarPost06: max 2.31 %W/s, crossing 43.37 s (120 frames in frame)",
+  "path length 4.198, max speed 1.210/s, max view rotation 0.19 deg/s"
+ ]
+}

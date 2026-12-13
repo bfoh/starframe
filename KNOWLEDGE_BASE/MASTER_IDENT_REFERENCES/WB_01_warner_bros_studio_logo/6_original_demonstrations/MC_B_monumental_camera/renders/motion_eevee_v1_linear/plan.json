@@ -1,0 +1,25 @@
+{
+ "mc": "B",
+ "look": "eevee",
+ "timing": "linear",
+ "opts": {},
+ "beats": [
+  [
+   1,
+   30,
+   "eye height beside a 1.7 m figure: the monolith's top is out of frame"
+  ],
+  [
+   30,
+   120,
+   "crane up and drift left past the monolith's corner"
+  ],
+  [
+   120,
+   192,
+   "the avenue of monoliths opens beyond it into mist; the giant stays as a frame-right foreground; exponential arrival"
+  ]
+ ],
+ "camera": "24 mm constant; Bezier (4,-34,1.6) -> (-14,-30,28); yaw -6.7 -> 0.9 deg, pitch 10.6 -> -1.8 deg; timing linear (eased: min-jerk guide 5 s + critically damped follow, omega 2.2)",
+ "light": "sun behind-left ~15 deg up (warm): left faces lit, front faces in shade; sky gradient; mist 30 -> 1130 m quadratic"
+}

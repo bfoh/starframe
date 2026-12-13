@@ -1,0 +1,8 @@
+{
+ "passthrough_mean_abs": 0.001788693403029937,
+ "passthrough_max_pixel": 0.9960784313725526,
+ "edge_mean": 0.36855750671837667,
+ "frames_better_matching_next": 0,
+ "prores_alpha_mean_abs_levels": 0.0024672871656378514,
+ "prores_colour_opaque_mean_abs": 0.013405962808910305
+}

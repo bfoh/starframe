@@ -1,0 +1,110 @@
+{
+  "title": "WB_01 MC-A The Sculptural Discovery",
+  "created": "2026-11-22T10:31:00",
+  "updated": "2026-11-22T11:02:14",
+  "order": [
+    "blocking",
+    "motion",
+    "lookdev",
+    "final"
+  ],
+  "stages": {
+    "blocking": {
+      "qc": [
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/KNOWLEDGE_BASE/MASTER_IDENT_REFERENCES/WB_01_warner_bros_studio_logo/6_original_demonstrations/MC_A_sculptural_discovery/qc/track_v2_camera_qc.json",
+          "title": "Camera path QC",
+          "passed": false,
+          "recorded": "2026-11-22T10:59:08",
+          "fails": [
+            "SUBJ-IN-FRAME",
+            "SUBJ-IN-SAFE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/KNOWLEDGE_BASE/MASTER_IDENT_REFERENCES/WB_01_warner_bros_studio_logo/6_original_demonstrations/MC_A_sculptural_discovery/qc/video_motion_v2.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-11-22T10:59:08",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/KNOWLEDGE_BASE/MASTER_IDENT_REFERENCES/WB_01_warner_bros_studio_logo/6_original_demonstrations/MC_A_sculptural_discovery/qc/light_lookdev_v2_f0036.json",
+          "title": "Lighting QC (measured)",
+          "passed": false,
+          "recorded": "2026-11-22T10:59:08",
+          "fails": [
+            "LIGHT-HIGHLIGHTS",
+            "LIGHT-FORM-RANGE",
+            "LIGHT-SEPARATION"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/KNOWLEDGE_BASE/MASTER_IDENT_REFERENCES/WB_01_warner_bros_studio_logo/6_original_demonstrations/MC_A_sculptural_discovery/qc/light_lookdev_v2_f0072.json",
+          "title": "Lighting QC (measured)",
+          "passed": false,
+          "recorded": "2026-11-22T10:59:08",
+          "fails": [
+            "LIGHT-SEPARATION"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/KNOWLEDGE_BASE/MASTER_IDENT_REFERENCES/WB_01_warner_bros_studio_logo/6_original_demonstrations/MC_A_sculptural_discovery/qc/light_lookdev_v2_f0144.json",
+          "title": "Lighting QC (measured)",
+          "passed": false,
+          "recorded": "2026-11-22T10:59:08",
+          "fails": [
+            "LIGHT-SEPARATION"
+          ]
+        }
+      ],
+      "critic": [
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/KNOWLEDGE_BASE/MASTER_IDENT_REFERENCES/WB_01_warner_bros_studio_logo/6_original_demonstrations/MC_A_sculptural_discovery/review/v2/CRITIC_NOTES.md",
+          "recorded": "2026-11-22T11:02:14",
+          "note": "critic evidence only; never approval"
+        }
+      ],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    },
+    "motion": {
+      "qc": [],
+      "critic": [],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    },
+    "lookdev": {
+      "qc": [],
+      "critic": [],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    },
+    "final": {
+      "qc": [],
+      "critic": [],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    }
+  }
+}

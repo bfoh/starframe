@@ -1,0 +1,36 @@
+{
+ "cuts": [
+  {
+   "frame": 73,
+   "kind": "match",
+   "from": "A_truck",
+   "to": "B_three_quarter",
+   "screen_a": [
+    0.39999998884700183,
+    0.4999998235367266
+   ],
+   "screen_b": [
+    0.3999998846002189,
+    0.4999995919510936
+   ],
+   "pos_jump_w": 1.6684382464806888e-07,
+   "subject_speed_a": 1.7981986999511719,
+   "subject_speed_b": 1.7982101440429688,
+   "screen_dir_a": 1.7885485519082067,
+   "screen_dir_b": 1.3602658123636502,
+   "side_a": -1,
+   "side_b": -1,
+   "line_source": "subject travel direction"
+  }
+ ],
+ "shots": [
+  {
+   "name": "A_truck",
+   "frames_outside": []
+  },
+  {
+   "name": "B_three_quarter",
+   "frames_outside": []
+  }
+ ]
+}

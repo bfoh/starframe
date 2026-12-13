@@ -1,0 +1,32 @@
+{
+ "src": "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/film-quality-production/qc_selftest/defects.mp4",
+ "fps": 24.0,
+ "frames": 144,
+ "title": "QC self-test",
+ "strips": [
+  "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/film-quality-production/qc_selftest/review/strips/strip_01.png",
+  "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/film-quality-production/qc_selftest/review/strips/strip_02.png"
+ ],
+ "onion_frames": [
+  1,
+  17,
+  33,
+  49,
+  65,
+  80,
+  96,
+  112,
+  128,
+  144
+ ],
+ "cuts": [
+  49,
+  52,
+  131
+ ],
+ "qc": [
+  "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/film-quality-production/qc_selftest/media.json",
+  "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/film-quality-production/qc_selftest/motion.json"
+ ],
+ "compare": null
+}

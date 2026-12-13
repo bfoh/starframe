@@ -1,0 +1,14 @@
+{
+ "name": "crane_ascent",
+ "qc_args": [
+  "--ease-ends",
+  "--subject",
+  "Monolith",
+  "--horizon",
+  "up"
+ ],
+ "intent": "rise from ground level and look down onto the monolith and its field of markers",
+ "qc_args_b": null,
+ "rig": "crane_ascent",
+ "variant": null
+}

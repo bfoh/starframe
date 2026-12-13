@@ -1,0 +1,19 @@
+{
+ "track": "track.json",
+ "subject": "Runner",
+ "shots": [
+  {
+   "name": "A_truck",
+   "camera": "CamA",
+   "start": 1,
+   "end": 72
+  },
+  {
+   "name": "B_three_quarter",
+   "camera": "CamB",
+   "start": 73,
+   "end": 144,
+   "cut_in": "match"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "example": "closeup_reveal",
+ "stage": "blocking",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   320,
+   180
+  ],
+  "samples": 4,
+  "bounces": [
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "denoise": true,
+  "blur": false,
+  "clay": true,
+  "volume_step": 4.0,
+  "stage": "blocking",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  144
+ ],
+ "build_seconds": 3.23,
+ "blender": "3.6.23",
+ "qc": [
+  "camera_qc.py {out}/track.json --out {out}/qc_camera --ease-ends --subject EmblemBoss"
+ ],
+ "render": {
+  "total_seconds": 585.25,
+  "median_s_per_frame": 3.883,
+  "first_frame_s": 15.811,
+  "stopped": null,
+  "load_start": [
+   281.2587890625,
+   232.73046875,
+   183.958984375
+  ],
+  "load_end": [
+   323.9619140625,
+   263.15771484375,
+   220.30712890625
+  ],
+  "frames_rendered": 144
+ }
+}

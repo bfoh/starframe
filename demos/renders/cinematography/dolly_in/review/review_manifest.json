@@ -1,0 +1,27 @@
+{
+ "src": "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/dolly_in/frames/f%04d.png",
+ "fps": 24.0,
+ "frames": 120,
+ "title": "dolly_in blocking 320x180",
+ "strips": [
+  "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/dolly_in/review/strips/strip_01.png",
+  "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/dolly_in/review/strips/strip_02.png"
+ ],
+ "onion_frames": [
+  1,
+  14,
+  27,
+  41,
+  54,
+  67,
+  80,
+  94,
+  107,
+  120
+ ],
+ "cuts": [],
+ "qc": [
+  "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/dolly_in/qc_camera.json"
+ ],
+ "compare": null
+}

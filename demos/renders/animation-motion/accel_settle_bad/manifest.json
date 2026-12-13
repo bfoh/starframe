@@ -1,0 +1,49 @@
+{
+ "example": "accel_settle_bad",
+ "stage": "blocking",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   320,
+   180
+  ],
+  "samples": 4,
+  "bounces": [
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "denoise": true,
+  "blur": false,
+  "clay": true,
+  "volume_step": 4.0,
+  "stage": "blocking",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  60
+ ],
+ "build_seconds": 0.28,
+ "blender": "3.6.23",
+ "qc": [],
+ "render": {
+  "total_seconds": 138.28,
+  "median_s_per_frame": 2.323,
+  "first_frame_s": 4.968,
+  "stopped": null,
+  "load_start": [
+   124.59912109375,
+   127.69580078125,
+   120.98095703125
+  ],
+  "load_end": [
+   74.130859375,
+   108.30908203125,
+   114.3525390625
+  ],
+  "frames_rendered": 60
+ }
+}

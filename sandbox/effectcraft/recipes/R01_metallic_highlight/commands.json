@@ -1,0 +1,128 @@
+[
+ {
+  "tool": "open_project",
+  "args": {
+   "new": true
+  },
+  "seconds": 0.001,
+  "is_error": false,
+  "reply": "{\"activeComp\":null,\"bitDepth\":\"8 bpc\",\"dirty\":false,\"items\":[],\"path\":null,\"renderer\":{\"active\":\"cpu\",\"adapter\":null,\"gpuAcceleration\":true,\"renderer\":\"GPU Acceleration\",\"why\":\"headless: renders on the CPU unless started with --gpu\"},\"selectedLayers\":[],\"time\":0.0,\"undo\":[]}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "file.import",
+   "params": {
+    "paths": [
+     "/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/testB/src/beauty/f0001.png"
+    ],
+    "sequence": true,
+    "frameRate": 24
+   }
+  },
+  "seconds": 0.014,
+  "is_error": false,
+  "reply": "{\"comps\":[],\"errors\":[],\"items\":[1],\"unlabeledAlpha\":[],\"warnings\":[]}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "file.interpretFootage",
+   "params": {
+    "item": 1,
+    "alpha": "straight"
+   }
+  },
+  "seconds": 0.004,
+  "is_error": false,
+  "reply": "{\"items\":[{\"alpha\":\"Straight\",\"cineon\":null,\"fields\":\"Off\",\"frameRate\":24.0,\"frames\":48,\"invertAlpha\":false,\"item\":1,\"linearLight\":false,\"loop\":1,\"matteColor\":[0.0,0.0,0.0],\"overrideStart\":false,\"pixelAspect\":1.0,\"preserveRgb\":false,\"startTimecode\":\"0:00:00:00\"}]}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "comp.new",
+   "params": {
+    "name": "R01_metallic_highlight",
+    "width": 960,
+    "height": 540,
+    "frameRate": 24,
+    "duration": 2,
+    "background": "#080E27",
+    "open": true
+   }
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"comp\":2}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "layer.addItem",
+   "params": {
+    "item": 1
+   }
+  },
+  "seconds": 0.001,
+  "is_error": false,
+  "reply": "{\"layer\":3}"
+ },
+ {
+  "tool": "add_effect",
+  "args": {
+   "layer": "#1",
+   "effect": "ec.generate.cclightsweep",
+   "values": {
+    "direction": -30.0,
+    "width": 60.0,
+    "sweepIntensity": 10.0,
+    "edgeIntensity": 12.0,
+    "lightColor": [
+     1.0,
+     0.88,
+     0.7,
+     1.0
+    ]
+   }
+  },
+  "seconds": 0.023,
+  "is_error": false,
+  "reply": "{\"index\":1,\"layer\":3,\"name\":\"Light Sweep\",\"params\":[{\"path\":\"effects/#1/center\",\"type\":\"vec2\",\"value\":[480.0,270.0]},{\"path\":\"effects/#1/direction\",\"type\":\"scalar\",\"value\":-30.0},{\"options\":[{\"label\":\"Linear\",\"value\":0},{\"label\":\"Smooth\",\"value\":1},{\"label\":\"Sharp\",\"value\":2}],\"path\":\"effects/#1/shape\",\"type\":\"enum\",\"value\":1},{\"path\":\"effects/#1/width\",\"type\":\"scalar\",\"value\":60.0},{\"path\":\"effects/#1/sweepIntensity\",\"type\":\"scalar\",\"value\":10.0},{\"path\":\"effects/#1/edgeIntensity\",\"type\":\"scalar\",\"value\":12.0},{\"path\":\"effects/#1/edgeThickness\",\"type\":\"scalar\",\"value\":1.0},{\"path\":\"effects/#1/lightColor\",\"type\":\"color\",\"value\":[1.0,0.88,0.7,1.0]},{\"options\":[{\"label\":\"Add\",\"value\":0},{\"label\":\"Composite\",\"value\":1},{\"label\":\"Cutout\",\"value\":2}],\"path\":\"effects/#1/lightReceptionMode\",\"type\":\"enum\",\"value\":0}],\"path\":\"effects/#1\",\"set\":[\"effects/#1/direction\",\"effects/#1/edgeIntensity\",\"effects/#1/lightColor\",\"effects/#1/sweepIntensity\",\"effects/#1/width\"]}"
+ },
+ {
+  "tool": "add_keyframe",
+  "args": {
+   "layer": "#1",
+   "path": "effects/#1/center",
+   "interpolation": "easyEase",
+   "keys": [
+    {
+     "time": 0.25,
+     "value": [
+      -150,
+      270
+     ]
+    },
+    {
+     "time": 1.6,
+     "value": [
+      1110,
+      270
+     ]
+    }
+   ]
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"animated\":true,\"expression\":null,\"keys\":[{\"compTime\":0.25,\"in\":\"Bezier\",\"layerTime\":0.25,\"out\":\"Bezier\",\"time\":0.25,\"value\":[-150.0,270.0]},{\"compTime\":1.5833333333333333,\"in\":\"Bezier\",\"layerTime\":1.5833333333333333,\"out\":\"Bezier\",\"time\":1.5833333333333333,\"value\":[1110.0,270.0]}],\"layer\":3,\"match\":\"center\",\"name\":\"Center\",\"time\":0.0,\"type\":\"vec2\",\"uid\":27,\"value\":[-150.0,270.0]}"
+ },
+ {
+  "tool": "save_project",
+  "args": {
+   "path": "/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R01_metallic_highlight/project.ecproj"
+  },
+  "seconds": 0.007,
+  "is_error": false,
+  "reply": "{\"dirty\":false,\"path\":\"/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R01_metallic_highlight/project.ecproj\"}"
+ }
+]

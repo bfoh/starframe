@@ -1,0 +1,55 @@
+{
+ "A_no_bevel": {
+  "passed": false,
+  "failed": [
+   "GEO-BEVEL-HIGHLIGHT"
+  ],
+  "hard_edge_length_frac": 0.5051,
+  "duplicate_verts": 0,
+  "boundary_edges": 0,
+  "winding_conflicts": 0,
+  "self_intersections": 0
+ },
+ "B_bevelled_base": {
+  "passed": true,
+  "failed": [],
+  "hard_edge_length_frac": 0.0,
+  "duplicate_verts": 0,
+  "boundary_edges": 0,
+  "winding_conflicts": 0,
+  "self_intersections": 0
+ },
+ "B_bevelled_tier1": {
+  "passed": true,
+  "failed": [],
+  "hard_edge_length_frac": 0.0,
+  "duplicate_verts": 0,
+  "boundary_edges": 0,
+  "winding_conflicts": 0,
+  "self_intersections": 0
+ },
+ "B_bevelled_backtier1": {
+  "passed": true,
+  "failed": [],
+  "hard_edge_length_frac": 0.0,
+  "duplicate_verts": 0,
+  "boundary_edges": 0,
+  "winding_conflicts": 0,
+  "self_intersections": 0
+ },
+ "C_broken": {
+  "passed": false,
+  "failed": [
+   "GEO-MANIFOLD",
+   "GEO-DOUBLES",
+   "GEO-WINDING",
+   "GEO-SELF-INTERSECT",
+   "GEO-BEVEL-HIGHLIGHT"
+  ],
+  "hard_edge_length_frac": 0.5665,
+  "duplicate_verts": 3,
+  "boundary_edges": 6,
+  "winding_conflicts": 3,
+  "self_intersections": 20
+ }
+}

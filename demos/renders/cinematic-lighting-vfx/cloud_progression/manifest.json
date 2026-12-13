@@ -1,0 +1,50 @@
+{
+ "example": "cloud_progression",
+ "stage": "blocking",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   320,
+   180
+  ],
+  "samples": 4,
+  "bounces": [
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "denoise": true,
+  "blur": false,
+  "clay": false,
+  "volume_step": 4.0,
+  "note": "volumes present: clay override disabled",
+  "stage": "blocking",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  48
+ ],
+ "build_seconds": 0.19,
+ "blender": "3.6.23",
+ "qc": [],
+ "render": {
+  "total_seconds": 261.08,
+  "median_s_per_frame": 5.263,
+  "first_frame_s": 12.978,
+  "stopped": null,
+  "load_start": [
+   190.9833984375,
+   233.673828125,
+   213.4052734375
+  ],
+  "load_end": [
+   282.7265625,
+   235.38720703125,
+   216.8828125
+  ],
+  "frames_rendered": 48
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "rig": "handoff",
+ "variant": "naive",
+ "name": "handoff_naive",
+ "stage": "blocking",
+ "render": 0,
+ "blender_exit": 0,
+ "blender_seconds": 37.13,
+ "render_log": null,
+ "camera_qc": "FAIL /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/handoff_naive/qc_camera.md",
+ "cut_qc": "FAIL /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/handoff_naive/qc_cuts.md"
+}

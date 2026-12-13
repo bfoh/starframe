@@ -1,0 +1,471 @@
+{
+ "title": "Object motion QC",
+ "subject": "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/studio-identity-typography/logo_pipeline/assembly/track.json",
+ "created": "2026-11-20T19:19:31",
+ "passed": true,
+ "checks": [
+  {
+   "id": "MOT-FINAL-POS:G00",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-ROT:G00",
+   "value": 1.1952831047522336e-05,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK:G00",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jump outside a designed impact",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-DEPTH-SHARE:G00",
+   "value": 1.0,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": false,
+   "severity": "warn",
+   "why": "travel along the lens axis reads as a lift / scale change",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-POS:G01",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-ROT:G01",
+   "value": 1.1952831047522336e-05,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK:G01",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jump outside a designed impact",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-DEPTH-SHARE:G01",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "warn",
+   "why": "travel along the lens axis reads as a lift / scale change",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-POS:G02",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-ROT:G02",
+   "value": 1.1952831047522336e-05,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK:G02",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jump outside a designed impact",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-DEPTH-SHARE:G02",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "warn",
+   "why": "travel along the lens axis reads as a lift / scale change",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-POS:G03",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-ROT:G03",
+   "value": 1.1952831047522336e-05,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK:G03",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jump outside a designed impact",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-DEPTH-SHARE:G03",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "warn",
+   "why": "travel along the lens axis reads as a lift / scale change",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-POS:G04",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-ROT:G04",
+   "value": 1.1952831047522336e-05,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK:G04",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jump outside a designed impact",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-DEPTH-SHARE:G04",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "warn",
+   "why": "travel along the lens axis reads as a lift / scale change",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-POS:G05",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-ROT:G05",
+   "value": 1.1952831047522336e-05,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK:G05",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jump outside a designed impact",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-DEPTH-SHARE:G05",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "warn",
+   "why": "travel along the lens axis reads as a lift / scale change",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-POS:G06",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-ROT:G06",
+   "value": 1.1952831047522336e-05,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK:G06",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jump outside a designed impact",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-DEPTH-SHARE:G06",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "warn",
+   "why": "travel along the lens axis reads as a lift / scale change",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-POS:G07",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-ROT:G07",
+   "value": 1.1952831047522336e-05,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK:G07",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jump outside a designed impact",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-DEPTH-SHARE:G07",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "warn",
+   "why": "travel along the lens axis reads as a lift / scale change",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-POS:G08",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-ROT:G08",
+   "value": 1.1952831047522336e-05,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK:G08",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jump outside a designed impact",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-DEPTH-SHARE:G08",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "warn",
+   "why": "travel along the lens axis reads as a lift / scale change",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-POS:G09",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-ROT:G09",
+   "value": 1.1952831047522336e-05,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK:G09",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jump outside a designed impact",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-DEPTH-SHARE:G09",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "warn",
+   "why": "travel along the lens axis reads as a lift / scale change",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-POS:G10",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-ROT:G10",
+   "value": 1.1952831047522336e-05,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK:G10",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jump outside a designed impact",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-DEPTH-SHARE:G10",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "warn",
+   "why": "travel along the lens axis reads as a lift / scale change",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-CLEARANCE",
+   "value": 0.00674,
+   "op": ">=",
+   "threshold": 0.002,
+   "passed": true,
+   "severity": "fail",
+   "why": "closest in motion: G07/G08 at frame 90 (final distance 7.02 mm; includes overshoot)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LAYOUT-CLEARANCE",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "warn",
+   "why": "pairs closer than 2.0 mm in the final layout (touching bevels / kerning)",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "settle frames (within 1 % of travel): {\"G00\": 48, \"G01\": 38, \"G02\": 58, \"G03\": 65, \"G04\": 71, \"G05\": 77, \"G06\": 81, \"G07\": 86, \"G08\": 89, \"G09\": 92, \"G10\": 95}"
+ ]
+}

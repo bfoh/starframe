@@ -1,0 +1,64 @@
+{
+ "title": "Video motion & continuity (pixel-based)",
+ "subject": "MC_B_monumental_camera/renders/motion_eevee_v2/f%04d.png",
+ "created": "2026-11-22T10:53:39",
+ "passed": true,
+ "checks": [
+  {
+   "id": "VID-PAN-SPEED",
+   "value": 3.05,
+   "op": "<=",
+   "threshold": 14.3,
+   "passed": true,
+   "severity": "warn",
+   "why": "RED rule of thumb: <= 1 frame width per 7 s (14.3 %W/s) at 24 fps",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "VID-PAN-KICK",
+   "value": [
+    62,
+    81
+   ],
+   "op": "empty",
+   "threshold": null,
+   "passed": false,
+   "severity": "warn",
+   "why": "global motion changes speed abruptly (bump / hitch)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "VID-JITTER",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.05,
+   "passed": true,
+   "severity": "warn",
+   "why": "share of frames where small motion reverses direction (hunting / shake)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "VID-CUT-LUMA",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "warn",
+   "why": "brightness jump > 0.15 across a cut reads as a continuity break (unless intended)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "VID-POPS",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "warn",
+   "why": "one-frame change spikes that are not cuts: pops, flicker, missing frames",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "192 frames analysed at 192px; cuts at frames []; cut luma: []"
+ ]
+}

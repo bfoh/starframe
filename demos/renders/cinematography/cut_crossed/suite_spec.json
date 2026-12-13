@@ -1,0 +1,16 @@
+{
+ "name": "cut_crossed",
+ "qc_args": [
+  "--camera",
+  "CamA",
+  "--ease-ends"
+ ],
+ "intent": "cut from a side truck to a three-quarter tracking angle on the same side of the runner's line",
+ "qc_args_b": [
+  "--camera",
+  "CamB",
+  "--ease-ends"
+ ],
+ "rig": "cut_match",
+ "variant": "crossed"
+}

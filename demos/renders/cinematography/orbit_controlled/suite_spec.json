@@ -1,0 +1,12 @@
+{
+ "name": "orbit_controlled",
+ "qc_args": [
+  "--ease-ends",
+  "--subject",
+  "Monolith"
+ ],
+ "intent": "a slow 28 degree turn that reveals the monolith's side and depth, landing near frontal",
+ "qc_args_b": null,
+ "rig": "orbit_controlled",
+ "variant": null
+}

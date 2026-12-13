@@ -1,0 +1,20 @@
+{
+ "auto": {
+  "mean": 0.0,
+  "max": 1.0,
+  "inside_mean": 0.0,
+  "edge_mean": 0.006
+ },
+ "straight": {
+  "mean": 0.058,
+  "max": 33.0,
+  "inside_mean": 0.0,
+  "edge_mean": 10.928
+ },
+ "premultiplied": {
+  "mean": 0.0,
+  "max": 1.0,
+  "inside_mean": 0.0,
+  "edge_mean": 0.006
+ }
+}

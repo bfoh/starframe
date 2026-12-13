@@ -1,0 +1,61 @@
+{
+ "title": "Connected-cut QC",
+ "subject": "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/cut_crossed/cutlist.json",
+ "created": "2026-11-20T18:32:23",
+ "passed": false,
+ "checks": [
+  {
+   "id": "SHOT-SUBJ-IN-FRAME:A_truck",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "Runner centre must stay in frame through shot A_truck (its own camera)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SHOT-SUBJ-IN-FRAME:B_three_quarter",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "Runner centre must stay in frame through shot B_three_quarter (its own camera)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CUT-POS-JUMP@73",
+   "value": 1.1723891991437075e-07,
+   "op": "<=",
+   "threshold": 0.1,
+   "passed": true,
+   "severity": "fail",
+   "why": "match cut: the eye lands where the subject was (practice threshold, frame widths)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CUT-SCREEN-DIR@73",
+   "value": 0,
+   "op": "==",
+   "threshold": 1,
+   "passed": false,
+   "severity": "fail",
+   "why": "subject travels right on screen before the cut and left after (a reversal reads as crossing the line)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CUT-LINE-SIDE@73",
+   "value": 0,
+   "op": "==",
+   "threshold": 1,
+   "passed": false,
+   "severity": "fail",
+   "why": "180-degree rule against the subject travel direction: camera sides -1 / +1 (0 = on the line)",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "matching thresholds are practice notes (unsourced); a passing cut is not an approved cut"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "src": "MC_B_monumental_camera/renders/motion_eevee_v1_linear/f%04d.png",
+ "fps": 24.0,
+ "frames": 192,
+ "title": "WB_01 MC-B v1 LINEAR timing (comparison only)",
+ "strips": [
+  "MC_B_monumental_camera/review/v1_linear/strips/strip_01.png",
+  "MC_B_monumental_camera/review/v1_linear/strips/strip_02.png"
+ ],
+ "onion_frames": [
+  1,
+  22,
+  43,
+  65,
+  86,
+  107,
+  128,
+  150,
+  171,
+  192
+ ],
+ "cuts": [],
+ "qc": [],
+ "compare": null
+}

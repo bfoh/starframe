@@ -1,0 +1,25 @@
+{
+ "src": "MC_A_sculptural_discovery/renders/motion_eevee_v1/f%04d.png",
+ "fps": 24.0,
+ "frames": 144,
+ "title": "WB_01 MC-A The Sculptural Discovery v1 (EEVEE blocking 480x270)",
+ "strips": [
+  "MC_A_sculptural_discovery/review/v1/strips/strip_01.png",
+  "MC_A_sculptural_discovery/review/v1/strips/strip_02.png"
+ ],
+ "onion_frames": [
+  1,
+  17,
+  33,
+  49,
+  65,
+  80,
+  96,
+  112,
+  128,
+  144
+ ],
+ "cuts": [],
+ "qc": [],
+ "compare": null
+}

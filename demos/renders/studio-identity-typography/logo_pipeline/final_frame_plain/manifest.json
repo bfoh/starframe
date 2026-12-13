@@ -1,0 +1,49 @@
+{
+ "example": "logo_final_frame",
+ "stage": "lookdev",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   800,
+   450
+  ],
+  "samples": 32,
+  "bounces": [
+   8,
+   3,
+   4,
+   4,
+   1
+  ],
+  "denoise": true,
+  "blur": true,
+  "clay": false,
+  "volume_step": 1.0,
+  "stage": "lookdev",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  1
+ ],
+ "build_seconds": 1.03,
+ "blender": "3.6.23",
+ "qc": [],
+ "render": {
+  "total_seconds": 16.2,
+  "median_s_per_frame": 16.184,
+  "first_frame_s": 16.184,
+  "stopped": null,
+  "load_start": [
+   192.72216796875,
+   217.13037109375,
+   243.4765625
+  ],
+  "load_end": [
+   158.6640625,
+   208.404296875,
+   239.90234375
+  ],
+  "frames_rendered": 1
+ }
+}

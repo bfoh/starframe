@@ -1,0 +1,44 @@
+{
+ "probe": {
+  "path": "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/film-quality-production/qc_selftest/defects.mp4",
+  "via": "ffmpeg -i (ffprobe missing)",
+  "duration_s": 6.0,
+  "video_codec": "h264",
+  "pix_fmt": "yuv420p",
+  "width": 640,
+  "height": 360,
+  "fps": 24.0,
+  "has_audio": true,
+  "audio_codec": "aac",
+  "sample_rate": 48000,
+  "channels": "mono",
+  "decoded_frames": 144,
+  "decode_errors": []
+ },
+ "detect": {
+  "black": [
+   {
+    "start": 2.0,
+    "end": 2.125,
+    "dur": 0.125
+   }
+  ],
+  "freeze": [
+   {
+    "start": 4.458333,
+    "end": 5.416667
+   }
+  ],
+  "silence": [
+   {
+    "start": 1.002667,
+    "end": 1.813333
+   }
+  ],
+  "loudness": {
+   "integrated_lufs": -22.1,
+   "lra_lu": 1.4,
+   "true_peak_dbfs": -14.6
+  }
+ }
+}

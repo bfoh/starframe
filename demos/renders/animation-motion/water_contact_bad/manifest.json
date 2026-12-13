@@ -1,0 +1,49 @@
+{
+ "example": "water_contact_bad",
+ "stage": "blocking",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   320,
+   180
+  ],
+  "samples": 4,
+  "bounces": [
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "denoise": true,
+  "blur": false,
+  "clay": true,
+  "volume_step": 4.0,
+  "stage": "blocking",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  120
+ ],
+ "build_seconds": 57.57,
+ "blender": "3.6.23",
+ "qc": [],
+ "render": {
+  "total_seconds": 576.09,
+  "median_s_per_frame": 4.451,
+  "first_frame_s": 15.434,
+  "stopped": null,
+  "load_start": [
+   215.44091796875,
+   206.767578125,
+   163.86181640625
+  ],
+  "load_end": [
+   296.1767578125,
+   254.0888671875,
+   207.8486328125
+  ],
+  "frames_rendered": 120
+ }
+}

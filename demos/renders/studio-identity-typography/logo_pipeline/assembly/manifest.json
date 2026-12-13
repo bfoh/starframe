@@ -1,0 +1,49 @@
+{
+ "example": "wordmark_assembly",
+ "stage": "motion",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   480,
+   270
+  ],
+  "samples": 12,
+  "bounces": [
+   4,
+   2,
+   2,
+   2,
+   0
+  ],
+  "denoise": true,
+  "blur": true,
+  "clay": false,
+  "volume_step": 2.0,
+  "stage": "motion",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  120
+ ],
+ "build_seconds": 27.49,
+ "blender": "3.6.23",
+ "qc": [],
+ "render": {
+  "total_seconds": 1360.43,
+  "median_s_per_frame": 11.461,
+  "first_frame_s": 14.47,
+  "stopped": null,
+  "load_start": [
+   125.66064453125,
+   159.814453125,
+   206.6650390625
+  ],
+  "load_end": [
+   190.99462890625,
+   184.57666015625,
+   187.98046875
+  ],
+  "frames_rendered": 120
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "ring_power": 120.0,
+ "ring_n": 10,
+ "key_deg": 120.0,
+ "key_bias": 0.6,
+ "card_strength": 0.4,
+ "glint_power": 10.0,
+ "pool_strength": 0.06,
+ "brushed_roughness": 0.25,
+ "anisotropy": 0.75
+}

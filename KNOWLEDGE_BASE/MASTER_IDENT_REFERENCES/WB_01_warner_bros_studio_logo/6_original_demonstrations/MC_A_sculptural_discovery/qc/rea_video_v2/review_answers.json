@@ -1,0 +1,114 @@
+{
+ "by": "Claude (STARFRAME)",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-6.00",
+   "label_probs": {
+    "cg_3d": 0.98,
+    "code_render": 0.02
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Known provenance: rendered by STARFRAME in Blender 3.6 EEVEE from scripts/academy_mc.py (scene .blend and per-frame camera track saved beside the proof)",
+    "Rigid geometry and stable specular glints that slide along bevels consistently with one moving light",
+    "Lathe-ring bump detail stays locked to the surface during the camera move"
+   ],
+   "description": "A bronze stepped medallion in a black void: thin warm glints on its terrace edges light one by one from the outside in as a strip light turns; the camera drifts back from 1.8 m to a three-quarter view of the whole turned form on a stone cradle.",
+   "narrative": {
+    "role": "emotion",
+    "point": "The object is discovered through light before it is seen whole"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "",
+   "gear_guess": ""
+  },
+  "lighting": {
+   "lighting_overall": "CG lighting (not a shooting plan); see the masterclass README for the light design"
+  },
+  "grade": {
+   "grade_overall": ""
+  },
+  "editing": {
+   "editing": "One continuous shot, no cuts"
+  },
+  "format": {
+   "format": ""
+  }
+ },
+ "story": {
+  "summary": "The object is discovered through light before it is seen whole",
+  "hook": "A bronze stepped medallion in a black void: thin warm glints on its terrace edges light one by one from the outside in as a strip light turns",
+  "highlights": []
+ },
+ "cast": {
+  "style": "",
+  "characters": [
+   {
+    "id": "A",
+    "name": "",
+    "kind": "",
+    "look": "",
+    "role": "",
+    "voice": "",
+    "shots": []
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "",
+    "when": "",
+    "look": "",
+    "shots": []
+   }
+  ],
+  "props": [
+   {
+    "name": "",
+    "note": "",
+    "shots": []
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": "scene"
+   },
+   {
+    "id": "text_002",
+    "kind": "scene"
+   }
+  ],
+  "missed": []
+ }
+}

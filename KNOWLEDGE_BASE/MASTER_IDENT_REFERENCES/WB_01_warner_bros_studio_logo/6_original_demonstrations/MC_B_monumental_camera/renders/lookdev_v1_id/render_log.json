@@ -1,0 +1,36 @@
+{
+ "settings": {
+  "stage": "id_mask",
+  "engine": "BLENDER_WORKBENCH",
+  "res": [
+   960,
+   540
+  ]
+ },
+ "blender": "3.6.23",
+ "machine": "i386",
+ "load_start": [
+  35.01708984375,
+  24.900390625,
+  26.04345703125
+ ],
+ "frames": [
+  {
+   "frame": 1,
+   "seconds": 1.517
+  },
+  {
+   "frame": 192,
+   "seconds": 0.065
+  }
+ ],
+ "stopped": null,
+ "total_seconds": 1.59,
+ "load_end": [
+  32.7734375,
+  24.60302734375,
+  25.931640625
+ ],
+ "median_s_per_frame": 1.517,
+ "first_frame_s": 1.517
+}

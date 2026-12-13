@@ -1,0 +1,5 @@
+{"filled": true, "look": "cg_3d .9",
+ "shots": {
+  "shot_001": {"frames": {"00": "first", "01": "light .8", "03": "enter .8", "05": "framing .7", "07": "enter .8", "08": "last"}, "missing": []},
+  "shot_002": {"frames": {"00": "first", "01": "light .8"}, "missing": []},
+  "shot_003": {"frames": {"00": "first", "01": "framing .7", "03": "enter .7", "05": "framing .7", "07": "move_end .5", "08": "enter .5", "09": "last"}, "missing": ["00-01", "07-08"]}}}

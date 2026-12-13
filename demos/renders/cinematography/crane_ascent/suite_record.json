@@ -1,0 +1,29 @@
+{
+ "rig": "crane_ascent",
+ "variant": null,
+ "name": "crane_ascent",
+ "stage": "blocking",
+ "render": 1,
+ "blender_exit": 0,
+ "blender_seconds": 555.74,
+ "render_log": {
+  "total_seconds": 521.04,
+  "median_s_per_frame": 3.507,
+  "first_frame_s": 15.375,
+  "stopped": null,
+  "load_start": [
+   281.2587890625,
+   232.73046875,
+   183.958984375
+  ],
+  "load_end": [
+   265.70751953125,
+   243.96630859375,
+   210.990234375
+  ],
+  "frames_rendered": 144
+ },
+ "camera_qc": "PASS /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/crane_ascent/qc_camera.md",
+ "review_exit": 0,
+ "review_seconds": 70.75
+}

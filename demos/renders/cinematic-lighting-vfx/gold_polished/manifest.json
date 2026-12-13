@@ -1,0 +1,49 @@
+{
+ "example": "gold_looks_polished_mark",
+ "stage": "lookdev",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   480,
+   270
+  ],
+  "samples": 48,
+  "bounces": [
+   8,
+   3,
+   4,
+   4,
+   1
+  ],
+  "denoise": true,
+  "blur": true,
+  "clay": false,
+  "volume_step": 1.0,
+  "stage": "lookdev",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  1
+ ],
+ "build_seconds": 4.3,
+ "blender": "3.6.23",
+ "qc": [],
+ "render": {
+  "total_seconds": 68.47,
+  "median_s_per_frame": 68.465,
+  "first_frame_s": 68.465,
+  "stopped": null,
+  "load_start": [
+   236.06787109375,
+   266.8076171875,
+   266.73583984375
+  ],
+  "load_end": [
+   267.17431640625,
+   267.06005859375,
+   266.6748046875
+  ],
+  "frames_rendered": 1
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "rig": "closeup_reveal",
+ "variant": null,
+ "name": "closeup_reveal",
+ "stage": "blocking",
+ "render": 1,
+ "blender_exit": 0,
+ "blender_seconds": 642.18,
+ "render_log": {
+  "total_seconds": 585.25,
+  "median_s_per_frame": 3.883,
+  "first_frame_s": 15.811,
+  "stopped": null,
+  "load_start": [
+   281.2587890625,
+   232.73046875,
+   183.958984375
+  ],
+  "load_end": [
+   323.9619140625,
+   263.15771484375,
+   220.30712890625
+  ],
+  "frames_rendered": 144
+ },
+ "camera_qc": "PASS /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/closeup_reveal/qc_camera.md",
+ "review_exit": 0,
+ "review_seconds": 56.79
+}

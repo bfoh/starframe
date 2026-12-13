@@ -1,0 +1,117 @@
+{
+ "title": "Lighting QC (measured)",
+ "subject": "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematic-lighting-vfx/title_bloom/frames/f0001.png",
+ "created": "2026-11-20T18:57:14",
+ "passed": true,
+ "checks": [
+  {
+   "id": "LIGHT-CLIP",
+   "value": 0.0026,
+   "op": "<=",
+   "threshold": 0.02,
+   "passed": true,
+   "severity": "fail",
+   "why": "clipped highlights lose the subject's colour",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LIGHT-HIGHLIGHTS",
+   "value": 0.1504,
+   "op": "in",
+   "threshold": [
+    0.03,
+    0.4
+   ],
+   "passed": true,
+   "severity": "fail",
+   "why": "metal needs some highlights to read as metal, not so many it reads blown",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LIGHT-FORM-RANGE",
+   "value": 0.7144,
+   "op": ">=",
+   "threshold": 0.35,
+   "passed": true,
+   "severity": "fail",
+   "why": "tonal range across the subject models its form",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LIGHT-SEPARATION",
+   "value": 0.3701,
+   "op": ">=",
+   "threshold": 0.12,
+   "passed": true,
+   "severity": "fail",
+   "why": "subject separates from its surround",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "GOLD-HUE",
+   "value": 46.1,
+   "op": "in",
+   "threshold": [
+    25,
+    60
+   ],
+   "passed": true,
+   "severity": "fail",
+   "why": "gold hue window (deg)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "GOLD-SAT",
+   "value": 0.471,
+   "op": ">=",
+   "threshold": 0.3,
+   "passed": true,
+   "severity": "fail",
+   "why": "gold must stay saturated, not beige/white",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "GLOW-HALO",
+   "value": 0.0603,
+   "op": "<=",
+   "threshold": 0.25,
+   "passed": true,
+   "severity": "fail",
+   "why": "glow beside the edge lifts the surround by < 1/4 of the edge step (no second outline)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "EDGE-CONTRAST",
+   "value": 0.4261,
+   "op": ">=",
+   "threshold": 0.1,
+   "passed": true,
+   "severity": "fail",
+   "why": "median local luma step across the subject's edge (survives 8-bit encoding)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LEGIBILITY",
+   "value": 0.9908,
+   "op": ">=",
+   "threshold": 0.8,
+   "passed": true,
+   "severity": "fail",
+   "why": "display edge gradient kept vs the same frame without bloom (<= 1/5 spent on glow)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SURROUND-CRUSH",
+   "value": 0.086,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "fail",
+   "why": "dark studio, not black: the surround next to the edge keeps some level",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "raw: subject_px=6151, clip_frac=0.002601, highlight_frac=0.1504, form_range=0.7144, subject_luma=0.5225, surround_luma=0.1524, separation=0.3701, gold_hue_median=46.09, gold_sat_median=0.4713, glow_halo=0.06026, halo_inside_luma=0.5225, halo_near_luma=0.1645, halo_far_luma=0.1416, edge_contrast=0.4261, edge_contrast_p25=0.1772, edge_grad=0.1241, surround_crush=0.08596, ref_edge_grad=0.1253, legibility=0.9908, ref_glow_halo=0.04959, ref_edge_contrast=0.428"
+ ]
+}

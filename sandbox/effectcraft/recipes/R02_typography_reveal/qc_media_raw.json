@@ -1,0 +1,34 @@
+{
+ "probe": {
+  "path": "sandbox/effectcraft/recipes/R02_typography_reveal/preview.mp4",
+  "via": "ffmpeg -i (ffprobe missing)",
+  "duration_s": 2.5,
+  "video_codec": "h264",
+  "pix_fmt": "yuv420p",
+  "width": 960,
+  "height": 540,
+  "fps": 24.0,
+  "has_audio": false,
+  "decoded_frames": 60,
+  "decode_errors": []
+ },
+ "detect": {
+  "black": [
+   {
+    "start": 0.0,
+    "end": 0.791667,
+    "dur": 0.791667
+   }
+  ],
+  "freeze": [
+   {
+    "start": 0.0,
+    "end": 0.583333
+   },
+   {
+    "start": 1.333333,
+    "end": null
+   }
+  ]
+ }
+}

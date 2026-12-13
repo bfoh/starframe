@@ -1,0 +1,156 @@
+{
+ "R01": {
+  "build_ok": true,
+  "error": null,
+  "render": {
+   "mp4_seconds": 2.14,
+   "png_seconds": 1.1,
+   "ok": true,
+   "stderr": "RAME/sandbox/effectcraft/recipes/R01_metallic_highlight/preview.mp4 (960\u00d7540, 48 frames, H.264 - Match Render Settings - 15 Mbps)\ndone: R01_metallic_highlight \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R01_metallic_highlight/preview.mp4 in 1.80s\nR01_metallic_highlight \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R01_metallic_highlight/frames/R01.png (960\u00d7540, 48 frames, PNG Sequence \u00b7 RGB)\ndone: R01_metallic_highlight \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R01_metallic_highlight/frames/R01_00000.png in 0.83s\n"
+  },
+  "qc": {
+   "frames": 48,
+   "mean_change_outside_object_levels": 0.0,
+   "max_clipped_share_inside_object": 0.0027,
+   "subject_contrast_ratio_vs_source": 0.957
+  }
+ },
+ "R02": {
+  "build_ok": true,
+  "error": null,
+  "render": {
+   "mp4_seconds": 1.45,
+   "png_seconds": 0.85,
+   "ok": true,
+   "stderr": "p/STARFRAME/sandbox/effectcraft/recipes/R02_typography_reveal/preview.mp4 (960\u00d7540, 60 frames, H.264 - Match Render Settings - 15 Mbps)\ndone: R02_typography_reveal \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R02_typography_reveal/preview.mp4 in 1.29s\nR02_typography_reveal \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R02_typography_reveal/frames/R02.png (960\u00d7540, 60 frames, PNG Sequence \u00b7 RGB)\ndone: R02_typography_reveal \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R02_typography_reveal/frames/R02_00000.png in 0.66s\n"
+  },
+  "qc": {
+   "frames": 60,
+   "end_frame_vs_static_max_levels": 0.0,
+   "end_frame_vs_static_mean_levels": 0.0,
+   "first_frame_max_luma": 14.5
+  }
+ },
+ "R03": {
+  "build_ok": true,
+  "error": null,
+  "render": {
+   "mp4_seconds": 3.79,
+   "png_seconds": 2.29,
+   "ok": true,
+   "stderr": "R03_atmosphere \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R03_atmosphere/preview.mp4 (960\u00d7540, 48 frames, H.264 - Match Render Settings - 15 Mbps)\ndone: R03_atmosphere \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R03_atmosphere/preview.mp4 in 3.47s\nR03_atmosphere \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R03_atmosphere/frames/R03.png (960\u00d7540, 48 frames, PNG Sequence \u00b7 RGB)\ndone: R03_atmosphere \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R03_atmosphere/frames/R03_00000.png in 2.04s\n"
+  },
+  "qc": {
+   "frames": 48,
+   "mean_change_outside_object_levels": 5.342,
+   "max_clipped_share_inside_object": 0.001,
+   "subject_contrast_ratio_vs_source": 0.998
+  }
+ },
+ "R04": {
+  "build_ok": true,
+  "error": null,
+  "render": {
+   "mp4_seconds": 2.05,
+   "png_seconds": 1.56,
+   "ok": true,
+   "stderr": "kup \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R04_brand_lockup/preview.mp4 (960\u00d7540, 72 frames, H.264 - Match Render Settings - 15 Mbps)\ndone: R04_brand_lockup \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R04_brand_lockup/preview.mp4 in 1.91s\nR04_brand_lockup \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R04_brand_lockup/frames/R04.png (960\u00d7540, 72 frames, PNG Sequence \u00b7 RGB)\ndone: R04_brand_lockup \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R04_brand_lockup/frames/R04_00000.png in 1.38s\n"
+  },
+  "qc": {
+   "frames": 72,
+   "end_values": {
+    "Emblem": {
+     "transform/position": [
+      480.0,
+      150.0,
+      0.0
+     ],
+     "transform/scale": [
+      100.0,
+      100.0,
+      0.0
+     ],
+     "transform/opacity": 100.0
+    },
+    "Wordmark_pre": {
+     "transform/position": [
+      480.0,
+      270.0,
+      0.0
+     ],
+     "transform/scale": [
+      100.0,
+      100.0,
+      100.0
+     ],
+     "transform/opacity": 100.0
+    },
+    "Support": {
+     "transform/position": [
+      480.0,
+      425.0,
+      0.0
+     ],
+     "transform/scale": [
+      100.0,
+      100.0,
+      100.0
+     ],
+     "transform/opacity": 100.0
+    }
+   }
+  }
+ },
+ "R05": {
+  "build_ok": true,
+  "error": null,
+  "render": {
+   "mp4_seconds": 2.46,
+   "png_seconds": 1.5,
+   "ok": true,
+   "stderr": "R05_grade \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R05_grade/preview.mp4 (960\u00d7540, 48 frames, H.264 - Match Render Settings - 15 Mbps)\ndone: R05_grade \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R05_grade/preview.mp4 in 2.21s\nR05_grade \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R05_grade/frames/R05.png (960\u00d7540, 48 frames, PNG Sequence \u00b7 RGB)\ndone: R05_grade \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R05_grade/frames/R05_00000.png in 1.31s\n"
+  },
+  "qc": {
+   "frames": 48,
+   "mean_change_outside_object_levels": 2.936,
+   "max_clipped_share_inside_object": 0.0,
+   "subject_contrast_ratio_vs_source": 0.943,
+   "brand_swatch_deltaE2000": {
+    "SwRed": 2.08,
+    "SwGold": 1.77,
+    "SwWhite": 1.25,
+    "SwNavy": 1.3
+   }
+  }
+ },
+ "R06": {
+  "build_ok": true,
+  "error": null,
+  "render": {
+   "mp4_seconds": 2.13,
+   "png_seconds": 1.51,
+   "ok": true,
+   "stderr": "p/STARFRAME/sandbox/effectcraft/recipes/R06_portal_transition/preview.mp4 (960\u00d7540, 48 frames, H.264 - Match Render Settings - 15 Mbps)\ndone: R06_portal_transition \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R06_portal_transition/preview.mp4 in 1.94s\nR06_portal_transition \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R06_portal_transition/frames/R06.png (960\u00d7540, 48 frames, PNG Sequence \u00b7 RGB)\ndone: R06_portal_transition \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R06_portal_transition/frames/R06_00000.png in 1.31s\n"
+  },
+  "qc": {
+   "frames": 48,
+   "mean_change_outside_object_levels": 4.585,
+   "max_clipped_share_inside_object": 0.0,
+   "subject_contrast_ratio_vs_source": 0.0,
+   "mean_luma_by_frame": [
+    53.4,
+    54.4,
+    57.5,
+    62.2,
+    64.3,
+    31.5,
+    11.4,
+    9.4,
+    9.4,
+    9.4,
+    9.4,
+    9.4
+   ]
+  }
+ }
+}

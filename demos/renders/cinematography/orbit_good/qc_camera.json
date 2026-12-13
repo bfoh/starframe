@@ -1,0 +1,101 @@
+{
+ "title": "Camera path QC",
+ "subject": "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/orbit_good/track.json",
+ "created": "2026-11-20T17:26:36",
+ "passed": true,
+ "checks": [
+  {
+   "id": "CAM-ACCEL-KICK",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "isolated acceleration spike = velocity jump (mismatched keys, uneven path points)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-JERK-KICK",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "isolated jerk spike = acceleration jump (linear key meets eased key)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-ANG-KICK",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "aim whips: the view direction changes speed abruptly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-ROLL",
+   "value": 7.201634008160858e-06,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "fail",
+   "why": "unintended roll tilts the horizon",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-EASE-ENDS-START",
+   "value": 9.759793890984102e-05,
+   "op": "<=",
+   "threshold": 0.02,
+   "passed": true,
+   "severity": "fail",
+   "why": "move should start from rest",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-EASE-ENDS-END",
+   "value": 8.180502722717666e-05,
+   "op": "<=",
+   "threshold": 0.02,
+   "passed": true,
+   "severity": "fail",
+   "why": "move should land at rest",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-CROSSING",
+   "value": 7.591609321332343,
+   "op": ">=",
+   "threshold": 7.0,
+   "passed": true,
+   "severity": "warn",
+   "why": "RED rule of thumb: <= 1 frame width per 7 s at 24 fps/180 deg; rotation-only estimate",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SUBJ-IN-FRAME",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "subject leaves the frame",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SUBJ-IN-SAFE",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "subject centre outside the 90 % safe box",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "path length 2.531, max speed 0.702/s, max view rotation 7.73 deg/s"
+ ]
+}

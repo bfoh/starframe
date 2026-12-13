@@ -1,0 +1,370 @@
+[
+ {
+  "tool": "open_project",
+  "args": {
+   "new": true
+  },
+  "seconds": 0.001,
+  "is_error": false,
+  "reply": "{\"activeComp\":null,\"bitDepth\":\"8 bpc\",\"dirty\":false,\"items\":[],\"path\":null,\"renderer\":{\"active\":\"cpu\",\"adapter\":null,\"gpuAcceleration\":true,\"renderer\":\"GPU Acceleration\",\"why\":\"headless: renders on the CPU unless started with --gpu\"},\"selectedLayers\":[],\"time\":0.0,\"undo\":[]}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "comp.new",
+   "params": {
+    "name": "R04_brand_lockup",
+    "width": 960,
+    "height": 540,
+    "frameRate": 24,
+    "duration": 3,
+    "background": "#080E27",
+    "open": true
+   }
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"comp\":1}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "layer.newShape",
+   "params": {
+    "kind": "rounded",
+    "name": "Emblem",
+    "size": [
+     240,
+     110
+    ],
+    "fill": null,
+    "stroke": "#E7AF55",
+    "strokeWidth": 5,
+    "position": [
+     480,
+     150
+    ]
+   }
+  },
+  "seconds": 0.003,
+  "is_error": false,
+  "reply": "{\"layer\":2}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "layer.newText",
+   "params": {
+    "text": "WORDMARK",
+    "name": "Wordmark",
+    "position": [
+     480,
+     360
+    ],
+    "size": 84,
+    "fill": "#F7F6F2",
+    "tracking": 100
+   }
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"layer\":74}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "layer.newText",
+   "params": {
+    "text": "SUPPORTING LINE",
+    "name": "Support",
+    "position": [
+     480,
+     425
+    ],
+    "size": 24,
+    "fill": "#E7AF55",
+    "tracking": 400
+   }
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"layer\":113}"
+ },
+ {
+  "tool": "add_keyframe",
+  "args": {
+   "layer": "Emblem",
+   "path": "transform/scale",
+   "interpolation": "easyEase",
+   "keys": [
+    {
+     "time": 0.0,
+     "value": [
+      94,
+      94
+     ]
+    },
+    {
+     "time": 0.9,
+     "value": [
+      100,
+      100
+     ]
+    }
+   ]
+  },
+  "seconds": 0.001,
+  "is_error": false,
+  "reply": "{\"animated\":true,\"expression\":null,\"keys\":[{\"compTime\":0.0,\"in\":\"Bezier\",\"layerTime\":0.0,\"out\":\"Bezier\",\"time\":0.0,\"value\":[94.0,94.0,0.0]},{\"compTime\":0.9166666666666666,\"in\":\"Bezier\",\"layerTime\":0.9166666666666666,\"out\":\"Bezier\",\"time\":0.9166666666666666,\"value\":[100.0,100.0,0.0]}],\"layer\":2,\"match\":\"scale\",\"name\":\"Scale\",\"time\":0.0,\"type\":\"vec3\",\"uid\":9,\"value\":[94.0,94.0,0.0]}"
+ },
+ {
+  "tool": "add_keyframe",
+  "args": {
+   "layer": "Emblem",
+   "path": "transform/opacity",
+   "interpolation": "easyEase",
+   "keys": [
+    {
+     "time": 0.0,
+     "value": 0
+    },
+    {
+     "time": 0.6,
+     "value": 100
+    }
+   ]
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"animated\":true,\"expression\":null,\"keys\":[{\"compTime\":0.0,\"in\":\"Bezier\",\"layerTime\":0.0,\"out\":\"Bezier\",\"time\":0.0,\"value\":0.0},{\"compTime\":0.5833333333333334,\"in\":\"Bezier\",\"layerTime\":0.5833333333333334,\"out\":\"Bezier\",\"time\":0.5833333333333334,\"value\":100.0}],\"layer\":2,\"match\":\"opacity\",\"name\":\"Opacity\",\"time\":0.0,\"type\":\"scalar\",\"uid\":14,\"value\":0.0}"
+ },
+ {
+  "tool": "add_effect",
+  "args": {
+   "layer": "Wordmark",
+   "effect": "ec.transition.linearwipe",
+   "values": {
+    "angle": 270.0,
+    "feather": 50.0
+   }
+  },
+  "seconds": 0.003,
+  "is_error": false,
+  "reply": "{\"index\":1,\"layer\":74,\"name\":\"Linear Wipe\",\"params\":[{\"path\":\"effects/#1/completion\",\"type\":\"scalar\",\"value\":0.0},{\"path\":\"effects/#1/angle\",\"type\":\"scalar\",\"value\":270.0},{\"path\":\"effects/#1/feather\",\"type\":\"scalar\",\"value\":50.0},{\"path\":\"effects/#1/legacyFeather\",\"type\":\"bool\",\"value\":false}],\"path\":\"effects/#1\",\"set\":[\"effects/#1/angle\",\"effects/#1/feather\"]}"
+ },
+ {
+  "tool": "add_keyframe",
+  "args": {
+   "layer": "Wordmark",
+   "path": "effects/#1/completion",
+   "interpolation": "easyEase",
+   "keys": [
+    {
+     "time": 0.5,
+     "value": 100
+    },
+    {
+     "time": 1.4,
+     "value": 0
+    }
+   ]
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"animated\":true,\"expression\":null,\"keys\":[{\"compTime\":0.5,\"in\":\"Bezier\",\"layerTime\":0.5,\"out\":\"Bezier\",\"time\":0.5,\"value\":100.0},{\"compTime\":1.4166666666666667,\"in\":\"Bezier\",\"layerTime\":1.4166666666666667,\"out\":\"Bezier\",\"time\":1.4166666666666667,\"value\":0.0}],\"layer\":74,\"match\":\"completion\",\"name\":\"Transition Completion\",\"time\":0.0,\"type\":\"scalar\",\"uid\":153,\"value\":100.0}"
+ },
+ {
+  "tool": "add_keyframe",
+  "args": {
+   "layer": "Support",
+   "path": "transform/opacity",
+   "interpolation": "easyEase",
+   "keys": [
+    {
+     "time": 1.2,
+     "value": 0
+    },
+    {
+     "time": 1.8,
+     "value": 100
+    }
+   ]
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"animated\":true,\"expression\":null,\"keys\":[{\"compTime\":1.2083333333333333,\"in\":\"Bezier\",\"layerTime\":1.2083333333333333,\"out\":\"Bezier\",\"time\":1.2083333333333333,\"value\":0.0},{\"compTime\":1.7916666666666667,\"in\":\"Bezier\",\"layerTime\":1.7916666666666667,\"out\":\"Bezier\",\"time\":1.7916666666666667,\"value\":100.0}],\"layer\":113,\"match\":\"opacity\",\"name\":\"Opacity\",\"time\":0.0,\"type\":\"scalar\",\"uid\":140,\"value\":0.0}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "layer.precompose",
+   "params": {
+    "layers": [
+     "Wordmark"
+    ],
+    "name": "Wordmark_pre",
+    "mode": "move"
+   }
+  },
+  "seconds": 0.001,
+  "is_error": false,
+  "reply": "{\"comp\":157,\"layer\":158}"
+ },
+ {
+  "tool": "add_effect",
+  "args": {
+   "layer": "Wordmark_pre",
+   "effect": "ec.generate.cclightsweep",
+   "values": {
+    "direction": -25.0,
+    "width": 40.0,
+    "sweepIntensity": 40.0,
+    "edgeIntensity": 50.0,
+    "lightColor": [
+     1.0,
+     0.88,
+     0.7,
+     1.0
+    ]
+   }
+  },
+  "seconds": 0.003,
+  "is_error": false,
+  "reply": "{\"index\":1,\"layer\":158,\"name\":\"Light Sweep\",\"params\":[{\"path\":\"effects/#1/center\",\"type\":\"vec2\",\"value\":[480.0,270.0]},{\"path\":\"effects/#1/direction\",\"type\":\"scalar\",\"value\":-25.0},{\"options\":[{\"label\":\"Linear\",\"value\":0},{\"label\":\"Smooth\",\"value\":1},{\"label\":\"Sharp\",\"value\":2}],\"path\":\"effects/#1/shape\",\"type\":\"enum\",\"value\":1},{\"path\":\"effects/#1/width\",\"type\":\"scalar\",\"value\":40.0},{\"path\":\"effects/#1/sweepIntensity\",\"type\":\"scalar\",\"value\":40.0},{\"path\":\"effects/#1/edgeIntensity\",\"type\":\"scalar\",\"value\":50.0},{\"path\":\"effects/#1/edgeThickness\",\"type\":\"scalar\",\"value\":1.0},{\"path\":\"effects/#1/lightColor\",\"type\":\"color\",\"value\":[1.0,0.88,0.7,1.0]},{\"options\":[{\"label\":\"Add\",\"value\":0},{\"label\":\"Composite\",\"value\":1},{\"label\":\"Cutout\",\"value\":2}],\"path\":\"effects/#1/lightReceptionMode\",\"type\":\"enum\",\"value\":0}],\"path\":\"effects/#1\",\"set\":[\"effects/#1/direction\",\"effects/#1/edgeIntensity\",\"effects/#1/lightColor\",\"effects/#1/sweepIntensity\",\"effects/#1/width\"]}"
+ },
+ {
+  "tool": "add_keyframe",
+  "args": {
+   "layer": "Wordmark_pre",
+   "path": "effects/#1/center",
+   "interpolation": "easyEase",
+   "keys": [
+    {
+     "time": 1.8,
+     "value": [
+      150,
+      340
+     ]
+    },
+    {
+     "time": 2.6,
+     "value": [
+      810,
+      340
+     ]
+    }
+   ]
+  },
+  "seconds": 0.001,
+  "is_error": false,
+  "reply": "{\"animated\":true,\"expression\":null,\"keys\":[{\"compTime\":1.7916666666666667,\"in\":\"Bezier\",\"layerTime\":1.7916666666666667,\"out\":\"Bezier\",\"time\":1.7916666666666667,\"value\":[150.0,340.0]},{\"compTime\":2.5833333333333335,\"in\":\"Bezier\",\"layerTime\":2.5833333333333335,\"out\":\"Bezier\",\"time\":2.5833333333333335,\"value\":[810.0,340.0]}],\"layer\":158,\"match\":\"center\",\"name\":\"Center\",\"time\":0.0,\"type\":\"vec2\",\"uid\":184,\"value\":[150.0,340.0]}"
+ },
+ {
+  "tool": "get_property",
+  "args": {
+   "layer": "Emblem",
+   "path": "transform/position",
+   "time": 2.99
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"animated\":false,\"expression\":null,\"keys\":[],\"layer\":2,\"match\":\"position\",\"name\":\"Position\",\"time\":2.99,\"type\":\"vec3\",\"uid\":8,\"value\":[480.0,150.0,0.0]}"
+ },
+ {
+  "tool": "get_property",
+  "args": {
+   "layer": "Emblem",
+   "path": "transform/scale",
+   "time": 2.99
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"animated\":true,\"expression\":null,\"keys\":[{\"compTime\":0.0,\"in\":\"Bezier\",\"layerTime\":0.0,\"out\":\"Bezier\",\"time\":0.0,\"value\":[94.0,94.0,0.0]},{\"compTime\":0.9166666666666666,\"in\":\"Bezier\",\"layerTime\":0.9166666666666666,\"out\":\"Bezier\",\"time\":0.9166666666666666,\"value\":[100.0,100.0,0.0]}],\"layer\":2,\"match\":\"scale\",\"name\":\"Scale\",\"time\":2.99,\"type\":\"vec3\",\"uid\":9,\"value\":[100.0,100.0,0.0]}"
+ },
+ {
+  "tool": "get_property",
+  "args": {
+   "layer": "Emblem",
+   "path": "transform/opacity",
+   "time": 2.99
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"animated\":true,\"expression\":null,\"keys\":[{\"compTime\":0.0,\"in\":\"Bezier\",\"layerTime\":0.0,\"out\":\"Bezier\",\"time\":0.0,\"value\":0.0},{\"compTime\":0.5833333333333334,\"in\":\"Bezier\",\"layerTime\":0.5833333333333334,\"out\":\"Bezier\",\"time\":0.5833333333333334,\"value\":100.0}],\"layer\":2,\"match\":\"opacity\",\"name\":\"Opacity\",\"time\":2.99,\"type\":\"scalar\",\"uid\":14,\"value\":100.0}"
+ },
+ {
+  "tool": "get_property",
+  "args": {
+   "layer": "Wordmark_pre",
+   "path": "transform/position",
+   "time": 2.99
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"animated\":false,\"expression\":null,\"keys\":[],\"layer\":158,\"match\":\"position\",\"name\":\"Position\",\"time\":2.99,\"type\":\"vec3\",\"uid\":163,\"value\":[480.0,270.0,0.0]}"
+ },
+ {
+  "tool": "get_property",
+  "args": {
+   "layer": "Wordmark_pre",
+   "path": "transform/scale",
+   "time": 2.99
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"animated\":false,\"expression\":null,\"keys\":[],\"layer\":158,\"match\":\"scale\",\"name\":\"Scale\",\"time\":2.99,\"type\":\"vec3\",\"uid\":164,\"value\":[100.0,100.0,100.0]}"
+ },
+ {
+  "tool": "get_property",
+  "args": {
+   "layer": "Wordmark_pre",
+   "path": "transform/opacity",
+   "time": 2.99
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"animated\":false,\"expression\":null,\"keys\":[],\"layer\":158,\"match\":\"opacity\",\"name\":\"Opacity\",\"time\":2.99,\"type\":\"scalar\",\"uid\":169,\"value\":100.0}"
+ },
+ {
+  "tool": "get_property",
+  "args": {
+   "layer": "Support",
+   "path": "transform/position",
+   "time": 2.99
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"animated\":false,\"expression\":null,\"keys\":[],\"layer\":113,\"match\":\"position\",\"name\":\"Position\",\"time\":2.99,\"type\":\"vec3\",\"uid\":134,\"value\":[480.0,425.0,0.0]}"
+ },
+ {
+  "tool": "get_property",
+  "args": {
+   "layer": "Support",
+   "path": "transform/scale",
+   "time": 2.99
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"animated\":false,\"expression\":null,\"keys\":[],\"layer\":113,\"match\":\"scale\",\"name\":\"Scale\",\"time\":2.99,\"type\":\"vec3\",\"uid\":135,\"value\":[100.0,100.0,100.0]}"
+ },
+ {
+  "tool": "get_property",
+  "args": {
+   "layer": "Support",
+   "path": "transform/opacity",
+   "time": 2.99
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"animated\":true,\"expression\":null,\"keys\":[{\"compTime\":1.2083333333333333,\"in\":\"Bezier\",\"layerTime\":1.2083333333333333,\"out\":\"Bezier\",\"time\":1.2083333333333333,\"value\":0.0},{\"compTime\":1.7916666666666667,\"in\":\"Bezier\",\"layerTime\":1.7916666666666667,\"out\":\"Bezier\",\"time\":1.7916666666666667,\"value\":100.0}],\"layer\":113,\"match\":\"opacity\",\"name\":\"Opacity\",\"time\":2.99,\"type\":\"scalar\",\"uid\":140,\"value\":100.0}"
+ },
+ {
+  "tool": "save_project",
+  "args": {
+   "path": "/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R04_brand_lockup/project.ecproj"
+  },
+  "seconds": 0.009,
+  "is_error": false,
+  "reply": "{\"dirty\":false,\"path\":\"/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R04_brand_lockup/project.ecproj\"}"
+ }
+]

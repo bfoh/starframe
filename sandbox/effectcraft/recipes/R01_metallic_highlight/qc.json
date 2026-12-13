@@ -1,0 +1,18 @@
+{
+ "recipe": "R01",
+ "name": "metallic_highlight",
+ "doc": "Cinematic metallic highlight: a Light Sweep travels across the modelled block, inside its alpha only.",
+ "build_ok": true,
+ "render": {
+  "mp4_seconds": 2.14,
+  "png_seconds": 1.1,
+  "ok": true,
+  "stderr": "RAME/sandbox/effectcraft/recipes/R01_metallic_highlight/preview.mp4 (960\u00d7540, 48 frames, H.264 - Match Render Settings - 15 Mbps)\ndone: R01_metallic_highlight \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R01_metallic_highlight/preview.mp4 in 1.80s\nR01_metallic_highlight \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R01_metallic_highlight/frames/R01.png (960\u00d7540, 48 frames, PNG Sequence \u00b7 RGB)\ndone: R01_metallic_highlight \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R01_metallic_highlight/frames/R01_00000.png in 0.83s\n"
+ },
+ "qc": {
+  "frames": 48,
+  "mean_change_outside_object_levels": 0.0,
+  "max_clipped_share_inside_object": 0.0027,
+  "subject_contrast_ratio_vs_source": 0.957
+ }
+}

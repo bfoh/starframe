@@ -1,0 +1,274 @@
+{
+ "name": "micaf_sound",
+ "created": "2026-12-03",
+ "director_words": [
+  "work on the sound now. use the higgsfield mcp",
+  "none of the music is approved. i need a sound full of African deep drum and trumpet",
+  "Two takes, 7.48 credits (Recommended)",
+  "Keep them, quietly (Recommended)",
+  "i want you to keep the sound track. we may reuse it in the future",
+  "name them as micaf_sound"
+ ],
+ "status": "kept for possible reuse by the Director's request; NOT approved for any film or stage",
+ "picture": "productions/micaf_ident01 blocking v14 (468 frames, 24 fps, 19.5 s)",
+ "format": {
+  "mixes_and_stems": "WAV PCM 24-bit, 48 kHz, stereo, 19.5 s",
+  "sources": "MP3 as delivered by Higgsfield (44.1 kHz)",
+  "loudness": "mixes EBU R128 -23 LUFS integrated; stems carry the same gain, music + drum_hits + light_effects = mix"
+ },
+ "edit": {
+  "A": {
+   "music": "M2a_drums_trumpet",
+   "delay_s": 0.2787,
+   "bars_removed_raw_s": [
+    [
+     4.52,
+     6.52
+    ]
+   ],
+   "why": "one bar out: raw 16.52 (its last phrase hit) lands on the resolve",
+   "sync_check": "2/5 visual events land within \u00b1100ms of a strong onset without a startle (>6 dB jump)."
+  },
+  "B": {
+   "music": "M2b_drums_trumpet",
+   "delay_s": 0.2737,
+   "bars_removed_raw_s": [
+    [
+     4.52,
+     8.52
+    ]
+   ],
+   "why": "two bars out: raw 18.52 (its final hit) lands on the resolve",
+   "sync_check": "4/5 visual events land within \u00b1100ms of a strong onset without a startle (>6 dB jump)."
+  }
+ },
+ "tempo": "120 BPM, 4/4; film bar downbeats at 0.792 + 2k s (burst 8.79, cut 12.79, resolve 14.79)",
+ "credits_spent_total": 14.97,
+ "usage_rights": "NOT VERIFIED: generated on the account's Higgsfield 'plus' plan (ElevenLabs Music v2.5; Mirelo via FAL). Check the current Higgsfield and model terms for commercial use before any release.",
+ "files": [
+  {
+   "path": "edit/SOUND_PLAN.md",
+   "bytes": 7281,
+   "sha256": "1f28c517e3b70b01b6442277e8723baa5158c2adf7866697e1536c394263aff7"
+  },
+  {
+   "path": "edit/SOUND_REPORT.md",
+   "bytes": 6620,
+   "sha256": "ae96c3059215740260a1c78327df65fc59d42d99cc4161326fcf4e7ea446858c"
+  },
+  {
+   "path": "edit/cue_sheet.json",
+   "bytes": 2650,
+   "sha256": "07417f886fdbf6659347298dd457d80cd10370c5f9d62d4a600dc78fa715f110"
+  },
+  {
+   "path": "edit/cues.json",
+   "bytes": 45,
+   "sha256": "2a2575281d847d4fb1284865d5822bc1f4be9b5f10b7c955649e98458cbc39b9"
+  },
+  {
+   "path": "edit/mix_A.json",
+   "bytes": 2332,
+   "sha256": "da4083b1ec471a5b83fab87b9cc862e9836c17562d4d2ce2dd1d960454dcbeb3"
+  },
+  {
+   "path": "edit/mix_B.json",
+   "bytes": 2325,
+   "sha256": "d1339f30eecfd031063d3e18478117475dba8b8d2c1228e3d6fc6fccebd5296a"
+  },
+  {
+   "path": "edit/mix_v14.py",
+   "bytes": 10021,
+   "sha256": "1cbd065a7468f4e7776bbf18da5b2be1245c1cd380f5c5e17d294a6903b509a3"
+  },
+  {
+   "path": "edit/sync_check_A.txt",
+   "bytes": 596,
+   "sha256": "97796ed146a4778d39358d42db97940500ff80cd917256a55246a8418b550273"
+  },
+  {
+   "path": "edit/sync_check_B.txt",
+   "bytes": 587,
+   "sha256": "57559fa2424ad883424a1ea67d23a0bb52347723511f69884bfdd64573e6ce70"
+  },
+  {
+   "path": "micaf_sound_vs_picture.png",
+   "bytes": 37153,
+   "sha256": "a31025bdb5fba6e5629f308b4d90ef6a94508761cd529607cee3b4fb3af6b389"
+  },
+  {
+   "path": "mixes/micaf_sound_take_A_mix.wav",
+   "bytes": 5616102,
+   "sha256": "f2ca256e98067b914a3857937cf7cb0db639237fc60be00abffa29abcd50c9b6",
+   "I_LUFS": -23.0,
+   "true_peak_dBTP": -6.2
+  },
+  {
+   "path": "mixes/micaf_sound_take_B_mix.wav",
+   "bytes": 5616102,
+   "sha256": "07883bb0dc2652b7a27039b7476c800a6fb66b050fab970b4998af875f46f779",
+   "I_LUFS": -23.0,
+   "true_peak_dBTP": -2.5
+  },
+  {
+   "path": "picture_sync/micaf_sound_take_A_on_v14_picture.mp4",
+   "bytes": 1537380,
+   "sha256": "6539416390ddc973001a35bf365cf5090f99cba51559f4303bc9ca3930265ddf"
+  },
+  {
+   "path": "picture_sync/micaf_sound_take_B_on_v14_picture.mp4",
+   "bytes": 1542698,
+   "sha256": "ade590fdf8c3abbc1387079086b5971483c4ad6956aeafe226d3f38d9f56a03c"
+  },
+  {
+   "path": "source/micaf_sound_src_D1_drum_hit.mp3",
+   "bytes": 61539,
+   "sha256": "4c4a5403fe08fbaca66836afca338ba57b01e0147713a94a3b98e362eb46e5eb",
+   "model": "mirelo_text_to_audio",
+   "higgsfield_job_id": "6faeb87e-3afa-4ee2-b93f-17ea99cef504",
+   "requested_duration_s": 2,
+   "credits": 0.5,
+   "role": "deep drum hit (burst, cut, resolve)",
+   "prompt": "one single huge deep African bass drum hit, a booming dunun struck once with a short warm room tail, no other sounds, no music",
+   "generated": "2026-12-03"
+  },
+  {
+   "path": "source/micaf_sound_src_M1_music.mp3",
+   "bytes": 398611,
+   "sha256": "52e0550aafbc88158ec93e327d879e792091f890906b1740622ab3bc3e2cb2a1",
+   "model": "elevenlabs_music_v2_5",
+   "higgsfield_job_id": "fab8eb3e-814a-40ce-a981-6476aacaffb3",
+   "requested_duration_s": 24,
+   "credits": 3.49,
+   "role": "NOT APPROVED by the Director ('none of the music is approved'); not used in any mix; kept as a paid source only",
+   "prompt": "synth/strings prompt, see edit/SOUND_PLAN.md",
+   "generated": "2026-12-03"
+  },
+  {
+   "path": "source/micaf_sound_src_M2a_drums_trumpet.mp3",
+   "bytes": 398611,
+   "sha256": "9a64398313592950c30c2d7041e8bd56bddff2e21c73e1dd0e5d7f1a62902684",
+   "model": "elevenlabs_music_v2_5",
+   "higgsfield_job_id": "7b44dc68-ea3e-4c71-93d7-38964e14022f",
+   "requested_duration_s": 24,
+   "credits": 3.49,
+   "role": "take A source",
+   "prompt": "Instrumental cinematic film-studio logo score, 120 BPM, 4/4, no vocals. Full of deep African drums and trumpet: booming West African bass drums (dunun), djembe and talking drum, with a bold, bright solo trumpet. It opens almost silent with one distant low drum roll. The drums build layer by layer with a rising talking drum. Around 9 s, one huge deep drum hit. A short silence just before 12.75 s, then the whole drum ensemble lands on the downbeat and the trumpet enters with a proud rising call. Around 14.8 s the trumpet resolves on a long, warm, triumphant held note over one massive drum hit. The note rings out and fades to silence by 20 s. Powerful, majestic, modern, cinematic, clean mix.",
+   "generated": "2026-12-03"
+  },
+  {
+   "path": "source/micaf_sound_src_M2b_drums_trumpet.mp3",
+   "bytes": 398611,
+   "sha256": "38aac32785e36d4d5f58e17253eb839378eb1548aaef9ce1c1e70930536825bb",
+   "model": "elevenlabs_music_v2_5",
+   "higgsfield_job_id": "ee50aba0-145a-4f88-8174-6d5ad2b7079f",
+   "requested_duration_s": 24,
+   "credits": 3.49,
+   "role": "take B source",
+   "prompt": "Instrumental cinematic film-studio logo score, 120 BPM, 4/4, no vocals. Full of deep African drums and trumpet: booming West African bass drums (dunun), djembe and talking drum, with a bold, bright solo trumpet. It opens almost silent with one distant low drum roll. The drums build layer by layer with a rising talking drum. Around 9 s, one huge deep drum hit. A short silence just before 12.75 s, then the whole drum ensemble lands on the downbeat and the trumpet enters with a proud rising call. Around 14.8 s the trumpet resolves on a long, warm, triumphant held note over one massive drum hit. The note rings out and fades to silence by 20 s. Powerful, majestic, modern, cinematic, clean mix.",
+   "generated": "2026-12-03"
+  },
+  {
+   "path": "source/micaf_sound_src_S1_spark.mp3",
+   "bytes": 61539,
+   "sha256": "707dc4f5b483efa9b55f071e674942cc580f63207893ab5c8d128b6df1c0b037",
+   "model": "mirelo_text_to_audio",
+   "higgsfield_job_id": "e00f1242-5717-4ef1-9693-674c2ad1dbc8",
+   "requested_duration_s": 2,
+   "credits": 0.5,
+   "role": "light effect",
+   "prompt": "a single tiny electric spark igniting in silence, crisp bright high crackle with a short airy shimmer tail, clean, no music",
+   "generated": "2026-12-03"
+  },
+  {
+   "path": "source/micaf_sound_src_S2_tear.mp3",
+   "bytes": 61539,
+   "sha256": "c5d3c2c1339d284dfba93d1097dc65073b826658ca259390f05deaac820c9d95",
+   "model": "mirelo_text_to_audio",
+   "higgsfield_job_id": "16c83fcf-5e2c-4d82-8463-028ab803334f",
+   "requested_duration_s": 2,
+   "credits": 0.5,
+   "role": "light effect (first hit only used)",
+   "prompt": "a thin blade of light tearing open, one fast bright rising swoosh with a glassy sizzle, a single continuous gesture, clean, no music",
+   "generated": "2026-12-03"
+  },
+  {
+   "path": "source/micaf_sound_src_S3_bloom.mp3",
+   "bytes": 93722,
+   "sha256": "f10aff08c6dcfaa9dfd84065d6222de89c84293424421c01b6b4ec22bfb1f4b6",
+   "model": "mirelo_text_to_audio",
+   "higgsfield_job_id": "279c2a15-e03f-4939-9878-9502dcac6787",
+   "requested_duration_s": 4,
+   "credits": 1.0,
+   "role": "light effect",
+   "prompt": "a deep cinematic bloom of light, soft sub-bass swell opening into a wide airy whoosh outward with a shimmering bright tail, no explosion, no music",
+   "generated": "2026-12-03"
+  },
+  {
+   "path": "source/micaf_sound_src_S4_line.mp3",
+   "bytes": 71310,
+   "sha256": "3f52b61228588aa70d7cd315e989eb05006be44c0bd110bbe4acb5f7e8548452",
+   "model": "mirelo_text_to_audio",
+   "higgsfield_job_id": "c493249c-1f15-4c8c-b11f-b609bc14f0e3",
+   "requested_duration_s": 3,
+   "credits": 0.75,
+   "role": "light effect",
+   "prompt": "a thin line of light ignites and draws quickly across darkness, electric sizzle widening, then small crackling sparks scattering, cinematic, no music",
+   "generated": "2026-12-03"
+  },
+  {
+   "path": "source/micaf_sound_src_S5_resolve.mp3",
+   "bytes": 77422,
+   "sha256": "2779f566694acd6d120f9a76827058fa587edb2e8606affbd791661b938d14fd",
+   "model": "mirelo_text_to_audio",
+   "higgsfield_job_id": "528180c7-9017-4097-8930-92d5ed59cc7f",
+   "requested_duration_s": 3,
+   "credits": 0.75,
+   "role": "light effect",
+   "prompt": "a premium soft metallic shimmer as light fills a logo, gentle glassy bell-like sparkle over a warm low swell, no music",
+   "generated": "2026-12-03"
+  },
+  {
+   "path": "source/micaf_sound_src_S6_glint.mp3",
+   "bytes": 57412,
+   "sha256": "92fac62738ae0630731bbbb2874a85393ca20c838ba7010a5246bdc0dca40a68",
+   "model": "mirelo_text_to_audio",
+   "higgsfield_job_id": "3222cbc6-cabe-4d24-816f-f0a1cb88b7d2",
+   "requested_duration_s": 2,
+   "credits": 0.5,
+   "role": "light effect",
+   "prompt": "a subtle delicate glint of light running along a metal edge, soft high glassy shimmer sweep, very quiet, no music",
+   "generated": "2026-12-03"
+  },
+  {
+   "path": "stems/micaf_sound_take_A_drum_hits.wav",
+   "bytes": 5616102,
+   "sha256": "4037a40b6c1bb051717096e962493366091f1b07c144c8a1de9427af06845103"
+  },
+  {
+   "path": "stems/micaf_sound_take_A_light_effects.wav",
+   "bytes": 5616102,
+   "sha256": "3c84283e44cb819895c6c521717299a2914764912c8921335172f8b7d5769d3f"
+  },
+  {
+   "path": "stems/micaf_sound_take_A_music.wav",
+   "bytes": 5616102,
+   "sha256": "79f920c952fd370ad229aa1a1544c594ca5e9569c1f85b5936a07a8c1039a9b0"
+  },
+  {
+   "path": "stems/micaf_sound_take_B_drum_hits.wav",
+   "bytes": 5616102,
+   "sha256": "c08e2a5dc1fdc074f441a4fb8017d1f91b092b9634fe9c051572cfc8fb328c00"
+  },
+  {
+   "path": "stems/micaf_sound_take_B_light_effects.wav",
+   "bytes": 5616102,
+   "sha256": "8ae08eec9601b91f34edb7fcfad080ef8d93e5fe8f741596602162574cdfb470"
+  },
+  {
+   "path": "stems/micaf_sound_take_B_music.wav",
+   "bytes": 5616102,
+   "sha256": "28d86cef7eac5b2cf28a23b4b3e2095cc8d922521d8bb1160c60d2fd3de41351"
+  }
+ ]
+}

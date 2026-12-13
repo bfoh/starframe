@@ -1,0 +1,13 @@
+{
+ "rig": "cut_match",
+ "variant": "crossed",
+ "name": "cut_crossed",
+ "stage": "blocking",
+ "render": 0,
+ "blender_exit": 0,
+ "blender_seconds": 37.08,
+ "render_log": null,
+ "camera_qc": "PASS /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/cut_crossed/qc_camera.md",
+ "camera_qc_B": "PASS /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/cut_crossed/qc_camera_B.md",
+ "cut_qc": "FAIL /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/cut_crossed/qc_cuts.md"
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "object": "Star_base",
+  "passed": true,
+  "non_manifold_edges": 0,
+  "self_intersections": 0,
+  "hard_edge_length_frac": 0.0,
+  "duplicate_verts": 0,
+  "winding_conflicts": 0,
+  "signed_volume": 0.018301483300659407
+ },
+ {
+  "object": "Star_tier1",
+  "passed": true,
+  "non_manifold_edges": 0,
+  "self_intersections": 0,
+  "hard_edge_length_frac": 0.0,
+  "duplicate_verts": 0,
+  "winding_conflicts": 0,
+  "signed_volume": 0.003971000211957213
+ },
+ {
+  "object": "Star_backtier1",
+  "passed": true,
+  "non_manifold_edges": 0,
+  "self_intersections": 0,
+  "hard_edge_length_frac": 0.0,
+  "duplicate_verts": 0,
+  "winding_conflicts": 0,
+  "signed_volume": 0.003970997405089872
+ },
+ {
+  "object": "Ring_base",
+  "passed": true,
+  "non_manifold_edges": 0,
+  "self_intersections": 0,
+  "hard_edge_length_frac": 0.0,
+  "duplicate_verts": 0,
+  "winding_conflicts": 0,
+  "signed_volume": 0.02103708224743223
+ }
+]

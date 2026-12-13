@@ -1,0 +1,29 @@
+{
+ "rig": "dolly_in",
+ "variant": null,
+ "name": "dolly_in",
+ "stage": "blocking",
+ "render": 1,
+ "blender_exit": 0,
+ "blender_seconds": 509.65,
+ "render_log": {
+  "total_seconds": 472.03,
+  "median_s_per_frame": 3.819,
+  "first_frame_s": 13.835,
+  "stopped": null,
+  "load_start": [
+   199.162109375,
+   232.7744140625,
+   213.55224609375
+  ],
+  "load_end": [
+   186.86181640625,
+   229.984375,
+   220.6572265625
+  ],
+  "frames_rendered": 120
+ },
+ "camera_qc": "PASS /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/dolly_in/qc_camera.md",
+ "review_exit": 0,
+ "review_seconds": 78.66
+}

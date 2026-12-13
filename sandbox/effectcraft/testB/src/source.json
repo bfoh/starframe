@@ -1,0 +1,51 @@
+{
+ "frames": [
+  1,
+  48
+ ],
+ "fps": 24,
+ "res": [
+  960,
+  540
+ ],
+ "camera_keys": {
+  "1": [
+   -9.0,
+   -14.0,
+   4.0
+  ],
+  "48": [
+   6.0,
+   -13.0,
+   3.0
+  ]
+ },
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   960,
+   540
+  ],
+  "samples": 16,
+  "bounces": [
+   4,
+   2,
+   2,
+   2,
+   0
+  ],
+  "denoise": true,
+  "blur": true,
+  "clay": false,
+  "volume_step": 2.0,
+  "stage": "motion",
+  "blender": "3.6.23"
+ },
+ "alpha": "PNG RGBA, straight (unassociated) alpha",
+ "view_transform": "Filmic",
+ "mist": {
+  "start": 10.0,
+  "depth": 50.0
+ },
+ "render_seconds": 574.12
+}

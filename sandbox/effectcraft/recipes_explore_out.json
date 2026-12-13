@@ -1,0 +1,65 @@
+[
+ {
+  "tool": "describe_command",
+  "args": {
+   "command": "layer.addMask"
+  },
+  "seconds": 0.003,
+  "ok": true,
+  "result": "{\"enabled\":false,\"id\":\"layer.addMask\",\"label\":\"New Mask\",\"menu\":[\"Layer\",\"Mask\"],\"params\":\"{layer?, shape?: rect|ellipse|rounded|polygon|star, rect? [x,y,w,h] (layer space; a polygon or star fits its width), roundness? (a rounded rectangle's corner radius in px; default 20), mode?}\",\"schema\":{\"additionalProperties\":false,\"description\":\"{layer?, shape?: rect|ellipse|rounded|polygon|star, rect? [x,y,w,h] (layer space; a polygon or star fits its width), roundness? (a rounded rectangle's corner radius in px; default 20), mode?}\",\"properties\":{\"layer\":{\"description\":\"layer?\"},\"mode\":{\"description\":\"mode?\"},\"rect\":{\"description\":\"rect? [x,y,w,h] (layer space; a polygon or star fits its width)\"},\"roundness\":{\"description\":\"roundness? (a rounded rectangle's corner radius in px; default 20)\"},\"shape\":{\"description\":\"shape?: rect|ellipse|rounded|polygon|star\"}},\"required\":[],\"type\":\"object\"},\"shortcut\":\"Cmd+Shift+N\",\"undoable\":true,\"why\":\"no composition is open\"}"
+ },
+ {
+  "tool": "describe_command",
+  "args": {
+   "command": "layer.setBlendMode"
+  },
+  "seconds": 0.001,
+  "ok": true,
+  "result": "{\"enabled\":false,\"id\":\"layer.setBlendMode\",\"label\":\"Blending Mode\",\"menu\":[],\"params\":\"{layers?, mode?: Normal|Multiply|Screen|\u2026, step?: \u00b11}\",\"schema\":{\"additionalProperties\":false,\"description\":\"{layers?, mode?: Normal|Multiply|Screen|\u2026, step?: \u00b11}\",\"properties\":{\"layers\":{\"description\":\"layers?\"},\"mode\":{\"description\":\"mode?: Normal|Multiply|Screen|\u2026\"},\"step\":{\"description\":\"step?: \u00b11\"}},\"required\":[],\"type\":\"object\"},\"shortcut\":null,\"undoable\":true,\"why\":\"no composition is open\"}"
+ },
+ {
+  "tool": "describe_command",
+  "args": {
+   "command": "layer.precompose"
+  },
+  "seconds": 0.0,
+  "ok": true,
+  "result": "{\"enabled\":false,\"id\":\"layer.precompose\",\"label\":\"Pre-compose...\",\"menu\":[\"Layer\"],\"params\":\"{layers?, name?, mode?: move|leave, adjustDuration?, open?}\",\"schema\":{\"additionalProperties\":false,\"description\":\"{layers?, name?, mode?: move|leave, adjustDuration?, open?}\",\"properties\":{\"adjustDuration\":{\"description\":\"adjustDuration?\"},\"layers\":{\"description\":\"layers?\"},\"mode\":{\"description\":\"mode?: move|leave\"},\"name\":{\"description\":\"name?\"},\"open\":{\"description\":\"open?\"}},\"required\":[],\"type\":\"object\"},\"shortcut\":\"Cmd+Shift+C\",\"undoable\":true,\"why\":\"no composition is open\"}"
+ },
+ {
+  "tool": "list_effects",
+  "args": {
+   "filter": "Light Sweep"
+  },
+  "seconds": 0.007,
+  "ok": true,
+  "result": "[{\"category\":\"Generate\",\"float\":true,\"gpu\":true,\"id\":\"ec.generate.cclightsweep\",\"name\":\"Light Sweep\",\"params\":[{\"default\":[0.5,0.5],\"id\":\"center\",\"name\":\"Center\",\"type\":\"vec2\"},{\"default\":-30.0,\"id\":\"direction\",\"name\":\"Direction\",\"type\":\"scalar\"},{\"default\":1,\"id\":\"shape\",\"name\":\"Shape\",\"options\":[{\"label\":\"Linear\",\"value\":0},{\"label\":\"Smooth\",\"value\":1},{\"label\":\"Sharp\",\"value\":2}],\"type\":\"enum\"},{\"decimals\":1,\"default\":50.0,\"id\":\"width\",\"max\":4000.0,\"min\":0.0,\"name\":\"Width\",\"sliderMax\":400.0,\"sliderMin\":0.0,\"type\":\"scalar\"},{\"decimals\":1,\"default\":50.0,\"id\":\"sweepIntensity\",\"max\":500.0,\"min\":0.0,\"name\":\"Sweep Intensity\",\"sliderMax\":200.0,\"sliderMin\":0.0,\"type\":\"scalar\"},{\"decimals\":1,\"default\":100.0,\"id\":\"edgeIntensity\",\"max\":500.0,\"min\":0.0,\"name\":\"Edge Intensity\",\"sliderMax\":200.0,\"sliderMin\":0.0,\"type\":\"scalar\"},{\"decimals\":1,\"default\":1.0,\"id\":\"edgeThickness\",\"max\":100.0,\"min\":0.0,\"name\":\"Edge Thickness\",\"sliderMax\":10.0,\"sliderMin\":0.0,\"type\":\"scalar\"},{\"default\":[1.0,1.0,1.0,1.0],\"id\":\"lightColor\",\"name\":\"Light Color\",\"type\":\"color\"},{\"default\":0,\"id\":\"lightReceptionMode\",\"name\":\"Light Reception\",\"options\":[{\"label\":\"Add\",\"value\":0},{\"label\":\"Composite\",\"value\":1},{\"label\":\"Cutout\",\"value\":2}],\"type\":\"enum\"}]}]"
+ },
+ {
+  "tool": "list_effects",
+  "args": {
+   "filter": "Linear Wipe"
+  },
+  "seconds": 0.001,
+  "ok": true,
+  "result": "[{\"category\":\"Transition\",\"float\":true,\"gpu\":true,\"id\":\"ec.transition.linearwipe\",\"name\":\"Linear Wipe\",\"params\":[{\"decimals\":0,\"default\":0.0,\"id\":\"completion\",\"max\":100.0,\"min\":0.0,\"name\":\"Transition Completion\",\"sliderMax\":100.0,\"sliderMin\":0.0,\"type\":\"scalar\"},{\"default\":90.0,\"id\":\"angle\",\"name\":\"Wipe Angle\",\"type\":\"scalar\"},{\"decimals\":1,\"default\":0.0,\"id\":\"feather\",\"max\":32000.0,\"min\":0.0,\"name\":\"Feather\",\"sliderMax\":500.0,\"sliderMin\":0.0,\"type\":\"scalar\"},{\"default\":false,\"id\":\"legacyFeather\",\"name\":\"Legacy Feather\",\"type\":\"bool\"}]}]"
+ },
+ {
+  "tool": "list_effects",
+  "args": {
+   "filter": "Gradient Ramp"
+  },
+  "seconds": 0.001,
+  "ok": true,
+  "result": "[{\"category\":\"Generate\",\"float\":true,\"gpu\":true,\"id\":\"ec.generate.gradientramp\",\"name\":\"Gradient Ramp\",\"params\":[{\"default\":[0.5,0.0],\"id\":\"start\",\"name\":\"Start of Ramp\",\"type\":\"vec2\"},{\"default\":[0.0,0.0,0.0,1.0],\"id\":\"startColor\",\"name\":\"Start Color\",\"type\":\"color\"},{\"default\":[0.5,1.0],\"id\":\"end\",\"name\":\"End of Ramp\",\"type\":\"vec2\"},{\"default\":[1.0,1.0,1.0,1.0],\"id\":\"endColor\",\"name\":\"End Color\",\"type\":\"color\"},{\"default\":0,\"id\":\"shape\",\"name\":\"Ramp Shape\",\"options\":[{\"label\":\"Linear Ramp\",\"value\":0},{\"label\":\"Radial Ramp\",\"value\":1}],\"type\":\"enum\"},{\"decimals\":1,\"default\":0.0,\"id\":\"scatter\",\"max\":512.0,\"min\":0.0,\"name\":\"Ramp Scatter\",\"sliderMax\":512.0,\"sliderMin\":0.0,\"type\":\"scalar\"},{\"decimals\":1,\"default\":0.0,\"id\":\"blend\",\"max\":100.0,\"min\":0.0,\"name\":\"Blend With Original\",\"sliderMax\":100.0,\"sliderMin\":0.0,\"type\":\"scalar\"}]}]"
+ },
+ {
+  "tool": "list_effects",
+  "args": {
+   "filter": "Add Grain"
+  },
+  "seconds": 0.002,
+  "ok": true,
+  "result": "[{\"category\":\"Noise & Grain\",\"float\":true,\"gpu\":true,\"id\":\"ec.noise.addgrain\",\"name\":\"Add Grain\",\"params\":[{\"default\":2,\"id\":\"viewingMode\",\"name\":\"Viewing Mode\",\"options\":[{\"label\":\"Preview\",\"value\":0},{\"label\":\"Blending Matte\",\"value\":1},{\"label\":\"Final Output\",\"value\":2}],\"type\":\"enum\"},{\"default\":0,\"id\":\"preset\",\"name\":\"Preset\",\"options\":[{\"label\":\"None\",\"value\":0},{\"label\":\"Fine 35mm\",\"value\":1},{\"label\":\"Coarse 16mm\",\"value\":2},{\"label\":\"Vintage 8mm\",\"value\":3},{\"label\":\"Video Noise\",\"value\":4},{\"label\":\"Monochrome High Speed\",\"value\":5}],\"type\":\"enum\"},{\"default\":[0.5,0.5],\"id\":\"previewRegion/center\",\"name\":\"Center\",\"type\":\"vec2\"},{\"decimals\":0,\"default\":200.0,\"id\":\"previewRegion/width\",\"max\":10000.0,\"min\":1.0,\"name\":\"Width\",\"sliderMax\":1000.0,\"sliderMin\":1.0,\"type\":\"scalar\"},{\"decimals\":0,\"default\":200.0,\"id\":\"previewRegion/height\",\"max\":10000.0,\"min\":1.0,\"name\":\"Height\",\"sliderMax\":1000.0,\"sliderMin\":1.0,\"type\":\"scalar\"},{\"default\":true,\"id\":\"previewRegion/showBox\",\"name\":\"Show Box\",\"type\":\"bool\"},{\"default\":[1.0,1.0,1.0,1.0],\"id\":\"previewRegion/boxColor\",\"name\":\"Box Color\",\"type\":\"color\"},{\"decimals\":2,\"default\":1.0,\"id\":\"tweaking/intensity\",\"max\":100.0,\"min\":0.0,\"name\":\"Intensity\",\"sliderMax\":10.0,\"sliderMin\":0.0,\"type\":\"scalar\"},{\"decimals\":2,\"default\":1.0,\"id\":\"tweaking/channelIntensities/redIntensity\",\"max\":10.0,\"min\":0.0,\"name\":\"Red Intensity\",\"sliderMax\":2.0,\"sliderMin\":0.0,\"type\":\"scalar\"},{\"decimals\":2,\"default\":1.0,\"id\":\"tweaking/channelIntensities/greenIntensity\",\"max\":10.0,\"min\":0.0,\"name\":\"Green Intensity\",\"sliderMax\":2.0,\"sliderMin\":0.0,\"type\":\"scalar\"},{\"decimals\":2,\"default\":1.0,\"id\":\"tweaking/channelIntensities/blueIntensity\",\"max\":10.0,\"min\":0.0,\"name\":\"Blue Intensity\",\"sliderMax\":2.0,\"sliderMin\":0.0,\"type\":\"scalar\"},{\"decimals\":2,\"default\":1.0,\"id\":\"tweaking/size\",\"max\":100.0,\"min\":0.05,\"name\":\"Size\",\"sliderMax\":10.0,\"sliderMin\":0.1,\"type\":\"scalar\"},{\"decimals\":2,\"default\":1.0,\"id\":\"tweaking/channelSize/redSize\",\"max\":10.0,\"min\":0.0,\"name\":\"Red Size\",\"sliderMax\":2.0,\"sliderMin\":0.0,\"type\":\"scalar\"},{\"decimals\":2,\"default\":1.0,\"id\":\"tweaking/channelSize/greenSize\",\"max\":10.0,\"min\":0.0,\"name\":\"Green Size\",\"sliderMax\":2.0,\"sliderMin\":0.0,\"type\":\"scalar\"},{\"decimals\":2,\"default\":1.0,\"id\":\"tweaking/channelSize/blueSize\",\"max\":10.0,\"min\":0.0,\"name\":\"Blue Size\",\"sliderMax\":2.0,\"sliderMin\":0.0,\"type\":\"scalar\"},{\"decimals\":2,\"default\":0.0,\"id\":\"tweaking/softness\",\"max\":100.0,\"min\":0.0,\"name\":\"Softness\",\"sliderMax\":5.0,\"sliderMin\":0.0,\"type\":\"scalar\"},{\"decimals\":2,\"default\":1.0,\"id\":\"tweaking/aspectRatio\",\"max\":20.0,\"min\":0.05,\"name\":\"Aspect Ratio\",\"sliderMax\":4.0,\"sliderMin\":0.25,\"type\":\"scalar\"},{\"default\":false,\"id\":\"color/monochromatic\",\"name\":\"Monochromatic\",\"type\":\"bool\"},{\"decimals\":2,\"default\":1.0,\"id\":\"color/saturation\",\"max\":10.0,\"min\":0.0,\"name\":\"Saturation\",\"sliderMax\":2.0,\"sliderMin\":0.0,\"type\":\"scalar\"},{\"decimals\":2,\"default\":0.0,\"id\":\"color/tintAmount\",\"max\":1.0,\"min\":0.0,\"name\":\"Tint Amount\",\"sliderMax\":1.0,\"sliderMin\":0.0,\"type\":\"scalar\"},{\"default\":[1.0,1.0,1.0,1.0],\"id\":\"color/tintColor\",\"name\":\"Tint Color\",\"type\":\"color\"},{\"decimals\":2,\"default\":1.0,\"id\":\"color/redBalance\",\"max\":10.0,\"min\":0.0,\"name\":\"Red Balance\",\"sliderMax\":2.0,\"sliderMin\":0.0,\"type\":\"scalar\"},{\"decimals\":2,\"default\":1.0,\"id\":\"color/greenBalance\",\"max\":10.0,\"min\":0.0,\"name\":\"Green Balance\",\"sliderMax\":2.0,\"sliderMin\":0.0,\"type\":\"scalar\"},{\"decimals\":2,\"default\":1.0,\"id\":\"color/blueBalance\",\"max\":10.0,\"min\":0.0,\"name\":\"Blue Balance\",\"sliderMax\":2.0,\"sliderMin\":0.0,\"type\":\"scalar\"},{\"default\":0,\"id\":\"application/blendingMode\",\"name\":\"Blending Mode\",\"options\":[{\"label\":\"Film\",\"value\":0},{\"label\":\"Multiply\",\"value\":1},{\"label\":\"Add\",\"value\":2},{\"label\":\"Screen\",\"value\":3},{\"label\":\"Overlay\",\"value\":4}],\"type\":\"enum\"},{\"decimals\":2,\"default\":1.0,\"id\":\"application/shadows\",\"max\":10.0,\"min\":0.0,\"name\":\"Shadows\",\"sliderMax\":2.0,\"sliderMin\":0.0,\"type\":\"scalar\"},{\"decimals\":2,\"default\":1.0,\"id\":\"application/midtones\",\"max\":10.0,\"min\":0.0,\"name\":\"Midtones\",\"sliderMax\":2.0,\"sliderMin\":0.0,\"type\":\"scalar\"},{\"decimals\":2,\"default\":1.0,\"id\":\"application/highlights\",\"max\":10.0,\"min\":0.0,\"name\":\"Highlights\",\"sliderMax\":2.0,\"sliderMin\":0.0,\"type\":\"scalar\"},{\"decimals\":2,\"default\":0.5,\"id\":\"application/midpoint\",\"max\":1.0,\"min\":0.0,\"name\":\"Midpoint\",\"sliderMax\":1.0,\"sliderMin\":0.0,\"type\":\"scalar\"},{\"decimals\":2,\"default\":1.0,\"id\":\"animation/animationSpeed\",\"max\":100.0,\"min\":0.0,\"name\":\"Animation Speed\",\"sliderMax\":5.0,\"sliderMin\":0.0,\"type\":\"scalar\"},{\"default\":true,\"id\":\"animation/animateSmoothly\",\"name\":\"Animate Smoothly\",\"type\":\"bool\"},{\"decimals\":0,\"default\":0.0,\"id\":\"animation/randomSeed\",\"max\":100000.0,\"min\":0.0,\"name\":\"Random Seed\",\"sliderMax\":1000.0,\"sliderMin\":0.0,\"type\":\"scalar\"}]}]"
+ }
+]

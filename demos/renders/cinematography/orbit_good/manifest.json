@@ -1,0 +1,51 @@
+{
+ "example": "orbit_good",
+ "stage": "blocking",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   320,
+   180
+  ],
+  "samples": 4,
+  "bounces": [
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "denoise": true,
+  "blur": false,
+  "clay": true,
+  "volume_step": 4.0,
+  "stage": "blocking",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  120
+ ],
+ "build_seconds": 0.25,
+ "blender": "3.6.23",
+ "qc": [
+  "camera_qc.py {out}/track.json --out {out}/qc_camera --ease-ends --subject Emblem"
+ ],
+ "render": {
+  "total_seconds": 241.08,
+  "median_s_per_frame": 1.958,
+  "first_frame_s": 4.891,
+  "stopped": null,
+  "load_start": [
+   90.6767578125,
+   100.9970703125,
+   108.4111328125
+  ],
+  "load_end": [
+   83.87060546875,
+   93.7275390625,
+   103.18798828125
+  ],
+  "frames_rendered": 120
+ }
+}

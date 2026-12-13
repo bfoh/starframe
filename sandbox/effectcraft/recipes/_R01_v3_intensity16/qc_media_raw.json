@@ -1,0 +1,19 @@
+{
+ "probe": {
+  "path": "sandbox/effectcraft/recipes/R01_metallic_highlight/preview.mp4",
+  "via": "ffmpeg -i (ffprobe missing)",
+  "duration_s": 2.0,
+  "video_codec": "h264",
+  "pix_fmt": "yuv420p",
+  "width": 960,
+  "height": 540,
+  "fps": 24.0,
+  "has_audio": false,
+  "decoded_frames": 48,
+  "decode_errors": []
+ },
+ "detect": {
+  "black": [],
+  "freeze": []
+ }
+}

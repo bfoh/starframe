@@ -1,0 +1,2 @@
+TestB_passthrough → /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/testB/out/TestB_passthrough_rgba.mov (960×540, 48 frames, Custom)
+done: TestB_passthrough → /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/testB/out/TestB_passthrough_rgba.mov in 5.57s

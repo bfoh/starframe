@@ -1,0 +1,51 @@
+{
+ "example": "dolly_track_fast",
+ "stage": "blocking",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   320,
+   180
+  ],
+  "samples": 4,
+  "bounces": [
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "denoise": true,
+  "blur": false,
+  "clay": true,
+  "volume_step": 4.0,
+  "stage": "blocking",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  72
+ ],
+ "build_seconds": 0.54,
+ "blender": "3.6.23",
+ "qc": [
+  "camera_qc.py {out}/track.json --out {out}/qc_camera --ease-ends --subject Emblem"
+ ],
+ "render": {
+  "total_seconds": 211.87,
+  "median_s_per_frame": 2.993,
+  "first_frame_s": 7.429,
+  "stopped": null,
+  "load_start": [
+   156.978515625,
+   127.23876953125,
+   118.46484375
+  ],
+  "load_end": [
+   95.09033203125,
+   102.17041015625,
+   108.93994140625
+  ],
+  "frames_rendered": 72
+ }
+}

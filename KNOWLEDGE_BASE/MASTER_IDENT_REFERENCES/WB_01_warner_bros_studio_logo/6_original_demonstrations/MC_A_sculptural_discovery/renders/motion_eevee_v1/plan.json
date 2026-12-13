@@ -1,0 +1,30 @@
+{
+ "mc": "A",
+ "look": "eevee",
+ "timing": "eased",
+ "opts": {},
+ "beats": [
+  [
+   1,
+   30,
+   "edges only: riser arcs glint, treads dark"
+  ],
+  [
+   30,
+   96,
+   "light turns in, lathe rings and treads appear, camera pulls out of macro"
+  ],
+  [
+   96,
+   132,
+   "fill opens the whole form; three-quarter view"
+  ],
+  [
+   133,
+   144,
+   "hold"
+  ]
+ ],
+ "camera": "40 mm constant; min-jerk over frames 1-132 along a Bezier from 1.8 m off the terraces to 16 m at 32 deg azimuth",
+ "light": "graze strip 0.5x8 m turning +1.5 -> +40 deg off the face plane about C over frames 1-120 (min-jerk); terraces light from the outside in; cool rim; fill fades in 96-136"
+}

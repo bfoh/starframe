@@ -1,0 +1,50 @@
+{
+ "example": "practical_beam",
+ "stage": "blocking",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   320,
+   180
+  ],
+  "samples": 4,
+  "bounces": [
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "denoise": true,
+  "blur": false,
+  "clay": false,
+  "volume_step": 4.0,
+  "note": "volumes present: clay override disabled",
+  "stage": "blocking",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  48
+ ],
+ "build_seconds": 2.81,
+ "blender": "3.6.23",
+ "qc": [],
+ "render": {
+  "total_seconds": 240.83,
+  "median_s_per_frame": 5.123,
+  "first_frame_s": 13.429,
+  "stopped": null,
+  "load_start": [
+   196.7744140625,
+   250.05908203125,
+   260.68310546875
+  ],
+  "load_end": [
+   156.52880859375,
+   207.1357421875,
+   239.27001953125
+  ],
+  "frames_rendered": 48
+ }
+}

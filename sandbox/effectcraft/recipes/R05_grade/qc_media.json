@@ -1,0 +1,91 @@
+{
+ "title": "Media inspection",
+ "subject": "sandbox/effectcraft/recipes/R05_grade/preview.mp4",
+ "created": "2026-11-21T21:58:24",
+ "passed": true,
+ "checks": [
+  {
+   "id": "MEDIA-DECODE",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "the file must decode cleanly end to end",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-FRAMES",
+   "value": 48,
+   "op": "==",
+   "threshold": 48,
+   "passed": true,
+   "severity": "fail",
+   "why": "every planned frame is in the file",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-FPS",
+   "value": 24.0,
+   "op": "==",
+   "threshold": 24.0,
+   "passed": true,
+   "severity": "fail",
+   "why": "timing authority frame rate",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-SIZE",
+   "value": "960x540",
+   "op": "==",
+   "threshold": "960x540",
+   "passed": true,
+   "severity": "fail",
+   "why": "delivery size",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-EVEN",
+   "value": true,
+   "op": "==",
+   "threshold": true,
+   "passed": true,
+   "severity": "fail",
+   "why": "H.264 4:2:0 needs even dimensions",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-PIXFMT",
+   "value": "yuv420p",
+   "op": "==",
+   "threshold": "yuv420p",
+   "passed": true,
+   "severity": "warn",
+   "why": "plays everywhere, matches review players",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-BLACK",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "black outside the planned fades = missing or failed frames",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-FREEZE",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "frozen picture outside planned holds = repeated / missing frames",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "probe: {\"path\": \"sandbox/effectcraft/recipes/R05_grade/preview.mp4\", \"via\": \"ffmpeg -i (ffprobe missing)\", \"duration_s\": 2.0, \"video_codec\": \"h264\", \"pix_fmt\": \"yuv420p\", \"width\": 960, \"height\": 540, \"fps\": 24.0, \"has_audio\": false, \"decoded_frames\": 48}"
+ ]
+}

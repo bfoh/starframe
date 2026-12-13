@@ -1,0 +1,50 @@
+{
+ "cuts": [
+  {
+   "frame": 73,
+   "kind": "connected",
+   "from": "A_truck",
+   "to": "B_orbit",
+   "screen_a": [
+    0.5,
+    0.49012328041952524
+   ],
+   "screen_b": [
+    0.5,
+    0.5000001229955898
+   ],
+   "pos_jump_w": 0.005555723949036326,
+   "subject_speed_a": 0.0,
+   "subject_speed_b": 0.0,
+   "screen_dir_a": null,
+   "screen_dir_b": null,
+   "side_a": -1,
+   "side_b": -1,
+   "line_source": "declared line",
+   "cam_vel_a": [
+    1.1957437098026276,
+    0.0,
+    0.0
+   ],
+   "cam_vel_b": [
+    0.8846119344234262,
+    0.19030380249023438,
+    0.13257694244384766
+   ],
+   "cam_vel_rel_diff": 0.32453938492806955,
+   "view_rate_a": 0.0,
+   "view_rate_b": 7.313558843213064,
+   "view_rate_diff": 7.313558843213064
+  }
+ ],
+ "shots": [
+  {
+   "name": "A_truck",
+   "frames_outside": []
+  },
+  {
+   "name": "B_orbit",
+   "frames_outside": []
+  }
+ ]
+}

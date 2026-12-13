@@ -1,0 +1,51 @@
+{
+ "example": "horizon_ascent",
+ "stage": "blocking",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   320,
+   180
+  ],
+  "samples": 4,
+  "bounces": [
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "denoise": true,
+  "blur": false,
+  "clay": true,
+  "volume_step": 4.0,
+  "stage": "blocking",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  120
+ ],
+ "build_seconds": 0.45,
+ "blender": "3.6.23",
+ "qc": [
+  "camera_qc.py {out}/track.json --out {out}/qc_camera --ease-ends --horizon up"
+ ],
+ "render": {
+  "total_seconds": 514.46,
+  "median_s_per_frame": 4.278,
+  "first_frame_s": 8.647,
+  "stopped": null,
+  "load_start": [
+   120.57080078125,
+   108.4091796875,
+   107.62109375
+  ],
+  "load_end": [
+   150.705078125,
+   139.65771484375,
+   123.17041015625
+  ],
+  "frames_rendered": 120
+ }
+}

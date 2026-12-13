@@ -1,0 +1,9 @@
+[{"tool":"describe_command","args":{"command":"comp.new"}},
+ {"tool":"describe_command","args":{"command":"layer.newText"}},
+ {"tool":"describe_command","args":{"command":"layer.newSolid"}},
+ {"tool":"describe_command","args":{"command":"file.import"}},
+ {"tool":"describe_command","args":{"command":"file.interpretFootage"}},
+ {"tool":"describe_command","args":{"command":"layer.addToComp"}},
+ {"tool":"command_list","args":{"compact":true,"filter":"render"}},
+ {"tool":"command_list","args":{"compact":true,"filter":"layer.new"}},
+ {"tool":"command_list","args":{"compact":true,"filter":"import"}}]

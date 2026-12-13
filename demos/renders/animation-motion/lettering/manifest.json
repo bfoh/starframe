@@ -1,0 +1,49 @@
+{
+ "example": "lettering",
+ "stage": "blocking",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   320,
+   180
+  ],
+  "samples": 4,
+  "bounces": [
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "denoise": true,
+  "blur": false,
+  "clay": true,
+  "volume_step": 4.0,
+  "stage": "blocking",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  96
+ ],
+ "build_seconds": 6.04,
+ "blender": "3.6.23",
+ "qc": [],
+ "render": {
+  "total_seconds": 230.85,
+  "median_s_per_frame": 2.375,
+  "first_frame_s": 4.88,
+  "stopped": null,
+  "load_start": [
+   75.04443359375,
+   106.1845703125,
+   113.43603515625
+  ],
+  "load_end": [
+   136.15869140625,
+   118.26416015625,
+   116.33251953125
+  ],
+  "frames_rendered": 96
+ }
+}

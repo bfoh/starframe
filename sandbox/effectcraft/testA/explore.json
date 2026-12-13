@@ -1,0 +1,5 @@
+[{"tool":"open_project","args":{"new":true}},
+ {"tool":"execute_command","args":{"command":"comp.new","params":{"name":"SF_TestA","width":960,"height":540,"frameRate":24,"duration":2,"background":"#080E27","open":true}}},
+ {"tool":"execute_command","args":{"command":"layer.newText","params":{"text":"STARFRAME SANDBOX","position":[480,270],"size":48,"fill":"#F7F6F2"}}},
+ {"tool":"get_comp","args":{}},
+ {"tool":"get_layer","args":{"layer":"#1"}}]

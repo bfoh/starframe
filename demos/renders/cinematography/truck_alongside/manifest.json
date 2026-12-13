@@ -1,0 +1,51 @@
+{
+ "example": "truck_alongside",
+ "stage": "blocking",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   320,
+   180
+  ],
+  "samples": 4,
+  "bounces": [
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "denoise": true,
+  "blur": false,
+  "clay": true,
+  "volume_step": 4.0,
+  "stage": "blocking",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  120
+ ],
+ "build_seconds": 2.94,
+ "blender": "3.6.23",
+ "qc": [
+  "camera_qc.py {out}/track.json --out {out}/qc_camera --ease-ends --subject Runner --static Monolith NearStub03 MidPost04 FarPost06"
+ ],
+ "render": {
+  "total_seconds": 562.65,
+  "median_s_per_frame": 4.432,
+  "first_frame_s": 17.368,
+  "stopped": null,
+  "load_start": [
+   266.5771484375,
+   248.4423828125,
+   229.81005859375
+  ],
+  "load_end": [
+   333.51953125,
+   321.8681640625,
+   277.267578125
+  ],
+  "frames_rendered": 120
+ }
+}

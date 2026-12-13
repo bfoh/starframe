@@ -1,0 +1,39 @@
+{
+  "text": [
+    {
+      "id": "text_008",
+      "kind": "title",
+      "kind_zh": "title",
+      "t0": 9.5,
+      "t1": 13.8,
+      "text": "AWARNERBROS.DISCOVERYCOMPANY",
+      "bbox": [
+        0.3805,
+        0.9191,
+        0.2398,
+        0.0353
+      ],
+      "style": {
+        "fill_name": "blue",
+        "fill": "#818fb6",
+        "weight": 0.112
+      },
+      "style_zh": "blue text, line height 3.5% (about 21px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    }
+  ],
+  "stickers": [],
+  "sfx": []
+}

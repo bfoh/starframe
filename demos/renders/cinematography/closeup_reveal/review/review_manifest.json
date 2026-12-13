@@ -1,0 +1,27 @@
+{
+ "src": "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/closeup_reveal/frames/f%04d.png",
+ "fps": 24.0,
+ "frames": 144,
+ "title": "closeup_reveal blocking 320x180",
+ "strips": [
+  "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/closeup_reveal/review/strips/strip_01.png",
+  "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/closeup_reveal/review/strips/strip_02.png"
+ ],
+ "onion_frames": [
+  1,
+  17,
+  33,
+  49,
+  65,
+  80,
+  96,
+  112,
+  128,
+  144
+ ],
+ "cuts": [],
+ "qc": [
+  "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/closeup_reveal/qc_camera.json"
+ ],
+ "compare": null
+}

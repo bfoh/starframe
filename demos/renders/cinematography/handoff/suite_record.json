@@ -1,0 +1,30 @@
+{
+ "rig": "handoff",
+ "variant": null,
+ "name": "handoff",
+ "stage": "blocking",
+ "render": 1,
+ "blender_exit": 0,
+ "blender_seconds": 795.46,
+ "render_log": {
+  "total_seconds": 754.58,
+  "median_s_per_frame": 3.872,
+  "first_frame_s": 10.036,
+  "stopped": null,
+  "load_start": [
+   195.62109375,
+   238.25244140625,
+   214.3701171875
+  ],
+  "load_end": [
+   215.193359375,
+   235.8681640625,
+   226.78857421875
+  ],
+  "frames_rendered": 192
+ },
+ "camera_qc": "PASS /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/handoff/qc_camera.md",
+ "cut_qc": "PASS /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/handoff/qc_cuts.md",
+ "review_exit": 0,
+ "review_seconds": 92.93
+}

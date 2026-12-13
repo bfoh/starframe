@@ -1,0 +1,29 @@
+{
+ "rig": "orbit_controlled",
+ "variant": null,
+ "name": "orbit_controlled",
+ "stage": "blocking",
+ "render": 1,
+ "blender_exit": 0,
+ "blender_seconds": 476.31,
+ "render_log": {
+  "total_seconds": 445.82,
+  "median_s_per_frame": 3.523,
+  "first_frame_s": 12.245,
+  "stopped": null,
+  "load_start": [
+   260.4208984375,
+   301.74755859375,
+   276.18896484375
+  ],
+  "load_end": [
+   201.1455078125,
+   244.4619140625,
+   258.1650390625
+  ],
+  "frames_rendered": 120
+ },
+ "camera_qc": "PASS /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/orbit_controlled/qc_camera.md",
+ "review_exit": 0,
+ "review_seconds": 60.18
+}

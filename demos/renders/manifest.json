@@ -1,0 +1,839 @@
+[
+ {
+  "skill": "film-quality-production",
+  "name": "qc_selftest",
+  "kind": "sys",
+  "started": "2026-11-20T17:08:53",
+  "load_start": [
+   146.2,
+   112.4,
+   106.1
+  ],
+  "exit": 0,
+  "seconds": 175.7,
+  "qc": [],
+  "ok": true
+ },
+ {
+  "skill": "cinematography",
+  "name": "dolly_track_good",
+  "kind": "video",
+  "started": "2026-11-20T17:11:48",
+  "load_start": [
+   183.1,
+   140.3,
+   118.7
+  ],
+  "exit": 0,
+  "seconds": 391.4,
+  "qc": [
+   {
+    "script": "cinematography/scripts/camera_qc.py",
+    "exit": 0,
+    "result": "PASS /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/dolly_track_good/qc_camera.md"
+   }
+  ],
+  "frames": 120,
+  "median_s_per_frame": 3.14,
+  "settings": {
+   "engine": "CYCLES",
+   "res": [
+    320,
+    180
+   ],
+   "samples": 4,
+   "bounces": [
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "denoise": true,
+   "blur": false,
+   "clay": true,
+   "volume_step": 4.0,
+   "stage": "blocking",
+   "blender": "3.6.23"
+  },
+  "media": "dolly_track_good.mp4",
+  "ok": true
+ },
+ {
+  "skill": "cinematography",
+  "name": "dolly_track_fast",
+  "kind": "video",
+  "started": "2026-11-20T17:18:28",
+  "load_start": [
+   117.0,
+   118.5,
+   115.3
+  ],
+  "exit": 0,
+  "seconds": 230.1,
+  "qc": [
+   {
+    "script": "cinematography/scripts/camera_qc.py",
+    "exit": 0,
+    "result": "PASS /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/dolly_track_fast/qc_camera.md"
+   }
+  ],
+  "frames": 72,
+  "median_s_per_frame": 2.993,
+  "settings": {
+   "engine": "CYCLES",
+   "res": [
+    320,
+    180
+   ],
+   "samples": 4,
+   "bounces": [
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "denoise": true,
+   "blur": false,
+   "clay": true,
+   "volume_step": 4.0,
+   "stage": "blocking",
+   "blender": "3.6.23"
+  },
+  "media": "dolly_track_fast.mp4",
+  "ok": true
+ },
+ {
+  "skill": "cinematography",
+  "name": "orbit_good",
+  "kind": "video",
+  "started": "2026-11-20T17:22:22",
+  "load_start": [
+   100.4,
+   103.2,
+   109.3
+  ],
+  "exit": 0,
+  "seconds": 252.3,
+  "qc": [
+   {
+    "script": "cinematography/scripts/camera_qc.py",
+    "exit": 0,
+    "result": "PASS /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/orbit_good/qc_camera.md"
+   }
+  ],
+  "frames": 120,
+  "median_s_per_frame": 1.958,
+  "settings": {
+   "engine": "CYCLES",
+   "res": [
+    320,
+    180
+   ],
+   "samples": 4,
+   "bounces": [
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "denoise": true,
+   "blur": false,
+   "clay": true,
+   "volume_step": 4.0,
+   "stage": "blocking",
+   "blender": "3.6.23"
+  },
+  "media": "orbit_good.mp4",
+  "ok": true
+ },
+ {
+  "skill": "cinematography",
+  "name": "orbit_fast",
+  "kind": "video",
+  "started": "2026-11-20T17:26:38",
+  "load_start": [
+   89.5,
+   94.7,
+   103.5
+  ],
+  "exit": 0,
+  "seconds": 149.6,
+  "qc": [
+   {
+    "script": "cinematography/scripts/camera_qc.py",
+    "exit": 0,
+    "result": "PASS /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/orbit_fast/qc_camera.md"
+   }
+  ],
+  "frames": 72,
+  "median_s_per_frame": 1.779,
+  "settings": {
+   "engine": "CYCLES",
+   "res": [
+    320,
+    180
+   ],
+   "samples": 4,
+   "bounces": [
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "denoise": true,
+   "blur": false,
+   "clay": true,
+   "volume_step": 4.0,
+   "stage": "blocking",
+   "blender": "3.6.23"
+  },
+  "media": "orbit_fast.mp4",
+  "ok": true
+ },
+ {
+  "skill": "cinematography",
+  "name": "horizon_ascent",
+  "kind": "video",
+  "started": "2026-11-20T17:29:11",
+  "load_start": [
+   115.4,
+   107.1,
+   107.1
+  ],
+  "exit": 0,
+  "seconds": 528.4,
+  "qc": [
+   {
+    "script": "cinematography/scripts/camera_qc.py",
+    "exit": 0,
+    "result": "PASS /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/horizon_ascent/qc_camera.md"
+   }
+  ],
+  "frames": 120,
+  "median_s_per_frame": 4.278,
+  "settings": {
+   "engine": "CYCLES",
+   "res": [
+    320,
+    180
+   ],
+   "samples": 4,
+   "bounces": [
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "denoise": true,
+   "blur": false,
+   "clay": true,
+   "volume_step": 4.0,
+   "stage": "blocking",
+   "blender": "3.6.23"
+  },
+  "media": "horizon_ascent.mp4",
+  "ok": true
+ },
+ {
+  "skill": "animation-motion",
+  "name": "accel_settle_good",
+  "kind": "video",
+  "started": "2026-11-20T17:38:07",
+  "load_start": [
+   154.8,
+   140.9,
+   123.8
+  ],
+  "exit": 0,
+  "seconds": 153.4,
+  "qc": [
+   {
+    "script": "animation-motion/scripts/motion_qc.py",
+    "exit": 0,
+    "result": "PASS /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/animation-motion/accel_settle_good/qc_motion.md"
+   }
+  ],
+  "frames": 60,
+  "median_s_per_frame": 2.194,
+  "settings": {
+   "engine": "CYCLES",
+   "res": [
+    320,
+    180
+   ],
+   "samples": 4,
+   "bounces": [
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "denoise": true,
+   "blur": false,
+   "clay": true,
+   "volume_step": 4.0,
+   "stage": "blocking",
+   "blender": "3.6.23"
+  },
+  "media": "accel_settle_good.mp4",
+  "ok": true
+ },
+ {
+  "skill": "animation-motion",
+  "name": "accel_settle_bad",
+  "kind": "video",
+  "started": "2026-11-20T17:40:48",
+  "load_start": [
+   118.2,
+   126.5,
+   120.5
+  ],
+  "exit": 0,
+  "seconds": 157.4,
+  "qc": [
+   {
+    "script": "animation-motion/scripts/motion_qc.py",
+    "exit": 1,
+    "result": "FAIL /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/animation-motion/accel_settle_bad/qc_motion.md"
+   }
+  ],
+  "frames": 60,
+  "median_s_per_frame": 2.323,
+  "settings": {
+   "engine": "CYCLES",
+   "res": [
+    320,
+    180
+   ],
+   "samples": 4,
+   "bounces": [
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "denoise": true,
+   "blur": false,
+   "clay": true,
+   "volume_step": 4.0,
+   "stage": "blocking",
+   "blender": "3.6.23"
+  },
+  "media": "accel_settle_bad.mp4",
+  "ok": true
+ },
+ {
+  "skill": "animation-motion",
+  "name": "lettering",
+  "kind": "video",
+  "started": "2026-11-20T17:43:29",
+  "load_start": [
+   87.0,
+   110.4,
+   115.1
+  ],
+  "exit": 0,
+  "seconds": 251.7,
+  "qc": [
+   {
+    "script": "animation-motion/scripts/motion_qc.py",
+    "exit": 0,
+    "result": "PASS /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/animation-motion/lettering/qc_motion.md"
+   }
+  ],
+  "frames": 96,
+  "median_s_per_frame": 2.375,
+  "settings": {
+   "engine": "CYCLES",
+   "res": [
+    320,
+    180
+   ],
+   "samples": 4,
+   "bounces": [
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "denoise": true,
+   "blur": false,
+   "clay": true,
+   "volume_step": 4.0,
+   "stage": "blocking",
+   "blender": "3.6.23"
+  },
+  "media": "lettering.mp4",
+  "ok": true
+ },
+ {
+  "skill": "animation-motion",
+  "name": "coordinated",
+  "kind": "video",
+  "started": "2026-11-20T17:47:55",
+  "load_start": [
+   116.0,
+   114.7,
+   115.1
+  ],
+  "exit": 0,
+  "seconds": 238.6,
+  "qc": [
+   {
+    "script": "animation-motion/scripts/motion_qc.py",
+    "exit": 0,
+    "result": "PASS /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/animation-motion/coordinated/qc_motion.md"
+   }
+  ],
+  "frames": 96,
+  "median_s_per_frame": 2.226,
+  "settings": {
+   "engine": "CYCLES",
+   "res": [
+    320,
+    180
+   ],
+   "samples": 4,
+   "bounces": [
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "denoise": true,
+   "blur": false,
+   "clay": true,
+   "volume_step": 4.0,
+   "stage": "blocking",
+   "blender": "3.6.23"
+  },
+  "media": "coordinated.mp4",
+  "ok": true
+ },
+ {
+  "skill": "animation-motion",
+  "name": "water_contact_good",
+  "kind": "video",
+  "started": "2026-11-20T17:52:07",
+  "load_start": [
+   91.0,
+   94.4,
+   105.6
+  ],
+  "exit": 0,
+  "seconds": 549.0,
+  "qc": [
+   {
+    "script": "animation-motion/scripts/contact_qc.py",
+    "exit": 0,
+    "result": "PASS /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/animation-motion/water_contact_good/qc_contact.md"
+   },
+   {
+    "script": "cinematography/scripts/camera_qc.py",
+    "exit": 0,
+    "result": "PASS /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/animation-motion/water_contact_good/qc_camera.md"
+   }
+  ],
+  "frames": 120,
+  "median_s_per_frame": 3.69,
+  "settings": {
+   "engine": "CYCLES",
+   "res": [
+    320,
+    180
+   ],
+   "samples": 4,
+   "bounces": [
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "denoise": true,
+   "blur": false,
+   "clay": true,
+   "volume_step": 4.0,
+   "stage": "blocking",
+   "blender": "3.6.23"
+  },
+  "media": "water_contact_good.mp4",
+  "ok": true
+ },
+ {
+  "skill": "animation-motion",
+  "name": "water_contact_bad",
+  "kind": "video",
+  "started": "2026-11-20T18:01:32",
+  "load_start": [
+   204.0,
+   204.0,
+   158.6
+  ],
+  "exit": 0,
+  "seconds": 665.1,
+  "qc": [
+   {
+    "script": "animation-motion/scripts/contact_qc.py",
+    "exit": 1,
+    "result": "FAIL /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/animation-motion/water_contact_bad/qc_contact.md"
+   },
+   {
+    "script": "cinematography/scripts/camera_qc.py",
+    "exit": 1,
+    "result": "FAIL /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/animation-motion/water_contact_bad/qc_camera.md"
+   }
+  ],
+  "frames": 120,
+  "median_s_per_frame": 4.451,
+  "settings": {
+   "engine": "CYCLES",
+   "res": [
+    320,
+    180
+   ],
+   "samples": 4,
+   "bounces": [
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "denoise": true,
+   "blur": false,
+   "clay": true,
+   "volume_step": 4.0,
+   "stage": "blocking",
+   "blender": "3.6.23"
+  },
+  "media": "water_contact_bad.mp4",
+  "ok": true
+ },
+ {
+  "skill": "cinematic-lighting-vfx",
+  "name": "gold_studio",
+  "kind": "still",
+  "started": "2026-11-20T18:12:53",
+  "load_start": [
+   275.5,
+   252.2,
+   208.2
+  ],
+  "exit": 0,
+  "seconds": 54.4,
+  "qc": [
+   {
+    "script": "cinematic-lighting-vfx/scripts/light_qc.py",
+    "exit": 0,
+    "result": "PASS /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematic-lighting-vfx/gold_studio/qc_light.md"
+   }
+  ],
+  "frames": 1,
+  "median_s_per_frame": 22.244,
+  "settings": {
+   "engine": "CYCLES",
+   "res": [
+    480,
+    270
+   ],
+   "samples": 48,
+   "bounces": [
+    8,
+    3,
+    4,
+    4,
+    1
+   ],
+   "denoise": true,
+   "blur": true,
+   "clay": false,
+   "volume_step": 1.0,
+   "stage": "lookdev",
+   "blender": "3.6.23"
+  },
+  "media": "gold_studio.png",
+  "ok": true
+ },
+ {
+  "skill": "cinematic-lighting-vfx",
+  "name": "gold_point",
+  "kind": "still",
+  "started": "2026-11-20T18:13:53",
+  "load_start": [
+   199.0,
+   234.2,
+   204.5
+  ],
+  "exit": 0,
+  "seconds": 53.1,
+  "qc": [
+   {
+    "script": "cinematic-lighting-vfx/scripts/light_qc.py",
+    "exit": 1,
+    "result": "FAIL /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematic-lighting-vfx/gold_point/qc_light.md"
+   }
+  ],
+  "frames": 1,
+  "median_s_per_frame": 20.593,
+  "settings": {
+   "engine": "CYCLES",
+   "res": [
+    480,
+    270
+   ],
+   "samples": 48,
+   "bounces": [
+    8,
+    3,
+    4,
+    4,
+    1
+   ],
+   "denoise": true,
+   "blur": true,
+   "clay": false,
+   "volume_step": 1.0,
+   "stage": "lookdev",
+   "blender": "3.6.23"
+  },
+  "media": "gold_point.png",
+  "ok": true
+ },
+ {
+  "skill": "cinematic-lighting-vfx",
+  "name": "projector_beam",
+  "kind": "video",
+  "started": "2026-11-20T18:14:52",
+  "load_start": [
+   227.2,
+   235.4,
+   206.7
+  ],
+  "exit": 0,
+  "seconds": 154.2,
+  "qc": [
+   {
+    "script": "cinematic-lighting-vfx/scripts/light_qc.py",
+    "exit": 0,
+    "result": "PASS /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematic-lighting-vfx/projector_beam/qc_light.md"
+   }
+  ],
+  "frames": 24,
+  "median_s_per_frame": 4.791,
+  "settings": {
+   "engine": "CYCLES",
+   "res": [
+    320,
+    180
+   ],
+   "samples": 4,
+   "bounces": [
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "denoise": true,
+   "blur": false,
+   "clay": false,
+   "volume_step": 4.0,
+   "note": "volumes present: clay override disabled",
+   "stage": "blocking",
+   "blender": "3.6.23"
+  },
+  "media": "projector_beam.mp4",
+  "ok": true
+ },
+ {
+  "skill": "cinematic-lighting-vfx",
+  "name": "cloud_progression",
+  "kind": "video",
+  "started": "2026-11-20T18:17:33",
+  "load_start": [
+   195.6,
+   238.3,
+   214.4
+  ],
+  "exit": 0,
+  "seconds": 288.0,
+  "qc": [
+   {
+    "script": "cinematography/scripts/camera_qc.py",
+    "exit": 0,
+    "result": "PASS /Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematic-lighting-vfx/cloud_progression/qc_camera.md"
+   }
+  ],
+  "frames": 48,
+  "median_s_per_frame": 5.263,
+  "settings": {
+   "engine": "CYCLES",
+   "res": [
+    320,
+    180
+   ],
+   "samples": 4,
+   "bounces": [
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "denoise": true,
+   "blur": false,
+   "clay": false,
+   "volume_step": 4.0,
+   "note": "volumes present: clay override disabled",
+   "stage": "blocking",
+   "blender": "3.6.23"
+  },
+  "media": "cloud_progression.mp4",
+  "ok": true
+ },
+ {
+  "skill": "3d-modeling-materials",
+  "name": "bevel_topology",
+  "kind": "still",
+  "started": "2026-11-20T18:22:32",
+  "load_start": [
+   292.7,
+   239.1,
+   218.4
+  ],
+  "exit": 0,
+  "seconds": 52.2,
+  "qc": [],
+  "frames": 1,
+  "median_s_per_frame": 16.377,
+  "settings": {
+   "engine": "CYCLES",
+   "res": [
+    480,
+    270
+   ],
+   "samples": 32,
+   "bounces": [
+    8,
+    3,
+    4,
+    4,
+    1
+   ],
+   "denoise": true,
+   "blur": true,
+   "clay": false,
+   "volume_step": 1.0,
+   "stage": "lookdev",
+   "blender": "3.6.23"
+  },
+  "media": "bevel_topology.png",
+  "ok": true
+ },
+ {
+  "skill": "3d-modeling-materials",
+  "name": "woodwork",
+  "kind": "still",
+  "started": "2026-11-20T18:23:24",
+  "load_start": [
+   269.2,
+   242.7,
+   221.1
+  ],
+  "exit": 0,
+  "seconds": 983.7,
+  "qc": [],
+  "frames": 48,
+  "median_s_per_frame": 18.709,
+  "settings": {
+   "engine": "CYCLES",
+   "res": [
+    480,
+    270
+   ],
+   "samples": 12,
+   "bounces": [
+    4,
+    2,
+    2,
+    2,
+    0
+   ],
+   "denoise": true,
+   "blur": true,
+   "clay": false,
+   "volume_step": 2.0,
+   "stage": "motion",
+   "blender": "3.6.23"
+  },
+  "media": "woodwork.png",
+  "ok": true
+ },
+ {
+  "skill": "3d-modeling-materials",
+  "name": "metal_emblem",
+  "kind": "video",
+  "started": "2026-11-20T18:39:48",
+  "load_start": [
+   329.4,
+   319.2,
+   281.1
+  ],
+  "exit": 0,
+  "seconds": 556.6,
+  "qc": [],
+  "frames": 48,
+  "median_s_per_frame": 10.662,
+  "settings": {
+   "engine": "CYCLES",
+   "res": [
+    480,
+    270
+   ],
+   "samples": 12,
+   "bounces": [
+    4,
+    2,
+    2,
+    2,
+    0
+   ],
+   "denoise": true,
+   "blur": true,
+   "clay": false,
+   "volume_step": 2.0,
+   "stage": "motion",
+   "blender": "3.6.23"
+  },
+  "media": "metal_emblem.mp4",
+  "ok": true
+ },
+ {
+  "skill": "studio-identity-typography",
+  "name": "logo_pipeline",
+  "kind": "sys",
+  "started": "2026-11-20T18:49:07",
+  "load_start": [
+   200.1,
+   231.1,
+   251.7
+  ],
+  "exit": 0,
+  "seconds": 1862.6,
+  "qc": [],
+  "extra_media": [
+   "assembly/assembly.mp4"
+  ],
+  "ok": true
+ }
+]

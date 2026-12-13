@@ -1,0 +1,18 @@
+{
+ "recipe": "R03",
+ "name": "atmosphere",
+ "doc": "Atmospheric compositing: depth haze through the mist pass + a faint top light; subject stays clear.",
+ "build_ok": true,
+ "render": {
+  "mp4_seconds": 3.79,
+  "png_seconds": 2.29,
+  "ok": true,
+  "stderr": "R03_atmosphere \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R03_atmosphere/preview.mp4 (960\u00d7540, 48 frames, H.264 - Match Render Settings - 15 Mbps)\ndone: R03_atmosphere \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R03_atmosphere/preview.mp4 in 3.47s\nR03_atmosphere \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R03_atmosphere/frames/R03.png (960\u00d7540, 48 frames, PNG Sequence \u00b7 RGB)\ndone: R03_atmosphere \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R03_atmosphere/frames/R03_00000.png in 2.04s\n"
+ },
+ "qc": {
+  "frames": 48,
+  "mean_change_outside_object_levels": 5.342,
+  "max_clipped_share_inside_object": 0.001,
+  "subject_contrast_ratio_vs_source": 0.998
+ }
+}

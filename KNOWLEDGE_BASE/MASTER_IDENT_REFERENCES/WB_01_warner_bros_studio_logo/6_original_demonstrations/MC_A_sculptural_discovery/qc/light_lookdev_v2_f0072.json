@@ -1,0 +1,54 @@
+{
+ "title": "Lighting QC (measured)",
+ "subject": "MC_A_sculptural_discovery/renders/lookdev_v2/f0072.png",
+ "created": "2026-11-22T10:54:47",
+ "passed": false,
+ "checks": [
+  {
+   "id": "LIGHT-CLIP",
+   "value": 0.0002,
+   "op": "<=",
+   "threshold": 0.02,
+   "passed": true,
+   "severity": "fail",
+   "why": "clipped highlights lose the subject's colour",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LIGHT-HIGHLIGHTS",
+   "value": 0.0345,
+   "op": "in",
+   "threshold": [
+    0.03,
+    0.4
+   ],
+   "passed": true,
+   "severity": "fail",
+   "why": "metal needs some highlights to read as metal, not so many it reads blown",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LIGHT-FORM-RANGE",
+   "value": 0.4755,
+   "op": ">=",
+   "threshold": 0.35,
+   "passed": true,
+   "severity": "fail",
+   "why": "tonal range across the subject models its form",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LIGHT-SEPARATION",
+   "value": 0.1067,
+   "op": ">=",
+   "threshold": 0.12,
+   "passed": false,
+   "severity": "fail",
+   "why": "subject separates from its surround",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "raw: subject_px=321285, clip_frac=0.0001992, highlight_frac=0.03452, form_range=0.4755, subject_luma=0.1327, surround_luma=0.02598, separation=0.1067, gold_hue_median=27.95, gold_sat_median=0.7587"
+ ]
+}

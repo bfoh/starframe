@@ -1,0 +1,72 @@
+{
+ "title": "Connected-cut QC",
+ "subject": "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematography/handoff_naive/cutlist.json",
+ "created": "2026-11-20T18:31:10",
+ "passed": false,
+ "checks": [
+  {
+   "id": "SHOT-SUBJ-IN-FRAME:A_truck",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "Monolith centre must stay in frame through shot A_truck (its own camera)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SHOT-SUBJ-IN-FRAME:B_orbit",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "Monolith centre must stay in frame through shot B_orbit (its own camera)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CUT-POS-JUMP@73",
+   "value": 0.005555723949036326,
+   "op": "<=",
+   "threshold": 0.1,
+   "passed": true,
+   "severity": "fail",
+   "why": "match cut: the eye lands where the subject was (practice threshold, frame widths)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CUT-LINE-SIDE@73",
+   "value": 1,
+   "op": "==",
+   "threshold": 1,
+   "passed": true,
+   "severity": "fail",
+   "why": "180-degree rule against the declared line: camera sides -1 / -1 (0 = on the line)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CUT-CAM-VEL@73",
+   "value": 0.32453938492806955,
+   "op": "<=",
+   "threshold": 0.1,
+   "passed": false,
+   "severity": "fail",
+   "why": "connected cut: camera 1.196 -> 0.915 m/s at the cut instant (each side extrapolated from its own frames) must continue: no velocity kick",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CUT-CAM-ROT@73",
+   "value": 7.313558843213064,
+   "op": "<=",
+   "threshold": 1.0,
+   "passed": false,
+   "severity": "fail",
+   "why": "connected cut: view rotation 0.00 -> 7.31 deg/s (vectors) must continue",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "cut @73: subject still on one side (speed 0.000 / 0.000 m/s): screen direction not checked",
+  "matching thresholds are practice notes (unsourced); a passing cut is not an approved cut"
+ ]
+}

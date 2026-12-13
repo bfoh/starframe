@@ -1,0 +1,226 @@
+[
+ {
+  "tool": "open_project",
+  "args": {
+   "new": true
+  },
+  "seconds": 0.001,
+  "is_error": false,
+  "reply": "{\"activeComp\":null,\"bitDepth\":\"8 bpc\",\"dirty\":false,\"items\":[],\"path\":null,\"renderer\":{\"active\":\"cpu\",\"adapter\":null,\"gpuAcceleration\":true,\"renderer\":\"GPU Acceleration\",\"why\":\"headless: renders on the CPU unless started with --gpu\"},\"selectedLayers\":[],\"time\":0.0,\"undo\":[]}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "file.import",
+   "params": {
+    "paths": [
+     "/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/testB/src/beauty/f0001.png"
+    ],
+    "sequence": true,
+    "frameRate": 24
+   }
+  },
+  "seconds": 0.002,
+  "is_error": false,
+  "reply": "{\"comps\":[],\"errors\":[],\"items\":[1],\"unlabeledAlpha\":[],\"warnings\":[]}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "file.interpretFootage",
+   "params": {
+    "item": 1,
+    "alpha": "straight"
+   }
+  },
+  "seconds": 0.001,
+  "is_error": false,
+  "reply": "{\"items\":[{\"alpha\":\"Straight\",\"cineon\":null,\"fields\":\"Off\",\"frameRate\":24.0,\"frames\":48,\"invertAlpha\":false,\"item\":1,\"linearLight\":false,\"loop\":1,\"matteColor\":[0.0,0.0,0.0],\"overrideStart\":false,\"pixelAspect\":1.0,\"preserveRgb\":false,\"startTimecode\":\"0:00:00:00\"}]}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "comp.new",
+   "params": {
+    "name": "R06_portal_transition",
+    "width": 960,
+    "height": 540,
+    "frameRate": 24,
+    "duration": 2,
+    "background": "#080E27",
+    "open": true
+   }
+  },
+  "seconds": 0.001,
+  "is_error": false,
+  "reply": "{\"comp\":2}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "layer.addItem",
+   "params": {
+    "item": 1
+   }
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"layer\":3}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "layer.newSolid",
+   "params": {
+    "name": "ClipB",
+    "color": "#101A40",
+    "width": 960,
+    "height": 540
+   }
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"layer\":28}"
+ },
+ {
+  "tool": "add_effect",
+  "args": {
+   "layer": "ClipB",
+   "effect": "ec.generate.gradientramp",
+   "values": {
+    "start": [
+     0.5,
+     0.0
+    ],
+    "startColor": [
+     0.1,
+     0.12,
+     0.25,
+     1.0
+    ],
+    "end": [
+     0.5,
+     1.0
+    ],
+    "endColor": [
+     0.02,
+     0.03,
+     0.08,
+     1.0
+    ]
+   }
+  },
+  "seconds": 0.003,
+  "is_error": false,
+  "reply": "{\"index\":1,\"layer\":28,\"name\":\"Gradient Ramp\",\"params\":[{\"path\":\"effects/#1/start\",\"type\":\"vec2\",\"value\":[0.5,0.0]},{\"path\":\"effects/#1/startColor\",\"type\":\"color\",\"value\":[0.1,0.12,0.25,1.0]},{\"path\":\"effects/#1/end\",\"type\":\"vec2\",\"value\":[0.5,1.0]},{\"path\":\"effects/#1/endColor\",\"type\":\"color\",\"value\":[0.02,0.03,0.08,1.0]},{\"options\":[{\"label\":\"Linear Ramp\",\"value\":0},{\"label\":\"Radial Ramp\",\"value\":1}],\"path\":\"effects/#1/shape\",\"type\":\"enum\",\"value\":0},{\"path\":\"effects/#1/scatter\",\"type\":\"scalar\",\"value\":0.0},{\"path\":\"effects/#1/blend\",\"type\":\"scalar\",\"value\":0.0}],\"path\":\"effects/#1\",\"set\":[\"effects/#1/end\",\"effects/#1/endColor\",\"effects/#1/start\",\"effects/#1/startColor\"]}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "layer.newText",
+   "params": {
+    "text": "NEXT",
+    "name": "ClipBTitle",
+    "position": [
+     480,
+     290
+    ],
+    "size": 64,
+    "fill": "#F7F6F2",
+    "tracking": 300
+   }
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"layer\":59}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "layer.precompose",
+   "params": {
+    "layers": [
+     "ClipB",
+     "ClipBTitle"
+    ],
+    "name": "ClipB_pre",
+    "mode": "move"
+   }
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"comp\":98,\"layer\":99}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "layer.newShape",
+   "params": {
+    "kind": "rounded",
+    "name": "Portal",
+    "size": [
+     192,
+     108
+    ],
+    "fill": "#FFFFFF",
+    "position": [
+     480,
+     270
+    ]
+   }
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "{\"layer\":124}"
+ },
+ {
+  "tool": "execute_command",
+  "args": {
+   "command": "layer.setTrackMatte",
+   "params": {
+    "layer": "ClipB_pre",
+    "matte": "Portal",
+    "kind": "alpha"
+   }
+  },
+  "seconds": 0.0,
+  "is_error": false,
+  "reply": "null"
+ },
+ {
+  "tool": "add_keyframe",
+  "args": {
+   "layer": "Portal",
+   "path": "transform/scale",
+   "interpolation": "easyEase",
+   "keys": [
+    {
+     "time": 0.5,
+     "value": [
+      0,
+      0
+     ]
+    },
+    {
+     "time": 1.25,
+     "value": [
+      560,
+      560
+     ]
+    }
+   ]
+  },
+  "seconds": 0.001,
+  "is_error": false,
+  "reply": "{\"animated\":true,\"expression\":null,\"keys\":[{\"compTime\":0.5,\"in\":\"Bezier\",\"layerTime\":0.5,\"out\":\"Bezier\",\"time\":0.5,\"value\":[0.0,0.0,0.0]},{\"compTime\":1.25,\"in\":\"Bezier\",\"layerTime\":1.25,\"out\":\"Bezier\",\"time\":1.25,\"value\":[560.0,560.0,0.0]}],\"layer\":124,\"match\":\"scale\",\"name\":\"Scale\",\"time\":0.0,\"type\":\"vec3\",\"uid\":131,\"value\":[0.0,0.0,0.0]}"
+ },
+ {
+  "tool": "save_project",
+  "args": {
+   "path": "/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R06_portal_transition/project.ecproj"
+  },
+  "seconds": 0.013,
+  "is_error": false,
+  "reply": "{\"dirty\":false,\"path\":\"/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R06_portal_transition/project.ecproj\"}"
+ }
+]

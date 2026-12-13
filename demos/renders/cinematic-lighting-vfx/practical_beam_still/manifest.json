@@ -1,0 +1,49 @@
+{
+ "example": "practical_beam",
+ "stage": "lookdev",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   480,
+   270
+  ],
+  "samples": 48,
+  "bounces": [
+   8,
+   3,
+   4,
+   4,
+   1
+  ],
+  "denoise": true,
+  "blur": true,
+  "clay": false,
+  "volume_step": 1.0,
+  "stage": "lookdev",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  48
+ ],
+ "build_seconds": 2.84,
+ "blender": "3.6.23",
+ "qc": [],
+ "render": {
+  "total_seconds": 69.28,
+  "median_s_per_frame": 69.282,
+  "first_frame_s": 69.282,
+  "stopped": null,
+  "load_start": [
+   127.810546875,
+   193.244140625,
+   232.69384765625
+  ],
+  "load_end": [
+   149.2705078125,
+   187.6015625,
+   227.73291015625
+  ],
+  "frames_rendered": 1
+ }
+}

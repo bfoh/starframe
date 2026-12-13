@@ -1,0 +1,51 @@
+{
+ "example": "crane_ascent",
+ "stage": "blocking",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   320,
+   180
+  ],
+  "samples": 4,
+  "bounces": [
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "denoise": true,
+  "blur": false,
+  "clay": true,
+  "volume_step": 4.0,
+  "stage": "blocking",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  144
+ ],
+ "build_seconds": 2.11,
+ "blender": "3.6.23",
+ "qc": [
+  "camera_qc.py {out}/track.json --out {out}/qc_camera --ease-ends --subject Monolith --horizon up"
+ ],
+ "render": {
+  "total_seconds": 521.04,
+  "median_s_per_frame": 3.507,
+  "first_frame_s": 15.375,
+  "stopped": null,
+  "load_start": [
+   281.2587890625,
+   232.73046875,
+   183.958984375
+  ],
+  "load_end": [
+   265.70751953125,
+   243.96630859375,
+   210.990234375
+  ],
+  "frames_rendered": 144
+ }
+}

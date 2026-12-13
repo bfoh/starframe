@@ -1,0 +1,49 @@
+{
+ "example": "gold_lighting_point",
+ "stage": "lookdev",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   480,
+   270
+  ],
+  "samples": 48,
+  "bounces": [
+   8,
+   3,
+   4,
+   4,
+   1
+  ],
+  "denoise": true,
+  "blur": true,
+  "clay": false,
+  "volume_step": 1.0,
+  "stage": "lookdev",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  1
+ ],
+ "build_seconds": 0.14,
+ "blender": "3.6.23",
+ "qc": [],
+ "render": {
+  "total_seconds": 20.6,
+  "median_s_per_frame": 20.593,
+  "first_frame_s": 20.593,
+  "stopped": null,
+  "load_start": [
+   183.74951171875,
+   228.24609375,
+   203.03125
+  ],
+  "load_end": [
+   239.03759765625,
+   237.82421875,
+   207.04248046875
+  ],
+  "frames_rendered": 1
+ }
+}

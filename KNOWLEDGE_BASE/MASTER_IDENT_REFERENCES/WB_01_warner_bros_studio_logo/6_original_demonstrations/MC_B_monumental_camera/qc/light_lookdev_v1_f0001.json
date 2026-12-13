@@ -1,0 +1,54 @@
+{
+ "title": "Lighting QC (measured)",
+ "subject": "MC_B_monumental_camera/renders/lookdev_v1/f0001.png",
+ "created": "2026-11-22T10:54:48",
+ "passed": false,
+ "checks": [
+  {
+   "id": "LIGHT-CLIP",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.02,
+   "passed": true,
+   "severity": "fail",
+   "why": "clipped highlights lose the subject's colour",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LIGHT-HIGHLIGHTS",
+   "value": 0.0,
+   "op": "in",
+   "threshold": [
+    0.03,
+    0.4
+   ],
+   "passed": false,
+   "severity": "fail",
+   "why": "metal needs some highlights to read as metal, not so many it reads blown",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LIGHT-FORM-RANGE",
+   "value": 0.0218,
+   "op": ">=",
+   "threshold": 0.35,
+   "passed": false,
+   "severity": "fail",
+   "why": "tonal range across the subject models its form",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LIGHT-SEPARATION",
+   "value": 0.2802,
+   "op": ">=",
+   "threshold": 0.12,
+   "passed": true,
+   "severity": "fail",
+   "why": "subject separates from its surround",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "raw: subject_px=86727, clip_frac=0, highlight_frac=0, form_range=0.02183, subject_luma=0.1377, surround_luma=0.4179, separation=0.2802, gold_hue_median=217.5, gold_sat_median=0.1531"
+ ]
+}

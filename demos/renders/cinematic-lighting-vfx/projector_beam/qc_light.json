@@ -1,0 +1,41 @@
+{
+ "title": "Lighting QC (measured)",
+ "subject": "/Users/ebenezerbarning/Desktop/STARFRAME/demos/renders/cinematic-lighting-vfx/projector_beam/frames/f0001.png",
+ "created": "2026-11-20T18:17:32",
+ "passed": true,
+ "checks": [
+  {
+   "id": "LIGHT-CLIP",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.02,
+   "passed": true,
+   "severity": "fail",
+   "why": "clipped highlights lose the subject's colour",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LIGHT-SEPARATION",
+   "value": 0.3926,
+   "op": ">=",
+   "threshold": 0.12,
+   "passed": true,
+   "severity": "fail",
+   "why": "subject separates from its surround",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "BEAM-CONTRAST",
+   "value": 0.1092,
+   "op": ">=",
+   "threshold": 0.1,
+   "passed": true,
+   "severity": "fail",
+   "why": "a beam the audience must follow needs luminance contrast with what it crosses",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "raw: subject_px=5237, clip_frac=0, highlight_frac=0, form_range=0.5428, subject_luma=0.4216, surround_luma=0.02903, separation=0.3926, gold_hue_median=41.38, gold_sat_median=0.1687, beam_luma=0.1193, beam_surround_luma=0.01011, beam_contrast=0.1092"
+ ]
+}

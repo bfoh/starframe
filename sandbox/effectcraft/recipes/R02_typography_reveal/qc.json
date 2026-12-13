@@ -1,0 +1,18 @@
+{
+ "recipe": "R02",
+ "name": "typography_reveal",
+ "doc": "Premium typography reveal: linear wipe + opacity + 8 px rise; tracking and size never animate.",
+ "build_ok": true,
+ "render": {
+  "mp4_seconds": 1.45,
+  "png_seconds": 0.85,
+  "ok": true,
+  "stderr": "p/STARFRAME/sandbox/effectcraft/recipes/R02_typography_reveal/preview.mp4 (960\u00d7540, 60 frames, H.264 - Match Render Settings - 15 Mbps)\ndone: R02_typography_reveal \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R02_typography_reveal/preview.mp4 in 1.29s\nR02_typography_reveal \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R02_typography_reveal/frames/R02.png (960\u00d7540, 60 frames, PNG Sequence \u00b7 RGB)\ndone: R02_typography_reveal \u2192 /Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/recipes/R02_typography_reveal/frames/R02_00000.png in 0.66s\n"
+ },
+ "qc": {
+  "frames": 60,
+  "end_frame_vs_static_max_levels": 0.0,
+  "end_frame_vs_static_mean_levels": 0.0,
+  "first_frame_max_luma": 14.5
+ }
+}

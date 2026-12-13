@@ -1,0 +1,59 @@
+{
+  "version": 4,
+  "source": {
+    "path": "recon.mp4",
+    "duration": 14.083,
+    "size": [
+      1600,
+      602
+    ],
+    "fps": 24.0
+  },
+  "rounds": [
+    [
+      "overview"
+    ],
+    [
+      "r2_s01"
+    ],
+    [
+      "r3_s01"
+    ]
+  ],
+  "shots_estimate": {
+    "answer": 2,
+    "range": [
+      1,
+      3
+    ]
+  },
+  "scene_names": {
+    "r2_s01": [
+      {
+        "t": 2.5,
+        "name": "water tower over the lot (aerial)"
+      },
+      {
+        "t": 3.667,
+        "name": "gold emblem surface in the foreground carrying the lot's reflection"
+      },
+      {
+        "t": 4.708,
+        "name": "gold emblem extrusions against blue sky"
+      }
+    ],
+    "r3_s01": [
+      {
+        "t": 4.292,
+        "name": "gold emblem surface reflecting the sunlit lot"
+      }
+    ]
+  },
+  "detail": [
+    "kf_01"
+  ],
+  "detail_for": [
+    89,
+    109
+  ]
+}
