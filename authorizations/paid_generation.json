@@ -1,0 +1,82 @@
+{
+ "authorizations": [
+  {
+   "id": "20261203-223511",
+   "tools": [
+    "mcp__39538e5f-0ad9-4218-9a30-44b402718cb2__generate_audio",
+    "mcp__39538e5f-0ad9-4218-9a30-44b402718cb2__generate_audio_batch"
+   ],
+   "quote": "Yes, 7.49 credits (Recommended)",
+   "source": "Director's answer in the Claude Code session, 3 Dec 2026, to: 'Spend Higgsfield credits on the MICAF v14 sound? ... one 24 s instrumental music bed at 120 BPM (ElevenLabs Music v2.5, 3.49 credits) plus six sound effects ... (Mirelo, 4.00 credits). Total 7.49 of your 19.89 credits.' Brief: 'work on the sound now. use the higgsfield mcp'",
+   "purpose": "MICAF ident 01 v14 sound: M1 music (quote UKPwCKynLDTTD1_JenCN6g) + S1-S6 effects as quoted in productions/micaf_ident01/stages/blocking/v14/sound/SOUND_PLAN.md; 7.49 credits, no retakes",
+   "recorded": "2026-12-03T22:35:11",
+   "expires": "2026-12-04T10:35:11"
+  },
+  {
+   "id": "20261203-223958",
+   "tools": [
+    "mcp__39538e5f-0ad9-4218-9a30-44b402718cb2__generate_audio",
+    "mcp__39538e5f-0ad9-4218-9a30-44b402718cb2__generate_audio_batch"
+   ],
+   "quote": "Two takes, 7.48 credits (Recommended)",
+   "source": "Director's answer in the Claude Code session, 3 Dec 2026, to: 'Spend Higgsfield credits on the new MICAF score: deep West African bass drums (dunun), djembe, talking drum and a bold solo trumpet at 120 BPM, plus one deep drum hit ... Two music takes to choose from + the drum hit = 7.48 credits ...' Brief: 'none of the music is approved. i need a sound full of African deep drum and trumpet'",
+   "purpose": "MICAF ident 01 v14 sound round 2: M2 two takes (quote VrYkdwNmSEaLdnfTHDo42w) + D1 drum hit (quote ik8uf6CjMltPNfQzxLemcA); 7.48 credits, no retakes",
+   "recorded": "2026-12-03T22:39:58",
+   "expires": "2026-12-04T10:39:58"
+  },
+  {
+   "id": "20261203-233228",
+   "tools": [
+    "mcp__39538e5f-0ad9-4218-9a30-44b402718cb2__gpu_rent"
+   ],
+   "quote": "i have added some credit on higgsfield. please check and continue rendering",
+   "source": "Director's message in the Claude Code session, 3 Dec 2026, answering: 'Rent one L40S (71 credits/h) for this render, capped at 100 credits, once you've topped up?' Request: 'do the rendering on higgsfield with the mcp instead of on my mac so it's faster'. Balance checked 204.92.",
+   "purpose": "MICAF ident 01 v14 1080p render on ONE L40S box (71 credits/h, kind compute), cap 100 credits total; GPU (OptiX) for this box only, verified on 4 test frames against the Mac's CPU frames first",
+   "recorded": "2026-12-03T23:32:28",
+   "expires": "2026-12-04T05:32:28"
+  }
+ ],
+ "history": [
+  {
+   "added": {
+    "id": "20261203-223511",
+    "tools": [
+     "mcp__39538e5f-0ad9-4218-9a30-44b402718cb2__generate_audio",
+     "mcp__39538e5f-0ad9-4218-9a30-44b402718cb2__generate_audio_batch"
+    ],
+    "quote": "Yes, 7.49 credits (Recommended)",
+    "source": "Director's answer in the Claude Code session, 3 Dec 2026, to: 'Spend Higgsfield credits on the MICAF v14 sound? ... one 24 s instrumental music bed at 120 BPM (ElevenLabs Music v2.5, 3.49 credits) plus six sound effects ... (Mirelo, 4.00 credits). Total 7.49 of your 19.89 credits.' Brief: 'work on the sound now. use the higgsfield mcp'",
+    "purpose": "MICAF ident 01 v14 sound: M1 music (quote UKPwCKynLDTTD1_JenCN6g) + S1-S6 effects as quoted in productions/micaf_ident01/stages/blocking/v14/sound/SOUND_PLAN.md; 7.49 credits, no retakes",
+    "recorded": "2026-12-03T22:35:11",
+    "expires": "2026-12-04T10:35:11"
+   }
+  },
+  {
+   "added": {
+    "id": "20261203-223958",
+    "tools": [
+     "mcp__39538e5f-0ad9-4218-9a30-44b402718cb2__generate_audio",
+     "mcp__39538e5f-0ad9-4218-9a30-44b402718cb2__generate_audio_batch"
+    ],
+    "quote": "Two takes, 7.48 credits (Recommended)",
+    "source": "Director's answer in the Claude Code session, 3 Dec 2026, to: 'Spend Higgsfield credits on the new MICAF score: deep West African bass drums (dunun), djembe, talking drum and a bold solo trumpet at 120 BPM, plus one deep drum hit ... Two music takes to choose from + the drum hit = 7.48 credits ...' Brief: 'none of the music is approved. i need a sound full of African deep drum and trumpet'",
+    "purpose": "MICAF ident 01 v14 sound round 2: M2 two takes (quote VrYkdwNmSEaLdnfTHDo42w) + D1 drum hit (quote ik8uf6CjMltPNfQzxLemcA); 7.48 credits, no retakes",
+    "recorded": "2026-12-03T22:39:58",
+    "expires": "2026-12-04T10:39:58"
+   }
+  },
+  {
+   "added": {
+    "id": "20261203-233228",
+    "tools": [
+     "mcp__39538e5f-0ad9-4218-9a30-44b402718cb2__gpu_rent"
+    ],
+    "quote": "i have added some credit on higgsfield. please check and continue rendering",
+    "source": "Director's message in the Claude Code session, 3 Dec 2026, answering: 'Rent one L40S (71 credits/h) for this render, capped at 100 credits, once you've topped up?' Request: 'do the rendering on higgsfield with the mcp instead of on my mac so it's faster'. Balance checked 204.92.",
+    "purpose": "MICAF ident 01 v14 1080p render on ONE L40S box (71 credits/h, kind compute), cap 100 credits total; GPU (OptiX) for this box only, verified on 4 test frames against the Mac's CPU frames first",
+    "recorded": "2026-12-03T23:32:28",
+    "expires": "2026-12-04T05:32:28"
+   }
+  }
+ ]
+}

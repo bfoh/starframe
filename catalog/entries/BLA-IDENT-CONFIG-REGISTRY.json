@@ -1,0 +1,45 @@
+{
+ "id": "BLA-IDENT-CONFIG-REGISTRY",
+ "status": "candidate",
+ "skill": "film-quality-production",
+ "adopt": "re-implement as lib/starframe/ident.py: IdentConfig dataclass -> IdentDirector.build -> recipe registry over existing rigs",
+ "source_urls": [
+  "https://github.com/plastdrake/blend-logo-anim-creator (commit cc93323fca6ccd3253f6924a5b62e4f645588aaa) config.py:12-67",
+  "https://github.com/plastdrake/blend-logo-anim-creator (commit cc93323fca6ccd3253f6924a5b62e4f645588aaa) director.py:15-45",
+  "https://github.com/plastdrake/blend-logo-anim-creator (commit cc93323fca6ccd3253f6924a5b62e4f645588aaa) styles.py:11-30",
+  "https://github.com/plastdrake/blend-logo-anim-creator (commit cc93323fca6ccd3253f6924a5b62e4f645588aaa) operators.py:14-63",
+  "https://github.com/plastdrake/blend-logo-anim-creator (commit cc93323fca6ccd3253f6924a5b62e4f645588aaa) examples/make_logo.py:36-61",
+  "https://github.com/plastdrake/blend-logo-anim-creator (commit cc93323fca6ccd3253f6924a5b62e4f645588aaa) docs/ARCHITECTURE.md",
+  "https://github.com/plastdrake/blend-logo-anim-creator (commit cc93323fca6ccd3253f6924a5b62e4f645588aaa) __init__.py:15-16; tools/smoke_test.py:5, 72 (stale docs)",
+  "research/repo_blend-logo-anim-creator.md BLA-01 and section 9 proposed design",
+  "research/maeditz.md section 3.2 and section 5 item 4 (single 'Control Layer' idea)"
+ ],
+ "license": "MIT, Copyright (c) 2026 Sebastian Svensson (blender_manifest.toml:14-16 'SPDX:MIT'; __init__.py:1; relicensed to MIT per CHANGELOG.md:9-11). Keep the copyright and permission notice in any copied file; re-implementation preferred because the add-on targets Blender 4.2-5.x.",
+ "accomplishes": "One call builds a complete, reproducible scene from a typed parameter object; new looks are added as registry entries without touching the builder; the UI is a thin layer over the same call. Also the maeditz 'Control Layer' idea: one parameter source drives colour and timing so Director notes are cheap to apply.",
+ "when_to_use": "A parametric ident generator with several recipes (beam reveal, cloud rise, letter assembly) sharing one scene setup, one stage system and one output path.",
+ "camera": "Source: perspective camera at (1, -12.5, 2.8) parented to a rig empty (scene_setup.py:234-257). Proposed STARFRAME default: lens_mm 85 (a Director decision; ray_align is exact for one lens), lock-up first via logo_to_3d.ray_align(lens).",
+ "geometry": "Proposed: logo_trace = logo_reconstruct output (fidelity >= 0.99), sha256 checked against BRIEF.md; brand geometry built by logo_to_3d.build.",
+ "timing_easing": "Proposed IdentConfig fields: fps 24, duration_s 6.0, hold_s 1.5, beats as fractions of the action window (see BLA-FRACTIONAL-BEATS-HOLD); the director returns the beat table in frames so PLAN.md and QC thresholds use the same numbers.",
+ "lighting_materials": "Proposed light dict, e.g. {'rig': 'metal_studio', 'sweep': {'start': 0.70, 'end': 0.95, 'peak_w': ...}} using lighting_rigs (and the proposed metal_sweep, ESC-TITLE-LIGHT-SWEEP).",
+ "implementation": "Proposed lib/starframe/ident.py: @dataclass IdentConfig(production, logo_trace, recipe, fps=24, duration_s=6.0, hold_s=1.5, beats=None, lens_mm=85.0, light=None, stage='blocking', seed=0); IdentDirector.build(cfg) calls bl.reset -> logo_to_3d.build + ray_align(lens) -> RECIPES[cfg.recipe].apply(ctx) (only existing rigs: camera_rigs, motion_plan, letter_arrival, lighting_rigs) -> bl.set_stage(cfg.stage). Recipes are plain classes registered by name. STARFRAME has the building blocks but no single build(IdentConfig) entry point.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "Stale docs in the source: __init__.py lists style_comet.py / CometStyle, which do not exist; the smoke test checks style in ('STUDIO', 'COMET') and its docstring uses --style COMET (VERIFIED).",
+  "get_style raises ValueError for unknown styles (styles.py:11-30): registry errors must stay loud.",
+  "The registry must never bypass the gates: stage 'final' only after gate.py can-start PROD final.",
+  "The source targets Blender 4.2-5.x with EEVEE on a GPU (its Cycles branch forces cycles.device = 'GPU', scene_setup.py:144-150); several paths will not run on 3.6: re-implement, do not copy.",
+  "STARFRAME constraints: Blender 3.6.23 headless, Cycles CPU under nice -n 19 (no GPU); prove at blocking 320x180 then motion 480x270; nothing at or above 1920 px wide or 1080 px high without the Director's recorded approval in gates.json."
+ ],
+ "verified_facts": [
+  "LogoAnimConfig dataclass maps 1:1 onto the UI properties (config.py:12-67; properties.py:50-105).",
+  "LogoDirector.build: clear collection -> SceneBuilder -> BuildContext -> styles.get_style(id).apply(ctx) -> output (director.py:15-45).",
+  "Registry {'STUDIO': StudioStyle, 'PLUG': PlugStyle} (styles.py:11-30).",
+  "examples/make_logo.py:36-61 builds via LogoDirector().build(LogoAnimConfig(...))."
+ ],
+ "interpretations": [
+  "The architecture, not the look, is what helps a parametric ident generator.",
+  "The maeditz 'Control Layer' is the AE form of the same single-parameter-source idea (GENERAL CRAFT KNOWLEDGE in research/maeditz.md)."
+ ]
+}

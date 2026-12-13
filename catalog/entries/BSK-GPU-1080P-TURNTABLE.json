@@ -1,0 +1,44 @@
+{
+ "id": "BSK-GPU-1080P-TURNTABLE",
+ "status": "rejected",
+ "skill": "cinematography",
+ "adopt": "reject: forces GPU/Metal, renders 1920x1080 by default, needs an interactive Blender (MCP), orbits at 72 deg/s, misaims 2 of 5 lights",
+ "source_urls": [
+  "https://github.com/kevinbadi/blender-skills (commit b2f0f816d320b56ae86d52597a35284e0e6cc929) turntable/SKILL.md:18, 23-139, 143-175, 182-199, 201-203",
+  "https://github.com/kevinbadi/blender-skills (commit b2f0f816d320b56ae86d52597a35284e0e6cc929) polyhaven-hdri-showcase/scripts/polyhaven-hdri-showcase.js:12-13, 69-74",
+  "https://github.com/kevinbadi/blender-skills (commit b2f0f816d320b56ae86d52597a35284e0e6cc929) polyhaven-material-swap/scripts/polyhaven-material-swap.js:69-74",
+  "https://github.com/kevinbadi/blender-skills (commit b2f0f816d320b56ae86d52597a35284e0e6cc929) product-polish/scripts/blender-product-polish.js:75-79, 112-198",
+  "research/repo_blender-skills.md B-01, B-07/B-08 and section 4 item 8"
+ ],
+ "license": "No licence (GitHub licence API 404, no LICENSE file, metadata licence null): all rights reserved by default. Ideas may be re-implemented; code must never be copied into STARFRAME.",
+ "accomplishes": "A 360 deg camera-orbit turntable with a five-light warm area rig, rendered with Cycles on the GPU at 1920x1080 through an interactive Blender driven by blender-mcp.",
+ "when_to_use": "Never in STARFRAME as written.",
+ "camera": "50 mm; distance 4.5; height 2.0 (absolute world Z); TRACK_TO -Z, up Y; elevation 24 deg (arith., atan(2/4.5)); camera parented to a target Empty that spins 360 deg = 72 deg/s (turntable/SKILL.md:25-33, 82-129).",
+ "geometry": "Target Empty at (0, 0, 0) even though Step 1 computes the bounding-box centre (turntable/SKILL.md:46-47 vs :86, :92): an off-origin product is not centred (VERIFIED).",
+ "timing_easing": "5 s at 24 fps = 120 frames; 0 deg at frame 1, 360 deg at frame 121; all keys LINEAR (turntable/SKILL.md:115-138).",
+ "lighting_materials": "Key (3, -3, 4) 2000 W size 3; Fill (-3, -2, 3) 1000 W size 5; Overhead (0, 0, 5) 800 W size 8; Rim (0, 4, 2) 800 W size 3; Side (4, 0, 0.5) 600 W size 2; warm colours; world grey 0.95 at strength 0.3; Cycles 64 samples, denoise, GPU, transparent film (turntable/SKILL.md:143-199). product-polish presets Key/Fill/Rim/Bounce: studio 350/250/250/100 W, dramatic 500/80/400/50, soft 200/200/150/150.",
+ "implementation": "Do not import. STARFRAME equivalents: .claude/skills/studio-identity-typography/scripts/emblem_reveal.py loop_turntable for inspection loops; lib/starframe/bl.py area_light / spot_light aim every light at a target with look_at, which avoids hand-typed Euler aiming.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: rejected on the audit's evidence; nothing was built or rendered in STARFRAME.",
+ "limitations": [
+  "REJECTED: forces the GPU (scene.cycles.device = 'GPU', turntable/SKILL.md:189; compute_device_type 'METAL' with every device enabled, polyhaven-hdri-showcase.js:69-74, polyhaven-material-swap.js:69-74): breaks rule 4.",
+  "REJECTED: renders 1920x1080 by default (turntable/SKILL.md:183-184; polyhaven-hdri-showcase.js:12-13): breaks rule 3.",
+  "REJECTED: depends on an interactive Blender window running the blender-mcp addon on port 9876 (breaks rule 4); the .js scripts inject unescaped strings into executed Python; output written to ~/Desktop/Blender Videos/.",
+  "72 deg/s at 50 mm (HFOV 39.6 deg) gives a 0.55 s crossing time against STARFRAME's 7 s rule (arith.).",
+  "Two of five lights miss the product (VERIFIED arithmetic, render effect INTERPRETATION): WarmRim at rotation (-40, 0, 180 deg) points 103 deg away, SideGlow at (5, 0, 90 deg) 78 deg away (almost straight down); the product-polish rim at (0, 2, 2.5) with X = 130 deg points 169 deg away. Lesson candidate: aim lights with (target - light).to_track_quat('-Z', 'Y'), never with hand-typed Euler angles.",
+  "Static lights while the camera orbits: no light stays a rim light through the turn (INTERPRETATION).",
+  "The same GPU-forcing pattern appears in blend-logo-anim-creator's Cycles branch (scene_setup.py:144-150, research/repo_blend-logo-anim-creator.md section 3): equally rejected."
+ ],
+ "verified_facts": [
+  "cycles.device = 'GPU' (turntable/SKILL.md:189); Metal with all devices (polyhaven-hdri-showcase.js:69-74).",
+  "1920x1080 defaults (turntable/SKILL.md:183-184; polyhaven-hdri-showcase.js:12-13).",
+  "Five-light rig values (turntable/SKILL.md:143-175).",
+  "Light misaim angles 103 deg, 78 deg and 169 deg (arithmetic from the files' values).",
+  "Target at origin despite a computed bounding-box centre."
+ ],
+ "interpretations": [
+  "The misaimed lights would not light the product in a render.",
+  "No light remains a rim through the orbit."
+ ]
+}

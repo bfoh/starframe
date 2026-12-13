@@ -1,0 +1,41 @@
+{
+ "id": "CAE-DOLLY-ZOOM",
+ "status": "candidate",
+ "skill": "cinematography",
+ "adopt": "re-implement as a baked dolly_zoom rig that measures the real camera-to-lock-point distance (fix the repo's x=y=0 and D0 bugs)",
+ "source_urls": [
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) scripts/anim_lib.py:501-503, 737-764",
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) scripts/recipes/dolly_zoom.py:34-114",
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) references/forced-perspective.md:123-186",
+  "research/repo_claude-animation-skill.md A-03 and section 8 item 2"
+ ],
+ "license": "MIT, Copyright (c) 2026 DisturbedMediaGroup (LICENSE:1-11). Code may be adapted only if the copyright and permission notice travel with any substantial portion. Recommended: re-implement in STARFRAME's per-frame LINEAR-bake style rather than copy; if a function is ever copied verbatim, add the MIT notice and record it in references/SOURCES.md.",
+ "accomplishes": "The Vertigo effect: holds the lock plane's screen size while the camera distance changes, so the background reshapes; f(t) = f0*D(t)/D0.",
+ "when_to_use": "A deliberate perspective-shift beat with a background of at least two depth planes; only when a Director brief asks for it.",
+ "camera": "Recipe defaults (dolly_zoom.py:36-46): 3 s; 24 mm at 1.2 m -> 3.0 m, so f_end = 24*3/1.2 = 60 mm (arith.); 'premium-shallow' f/3.2. The dolly moves along the camera-to-lock-point line aiming at the lock point; focus Empty on or near the lock plane; 'Verify in screen space' (forced-perspective.md:177-184). Driver variant clamps the lens to 14-200 mm: max(14, min(200, 24*(d/1.2))) (dolly_zoom.py:80-103).",
+ "geometry": "Background magnification R = D/(D+L): background at L = 1 m goes 0.545 -> 0.750 (+38 %), at L = 5 m 0.194 -> 0.375 (+94 %) (dolly_zoom.py:108-112, arith.). Needs a background with depth (>= 2 planes), otherwise nothing visibly changes (INTERPRETATION).",
+ "timing_easing": "Distance follows smoothstep s = 3t^2 - 2t^3 (anim_lib.py:755), sampled every frame (n = ceil(f_end - f_start), :748-758); the source keys location and lens every frame as BEZIER with AUTO_CLAMPED handles (:760-763). STARFRAME version: timing='min_jerk', LINEAR per-frame bake.",
+ "lighting_materials": "not specified in source",
+ "implementation": "Proposed: dolly_zoom(cam, lock_point, d0, d1, f0, frames, timing='min_jerk'): D measured as the real camera-to-lock-point distance along the aim line (not world Y); lens = f0*D/d0; lock point = the hero face, not the object origin; baked per frame. Proving check: the lock plane's projected height stays constant within 0.5 % across the move. STARFRAME documents the formula (.claude/skills/cinematography/references/camera-moves.md section 7) but has no rig.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "Bug (VERIFIED code path): the keyed path writes the dolly's world Y as -d (anim_lib.py:757) and starts the camera at x = 0 (dolly_zoom.py:60), silently assuming the lock plane sits at world x = y = 0; a subject centred elsewhere breaks f/D.",
+  "Bug (VERIFIED): the docstring says the lock plane is 'the hero face, not the object origin' (dolly_zoom.py:63-64), but the maths uses the dolly's distance from the world origin and the aim is the bounding-box centre (:65).",
+  "Bug (VERIFIED): the driver variant uses DISTANCE_START as D0 even when the real starting dolly-to-aim distance differs (any z or y offset) (dolly_zoom.py:99-101).",
+  "Do not confuse with kevinbadi/blender-skills 'slow-zoom', which pushes in AND lengthens the lens (subject grows about 4.5x) and is mislabelled a dolly zoom (research/repo_blender-skills.md B-03).",
+  "STARFRAME constraints: Blender 3.6.23 headless, Cycles CPU under nice -n 19 (no GPU); prove at blocking 320x180 then motion 480x270; nothing at or above 1920 px wide or 1080 px high without the Director's recorded approval in gates.json."
+ ],
+ "verified_facts": [
+  "f(t) = f0*D(t)/D0 (anim_lib.py:503).",
+  "Distance eased by smoothstep 3t^2 - 2t^3 (anim_lib.py:755), keyed every frame BEZIER/AUTO_CLAMPED (:760-763).",
+  "Defaults 3 s, 24 mm, 1.2 m -> 3.0 m, f/3.2 (dolly_zoom.py:36-46).",
+  "Driver expression max(14, min(200, 24*(d/1.2))) with a LOC_DIFF variable (dolly_zoom.py:80-103).",
+  "Keyed path assumes lock plane at world x = y = 0 (anim_lib.py:757; dolly_zoom.py:60)."
+ ],
+ "interpretations": [
+  "A background with fewer than two depth planes shows no dolly-zoom effect.",
+  "A per-frame baked plan avoids the driver's D0 mismatch entirely."
+ ]
+}

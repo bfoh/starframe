@@ -1,0 +1,37 @@
+{
+ "id": "CAE-ORBIT-SPEED-PRESETS",
+ "status": "rejected",
+ "skill": "cinematography",
+ "adopt": "reject: 12-24 deg/s orbit presets fail CAM-CROSSING (7 s rule) wherever an environment is in frame",
+ "source_urls": [
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) scripts/anim_lib.py:41-48, 273",
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) references/camera-moves.md:33-71",
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) scripts/recipes/hero_reveal.py:7, 92-104",
+  "research/repo_claude-animation-skill.md A-04 and section 8 'Ignore'"
+ ],
+ "license": "MIT, Copyright (c) 2026 DisturbedMediaGroup (LICENSE:1-11). Code may be adapted only if the copyright and permission notice travel with any substantial portion. Recommended: re-implement in STARFRAME's per-frame LINEAR-bake style rather than copy; if a function is ever copied verbatim, add the MIT notice and record it in references/SOURCES.md.",
+ "accomplishes": "Preset orbit speeds for product-on-seamless shots: luxury 12 deg/s (36 deg in 3.0 s), inspection 8 deg/s, reveal 24 deg/s (60 deg in 2.5 s); doc ranges slow orbit 5-15 deg/s (15-45 deg total), reveal arc 15-30 deg/s (35-90 deg total).",
+ "when_to_use": "Not for STARFRAME idents (source intent: products on a seamless background).",
+ "camera": "hero_reveal: 85 mm, f/4.5; arc -45 -> 0 deg from f(1.5) = 37 to f(4.0) - 8 = 89, i.e. 52 frames = 2.17 s, about 20.8 deg/s (arith.), while the docstring says 18 deg/s over 2.5 s (hero_reveal.py:7).",
+ "geometry": "Dolly parented to a pivot at the visual centre (bounding-box centre + 10 % of height).",
+ "timing_easing": "profile='camera': BEZIER, EASE_IN_OUT, AUTO_CLAMPED on two keys (anim_lib.py:273), about smoothstep with peak velocity 1.5x mean (INTERPRETATION).",
+ "lighting_materials": "not specified in source",
+ "implementation": "Do not import. STARFRAME equivalent for orbits: .claude/skills/cinematography/scripts/camera_rigs.py orbit() (min-jerk or cruise, height ramp, radius_end, aim_offset), with the speed budget derived from CAM-CROSSING. Only the planning defaults (pivot 5-15 % above the bounding-box centre, 5-15 deg elevation change) are kept, in CAE-ARC-PUSH-WINDOWS.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: rejected on the audit's evidence; nothing was built or rendered in STARFRAME.",
+ "limitations": [
+  "REJECTED: against STARFRAME's RED 7 s crossing rule at 85 mm (HFOV 23.91 deg, allowed 3.42 deg/s), luxury 12 deg/s x 1.5 peak = 18 deg/s gives a 1.33 s crossing time and reveal 24 deg/s gives 0.66 s (arith.; HFOV = 2*atan(36/2f)). With an environment in frame every preset fails CAM-CROSSING (INTERPRETATION).",
+  "The 'end 6-12 frames before the cut' trim (hero_reveal.py:92-94) shortens the arc and speeds it up beyond the documented 18 deg/s (VERIFIED arith.).",
+  "Director: 'Avoid generic spinning logos' (STARBOY audit, as cited in research/repo_claude-animation-skill.md A-09)."
+ ],
+ "verified_facts": [
+  "Speeds luxury 12, inspection 8, reveal 24 deg/s (anim_lib.py:41-48).",
+  "Doc ranges 5-15 deg/s and 15-30 deg/s (camera-moves.md:33-71).",
+  "hero_reveal arc 52 frames for 45 deg (arith.) vs docstring 18 deg/s over 2.5 s."
+ ],
+ "interpretations": [
+  "Every preset fails CAM-CROSSING with an environment in frame.",
+  "Two-key AUTO_CLAMPED Bezier peaks at about 1.5x mean velocity."
+ ]
+}

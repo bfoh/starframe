@@ -1,0 +1,28 @@
+{
+ "source_urls": [
+  "STARFRAME (this repository), supplement directive Part C, 20 Nov 2026"
+ ],
+ "license": "STARFRAME original: written in this repository for STARBOY MOVIES / HOME MADE PRODUCTIONS; no third-party code copied",
+ "status": "proof_rendered",
+ "verified_facts": [],
+ "interpretations": [],
+ "id": "SF-CAM-HANDOFF",
+ "skill": "cinematography",
+ "adopt": "candidate rig; generic test set only",
+ "accomplishes": "Camera handoff between connected shots (original Blender Python rig, supplement Skill 3).",
+ "when_to_use": "Connected camera direction for ident shots; choose per beat in PLAN.md.",
+ "camera": "See recipe in .claude/skills/cinematography/references/ and shot_rigs.py.",
+ "geometry": "neutral_set.py generic set (no client material).",
+ "timing_easing": "min-jerk / eased ends measured by camera_qc (values in evaluation).",
+ "lighting_materials": "clay, blocking stage",
+ "implementation": "shot_rigs.py + camera_plot.py + cut_qc.py; demos/run_camera_suite.py (built by the camera-choreographer agent, re-verified: 46/46 tests pass on re-run 20 Nov 2026).",
+ "script": ".claude/skills/cinematography/scripts/shot_rigs.py",
+ "demo_render": "demos/renders/cinematography/handoff/review/review.mp4",
+ "evaluation": "MEASURED camera_qc / cut_qc (blocking 320x180 clay, every frame, load 180-330): PASS: CAM-CROSSING 8.47 s; join f73 CUT-CAM-VEL 0.0018, CUT-CAM-ROT 0.009 deg/s, CUT-POS-JUMP 0.0024; naive control caught (CAM-STEP-JUMP, CAM-ANG-KICK at 72-73, CUT-CAM-VEL 0.32, CUT-CAM-ROT 7.31 deg/s); 754.6 s, 3.87 s/frame. Camera-path plots in the same folder. Normal-speed review.mp4 built at 24 fps; NOT yet watched at normal speed by anyone (my review used every-frame strips and contact sheets, which do not count).",
+ "limitations": [
+  "Blocking stage only (no blur, no lighting).",
+  "Cut thresholds are practice values.",
+  "CAM-ACCEL-KICK misses kicks spread over several frames.",
+  "OBSERVED weakness: 120 frames with the subject dead centre feels static"
+ ]
+}

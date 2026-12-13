@@ -1,0 +1,40 @@
+{
+ "id": "BSK-LOOKDEV-VARIANT-SWEEP",
+ "status": "candidate",
+ "skill": "cinematic-lighting-vfx",
+ "adopt": "idea only: re-implement as a lookdev variant sweep (HDRI or gold finish) with a finally-restore and one labelled contact sheet",
+ "source_urls": [
+  "https://github.com/kevinbadi/blender-skills (commit b2f0f816d320b56ae86d52597a35284e0e6cc929) polyhaven-hdri-showcase/scripts/polyhaven-hdri-showcase.js:12-27, 69-74, 89-90, 99-121",
+  "https://github.com/kevinbadi/blender-skills (commit b2f0f816d320b56ae86d52597a35284e0e6cc929) polyhaven-material-swap/scripts/polyhaven-material-swap.js:93-152",
+  "research/repo_blender-skills.md B-09, B-10 and section 8"
+ ],
+ "license": "No licence (GitHub licence API 404, no LICENSE file, metadata licence null): all rights reserved by default. Ideas may be re-implemented; code must never be copied into STARFRAME.",
+ "accomplishes": "The same object rendered under N environments or N material variants, one still each, so a choice is made by comparison; the material swap stores the original slot-0 material name in a scene custom property and restores it afterwards.",
+ "when_to_use": "Look-dev stage, when the Director must choose between gold finishes or environments for a lock-up.",
+ "camera": "Source fallback camera at (2.5, -2.5, 1.5) aimed at the origin with to_track_quat (VERIFIED). In STARFRAME the production's own lock-up camera, unchanged across variants.",
+ "geometry": "not specified in source",
+ "timing_easing": "not specified in source (stills only).",
+ "lighting_materials": "Source HDRI presets: studios studio_small_09, studio_small_08, studio_small_03, photo_studio_loft_hall; outdoor kloppenheim_06_puresky, meadow_2, snowy_park_01, venice_sunset; dramatic industrial_sunset_02_puresky, royal_esplanade, abandoned_tiled_room, moonless_golf (polyhaven-hdri-showcase.js:17-27). STARFRAME version: HDRIs fetched once with the Director's permission (CC0, recorded in references/SOURCES.md), never downloaded at runtime; or gold-finish variants.",
+ "implementation": "Proposed (idea only, no code copied): loop over variants at the lookdev stage (960x540) on Cycles CPU under nice -n 19; apply a variant, render one still, restore the scene state in finally; output one labelled contact sheet via review_pack for the Director.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "Despite its SKILL.md description the source makes no grid, only separate PNGs (VERIFIED).",
+  "The source swap handles material slot 0 only and has no try/finally, so a failed render leaves the variant applied (VERIFIED).",
+  "Source renders 1920x1080 at 64 samples on the Metal GPU (VERIFIED) and downloads PolyHaven assets at runtime through the blender-mcp addon (port 9876).",
+  "Security: the .js scripts paste unescaped CLI arguments and server replies into executed Python (code injection; e.g. polyhaven-material-swap.js:96, 121-122, 145; polyhaven-hdri-showcase.js:113-118). Never run them.",
+  "The lookdev stage needs its own gate in gates.json.",
+  "STARFRAME constraints: Blender 3.6.23 headless, Cycles CPU under nice -n 19 (no GPU); prove at blocking 320x180 then motion 480x270; nothing at or above 1920 px wide or 1080 px high without the Director's recorded approval in gates.json."
+ ],
+ "verified_facts": [
+  "HDRI preset lists (polyhaven-hdri-showcase.js:17-27).",
+  "Fallback camera (2.5, -2.5, 1.5) aimed with to_track_quat (polyhaven-hdri-showcase.js:89-90).",
+  "Material swap stores the original slot-0 name and restores it, without try/finally (polyhaven-material-swap.js:93-152).",
+  "1920x1080, 64 samples, Metal GPU defaults."
+ ],
+ "interpretations": [
+  "PolyHaven assets are CC0.",
+  "A single labelled contact sheet is the useful output for a Director's choice."
+ ]
+}

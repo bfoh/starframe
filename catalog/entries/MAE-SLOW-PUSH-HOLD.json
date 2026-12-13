@@ -1,0 +1,37 @@
+{
+ "id": "MAE-SLOW-PUSH-HOLD",
+ "status": "candidate",
+ "skill": "cinematography",
+ "adopt": "idea only: already covered by shot_rigs.dolly_in + letter_qc LA-HOLD; no residual drift during the hold",
+ "source_urls": [
+  "https://maeditz.com/best-15-after-logo-intro-in-2026/ (fetched 20 Nov 2026) #9 Cinematic Logo Reveal ('moody lighting and slow movement')",
+  "Videohive durations of L1-L8 as listed in research/maeditz.md section 2.2",
+  "research/maeditz.md sections 3.1, 3.5, 3.9 and 5 item 3"
+ ],
+ "license": "Do not use the files. maeditz states no licence for any template; the originals are paid Videohive items under the Envato Regular/Extended licence, whose Regular clause 8 says 'You can't re-distribute the Item as stock, in a tool or template, or with source files' (https://videohive.net/licenses/terms/regular). The maeditz downloads (file lockers, '<VideohiveID>-...-ShareAE.com.zip') are very likely unlicensed re-hosts (INFERRED). Nothing was downloaded; only ADVERTISED one-line descriptions and general craft knowledge were used, and the idea is rebuilt from scratch.",
+ "accomplishes": "A slow push-in with a long deceleration into the lock-up, then a held final frame: 'the core grammar of studio idents' (audit).",
+ "when_to_use": "Default structure for a restrained, premium ident.",
+ "camera": "Two-node camera with a slow dolly or push-in; layers spaced in Z for parallax (GENERAL CRAFT KNOWLEDGE). STARFRAME solves the landing framing instead of eyeballing it.",
+ "geometry": "not specified in source",
+ "timing_easing": "ADVERTISED Videohive durations: 0:04 (L8), 0:06 (L1), 0:08 (L2, L3, L6), 0:10 (L4, L7), 0:15 (L5): median 8 s for single-logo stings L1-L8. GENERAL CRAFT KNOWLEDGE: AE Easy Ease defaults to 33.33 % influence; pro reveals reshape it to 60-90 % influence on the arrival (a long exponential deceleration into the lock-up); typical sting build-up 1.5-3 s, reveal 0.5-1.5 s, hold 2-3 s on the final frame. Use STARFRAME's easing.py and animation-motion/references/timing-and-spacing.md instead of copying Bezier influence values.",
+ "lighting_materials": "'moody lighting' (ADVERTISED); no numbers.",
+ "implementation": "STARFRAME equivalent: .claude/skills/cinematography/scripts/shot_rigs.py dolly_in (push in on a static subject and land a solved fill fraction, cruise or min-jerk timing) with the hold measured by .claude/skills/studio-identity-typography/scripts/letter_qc.py LA-HOLD (>= 1.5 s) and eased ends checked by camera_qc CAM-EASE-ENDS.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "The general-craft 'slow residual drift during the hold (for example 100->102 % scale)' conflicts with STARFRAME's still hold and exact end frame (final-frame-lockup.md, silhouette_compare): do not adopt the drift.",
+  "ADVERTISED durations are unreliable: maeditz disagrees with Videohive for 6 of the 7 items that state both.",
+  "Evidence is thin ADVERTISED marketing copy, returned as model-written summaries by WebFetch (quotes short, not checked against raw HTML); no motion was seen.",
+  "Never download or open the maeditz files.",
+  "STARFRAME constraints: Blender 3.6.23 headless, Cycles CPU under nice -n 19 (no GPU); prove at blocking 320x180 then motion 480x270; nothing at or above 1920 px wide or 1080 px high without the Director's recorded approval in gates.json."
+ ],
+ "verified_facts": [
+  "No claim in research/maeditz.md is marked VERIFIED: it labels evidence ADVERTISED (seller's words, unverified), INFERRED or GENERAL CRAFT KNOWLEDGE. No .aep, timeline, keyframe, curve or preview video was opened or watched."
+ ],
+ "interpretations": [
+  "ADVERTISED: 'moody lighting and slow movement' (Best-15 #9); Videohive durations of L1-L8.",
+  "GENERAL CRAFT KNOWLEDGE: Easy Ease 33.33 %, 60-90 % arrival influence, build-up/reveal/hold timings.",
+  "INFERRED: this structure fits STARFRAME's camera_qc and easing tools."
+ ]
+}

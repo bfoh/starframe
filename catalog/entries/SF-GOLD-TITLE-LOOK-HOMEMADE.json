@@ -1,0 +1,30 @@
+{
+ "source_urls": [
+  "STARFRAME (this repository), supplement directive Part C, 20 Nov 2026"
+ ],
+ "license": "STARFRAME original: written in this repository for STARBOY MOVIES / HOME MADE PRODUCTIONS; no third-party code copied",
+ "status": "proof_rendered",
+ "verified_facts": [
+  "Glint power governs a flat face's highlight share (0 / 2 / 10 W: 0.0035 / 0.277 / 0.69).",
+  "The strip ring clips flat fronts mid-turn (ring off at f79: 0 px)."
+ ],
+ "interpretations": [],
+ "id": "SF-GOLD-TITLE-LOOK-HOMEMADE",
+ "skill": "cinematic-lighting-vfx",
+ "adopt": "benchmark look for HOME MADE gold; values are per-subject, not a house style",
+ "accomplishes": "Graded, saturated gold on a black ground for flat-faced HOME MADE emblem parts: Skill 5 title_light_rig with ring 50 W, card 0.2, glint 2 W, no background pool, no rims.",
+ "when_to_use": "Flat polished gold faces seen near frontal at the lock-up.",
+ "camera": "lock-up camera position feeds the rig's mirror geometry.",
+ "geometry": "n/a",
+ "timing_easing": "studio track ramps the rig lights and card emission 0.15 -> 1.0.",
+ "lighting_materials": "Glint power governs a flat face's highlight share (0 W 0.0035, 2 W 0.277, 10 W 0.69); card 0.1-0.4 and ring 20-120 W barely change it; rims light the dark-studio backdrop into a grey wall.",
+ "implementation": "looks.title_light_rig via demo_light_to_object / demo_emblem_reveal --opt look=rig.",
+ "script": ".claude/skills/cinematic-lighting-vfx/scripts/looks.py",
+ "demo_render": "productions/bench_homemade/stages/motion/c2_emblem_reveal_v6/review/review.mp4",
+ "evaluation": "MEASURED qc on motion proofs: c4 v2 f188 light_qc --gold PASS (CLIP 0, HIGHLIGHTS 0.277, FORM 0.608, HUE 46.9, SAT 0.434). c2 v3 f180 PASS (CLIP 0, HIGHLIGHTS 0.151, FORM 0.530, SEPARATION 0.455, HUE 45.2, SAT 0.496) BUT a full clip scan of c2 v3 found 27 frames > 300 clipped px (max 2430 at f79): the strip ring mirrors into the flat fronts mid-turn (single-light A/B VERIFIED: ring off 0 px, glint off 2399, card off 2430). Ring ramp-in over f100-144: 0 clipped px on 14 frames sampled 57-180; full render c2 v4 pending. VERIFIED: glint power governs a flat face's highlight share (0/2/10 W -> 0.0035/0.277/0.69). UPDATE 20-21 Nov: c2 v6 f180 PASS (HIGHLIGHTS 0.163, FORM 0.447, SAT 0.511) with SEQ-CLIP 2.3e-5 and SEQ-LEGIBLE 0.498 over the whole turn; c4 v4 f208 PASS (HIGHLIGHTS 0.268, FORM 0.616, SAT 0.441). The final-frame check alone passed every emblem version while the turn clipped (v2/v3) or went dark (v4): judge the look with sequence_light_qc across the move.",
+ "limitations": [
+  "Values tuned on two HOME MADE subjects; never reuse as a house look (each brand gets its own values).",
+  "On a turning subject the strip ring must be ramped in at the end of the turn; checked on c2 look test, full render pending.",
+  "Blender 3.6 has no light linking: rims light the backdrop, so this look uses none."
+ ]
+}

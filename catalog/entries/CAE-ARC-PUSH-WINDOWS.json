@@ -1,0 +1,44 @@
+{
+ "id": "CAE-ARC-PUSH-WINDOWS",
+ "status": "candidate",
+ "skill": "cinematography",
+ "adopt": "re-implement as per-channel (curve, start, end) timing windows in camera_rigs.orbit()",
+ "source_urls": [
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) references/camera-moves.md:33-71, 134-148",
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) scripts/recipes/hero_reveal.py:38-39, 64, 94-104, 123-133",
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) references/cinematography.md:177-188",
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) scripts/anim_lib.py:265-266, 273, 545-556",
+  "research/repo_claude-animation-skill.md A-04, A-05 and section 8 item 3",
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) scripts/anim_lib.py:565-606, 646-648 (rig + DAMPED_TRACK aim); research/repo_claude-animation-skill.md A-07"
+ ],
+ "license": "MIT, Copyright (c) 2026 DisturbedMediaGroup (LICENSE:1-11). Code may be adapted only if the copyright and permission notice travel with any substantial portion. Recommended: re-implement in STARFRAME's per-frame LINEAR-bake style rather than copy; if a function is ever copied verbatim, add the MIT notice and record it in references/SOURCES.md.",
+ "accomplishes": "'The standard hero reveal': an orbit arc plus a push-in on two separately timed channels, so the push is 'still barely closing when the rotation has already stopped'.",
+ "when_to_use": "Hero reveal of an emblem or object before the lock-up, where a plain orbit would read as 'a lathe'.",
+ "camera": "Generic: 2.5-4.5 s; 10-25 deg/s plus a 15-30 % distance reduction (camera-moves.md:136-148). hero_reveal: orbit 25 deg from 8.0 s to 11.5 s (7.1 deg/s); dolly from d_arc = 0.9*d_start (:64) to d_hero (fill 0.72) from 8.0 s to 12.0 s, so the push outlasts the rotation by 0.5 s = 12 frames (:126-133); 85 mm, f/4.5 (:38-39). Angle speed in STARFRAME only as fast as CAM-CROSSING allows.",
+ "geometry": "Pivot at the subject's visual centre: bounding-box centre lifted 10 % of height (anim_lib.py:545-556; doc range 5-15 %). 5-15 deg of elevation change so the orbit doesn't read as 'a lathe' (camera-moves.md:49-51); hero_reveal pivot X -6 deg -> 0 deg over the arc (hero_reveal.py:98-100).",
+ "timing_easing": "Orbit eased 15-20 % at each end (camera-moves.md:136-148). Proposed STARFRAME default: angle window [0, 0.875], radius window [0, 1.0] of the move (3.5 s vs 4.0 s).",
+ "lighting_materials": "not specified in source",
+ "implementation": "Proposed: give camera_rigs.orbit() per-channel windows angle=(curve, s, e), radius=(...), height=(...), the pattern crane_ascent already uses (camera_rigs.py:134, 147-154). Today orbit() drives angle, radius and height from one timing value t (camera_rigs.py:119-122), so the push cannot outlast the rotation.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "In the source both channels use the same symmetric profile and differ only in duration (VERIFIED); an asymmetric ease-out on the push is not available there (INTERPRETATION).",
+  "Source easing is a two-key BEZIER with EASE_IN_OUT (anim_lib.py:273); the easing field is a no-op on BEZIER keys (INTERPRETATION from the Blender manual, untested) and the docstring's 'end ease slightly longer than the start ease' (anim_lib.py:265-266) cannot come from two symmetric keys.",
+  "The 10-25 deg/s figures are product-on-seamless norms; with an environment in frame they can fail CAM-CROSSING (see CAE-ORBIT-SPEED-PRESETS).",
+  "Do not port the source rig's aim: the camera rests at identity looking down -Z (anim_lib.py:584-596) and aims with DAMPED_TRACK (:646-648), which applies the shortest swing and rolls the camera by -phi for a target phi off the parent's +Y axis. In hero_reveal beat 1 the target sits atan(0.9H/7.63H) = 6.7 deg off-axis, so frame 1 opens with about 6.7 deg of horizon roll decaying to 0 by 0.8 s (INTERPRETATION, derived, not reproduced). STARFRAME's camera_rigs.dolly_track(aim_path=...) aims with to_track_quat('-Z','Y') so roll stays 0; CAM-ROLL <= 0.5 deg would catch the source's roll.",
+  "STARFRAME constraints: Blender 3.6.23 headless, Cycles CPU under nice -n 19 (no GPU); prove at blocking 320x180 then motion 480x270; nothing at or above 1920 px wide or 1080 px high without the Director's recorded approval in gates.json."
+ ],
+ "verified_facts": [
+  "Arc + push numbers: 2.5-4.5 s, 10-25 deg/s, 15-30 % distance reduction, 15-20 % ease at each end (camera-moves.md:136-148).",
+  "hero_reveal orbit 25 deg 8.0->11.5 s; dolly 0.9*d_start -> d_hero (fill 0.72) 8.0->12.0 s (hero_reveal.py:64, 126-133).",
+  "Pivot = bounding-box centre + 10 % of height (anim_lib.py:545-556); 5-15 deg elevation change (camera-moves.md:49-51).",
+  "Both channels share one symmetric profile (two ease_move key pairs)."
+ ],
+ "interpretations": [
+  "A two-key AUTO_CLAMPED Bezier is about smoothstep (peak velocity 1.5x mean).",
+  "EASE_IN_OUT has no effect on BEZIER keys.",
+  "An asymmetric ease-out on the push would also produce the longer tail.",
+  "The source rig's Damped Track aim rolls the camera about 6.7 deg at the start of hero_reveal (derived by the auditor, not reproduced)."
+ ]
+}

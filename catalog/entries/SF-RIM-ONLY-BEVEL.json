@@ -1,0 +1,26 @@
+{
+ "source_urls": [
+  "STARFRAME (this repository), supplement directive Part C, 20 Nov 2026"
+ ],
+ "license": "STARFRAME original: written in this repository for STARBOY MOVIES / HOME MADE PRODUCTIONS; no third-party code copied",
+ "status": "implemented",
+ "verified_facts": [],
+ "interpretations": [],
+ "id": "SF-RIM-ONLY-BEVEL",
+ "skill": "3d-modeling-materials",
+ "adopt": "adopt for traced outlines",
+ "accomplishes": "Bevels only the front/back rims of traced solids (not the dense vertical corner edges), applies and cleans the result, and scales the bevel to each glyph's stroke width.",
+ "when_to_use": "Any solid extruded from a densely traced outline.",
+ "camera": "n/a",
+ "geometry": "emblem_builder.solid(rim_only=True, clean=True); logo_to_3d.build bevel = min(0.4 % H, 0.25 x stroke width).",
+ "timing_easing": "n/a",
+ "lighting_materials": "n/a",
+ "implementation": "emblem_builder._rim_weights, apply_bevel_and_clean; logo_to_3d.stroke_width.",
+ "script": ".claude/skills/3d-modeling-materials/scripts/emblem_builder.py",
+ "demo_render": "none",
+ "evaluation": "MEASURED on 12 failing HOME MADE glyphs: degenerate 81 -> 0, doubled vertices 10 -> 0, self-intersecting pairs 55 -> 18 (5 glyphs). Blender tests pass (geometry 12/12, lock-up 7/7, rigs 8/8).",
+ "limitations": [
+  "Leaves vertical corners unbevelled: GEO-BEVEL-HIGHLIGHT fails on 4 glyphs (hard-edge share 0.050-0.069).",
+  "Remaining self-intersections not explained."
+ ]
+}

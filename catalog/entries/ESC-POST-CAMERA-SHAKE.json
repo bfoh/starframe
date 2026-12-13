@@ -1,0 +1,36 @@
+{
+ "id": "ESC-POST-CAMERA-SHAKE",
+ "status": "rejected",
+ "skill": "cinematography",
+ "adopt": "reject: post-production shake/whip/zoom fx bypass camera_qc",
+ "source_urls": [
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) tools/edit.py:279-351, 383-398",
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) tools/make_edl.py:77",
+  "research/repo_escapement.md ESC-19, section 8 and section 9 'Do not adopt'"
+ ],
+ "license": "MIT, Copyright (c) 2026 Leon Lin (LICENSE; README:62-64). Code reuse allowed only with the copyright and permission notice kept in the copied file; in practice re-implement, because the code targets Blender 5.2/EEVEE/Windows. The project's music and sound effects are NOT MIT (Mixkit / Freesound licences, README:45, 58) and must not be taken.",
+ "accomplishes": "Camera-like motion and effects added to conformed frames in post: fx windows flash, zoom, whip, leak, exposure, black, shake, cloudify and rgbsplit, layered with tri/up/down/flat envelopes, plus numpy finishing (grade, glow, chroma, vignette, grain, letterbox).",
+ "when_to_use": "Never for STARFRAME camera motion.",
+ "camera": "fx windows whip, shake and zoom applied to frames in post (edit.py:279-351).",
+ "geometry": "not specified in source",
+ "timing_easing": "tri/up/down/flat envelopes per fx window (edit.py:279-351); grain and shake seeds use the global frame index k.",
+ "lighting_materials": "Finish values grain 0.028, glow 0.1, threshold 0.72, radius 28, chroma 0.0012, vignette 0.3 (make_edl.py:77); finishing in post is a look-dev decision for the Director and is not adopted here.",
+ "implementation": "Do not import. STARFRAME camera motion is built in the scene and measured by .claude/skills/cinematography/scripts/camera_qc.py (kicks, roll, crossing time, eased ends).",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: rejected on the audit's evidence; nothing was built or rendered in STARFRAME.",
+ "limitations": [
+  "REJECTED: post camera motion is invisible to scene-level camera QC (INTERPRETATION); the audit lists post-production camera shake or whip under 'Do not adopt'.",
+  "rgbsplit, flash and leak belong to the cliche family rejected in MAE-GLITCH-FLARE-OVERGLOW.",
+  "Seeds tied to the global frame index make segments non-bit-stable across trims (INTERPRETATION)."
+ ],
+ "verified_facts": [
+  "fx windows and envelopes (edit.py:279-351).",
+  "finish_frame order grade -> glow -> chroma -> vignette -> grain(seed k) -> letterbox (edit.py:383-398).",
+  "Finish values (make_edl.py:77)."
+ ],
+ "interpretations": [
+  "Post motion bypasses camera_qc.",
+  "Segments are not bit-stable across trims."
+ ]
+}

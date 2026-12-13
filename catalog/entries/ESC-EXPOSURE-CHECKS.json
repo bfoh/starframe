@@ -1,0 +1,37 @@
+{
+ "id": "ESC-EXPOSURE-CHECKS",
+ "status": "candidate",
+ "skill": "cinematic-lighting-vfx",
+ "adopt": "re-implement the lifted-black (p5) and near-white-area checks in light_qc with subject masks; reject the compositor highlight shoulder",
+ "source_urls": [
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) tools/exposure_check.py:27-60 (bug at 51-52)",
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) lib/common.py:80-149",
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) BRIEF.md:139-193",
+  "research/repo_escapement.md ESC-16 and section 8"
+ ],
+ "license": "MIT, Copyright (c) 2026 Leon Lin (LICENSE; README:62-64). Code reuse allowed only with the copyright and permission notice kept in the copied file; in practice re-implement, because the code targets Blender 5.2/EEVEE/Windows. The project's music and sound effects are NOT MIT (Mixkit / Freesound licences, README:45, 58) and must not be taken.",
+ "accomplishes": "Every judged still is scored against thresholds for clipped pixels, near-white area, median level (p50), murk, washed-out blacks (p5), contrast (p95 - p5), colourfulness and mean saturation; separately, a compositor highlight shoulder rolls highlights off before white.",
+ "when_to_use": "Every look-dev still and motion frame, alongside light_qc.",
+ "camera": "not specified in source",
+ "geometry": "not specified in source",
+ "timing_easing": "not specified in source",
+ "lighting_materials": "Thresholds on display-referred luma (Rec.709 weights): clipped (any channel > 0.985) > 0.5 %; near-white (luma > 0.92) > 2 %; p50 > 0.45 (0.58 with --day); murky p50 < 0.04 and p95 < 0.25; washed out p5 > 0.08 (0.15 with --day); p95 - p5 < 0.35; colourfulness < 18; mean saturation < 0.12 (exposure_check.py:27-60). Shoulder: rolled = min(mx, knee) + (1 - exp(-excess/span))*span as an equal-RGB scale, knee 0.5, cap 1.6 (common.py:80-149).",
+ "implementation": "Proposed: add a lifted-black (p5) check and a near-white-area check to light_qc, with subject masks. Already in STARFRAME: .claude/skills/cinematic-lighting-vfx/scripts/light_qc.py measures LIGHT-CLIP (<= 2 %), LIGHT-HIGHLIGHTS, LIGHT-FORM-RANGE (p95 - p5 >= 0.35) and LIGHT-SEPARATION with subject masks. The compositor shoulder is not adopted (the audit recommends checks, not the shoulder).",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "Measured on whole frames with no subject mask in the source (VERIFIED).",
+  "Bug: the 'LOW CONTRAST' message says 'want > 0.45' but the threshold is 0.35 (exposure_check.py:51-52) (VERIFIED).",
+  "Thresholds are tuned to that film's look; STARFRAME thresholds must be calibrated on its own renders.",
+  "Display-referred measurement after AgX in the source; STARFRAME's view transform must be stated with the measurement."
+ ],
+ "verified_facts": [
+  "Exposure thresholds as listed (exposure_check.py:27-60).",
+  "Shoulder formula, knee 0.5, cap 1.6 (common.py:80-149).",
+  "Message/threshold mismatch (exposure_check.py:51-52)."
+ ],
+ "interpretations": [
+  "light_qc lacks the lifted-black and near-white-area checks; adding them as checks is better than a compositor shoulder."
+ ]
+}

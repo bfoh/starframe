@@ -1,0 +1,5 @@
+{
+ "identity-critical": {"owner": "<client legal name>", "source": "<approved logo file path + sha256; traced by STARFRAME>", "usage": "<licence / client agreement reference; ident only>"},
+ "creative": {"owner": "STARFRAME (STARBOY MOVIES / HOME MADE PRODUCTIONS)", "source": "Blender scene scripts and materials made for this production", "usage": "<commissioned work for the client>"},
+ "environmental": {"owner": "STARFRAME; generated portions subject to the BytePlus ModelArk service terms", "source": "Blender set + (after approval) Seedance output", "usage": "<confirm the provider's output-use terms before delivery>"}
+}

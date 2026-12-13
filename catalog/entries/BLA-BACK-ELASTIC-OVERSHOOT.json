@@ -1,0 +1,36 @@
+{
+ "id": "BLA-BACK-ELASTIC-OVERSHOOT",
+ "status": "rejected",
+ "skill": "animation-motion",
+ "adopt": "reject: fixed BACK/ELASTIC overshoot curves for letters and parts; use motion_plan.arrival (parametric, measured)",
+ "source_urls": [
+  "https://github.com/plastdrake/blend-logo-anim-creator (commit cc93323fca6ccd3253f6924a5b62e4f645588aaa) animation.py:85-136 (95-125, 129-136)",
+  "https://github.com/plastdrake/blend-logo-anim-creator (commit cc93323fca6ccd3253f6924a5b62e4f645588aaa) style_plug.py:148-180, 211-226",
+  "research/repo_blend-logo-anim-creator.md BLA-06, BLA-13 and section 9 'Reject'"
+ ],
+ "license": "MIT, Copyright (c) 2026 Sebastian Svensson (blender_manifest.toml:14-16 'SPDX:MIT'; __init__.py:1; relicensed to MIT per CHANGELOG.md:9-11). Keep the copyright and permission notice in any copied file; re-implementation preferred because the add-on targets Blender 4.2-5.x.",
+ "accomplishes": "Grow-from: the object is invisible until its beat (a CONSTANT key at scale 0.001 on frame 1), sprouts at start_scale 0.06, can lift through a SINE arc midpoint, settles with SINE OUT on location/rotation and BACK OUT on scale; 'pop' overshoots scale x1.12 then settles with ELASTIC.",
+ "when_to_use": "Never for lettering or brand parts in STARFRAME.",
+ "camera": "not specified in source",
+ "geometry": "Scale 0.001 used instead of hiding the object.",
+ "timing_easing": "BACK OUT and ELASTIC (Blender's fixed overshoot curves); pop x1.12 (animation.py:129-136); per-letter grow duration x1.15-1.85 with a glow flash peaking at 2.1x (style_plug.py:148-180); plug landing: QUAD OUT to home at f_land, +0.05 jolt at f_land+2, home at f_land+8 (style_plug.py:211-226).",
+ "lighting_materials": "Per-letter glow flash peaking at 2.1x (look not adopted).",
+ "implementation": "Do not import. STARFRAME equivalent: .claude/skills/animation-motion/scripts/motion_plan.py arrival (spring with explicit omega and zeta, default omega 14, zeta 0.5, exact end frames) and min-jerk travel; letters seat along letter_arrival.seat_path; motion_qc MOT-CLEARANCE measures neighbour gaps in motion.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: rejected on the audit's evidence; nothing was built or rendered in STARFRAME.",
+ "limitations": [
+  "REJECTED: BACK and ELASTIC are fixed curves whose shape does not depend on mass; they contradict STARFRAME's min-jerk and damped, measured arrivals (INTERPRETATION per the audit).",
+  "Overshoot past the seat moves a letter toward its neighbours; on tightly kerned lettering that risks collisions. The claude-animation-skill audit computed the same mechanism for its assembly overshoot (5 % of travel past the seat, interpenetration without clearance) (INTERPRETATION, not measured in STARFRAME).",
+  "Scale 0.001 instead of hide-render keeps the object in the BVH: cheap but not zero (INTERPRETATION)."
+ ],
+ "verified_facts": [
+  "CONSTANT key at scale 0.001 on frame 1; start_scale 0.06; SINE OUT loc/rot; BACK OUT scale (animation.py:95-125).",
+  "pop x1.12 then ELASTIC (animation.py:129-136).",
+  "Plug jolt +0.05 at f_land+2, home at f_land+8 (style_plug.py:211-226)."
+ ],
+ "interpretations": [
+  "Fixed overshoot curves cannot be tuned to mass or measured against a target.",
+  "Overshoot can collide kerned letters."
+ ]
+}

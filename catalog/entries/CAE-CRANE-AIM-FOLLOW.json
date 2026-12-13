@@ -1,0 +1,39 @@
+{
+ "id": "CAE-CRANE-AIM-FOLLOW",
+ "status": "candidate",
+ "skill": "cinematography",
+ "adopt": "re-implement as an aim-follow factor k = 0.5-0.8 on camera_rigs.crane_ascent",
+ "source_urls": [
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) references/camera-moves.md:152-166",
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) references/cinematography.md:125-126",
+  "research/repo_claude-animation-skill.md A-06 and section 8 item 4",
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) scripts/anim_lib.py:565-606, 646-648 (rig + DAMPED_TRACK aim); research/repo_claude-animation-skill.md A-07"
+ ],
+ "license": "MIT, Copyright (c) 2026 DisturbedMediaGroup (LICENSE:1-11). Code may be adapted only if the copyright and permission notice travel with any substantial portion. Recommended: re-implement in STARFRAME's per-frame LINEAR-bake style rather than copy; if a function is ever copied verbatim, add the MIT notice and record it in references/SOURCES.md.",
+ "accomplishes": "A crane rise in which the aim target moves 50-80 % of the camera's vertical displacement (with a 5-15 deg arc), so the hero object neither slides down the frame (0 % follow) nor stays pinned and 'reads as a zoom' (100 % follow).",
+ "when_to_use": "A monumental reveal of a hero object (emblem, sculpture); not the horizon ascent (INTERPRETATION).",
+ "camera": "2-4 s; 0.15-0.5 product heights per second; 0.5-1.5 heights in total; aim follows 50-80 % of the camera's vertical displacement; 5-15 deg arc component (camera-moves.md:152-166).",
+ "geometry": "not specified in source",
+ "timing_easing": "2-4 s (camera-moves.md:152-166). Proposed: aim_z(t) = aim0_z + k*(cam_z(t) - cam0_z), k = 0.5-0.8 (default 0.65), sampled with the rig's existing timing curves and baked per frame.",
+ "lighting_materials": "not specified in source",
+ "implementation": "Proposed: an aim-follow option on camera_rigs.crane_ascent (which today drives pitch directly and was built for horizon ascents) plus the 5-15 deg arc through its existing 'via' argument. The source has docs only: no crane function in anim_lib.py.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "Docs only in the source: nothing implemented there to learn from (VERIFIED).",
+  "Do not import kevinbadi/blender-skills 'crane-shot': its target never moves (the 100 % pinned failure mode) and it starts at z = -0.2, below a ground plane at z = 0 (research/repo_blender-skills.md B-05).",
+  "Do not port the source rig's aim: the camera rests at identity looking down -Z (anim_lib.py:584-596) and aims with DAMPED_TRACK (:646-648), which applies the shortest swing and rolls the camera by -phi for a target phi off the parent's +Y axis. In hero_reveal beat 1 the target sits atan(0.9H/7.63H) = 6.7 deg off-axis, so frame 1 opens with about 6.7 deg of horizon roll decaying to 0 by 0.8 s (INTERPRETATION, derived, not reproduced). STARFRAME's camera_rigs.dolly_track(aim_path=...) aims with to_track_quat('-Z','Y') so roll stays 0; CAM-ROLL <= 0.5 deg would catch the source's roll.",
+  "STARFRAME constraints: Blender 3.6.23 headless, Cycles CPU under nice -n 19 (no GPU); prove at blocking 320x180 then motion 480x270; nothing at or above 1920 px wide or 1080 px high without the Director's recorded approval in gates.json."
+ ],
+ "verified_facts": [
+  "2-4 s; 0.15-0.5 product heights/s; 0.5-1.5 heights total; aim moves 50-80 % of the camera's vertical displacement with a 5-15 deg arc (camera-moves.md:152-166).",
+  "At 0 % follow the product slides down the frame; at 100 % it is pinned and 'reads as a zoom' (camera-moves.md:152-166).",
+  "No crane function exists in anim_lib.py."
+ ],
+ "interpretations": [
+  "Suited to a monumental hero-object reveal rather than the horizon-to-cloud ascent.",
+  "Default k = 0.65 is a proposal inside the documented 50-80 % band.",
+  "The source rig's Damped Track aim rolls the camera about 6.7 deg at the start of hero_reveal (derived by the auditor, not reproduced)."
+ ]
+}

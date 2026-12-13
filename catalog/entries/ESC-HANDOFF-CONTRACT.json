@@ -1,0 +1,42 @@
+{
+ "id": "ESC-HANDOFF-CONTRACT",
+ "status": "candidate",
+ "skill": "cinematography",
+ "adopt": "re-implement as handoff_out/handoff_in specs in shotlist.json, checked on both sides of the cut (silhouette_compare, cut_qc)",
+ "source_urls": [
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) BRIEF.md:59-71",
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) shots/act2_car.py:255-317 (T1)",
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) lib/canyon.py:1427-1472; shots/act3_canyon.py:290-292 (T3)",
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) tools/render_queue.py:42-60; shots/act5_desk.py:129-189, 845, 861-883 (T4)",
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) notes/act5.md:225-244; notes/act4.md:131-132",
+  "research/repo_escapement.md ESC-05, section 9 proposal A"
+ ],
+ "license": "MIT, Copyright (c) 2026 Leon Lin (LICENSE; README:62-64). Code reuse allowed only with the copyright and permission notice kept in the copied file; in practice re-implement, because the code targets Blender 5.2/EEVEE/Windows. The project's music and sound effects are NOT MIT (Mixkit / Freesound licences, README:45, 58) and must not be taken.",
+ "accomplishes": "Two shots agree on a measurable shared state at the cut: subject size as a fraction of frame height, spoke count, rotation direction, fill colour, or an identical image (the previous shot's last frame becomes the next shot's texture).",
+ "when_to_use": "Match cuts between an ident's world and its lock-up, or a last frame that becomes the next shot's texture or screen.",
+ "camera": "T1: head-on down the rotation axis on both sides, subject at '~95% of frame height, exactly 6 spokes, rotating CLOCKWISE' (BRIEF.md:61-63); 2A distance D = 0.70*50/(0.95*20.25) so the tyre fills 95 % of frame height (act2_car.py:255-317). T4: camera orthogonal to the print; 5A's first frame shows only the photo's image area filling 16:9 exactly (BRIEF.md:68-70).",
+ "geometry": "T4: 4F's final frame copied to film/renders/photo_temple.png and used as the photo texture in 5A (BRIEF.md:68-70; render_queue.py:42-60).",
+ "timing_easing": "T3: 3E's last 12 frames fully filled with warm tan dust, 4A's first 12 frames fully inside bright warm-white cloud, cross-dissolved (BRIEF.md:59-71). T4: view-transform switch and compositor bypass on 5A frames <= 9.",
+ "lighting_materials": "T4: the photo uses a pure-emission mix ('PhotoBoost') (act5_desk.py:129-189); on 5A frames <= 9 the view transform switches to Standard and the compositor is bypassed so the photo reproduces 4F 1:1 (act5_desk.py:845, 861-883). Measured in the source: YLOW/YAVG/YHIGH 57/114.6/189 for 5A frame 1 against 55/114.1/191 for the 4F source (notes/act5.md:225-244).",
+ "implementation": "Proposed: shotlist.json handoff_out {to, type: match_cut, spec: {subject_height_frac: 0.95, tol: 0.03, rotation: 'cw'}, check: 'silhouette_compare on S1 cut_out vs S2 cut_in'} with a matching handoff_in on the next shot, enforced by a schema test. STARFRAME equivalent (partial): .claude/skills/cinematography/scripts/cut_qc.py measures subject screen-position jump, screen direction, 180-degree side and camera velocity across cuts; shot_rigs.handoff joins camera legs continuously. No written size / direction / image-identity spec with a check at both sides exists yet.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "T1, T3 and T5 have no automated check recorded in the source (INTERPRETATION).",
+  "T3's featureless fill was criticised: 'T3 a flat beige fade, 33 of the first 120 cut frames textureless white' (notes/act4.md:131-132): a fill handoff can read as a fade.",
+  "T4's 1:1 match needed a per-frame view-transform switch (see ESC-NONKEYABLE-HANDLER).",
+  "The source targets Blender 5.2.2, EEVEE 'Next' and Windows (BRIEF.md:95; README:42); its shot and lib code uses 5.x-only API, so it cannot run on Blender 3.6 as written: re-implement, do not copy.",
+  "STARFRAME constraints: Blender 3.6.23 headless, Cycles CPU under nice -n 19 (no GPU); prove at blocking 320x180 then motion 480x270; nothing at or above 1920 px wide or 1080 px high without the Director's recorded approval in gates.json."
+ ],
+ "verified_facts": [
+  "Handoff specs T1-T5 in BRIEF.md:59-71.",
+  "2A framing D = 0.70*50/(0.95*20.25) (act2_car.py:255-317).",
+  "PhotoBoost emission, Standard view transform and compositor bypass on 5A frames <= 9 (act5_desk.py:129-189, 845, 861-883).",
+  "YLOW/YAVG/YHIGH 57/114.6/189 vs 55/114.1/191 (notes/act5.md:225-244)."
+ ],
+ "interpretations": [
+  "No automated check exists for T1, T3, T5.",
+  "A handoff spec with checks at both sides of the cut would catch size and direction mismatches before review."
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "shot": "<production> <shot id>",
+ "purpose": "<one sentence: what this shot must do in the film>",
+ "duration_s": 5,
+ "resolution": "720p",
+ "ratio": "16:9",
+ "recommended_mode": "B1",
+ "unchanged": ["<every identity-critical element, by name>", "camera path, framing and timing of the guide", "object positions"],
+ "authorized_enhancements": ["<environment: sky, atmosphere, floor detail>", "<light quality within the stated direction>"],
+ "lighting_atmosphere": "<direction, colour, contrast, haze; same direction as the Blender proof>",
+ "physical_movement": "<the camera move in words; nothing else moves unless stated>",
+ "start_composition": "<what frame 1 shows>",
+ "end_composition": "<what the last frame shows: the lock-up>",
+ "forbidden": ["redesigning, re-lettering, adding or removing letters", "changing proportions, spacing or colours of the brand", "adding any text or logo", "warping, melting or morphing objects", "cuts", "changing the camera path"]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "CAE-FRAMING-PACING-QC",
+ "status": "candidate",
+ "skill": "cinematography",
+ "adopt": "re-implement as new camera_qc/motion_qc checks SUBJ-FILL, SUBJ-SCALE-RATE, ARRIVAL-STAGGER and NET-APPARENT-ROT",
+ "source_urls": [
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) SKILL.md:22-24, 102-121, 203-208",
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) references/cinematography.md:90-133, 154-156, 187-199",
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) references/camera-moves.md:98-130, 237-276",
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) scripts/anim_lib.py:80-81, 426-467, 559-562, 725-734, 858-870",
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) scripts/recipes/hero_reveal.py:123-152",
+  "research/repo_claude-animation-skill.md A-01, A-13, A-14, A-15, A-16 and section 8 items 6-7"
+ ],
+ "license": "MIT, Copyright (c) 2026 DisturbedMediaGroup (LICENSE:1-11). Code may be adapted only if the copyright and permission notice travel with any substantial portion. Recommended: re-implement in STARFRAME's per-frame LINEAR-bake style rather than copy; if a function is ever copied verbatim, add the MIT notice and record it in references/SOURCES.md.",
+ "accomplishes": "Turns numeric framing and pacing targets into checks: hero fill and headroom, push-in scale rate, a minimum gap between arrivals (camera stop, object stop, highlight, focus land), and the net apparent rotation of subject against camera.",
+ "when_to_use": "At blocking and motion stage of any hero or approach shot, alongside camera_qc and motion_qc. The ident lock-up itself stays governed by silhouette_compare.",
+ "camera": "Hero size 60-80 % of frame height; detail insert 70-110 %; headroom 5-10 % above, 4-8 % below; copy space 30-45 % of width; symmetric centre within 1-2 %, verticals level within 0.2-0.5 deg; dynamic asymmetry centre at 35-42 % or 58-65 % of width; lead room 10-25 %; logo >= 5 % from edges, copy about 10 %; overscan 10-15 % (SKILL.md:102-121). Fill solve D = f*H/(q*s_v), lens = q*s_v*D/H, with s_v the effective vertical sensor = sensor_width*res_y/res_x under HORIZONTAL fit (20.25 mm for 36 mm at 16:9) (anim_lib.py:426-467); defaults hero q = 0.72, detail 0.90, push start 0.55 (anim_lib.py:80-81, 725). Worked: at 85 mm 16:9 the hero distance is 5.83 H, push start 7.63 H (arith.).",
+ "geometry": "Subject height = world bounding-box Z extent (anim_lib.py:559-562), i.e. an upright subject.",
+ "timing_easing": "Slow push-in 3-6 s, +3-8 % of frame height per second, arrive at 65-80 %, hold 0.5-1.5 s; dolly-in 2-4 s, 5-20 % of the start distance per second, final image-size increase 15-40 %; monotonic cubic S: 15-25 % accelerating, 50-70 % near-constant, 15-30 % decelerating, end ease longer than start (camera-moves.md:98-130). Arrival order camera begins -> product follows -> highlight travels -> focus lands -> hold; offsets 3-8 frames; 'nothing starts or stops on exactly the same frame'; moves end 6-12 frames before the cut; hero hold >= 1 s; final lock-up 1.5-3 s (SKILL.md:24, 203-208). hero_reveal stops: orbit 277, push 289, product turn 293.8, focus 301 (arith.). Product rotation 2-4 s, 10-30 deg/s, 20-60 deg total; never rotate product and camera equally in opposite directions (camera-moves.md:264-276).",
+ "lighting_materials": "not specified in source",
+ "implementation": "Proposed checks: SUBJ-FILL (projected bounding-box height at the hero frame 0.60-0.80; headroom 0.05-0.10); SUBJ-SCALE-RATE (push-in growth +3-8 % of frame height per second); ARRIVAL-STAGGER (extend MOT-ORDER with a minimum gap of 3 frames and include camera stop and focus land); NET-APPARENT-ROT (subject yaw rate in camera space: no sign reversal and no dead frame unless intended); a distance_for_fill(size, lens, fill, res, axis) helper using the effective sensor dimension with AUTO fit handled. Today SUBJ-IN-SAFE tests only the projected centre in a 90 % box (lib/starframe/motion.py:215-245), CAM-CROSSING is rotation-only, MOT-ORDER checks order without a gap (motion_qc.py:81-84). STARFRAME equivalent for the fill solve itself: .claude/skills/cinematography/scripts/shot_rigs.py (solve_distance / dolly_in lands a bounding-box fill fraction by bisection) and logo_to_3d.lockup_distance for the lock-up.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "The source solver assumes a flat subject facing the camera at distance D; depth and camera tilt are ignored, and check_framing calls itself 'Rough' and measures to the object origin (anim_lib.py:861-866) (VERIFIED).",
+  "effective_sensor_height treats every fit except VERTICAL as HORIZONTAL (anim_lib.py:439-442); under Blender's AUTO fit a portrait 9:16 frame comes out wrong (INTERPRETATION). Only cameras built by set_camera (forced HORIZONTAL) are safe.",
+  "Inconsistency (VERIFIED): the 'camera' overshoot preset overshoots 1 % while SKILL.md:22 and camera-moves.md:240-241 cap camera settle at 0.5 % of travel.",
+  "The bands are product-film norms, not calibrated on STARFRAME renders; thresholds are proposals.",
+  "STARFRAME constraints: Blender 3.6.23 headless, Cycles CPU under nice -n 19 (no GPU); prove at blocking 320x180 then motion 480x270; nothing at or above 1920 px wide or 1080 px high without the Director's recorded approval in gates.json."
+ ],
+ "verified_facts": [
+  "Composition table: hero 60-80 %, detail 70-110 %, headroom 5-10 % / 4-8 %, copy space 30-45 %, centre within 1-2 %, verticals 0.2-0.5 deg, asymmetry 35-42 % / 58-65 %, lead room 10-25 %, safe 5 % / 10 %, overscan 10-15 % (SKILL.md:102-121).",
+  "D = f*H/(q*s_v) (anim_lib.py:459); lens = q*s_v*D/H (:467); s_v = 20.25 mm for 36 mm at 16:9 under HORIZONTAL fit (:426-442).",
+  "Push-in and dolly-in rate numbers (camera-moves.md:98-130).",
+  "Arrival-stagger rule: offsets 3-8 frames, end 6-12 frames before the cut, hold >= 1 s, lock-up 1.5-3 s (SKILL.md:24, 203-208; cinematography.md:187-199).",
+  "Never rotate product and camera equally in opposite directions: reflections and background parallax 'describe contradictory motions' (camera-moves.md:264-276)."
+ ],
+ "interpretations": [
+  "AUTO sensor fit breaks the source's portrait framing.",
+  "The source assumes an upright subject; a lettering lock-up is better solved by STARFRAME's ray_align."
+ ]
+}

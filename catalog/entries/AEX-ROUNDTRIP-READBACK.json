@@ -1,0 +1,39 @@
+{
+ "id": "AEX-ROUNDTRIP-READBACK",
+ "status": "candidate",
+ "skill": "film-quality-production",
+ "adopt": "re-implement independently as a plan-vs-evaluated read-back check after bl.bake (idea only from repo B)",
+ "source_urls": [
+  "https://github.com/epol1/cc-mcp-public (commit cc7ec2b0fdda98524d7d236ee3c814f4a7b5e2a0) tests/integration/roundtrip.ts:52-77, 92-120",
+  "https://github.com/epol1/cc-mcp-public (commit cc7ec2b0fdda98524d7d236ee3c814f4a7b5e2a0) README.md:312",
+  "https://github.com/solomondivyananth/aftereffects-mcp (commit 2ed42650a435f7401bce25e69df6880894d68bcb) mcp/ae-mcp.js:341; README.md:276-277 (write tools return before/after values)",
+  "research/after_effects_integration.md sections 6 and 9"
+ ],
+ "license": "Repo B (epol1/cc-mcp-public): no licence (GitHub API none, no LICENSE/COPYING, package.json 'private': true): all rights reserved, ideas only; its code, docs and examples must never be copied into STARFRAME. Repo A (solomondivyananth/aftereffects-mcp): MIT, Copyright (c) 2026 Solomon Divyananth.",
+ "accomplishes": "Round-trip discipline: write the intended values, read back what the host actually holds, and compare per field with stated tolerances (times, values, ease influence and speed).",
+ "when_to_use": "After building any keyed scene in Blender and before rendering: compare evaluated F-curves and transforms with motion_plan.py's intent.",
+ "camera": "not specified in source",
+ "geometry": "not specified in source",
+ "timing_easing": "Repo B tolerances: layer count, order and names; in/out within 1e-3 s; static values rel. tol 2e-3; key times 1e-3 s; key values 2e-3; ease influence +-0.6; 1D speed +-2 % (roundtrip.ts:52-77, 92-120). The README claims 652 properties (README.md:312).",
+ "lighting_materials": "not specified in source",
+ "implementation": "Proposed, written from scratch (no repo-B code): after bl.bake, read back the evaluated values per frame and compare them with the plan dicts the rigs return (camera_rigs, shot_rigs, motion_plan), with per-field tolerances, recorded as new AE-ROUNDTRIP-style check IDs (to be defined). Related STARFRAME pieces: the rigs return per-frame plans and lib/starframe/bl.py export_track evaluates scene state per frame, but no plan-vs-readback comparison exists.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "Repo B has no licence: ideas only.",
+  "Repo A's before/after values are not an automated round-trip test; none was found in the files read.",
+  "Tolerances are in AE units (seconds, AE values, influence %) and must be re-derived for Blender.",
+  "The 652-property figure is a README claim, not checked.",
+  "Security HIGH for both repos as shipped (repo B: model-written TSX runs as Node, generic eval endpoint, no project guard); never install them for this idea.",
+  "Neither repository can run on this Mac: After Effects is not installed, AE 27+ requires Apple silicon (Adobe announcement, 27 Jul 2026) and the 4th-gen Intel CPU is below AE 26.x's reported 6th-gen minimum (UNVERIFIED page); repo B is Windows-only. Any AE use is a Director decision behind gates G1-G6."
+ ],
+ "verified_facts": [
+  "roundtrip.ts builds scenes, re-reads them with inspect detail:'full' and compares with the listed tolerances (roundtrip.ts:52-77, 92-120).",
+  "Repo A write tools return before/after values (README.md:276-277; ae-mcp.js:341).",
+  "Repo B: no licence; Windows 10/11 only."
+ ],
+ "interpretations": [
+  "The discipline transfers directly to Blender: read evaluated F-curves after building and compare them with motion_plan.py's intent."
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "source_urls": [
+  "STARFRAME (this repository), supplement directive Part C, 20 Nov 2026"
+ ],
+ "license": "STARFRAME original: written in this repository for STARBOY MOVIES / HOME MADE PRODUCTIONS; no third-party code copied",
+ "status": "proof_rendered",
+ "verified_facts": [],
+ "interpretations": [],
+ "id": "SF-CAM-CUT-MATCH",
+ "skill": "cinematography",
+ "adopt": "candidate rig; generic test set only",
+ "accomplishes": "Matched cut (screen direction and line side kept) (original Blender Python rig, supplement Skill 3).",
+ "when_to_use": "Connected camera direction for ident shots; choose per beat in PLAN.md.",
+ "camera": "See recipe in .claude/skills/cinematography/references/ and shot_rigs.py.",
+ "geometry": "neutral_set.py generic set (no client material).",
+ "timing_easing": "min-jerk / eased ends measured by camera_qc (values in evaluation).",
+ "lighting_materials": "clay, blocking stage",
+ "implementation": "shot_rigs.py + camera_plot.py + cut_qc.py; demos/run_camera_suite.py (built by the camera-choreographer agent, re-verified: 46/46 tests pass on re-run 20 Nov 2026).",
+ "script": ".claude/skills/cinematography/scripts/shot_rigs.py",
+ "demo_render": "demos/renders/cinematography/cut_match/review/review.mp4",
+ "evaluation": "MEASURED camera_qc / cut_qc (blocking 320x180 clay, every frame, load 180-330): PASS both cameras: CUT-POS-JUMP 1.7e-7, CUT-SCREEN-DIR 1, CUT-LINE-SIDE 1; crossed control FAILS SCREEN-DIR and LINE-SIDE; 679.8 s, 4.62 s/frame. Camera-path plots in the same folder. Normal-speed review.mp4 built at 24 fps; NOT yet watched at normal speed by anyone (my review used every-frame strips and contact sheets, which do not count).",
+ "limitations": [
+  "Blocking stage only (no blur, no lighting).",
+  "Cut thresholds are practice values.",
+  "CAM-ACCEL-KICK misses kicks spread over several frames.",
+  "OBSERVED weakness: a stub overlaps the runner on the cut frame"
+ ]
+}

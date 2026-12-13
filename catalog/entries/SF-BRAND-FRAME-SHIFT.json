@@ -1,0 +1,26 @@
+{
+ "source_urls": [
+  "STARFRAME (this repository), supplement directive Part C, 20 Nov 2026"
+ ],
+ "license": "STARFRAME original: written in this repository for STARBOY MOVIES / HOME MADE PRODUCTIONS; no third-party code copied",
+ "status": "proof_rendered",
+ "verified_facts": [],
+ "interpretations": [],
+ "id": "SF-BRAND-FRAME-SHIFT",
+ "skill": "studio-identity-typography",
+ "adopt": "adopt: required wherever a brand framing rule exists",
+ "accomplishes": "Frames the lock-up exactly where the brand rule puts the logo (HOME MADE: logo box 158,159,1600,800 at 1920x1080) using camera lens shift, which keeps the ray-aligned extrusion exact.",
+ "when_to_use": "Every lock-up with a recorded framing rule.",
+ "camera": "lens shift x/y = box offset / max(frame w, h); horizontal sensor fit.",
+ "geometry": "frame_width_m scaled so the logo box spans its pixel width.",
+ "timing_easing": "n/a",
+ "lighting_materials": "n/a",
+ "implementation": "logo_to_3d.brand_frame_data + frame_brand; brand_frame_ref.py and trace_ref.py make matching references.",
+ "script": ".claude/skills/studio-identity-typography/scripts/logo_to_3d.py",
+ "demo_render": "productions/bench_homemade/stages/motion/c1_letter_arrival_v2/final_mask_1600.png",
+ "evaluation": "MEASURED: final frames at the brand box pass silhouette vs trace references at 1600x900 (letters IoU 0.984, emblem 0.991, reel 0.990). QC only (still).",
+ "limitations": [
+  "No dedicated unit test for the shift arithmetic yet.",
+  "c1 v1 used the centred default box instead of the brand rule."
+ ]
+}

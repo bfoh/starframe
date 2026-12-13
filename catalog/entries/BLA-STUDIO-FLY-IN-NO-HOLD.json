@@ -1,0 +1,38 @@
+{
+ "id": "BLA-STUDIO-FLY-IN-NO-HOLD",
+ "status": "rejected",
+ "skill": "studio-identity-typography",
+ "adopt": "reject: studio fly-in whose end frame never holds (text drifts, icon spins, camera keeps pushing); motion blur forced off",
+ "source_urls": [
+  "https://github.com/plastdrake/blend-logo-anim-creator (commit cc93323fca6ccd3253f6924a5b62e4f645588aaa) style_studio.py:55-111 (56, 69-70, 85-86, 106-110)",
+  "https://github.com/plastdrake/blend-logo-anim-creator (commit cc93323fca6ccd3253f6924a5b62e4f645588aaa) operators.py:8-11",
+  "https://github.com/plastdrake/blend-logo-anim-creator (commit cc93323fca6ccd3253f6924a5b62e4f645588aaa) scene_setup.py:185-188",
+  "research/repo_blend-logo-anim-creator.md BLA-12 and section 9 'Reject'"
+ ],
+ "license": "MIT, Copyright (c) 2026 Sebastian Svensson (blender_manifest.toml:14-16 'SPDX:MIT'; __init__.py:1; relicensed to MIT per CHANGELOG.md:9-11). Keep the copyright and permission notice in any copied file; re-implementation preferred because the add-on targets Blender 4.2-5.x.",
+ "accomplishes": "The text flies in from -fly_dist (12) with -18 deg yaw, lands at f_hit 32, pops at 38 and settles at 55; the icon spins 720 deg LINEAR until frame_end; the camera rig pushes from y -2.5 to 0 until frame_end.",
+ "when_to_use": "Never as an ident structure.",
+ "camera": "Rig push from y -2.5 to 0 until frame_end, SINE (style_studio.py:106-110); camera at (1, -12.5, 2.8) on a rig empty.",
+ "geometry": "fly_dist 12; text drifts to TEXT_Z + 0.12 at frame_end (style_studio.py:69-70).",
+ "timing_easing": "f_hit, f_settle = 32, 55 fixed, not scaled with frame_end (style_studio.py:56); operators._impact_frame returns 32 for STUDIO regardless of length (operators.py:8-11); icon 720 deg LINEAR to frame_end (:85-86). Motion blur forced OFF: 'fast fly-ins streak with motion blur; keep it off' (scene_setup.py:185-188).",
+ "lighting_materials": "Glow and ember look (Fog Glow + Bloom, volume box, smoke cards): not adopted.",
+ "implementation": "Do not import. STARFRAME: identity first; the end frame must match the logo (.claude/skills/studio-identity-typography/scripts/silhouette_compare.py) and hold still (letter_qc LA-HOLD >= 1.5 s); motion stage keeps a 180-degree shutter.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: rejected on the audit's evidence; nothing was built or rendered in STARFRAME.",
+ "limitations": [
+  "REJECTED: there is no still hold. The text drifts to the last frame, the icon keeps spinning and the camera keeps pushing (VERIFIED style_studio.py:69-70, 85-86, 106-110), so the end frame never equals the framed rest composition and fails identity-first (INTERPRETATION).",
+  "Timings do not scale with duration (VERIFIED).",
+  "Turning motion blur off trades realism for legibility; STARFRAME keeps a 180-degree shutter and limits speed instead (INTERPRETATION).",
+  "Director: 'Avoid generic spinning logos' (STARBOY audit, as cited in research/repo_claude-animation-skill.md A-09)."
+ ],
+ "verified_facts": [
+  "Fly-in numbers and fixed f_hit/f_settle 32/55 (style_studio.py:55-111).",
+  "Icon spins 720 deg to frame_end; text drifts +0.12; camera pushes to frame_end.",
+  "Motion blur forced off (scene_setup.py:185-188)."
+ ],
+ "interpretations": [
+  "The end frame never matches the rest composition.",
+  "Speed limits, not removing blur, solve streaking."
+ ]
+}

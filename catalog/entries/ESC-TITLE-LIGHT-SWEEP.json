@@ -1,0 +1,44 @@
+{
+ "id": "ESC-TITLE-LIGHT-SWEEP",
+ "status": "candidate",
+ "skill": "cinematic-lighting-vfx",
+ "adopt": "re-implement as lighting_rigs.metal_sweep: mirror-scaled reflected strip + raking spot + hold card, with a glint-travel check (merges blend-logo-anim-creator BLA-09)",
+ "source_urls": [
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) shots/act1_gears.py:804-814, 834-897 (lights 837-867, world 869-878, exposure 880-884, camera 886-896)",
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) edit/edl.json (6A cut in = 13)",
+  "https://github.com/plastdrake/blend-logo-anim-creator (commit cc93323fca6ccd3253f6924a5b62e4f645588aaa) fx.py:123-161; tools/smoke_test.py:116-121",
+  "research/repo_escapement.md ESC-08, section 9 proposal E",
+  "research/repo_blend-logo-anim-creator.md BLA-09"
+ ],
+ "license": "MIT, Copyright (c) 2026 Leon Lin (LICENSE; README:62-64). Code reuse allowed only with the copyright and permission notice kept in the copied file; in practice re-implement, because the code targets Blender 5.2/EEVEE/Windows. The project's music and sound effects are NOT MIT (Mixkit / Freesound licences, README:45, 58) and must not be taken. The invisible-sweep variant comes from blend-logo-anim-creator: MIT, Copyright (c) 2026 Sebastian Svensson (keep the notice if anything is copied).",
+ "accomplishes": "A machined-metal word revealed by light rather than motion: a reflected strip crosses the faces, a raking spot grazes the bevels, a hold card fills the faces after the sweep, then everything dies to black. BLA-09 variant: an invisible area light so 'nothing renders, but the metallic surfaces catch a moving highlight'.",
+ "when_to_use": "The lock-up beat of an ident with metallic letters (STARBOY MOVIES gold lettering).",
+ "camera": "Frontal 85 mm; title fills 64 % of frame width: d = W/(0.64*36/85) (act1_gears.py:811-812); camera drifts p0 (-0.62, -d-0.35, 0.03) -> p1 (0.2, -d, 0), 'yaw drift (~7 deg -> ~2 deg) so the extruded sides and bevels catch the strip' (:886-889); focus racks from the gears behind (d+1.9) to the title by frame 18 (:891); f-stop 2.0 -> 1.4 over frames 16-26 (:894-896).",
+ "geometry": "Extruded, bevelled metal title (see ESC-MESH-BEVEL-MITER). Strip x-travel scaled to the mirror geometry: k_ = (2d+1.2)/d so the mirror reflection spans the word (:837-846).",
+ "timing_easing": "Render-local frames (6A cut in = 13): SweepStrip energy (12,0) (16,140) (40,140) (44,110) (56,110) (64,0), x travels +-0.62*W*k_ over 16->40 BEZIER; Sweep spot (13,0) (18,120) (40,120) (46,30) (56,30) (64,0), travels +-0.65*W over 16->40; HoldCard (36,0) (44,42) (56,42) (64,0); Key (10,0) (24,30) (40,60) (56,60) (64,0); cool rim (1,25) (56,50) (64,0); exposure keyed 0 -> -8 EV over 56->66, 'fully black by cut out 66' (:837-884). BLA-09: x -6.0 -> 6.5 between f_start and f_end (SINE IN); energy 0 at f_start, E at f_start+4, E at f_end, 0 at f_end+10 (fx.py:131-160).",
+ "lighting_materials": "SweepStrip AREA 0.22 x 3.0 m behind the camera, diffuse_factor 0.25; Sweep SPOT 26 deg, blend 0.7, raking; HoldCard AREA 2.2 x 0.5, diffuse_factor 0.2; Key AREA warm (1, 0.64, 0.32); cool rim (0.45, 0.75, 1.0); world behind lit from behind-left and grazing, 'only tooth edges / rims glint, faces stay dark'; a haze sheet separates title from world (:837-878). Material: anisotropic brass, anisotropy 0.6 (:804-809); the rule beneath rougher so 'its glint stays < 0.75' (:814). BLA-09: AREA square 2.0 m at y = -4, z = 1.4 (fx.py:131-160).",
+ "implementation": "Proposed lighting_rigs.metal_sweep(...) and a recipe in cinematic-lighting-vfx/references/: an analytic mirror-reflection strip whose x-travel is scaled by (2d + offset)/d, a raking spot, a hold card and a die-to-black over the last 10-16 frames, all keyed per frame. Proving checks: light_qc LIGHT-CLIP at the sweep's peak frame; a new 'glint travel' measurement (the peak-luma column moves monotonically across the word); a structural test that the sweep is a LIGHT not visible to the camera. Prove first at blocking/motion stage in Cycles CPU. STARFRAME has static pieces only: .claude/skills/cinematic-lighting-vfx/scripts/looks.py face_glint (one light placed by mirror geometry for a chosen screen point) and face_card; there is no moving sweep in lighting_rigs.py.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "diffuse_factor is EEVEE-specific (act1_gears.py:841) (VERIFIED); in Cycles the strip is a real light and its reflection on mirror-like faces will also show in glossy bounces (INTERPRETATION).",
+  "The numbers are tuned for that title size (INTERPRETATION).",
+  "BLA-09's travel is not scaled to the mirror geometry and nothing checks that the glint actually crosses the letters (INTERPRETATION).",
+  "Any die-to-black must come after the lock-up has held still for its measured hold (letter_qc LA-HOLD); the end frame must still match the logo (INTERPRETATION applying STARFRAME's identity-first rule).",
+  "The source targets Blender 5.2.2, EEVEE 'Next' and Windows (BRIEF.md:95; README:42); its shot and lib code uses 5.x-only API, so it cannot run on Blender 3.6 as written: re-implement, do not copy.",
+  "STARFRAME constraints: Blender 3.6.23 headless, Cycles CPU under nice -n 19 (no GPU); prove at blocking 320x180 then motion 480x270; nothing at or above 1920 px wide or 1080 px high without the Director's recorded approval in gates.json."
+ ],
+ "verified_facts": [
+  "Light table, energies and frames (act1_gears.py:837-867).",
+  "d = W/(0.64*36/85) (act1_gears.py:811-812); yaw drift ~7 -> ~2 deg (:886-889); f/2.0 -> 1.4 over 16-26 (:894-896).",
+  "Exposure 0 -> -8 EV over 56->66 (:880-884).",
+  "Anisotropic brass 0.6 (:804-809).",
+  "BLA-09 invisible area light: 2.0 m at y -4, z 1.4, x -6.0 -> 6.5, SINE IN, energy keys (fx.py:123-161); smoke test asserts the sweep is a LIGHT (smoke_test.py:116-121)."
+ ],
+ "interpretations": [
+  "Glossy bounces will show the strip in Cycles.",
+  "Numbers are specific to the source's title size.",
+  "The mirror-scaled travel is what makes the glint span the word; BLA's fixed travel does not guarantee it."
+ ]
+}

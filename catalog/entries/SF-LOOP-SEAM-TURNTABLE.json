@@ -1,0 +1,27 @@
+{
+ "source_urls": [
+  "STARFRAME (this repository), supplement directive Part C, 20 Nov 2026",
+  "Idea from https://github.com/kevinbadi/blender-skills (no licence: idea re-implemented, no code copied; see BSK-LOOP-SEAM)"
+ ],
+ "license": "STARFRAME original: written in this repository for STARBOY MOVIES / HOME MADE PRODUCTIONS; no third-party code copied (idea from an unlicensed repo, re-implemented)",
+ "status": "implemented",
+ "verified_facts": [],
+ "interpretations": [],
+ "id": "SF-LOOP-SEAM-TURNTABLE",
+ "skill": "studio-identity-typography",
+ "adopt": "internal inspection loops only",
+ "accomplishes": "360 deg inspection loop with no repeated frame at the seam: frames 1..N rendered, pose N+1 == pose 1.",
+ "when_to_use": "Internal geometry inspection or an end-card idle; never the ident lock-up.",
+ "camera": "any (inspection camera)",
+ "geometry": "n/a",
+ "timing_easing": "linear 360/N deg per frame",
+ "lighting_materials": "n/a",
+ "implementation": "emblem_reveal.loop_turntable; demo_emblem_reveal --opt loop=N",
+ "script": ".claude/skills/studio-identity-typography/scripts/emblem_reveal.py",
+ "demo_render": "none",
+ "evaluation": "Not rendered yet. QC none.",
+ "limitations": [
+  "No seam assertion test yet.",
+  "Not rendered."
+ ]
+}

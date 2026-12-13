@@ -1,0 +1,38 @@
+{
+ "id": "ESC-LUMA-KEY-TRANSITION",
+ "status": "candidate",
+ "skill": "cinematography",
+ "adopt": "re-implement as an optional luma-keyed dissolve in the conform step, with an eased t, measured on the conformed output",
+ "source_urls": [
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) tools/edit.py:279-351, 354-380 (luma at 362-366, t at 357)",
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) tools/make_edl.py (PLAN: 3E->4B tr_in luma 12 frames + cloudify 0.85)",
+  "research/repo_escapement.md ESC-06"
+ ],
+ "license": "MIT, Copyright (c) 2026 Leon Lin (LICENSE; README:62-64). Code reuse allowed only with the copyright and permission notice kept in the copied file; in practice re-implement, because the code targets Blender 5.2/EEVEE/Windows. The project's music and sound effects are NOT MIT (Mixkit / Freesound licences, README:45, 58) and must not be taken. edit.py is plain numpy + ffmpeg; if mix_transition is ever copied, keep the MIT notice in the copied file.",
+ "accomplishes": "The incoming shot appears through its own highlights first ('bright areas of B appear first', e.g. dust -> cloud), which reads as organic rather than as a flat crossfade.",
+ "when_to_use": "Cloud or beam -> logo reveals where a soft transition is wanted; an option, not a default.",
+ "camera": "not specified in source",
+ "geometry": "not specified in source",
+ "timing_easing": "m = smoothstep(1-1.6t, 1-1.6t+0.35, blur(luma(B), 6)) (edit.py:362-366); used on 3E->4B as tr_in luma over 12 frames plus 'cloudify' 0.85. t is linear unless the caller eases it (edit.py:357).",
+ "lighting_materials": "Keyed on the incoming shot's own luma (blur radius 6); the outgoing clip borrows its tail handle and the incoming clip its head handle (edit.py:279-351).",
+ "implementation": "Proposed: a numpy transition in the editor-audio conform step driven by edl.json tr_in {type: 'luma', frames}, with t eased by a STARFRAME curve; measured on the conformed frames with video_motion and reviewed at normal speed with review_pack. Not in STARFRAME.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "Applied on display-referred 16-bit PNG after AgX, not in linear light (INTERPRETATION).",
+  "t is linear unless eased by the caller (VERIFIED edit.py:357; caller INTERPRETATION).",
+  "A post transition is invisible to scene-level QC; it must be measured on the conformed output.",
+  "Needs the handle frames rendered (see ESC-SHOTLIST-EDL, ESC-RENDER-QUEUE).",
+  "STARFRAME constraints: Blender 3.6.23 headless, Cycles CPU under nice -n 19 (no GPU); prove at blocking 320x180 then motion 480x270; nothing at or above 1920 px wide or 1080 px high without the Director's recorded approval in gates.json."
+ ],
+ "verified_facts": [
+  "Edit-time transitions: dissolve, whiteout, luma, diag (edit.py:354-380).",
+  "Luma mask formula (edit.py:362-366).",
+  "Handles borrowed from both clips (edit.py:279-351)."
+ ],
+ "interpretations": [
+  "Reads as organic rather than a flat crossfade.",
+  "Useful for cloud/beam -> logo reveals."
+ ]
+}

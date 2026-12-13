@@ -1,0 +1,35 @@
+{
+ "source_urls": [
+  "STARFRAME (this repository), supplement directive Part C, 20 Nov 2026"
+ ],
+ "license": "STARFRAME original: written in this repository for STARBOY MOVIES / HOME MADE PRODUCTIONS; no third-party code copied",
+ "status": "proof_rendered",
+ "verified_facts": [
+  "v1 orthographic FRONT-WALLS 0.059 was the ray_align flare, not the bevel (A/B: 0.053 vs 0).",
+  "Ring off at f79: 0 clipped px (single-light A/B); the strips mirrored into the flat fronts mid-turn.",
+  "v5 yaw from the track: f1 -110, f46 -90, f66 -64 deg: the emblem sat near edge-on for the first 2.5 s.",
+  "Keying a linked emission input does nothing: face card A/B hide 0.274 -> 0.004 p99.9 at f1."
+ ],
+ "interpretations": [
+  "-110 deg start shows the back first; whether that suits the brand is the Director's call."
+ ],
+ "id": "SF-EMBLEM-TURNTABLE-REVEAL",
+ "skill": "studio-identity-typography",
+ "adopt": "candidate for HOME MADE roof/gold-reel reveal and STARBOY ring rotation",
+ "accomplishes": "A multi-part emblem with per-part depth turns out of darkness about its centre (-110 deg to 0, min-jerk), showing thickness and a designed back, and comes to rest exactly at the ray-aligned lock-up.",
+ "when_to_use": "Monumental emblem reveal (supplement Skill 2). Needs a designed back (rear finish checked) because the rear is seen.",
+ "camera": "85 mm brand-framed lock-up camera; camera_settle yaw 0, pitch -6 deg, distance x1.08, min_jerk to frame 144; hold 144-180.",
+ "geometry": "emblem_reveal.build_parts: depths reel/play 0.06 H, roof/chimney 0.05 H, side arc 0.04 H; rim-only bevel min(0.6 % H, 0.25 x stroke); fronts coplanar on y=0 so ray_align keeps the lock-up exact (backs scaled 0.71-1.06 %, recorded in ray_align_flare.json).",
+ "timing_easing": "turntable frames 1-144, yaw -180 -> 0 deg (v2-v5: -110) min_jerk, hold 144-180 (1.5 s); rig and world rise from black over f1-40 (min_jerk); strip ring ramps in over f100-144; the turn light (glossy-only world band) rises f1-40 and falls to 30 % by f144.",
+ "lighting_materials": "Skill 5 title_light_rig (ring 50 W, card 0.2, glint 2 W, no pool, no rims). v2/v3 clipped mid-turn (2,739 / 2,430 px): the flat fronts mirrored the strip ring. v4 ramped the ring in late (max 1 px) but the turn went dark (p99.9 0.067). v5 added a warm band seen only by glossy rays (turn_env 0.5). v6 keeps 30 % of it at the lock-up (env_hold) and raises every rig light, emitter and the world from black (rise_in; emitters keyed through looks.keyable_input).",
+ "implementation": "emblem_reveal.py (build_parts, pivot, turntable, inspection, loop_turntable); demo_emblem_reveal.py (variant=flat, look=rig, rim, ring_ramp, turn_env, env_in, env_hold, env_sweep, rise_in, yaw_from, stills); QC view_qc.py, sequence_light_qc.py.",
+ "script": ".claude/skills/studio-identity-typography/scripts/emblem_reveal.py",
+ "demo_render": "productions/bench_homemade/stages/motion/c2_emblem_reveal_v6/review/review.mp4",
+ "evaluation": "MEASURED c2 v6 (480x270, 180 frames, 714.6 s, 3.22 s/frame with other renders running): view_qc 6/6 PASS; silhouette 1600x900 IoU 0.9914 PASS; camera_qc, motion_qc PASS; light_qc --gold f180 PASS (CLIP 0, HIGHLIGHTS 0.163, FORM 0.447, SEPARATION 0.504, HUE 45.2, SAT 0.511); sequence_light_qc PASS (SEQ-CLIP 2.3e-5, SEQ-LEGIBLE 0.498, SETTLE 0). Within 20 deg of edge-on: 18 frames (f64-81; v5 61 frames f1-61). Subject mean luma f1 0.002 (black), f40 0.356 (v5 0.033); drop over the settle f118->f142 15 % (v5 27 %). Critic history: v4 'a dark smudge then a fade-up'; v5 'detached floating glints for 2.75 s, the back never shown'. Not watched at normal speed by the Director.",
+ "limitations": [
+  "reel.001 GEO-SELF-INTERSECT (3 cap/bevel face pairs) in every version.",
+  "Showing the mirrored back first is a brand decision for the Director.",
+  "Open critic notes from v5: flat, even gold face f85-115; turn packed into about 1.2 s; about 2 s creep into the lock-up.",
+  "Tested on HOME MADE only; untested on the STARBOY ring; 480x270 only."
+ ]
+}

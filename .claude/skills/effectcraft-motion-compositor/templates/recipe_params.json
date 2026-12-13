@@ -1,0 +1,271 @@
+{
+ "_note": "Parameters of the six rendered demo recipes (build_recipes.py r01-r06). Demo values, not approved brand templates. Times in seconds, positions in comp pixels (960x540).",
+ "R01_metallic_highlight": {
+  "effect": "ec.generate.cclightsweep",
+  "values": {
+   "direction": -30,
+   "width": 60,
+   "sweepIntensity": 10,
+   "edgeIntensity": 12,
+   "lightColor": [
+    1,
+    0.88,
+    0.7,
+    1
+   ]
+  },
+  "keys": {
+   "effects/#1/center": [
+    [
+     0.25,
+     [
+      -150,
+      270
+     ]
+    ],
+    [
+     1.6,
+     [
+      1110,
+      270
+     ]
+    ]
+   ]
+  },
+  "qc": {
+   "clip_inside_max": 0.01
+  }
+ },
+ "R02_typography_reveal": {
+  "text": {
+   "size": 96,
+   "tracking": 120,
+   "fill": "#F7F6F2",
+   "position": [
+    480,
+    290
+   ]
+  },
+  "wipe": {
+   "effect": "ec.transition.linearwipe",
+   "angle": 270,
+   "feather": 60,
+   "completion": [
+    [
+     0.2,
+     100
+    ],
+    [
+     1.3,
+     0
+    ]
+   ]
+  },
+  "opacity": [
+   [
+    0.2,
+    0
+   ],
+   [
+    0.9,
+    100
+   ]
+  ],
+  "position": [
+   [
+    0.2,
+    [
+     480,
+     298
+    ]
+   ],
+   [
+    1.4,
+    [
+     480,
+     290
+    ]
+   ]
+  ],
+  "qc": {
+   "end_vs_static_max_levels": 0
+  }
+ },
+ "R03_atmosphere": {
+  "haze": {
+   "color": "#1A2A5C",
+   "opacity": 22,
+   "matte": "mist luma"
+  },
+  "toplight": {
+   "effect": "ec.generate.gradientramp",
+   "startColor": [
+    0.55,
+    0.6,
+    0.75,
+    1
+   ],
+   "end": [
+    0.5,
+    0.6
+   ],
+   "blend": "Screen",
+   "opacity": 12
+  },
+  "qc": {
+   "subject_contrast_min": 0.9
+  }
+ },
+ "R04_brand_lockup": {
+  "emblem": {
+   "kind": "rounded",
+   "size": [
+    240,
+    110
+   ],
+   "stroke": "#E7AF55",
+   "strokeWidth": 5,
+   "position": [
+    480,
+    150
+   ],
+   "scale": [
+    [
+     0,
+     94
+    ],
+    [
+     0.9,
+     100
+    ]
+   ],
+   "opacity": [
+    [
+     0,
+     0
+    ],
+    [
+     0.6,
+     100
+    ]
+   ]
+  },
+  "wordmark": {
+   "size": 84,
+   "tracking": 100,
+   "position": [
+    480,
+    360
+   ],
+   "wipe_completion": [
+    [
+     0.5,
+     100
+    ],
+    [
+     1.4,
+     0
+    ]
+   ]
+  },
+  "support": {
+   "size": 24,
+   "tracking": 400,
+   "position": [
+    480,
+    425
+   ],
+   "opacity": [
+    [
+     1.2,
+     0
+    ],
+    [
+     1.8,
+     100
+    ]
+   ]
+  },
+  "highlight": {
+   "on": "Wordmark_pre",
+   "direction": -25,
+   "width": 40,
+   "sweepIntensity": 40,
+   "edgeIntensity": 50,
+   "center": [
+    [
+     1.8,
+     [
+      150,
+      340
+     ]
+    ],
+    [
+     2.6,
+     [
+      810,
+      340
+     ]
+    ]
+   ]
+  }
+ },
+ "R05_grade": {
+  "adjustment": [
+   {
+    "effect": "ec.color.curves",
+    "values": {
+     "rgb": "0,0 0.2,0.18 0.8,0.82 1,1"
+    }
+   },
+   {
+    "effect": "ec.stylize.ccvignette",
+    "values": {
+     "amount": 12
+    }
+   }
+  ],
+  "qc": {
+   "swatch_dE2000_max": 3.0
+  }
+ },
+ "R06_portal_transition": {
+  "matte": {
+   "kind": "rounded",
+   "size": [
+    192,
+    108
+   ],
+   "scale": [
+    [
+     0.5,
+     0
+    ],
+    [
+     1.25,
+     560
+    ]
+   ]
+  },
+  "clipB": "precomp",
+  "matte_kind": "alpha"
+ },
+ "TestC_tipsy_finish": {
+  "adjustment": [
+   {
+    "effect": "ec.color.curves",
+    "values": {
+     "rgb": "0,0 0.06,0.05 0.6,0.70 0.9,0.95 1,1",
+     "red": "0,0 0.6,0.615 1,1",
+     "blue": "0,0 0.6,0.585 1,1"
+    }
+   },
+   {
+    "effect": "ec.stylize.ccvignette",
+    "values": {
+     "amount": 12
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MAE-RESTRAINED-GLOW",
+ "status": "candidate",
+ "skill": "cinematic-lighting-vfx",
+ "adopt": "idea only: already covered by title_comp.py controlled bloom (FOG_GLOW, high threshold) gated by light_qc",
+ "source_urls": [
+  "https://maeditz.com/rgb-glitch-logo-after-effects-template/ (L3 'deep glow')",
+  "https://maeditz.com/3d-neon-glass-logo-reveal-after-effects-template/ (L5 neon)",
+  "research/maeditz.md sections 3.8 and 5 item 5"
+ ],
+ "license": "Do not use the files. maeditz states no licence for any template; the originals are paid Videohive items under the Envato Regular/Extended licence, whose Regular clause 8 says 'You can't re-distribute the Item as stock, in a tool or template, or with source files' (https://videohive.net/licenses/terms/regular). The maeditz downloads (file lockers, '<VideohiveID>-...-ShareAE.com.zip') are very likely unlicensed re-hosts (INFERRED). Nothing was downloaded; only ADVERTISED one-line descriptions and general craft knowledge were used, and the idea is rebuilt from scratch.",
+ "accomplishes": "A touch of bloom only on the sweep's peak highlights, from a high threshold, so the glow adds value without washing out the metal.",
+ "when_to_use": "Look-dev of a metal lock-up, after the light sweep reads correctly without glow.",
+ "camera": "not specified in source",
+ "geometry": "not specified in source",
+ "timing_easing": "not specified in source",
+ "lighting_materials": "GENERAL CRAFT KNOWLEDGE: AE glow by stacking native Glow effects at increasing radius and decreasing intensity, or the paid Deep Glow plugin; restraint comes from a high threshold so only highlights bloom. Blender 3.6 form: compositor Glare node (Fog Glow or Streaks) with a high threshold, gated by light_qc LIGHT-CLIP.",
+ "implementation": "STARFRAME equivalent: .claude/skills/cinematic-lighting-vfx/scripts/title_comp.py (controlled bloom = Glare FOG_GLOW with a scene-linear threshold, a bloom-off reference branch used by light_qc --ref for legibility, and an over-glow negative-control branch, all from one render).",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "Over-glow and neon are rejected clichés (MAE-GLITCH-FLARE-OVERGLOW): anything more than a touch washes out the metal and fails LIGHT-CLIP.",
+  "Deep Glow is a paid plugin: not used.",
+  "Evidence is thin ADVERTISED marketing copy, returned as model-written summaries by WebFetch (quotes short, not checked against raw HTML); no motion was seen.",
+  "Never download or open the maeditz files.",
+  "STARFRAME constraints: Blender 3.6.23 headless, Cycles CPU under nice -n 19 (no GPU); prove at blocking 320x180 then motion 480x270; nothing at or above 1920 px wide or 1080 px high without the Director's recorded approval in gates.json."
+ ],
+ "verified_facts": [
+  "No claim in research/maeditz.md is marked VERIFIED: it labels evidence ADVERTISED (seller's words, unverified), INFERRED or GENERAL CRAFT KNOWLEDGE. No .aep, timeline, keyframe, curve or preview video was opened or watched."
+ ],
+ "interpretations": [
+  "ADVERTISED: 'deep glow' lines and circles (L3); neon and glow (L5; Best-15 #7).",
+  "GENERAL CRAFT KNOWLEDGE: stacked Glow / Deep Glow; restraint from a high threshold.",
+  "INFERRED (audit proposal): a touch of bloom on the sweep's peak adds value."
+ ]
+}

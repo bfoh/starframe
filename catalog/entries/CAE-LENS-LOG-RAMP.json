@@ -1,0 +1,40 @@
+{
+ "id": "CAE-LENS-LOG-RAMP",
+ "status": "candidate",
+ "skill": "cinematography",
+ "adopt": "re-implement as a (f0, f1) logarithmic lens channel in camera_rigs/shot_rigs, baked per frame",
+ "source_urls": [
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32)",
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) scripts/anim_lib.py:517-523",
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) references/forced-perspective.md:302-337",
+  "research/repo_claude-animation-skill.md A-02 and section 8 item 1"
+ ],
+ "license": "MIT, Copyright (c) 2026 DisturbedMediaGroup (LICENSE:1-11). Code may be adapted only if the copyright and permission notice travel with any substantial portion. Recommended: re-implement in STARFRAME's per-frame LINEAR-bake style rather than copy; if a function is ever copied verbatim, add the MIT notice and record it in references/SOURCES.md.",
+ "accomplishes": "A perceptually even focal-length change: f(t) = f0*(f1/f0)^s(t), with s(t) an eased 0->1 curve, so the proportional zoom rate is constant instead of a linear 24->120 mm ramp that 'feels fast at the start and crawls at the end'.",
+ "when_to_use": "Any visible zoom, a 'reveal into wide', or 'slow emotional compression' (a dolly back while lengthening the lens); also the lens channel of a dolly zoom (CAE-DOLLY-ZOOM).",
+ "camera": "Lens keyed on camera data; lock the subject point and focus (forced-perspective.md:327-337). Example range in the source: 24->120 mm. Zoom-type table at forced-perspective.md:302-314.",
+ "geometry": "not specified in source",
+ "timing_easing": "s(t) is 'smoothstep or eased F-curve' (forced-perspective.md:322). In STARFRAME s(t) would be one of its own timing curves (min_jerk / cruise), sampled every frame and baked as LINEAR keys.",
+ "lighting_materials": "not specified in source",
+ "implementation": "Proposed: change the rigs' lens= argument to accept (f0, f1) plus a timing curve, interpolate f = f0*(f1/f0)^curve(t), and bake it per frame through bl.bake's existing 'lens' key (lib/starframe/bl.py:331-333); re-run CAM-CROSSING afterwards (camera_qc already uses the per-frame lens, lib/starframe/motion.py:119-123). Not in STARFRAME yet: camera_rigs.py and shot_rigs.py take one constant lens. Related but different: shot_rigs.closeup_reveal paces camera DISTANCE on a log scale, not the lens.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "It holds a constant proportional zoom rate only for the lens: if the camera also moves, the on-screen scale rate is a product of both, (f/D)' != f'/D (INTERPRETATION).",
+  "The source function has no call sites in any recipe (VERIFIED by grep), so it was never exercised there.",
+  "Animating the lens is a crop, not a move ('If you animate lens instead, you get a crop, not a move', camera-moves.md:106-107).",
+  "STARFRAME constraints: Blender 3.6.23 headless, Cycles CPU under nice -n 19 (no GPU); prove at blocking 320x180 then motion 480x270; nothing at or above 1920 px wide or 1080 px high without the Director's recorded approval in gates.json."
+ ],
+ "verified_facts": [
+  "f(t) = f0*(f1/f0)^s(t) (scripts/anim_lib.py:517-523; references/forced-perspective.md:316-325).",
+  "Image scale is proportional to f, so a linear 24->120 mm ramp 'feels fast at the start and crawls at the end' (forced-perspective.md:316-325).",
+  "s(t) is 'smoothstep or eased F-curve' (forced-perspective.md:322).",
+  "No recipe calls the function (grep of scripts/: no call sites)."
+ ],
+ "interpretations": [
+  "With simultaneous camera motion the screen-scale rate is (f/D)', so a log lens ramp alone does not make the combined move even.",
+  "Blender 3.6 likely supports every API the library uses (not executed).",
+  "Re-implementing as a baked plan is preferable to copying Bezier-handle code, because STARFRAME measures exactly what it bakes."
+ ]
+}

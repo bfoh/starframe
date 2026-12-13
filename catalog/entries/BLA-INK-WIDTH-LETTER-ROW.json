@@ -1,0 +1,36 @@
+{
+ "id": "BLA-INK-WIDTH-LETTER-ROW",
+ "status": "rejected",
+ "skill": "studio-identity-typography",
+ "adopt": "reject: letter spacing by ink width plus a constant gap discards the font's advances and kerning (rule 6)",
+ "source_urls": [
+  "https://github.com/plastdrake/blend-logo-anim-creator (commit cc93323fca6ccd3253f6924a5b62e4f645588aaa) text_logo.py:71-131 (72, 88, 98, 106-108, 119-130)",
+  "https://github.com/plastdrake/blend-logo-anim-creator (commit cc93323fca6ccd3253f6924a5b62e4f645588aaa) style_plug.py:123-180 (fit loop 131-138)",
+  "research/repo_blend-logo-anim-creator.md BLA-04"
+ ],
+ "license": "MIT, Copyright (c) 2026 Sebastian Svensson (blender_manifest.toml:14-16 'SPDX:MIT'; __init__.py:1; relicensed to MIT per CHANGELOG.md:9-11). Keep the copyright and permission notice in any copied file; re-implementation preferred because the add-on targets Blender 4.2-5.x.",
+ "accomplishes": "One object per character so each letter can be animated, placed by ink width (o.dimensions.x) plus a constant gap, with the row centred on x = 0 and a fit loop that shrinks the text x0.9 up to 3 times.",
+ "when_to_use": "Never for brand lettering.",
+ "camera": "not specified in source",
+ "geometry": "Letter extrude 0.14, bevel 0.014 x 4; size 0.95, tracking 0.10; word gap 0.38*size (text_logo.py:72, 88, 106-108).",
+ "timing_easing": "not specified in source",
+ "lighting_materials": "not specified in source",
+ "implementation": "Do not import. STARFRAME equivalent: .claude/skills/animation-motion/scripts/lettering.py split_letters splits one laid-out text mesh into islands and keeps the font's own spacing; brand glyphs come from the traced logo (logo_reconstruct.py, logo_to_3d.py), and letter_arrival resolves every glyph to its built matrix.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: rejected on the audit's evidence; nothing was built or rendered in STARFRAME.",
+ "limitations": [
+  "REJECTED: placing letters by ink width plus a constant gap (text_logo.py:119-130, VERIFIED) discards the font's advance widths and kerning pairs and changes the wordmark's spacing, a proportion change under rule 6 (INTERPRETATION).",
+  "Built with bpy.ops.object.text_add, which depends on context (text_logo.py:98).",
+  "The fit loop rescales the text (x0.9 up to 3 times), another proportion change."
+ ],
+ "verified_facts": [
+  "Ink-width placement (text_logo.py:119-130).",
+  "extrude 0.14, bevel 0.014 x 4, size 0.95, tracking 0.10, word gap 0.38*size.",
+  "Fit loop x0.9 up to 3 times (style_plug.py:131-138)."
+ ],
+ "interpretations": [
+  "Kerning is lost, so the wordmark's spacing changes.",
+  "lettering.split_letters is the better method."
+ ]
+}

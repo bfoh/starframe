@@ -1,0 +1,43 @@
+{
+ "id": "ESC-SHOTLIST-EDL",
+ "status": "candidate",
+ "skill": "film-quality-production",
+ "adopt": "re-implement as productions/NAME/shotlist.json + edit/edl.json with schema tests (trims inside handles)",
+ "source_urls": [
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) tools/make_shotlist.py:2-41",
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) shotlist.json:2-16",
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) tools/make_edl.py:3, 11-80",
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) edit/trims.json; edit/edl.json",
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) tools/render_queue.py:3-4, 23-24",
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) shots/act1_gears.py:149; shots/act4_temple.py:18",
+  "research/repo_escapement.md ESC-01, ESC-02, section 9 proposals A-B"
+ ],
+ "license": "MIT, Copyright (c) 2026 Leon Lin (LICENSE; README:62-64). Code reuse allowed only with the copyright and permission notice kept in the copied file; in practice re-implement, because the code targets Blender 5.2/EEVEE/Windows. The project's music and sound effects are NOT MIT (Mixkit / Freesound licences, README:45, 58) and must not be taken.",
+ "accomplishes": "The cut is data: one table defines every shot's script, cut length and render length with 6-frame handles at both ends, and an EDL places in/out points inside those handles ('to land cuts on beats'), drops shots via a SKIP set and carries per-clip transitions, fx, grade and letterbox, so the editor can trim, retime or dissolve without re-rendering.",
+ "when_to_use": "Any multi-shot ident, or a single shot that may be retimed against music.",
+ "camera": "not specified in source",
+ "geometry": "not specified in source",
+ "timing_easing": "Handles H = 6 frames (0.25 s at 24 fps); render_frames = cut + 2H = cut + 12; cut_in_local = H + 1 = 7; cut_out_local = H + cut; edit_start_frame = t + 1 (make_shotlist.py:2, 37-40). EDL: in = cut_in_local + a, out = cut_out_local + b with (a, b) from trims.json, e.g. '3E': [16, 0], '6A': [6, -6] (make_edl.py:64-65). Totals: 30 shots, 1082 planned cut frames = 45.08 s (shotlist.json:2-4); released EDL 877 frames = 36.54 s after SKIP = {'4A','4D','4E'} (make_edl.py:48-49).",
+ "lighting_materials": "Per-clip grade and letterbox live in the EDL (letterbox keyed 2.39 opening to 1.7778, make_edl.py:75); not a lighting technique.",
+ "implementation": "Proposed: productions/NAME/shotlist.json written by the cinematic-director agent with PLAN.md (fps, default_handles; per shot: id, script, cut_frames, handles, render_frames, cut_in_local, cut_out_local, intent in the Director's words, recipe, beats with proving checks, handoff_out spec, lockup flag; frames local from 1 with handles; the lock-up shot never upscaled or rendered at reduced percentage) and productions/NAME/edit/edl.json (clips {shot, in, out, tr_in: cut|dissolve|luma|match}, starts computed; a test fails if trims leave the handles; editor-audio conforms from it; video_motion --cuts takes its cuts from starts). Nothing equivalent exists in STARFRAME (grep of .claude, lib, tools, _TEMPLATE, docs). Related: .claude/skills/cinematography/scripts/cut_qc.py already reads a cut-list JSON (shots with start/end frames) for its continuity checks.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "Not enforced in the source: act4 hard-codes its frame counts (SHOTS = {'4A':72, ... '4F':78}, act4_temple.py:18) instead of reading shotlist.json (VERIFIED).",
+  "No beat, intent or check fields; desc is free text (VERIFIED).",
+  "Trims can exceed the handles (3E head +16), legal only because it shortens the clip (INTERPRETATION).",
+  "Nothing checks that a soft transition's borrowed handle frames exist; render_queue clamps with max/min only (render_queue.py:23-24) (INTERPRETATION).",
+  "The source targets Blender 5.2.2, EEVEE 'Next' and Windows (BRIEF.md:95; README:42); its shot and lib code uses 5.x-only API, so it cannot run on Blender 3.6 as written: re-implement, do not copy."
+ ],
+ "verified_facts": [
+  "H = 6; render_frames = cut + 2H; cut_in_local = H+1; cut_out_local = H+cut; edit_start_frame = t+1 (make_shotlist.py:2, 37-40).",
+  "30 shots, 1082 cut frames, 45.08 s (shotlist.json:2-4); EDL total 877 frames (edl.json).",
+  "SKIP = {'4A','4D','4E'} (make_edl.py:48-49).",
+  "act1 reads SL['1A']['render_frames'] (act1_gears.py:149); act4 hard-codes counts (act4_temple.py:18)."
+ ],
+ "interpretations": [
+  "Handles make music retiming possible without re-rendering.",
+  "The planned cut lost 205 frames (19 %) to render cost and machine stability, not edit choice alone."
+ ]
+}

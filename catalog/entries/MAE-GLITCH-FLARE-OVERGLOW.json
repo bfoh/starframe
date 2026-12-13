@@ -1,0 +1,40 @@
+{
+ "id": "MAE-GLITCH-FLARE-OVERGLOW",
+ "status": "rejected",
+ "skill": "cinematic-lighting-vfx",
+ "adopt": "reject: RGB-split glitch with camera shake, lens-flare spam and neon/over-glow cliches",
+ "source_urls": [
+  "https://maeditz.com/rgb-glitch-logo-after-effects-template/ (L3; Videohive 46590279)",
+  "https://maeditz.com/digital-glitch-logo-after-effects-template/ (L4; Videohive 21427662)",
+  "https://maeditz.com/energetic-logo-reveal-after-effects-template/ (L7; Videohive 40787328)",
+  "https://maeditz.com/earth-logo-opener-after-effect-template/ (L10; Videohive 52168831: Element 3D v2 + Optical Flares)",
+  "https://maeditz.com/3d-neon-glass-logo-reveal-after-effects-template/ (L5)",
+  "https://maeditz.com/best-15-after-logo-intro-in-2026/ (fetched 20 Nov 2026) #3 Glitch, #7 Neon Glow",
+  "research/maeditz.md section 5 'Cliches to avoid'"
+ ],
+ "license": "Do not use the files. maeditz states no licence for any template; the originals are paid Videohive items under the Envato Regular/Extended licence, whose Regular clause 8 says 'You can't re-distribute the Item as stock, in a tool or template, or with source files' (https://videohive.net/licenses/terms/regular). The maeditz downloads (file lockers, '<VideohiveID>-...-ShareAE.com.zip') are very likely unlicensed re-hosts (INFERRED). Nothing was downloaded; only ADVERTISED one-line descriptions and general craft knowledge were used, and the idea is rebuilt from scratch.",
+ "accomplishes": "RGB-split glitch bursts where 'each glitch effect is accompanied by a camera shake' (L3, ADVERTISED); lens flares from the paid Optical Flares plugin (L10); neon and stacked over-glow (L5; Best-15 #7).",
+ "when_to_use": "Never for STARBOY MOVIES or HOME MADE PRODUCTIONS idents.",
+ "camera": "Camera shake on each glitch (L3, ADVERTISED); in AE usually a wiggle() expression on position or rotation gated by a slider (GENERAL CRAFT KNOWLEDGE).",
+ "geometry": "not specified in source",
+ "timing_easing": "not specified in source",
+ "lighting_materials": "'lines, and circles with a deep glow traverse the background' (L3, ADVERTISED); neon glow (L5, #7); Optical Flares (L10).",
+ "implementation": "Do not build. STARFRAME keeps over-glow only as a negative control: .claude/skills/cinematic-lighting-vfx/scripts/title_comp.py 'overglow' branch for light_qc.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: rejected on the audit's evidence; nothing was built or rendered in STARFRAME.",
+ "limitations": [
+  "REJECTED (audit section 5): glitch reads as tech or gaming, breaks the logo's legibility and edges, and is the opposite of restrained.",
+  "REJECTED: lens-flare spam hides the form and dates the piece instantly (at most one subtle anamorphic streak, if ever).",
+  "REJECTED: neon or stacked over-glow clips highlights and flattens metal, which fails LIGHT-CLIP and gold form.",
+  "Element 3D, Optical Flares and Deep Glow are paid plugins; maeditz falsely claims 'No Plugins Required' for L10.",
+  "Never download or open the maeditz files."
+ ],
+ "verified_facts": [
+  "No claim in research/maeditz.md is marked VERIFIED: it labels evidence ADVERTISED (seller's words, unverified), INFERRED or GENERAL CRAFT KNOWLEDGE. No .aep, timeline, keyframe, curve or preview video was opened or watched."
+ ],
+ "interpretations": [
+  "ADVERTISED: L3 'striking RGB effect', 'distortion that mimics ... an old monitor lens', camera shake per glitch; L10 requires Element 3D v2 and uses Optical Flares (Videohive listing).",
+  "INFERRED: these clichés fail STARFRAME's light_qc and brand legibility."
+ ]
+}

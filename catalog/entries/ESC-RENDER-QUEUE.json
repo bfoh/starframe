@@ -1,0 +1,41 @@
+{
+ "id": "ESC-RENDER-QUEUE",
+ "status": "candidate",
+ "skill": "film-quality-production",
+ "adopt": "re-implement as a gated, resumable, EDL-driven tools/render_queue.py with a STARFRAME-only lock and an own-PID watchdog; reject the GPU lock",
+ "source_urls": [
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) tools/render_queue.py:1-80 (13-26, 40, 42-60, 63-69, 72-78)",
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) tools/rb.py:18-114 (19, 30-52, 65, 71-95, 108-110)",
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) tools/gpu_guard.py:105-144",
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) notes/act2.md:24-31, 115-118; notes/act5.md:71-76; notes/act4.md:237-238",
+  "research/repo_escapement.md ESC-03, ESC-04, section 9 proposal D"
+ ],
+ "license": "MIT, Copyright (c) 2026 Leon Lin (LICENSE; README:62-64). Code reuse allowed only with the copyright and permission notice kept in the copied file; in practice re-implement, because the code targets Blender 5.2/EEVEE/Windows. The project's music and sound effects are NOT MIT (Mixkit / Freesound licences, README:45, 58) and must not be taken.",
+ "accomplishes": "Renders only the frames the edit uses (cut +-6 beside soft transitions, +-2 elsewhere), resumes after a crash by skipping finished PNGs, enforces a declared dependency (4F's last frame becomes 5A's texture), runs one render at a time with a watchdog and logs every run's duration.",
+ "when_to_use": "Final or long renders on a slow CPU, where every unused frame costs minutes; only after gate.py can-start for the stage.",
+ "camera": "not specified in source",
+ "geometry": "not specified in source",
+ "timing_easing": "Handle ranges: +-6 frames beside SOFT = ('dissolve','luma','diag','whiteout'), +-2 elsewhere (render_queue.py:13-26). rb.py: MAX_SLOTS = 1, timeout 6 h for --anim and 1 h otherwise (rb.py:18-19). Planned 1442 render frames (30 x 12 handles + 1082) vs about 877 EDL frames plus 2-6 per side (INTERPRETATION, computed).",
+ "lighting_materials": "not specified in source",
+ "implementation": "Proposed tools/render_queue.py: read shotlist + edl + gates.json; refuse 'final' unless gate.py can-start PROD final; call bl.guard_resolution inside each job; ranges = cut +- handles only where tr_in is soft (else +-2); skip existing frames (needs a skip_existing=True option in bl.render_frames, absent today); honour declared dependencies ('needs': ['S1:cut_out']); one job at a time under nice -n 19 with a STARFRAME-only lock file; a watchdog that kills only its own child PID, never Blender by name; append render_log.jsonl per job (frames, median s/frame, first_frame_s, load); --dry prints missing frames and an estimate from render_bench medians; verify the expected frame count after each job. Already in STARFRAME: lib/starframe/bl.py render_frames (per-frame timing, first_frame_s, load, free-disk guard, render_log.json).",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "Lock bugs the source's agents documented: a race when the holder dies and an unconditional release (notes/act2.md:24-31); release() fails on Windows while another reader has the file open, which self-deadlocks (notes/act5.md:71-76); a hung act4 process held the lock 16 min, and 5 processes were alive with MAX_SLOTS = 3 because slot files were stolen (notes/act2.md:115-118).",
+  "The GPU lock is NOT adopted: it forces shadow_pool_size 1024 and the compositor to GPU (gpu_guard.py:111-130), built because of 'Bluescreen 0x119 ... when 3 EEVEE renders shared the 780M' (gpu_guard.py:105); STARFRAME renders Cycles CPU.",
+  "The source watchdog runs taskkill /T /F on its child tree (rb.py:71-95); STARFRAME rule 5 forbids killing Blender by name: kill only the PID the queue launched.",
+  "Source limits: per-shot only; no per-frame time estimate from a benchmark; no gate check; the photo handoff is hard-coded for 4F/5A (render_queue.py:42-60). Windows-only tooling (tasklist, taskkill, PowerShell).",
+  "STARFRAME constraints: Blender 3.6.23 headless, Cycles CPU under nice -n 19 (no GPU); prove at blocking 320x180 then motion 480x270; nothing at or above 1920 px wide or 1080 px high without the Director's recorded approval in gates.json."
+ ],
+ "verified_facts": [
+  "Renders only EDL frames with +-6 / +-2 handles; skips dropped shots; resumable by listing missing PNGs (render_queue.py:13-26, 40, 63-69).",
+  "4F cut_out frame copied to renders/photo_temple.png before 5A, 5A skipped if missing (render_queue.py:42-60).",
+  "rb.py: [BLENDER, -b, --factory-startup, --python-exit-code 1, --python GUARD, --python script], MAX_SLOTS = 1, below-normal priority, render_log.jsonl {tag, cmd, rc, sec} (rb.py:18-114).",
+  "Lock failures documented in notes/act2.md and notes/act5.md."
+ ],
+ "interpretations": [
+  "Only 'one STARFRAME render at a time + watchdog on our own PID + run log' applies to STARFRAME; the GPU lock does not.",
+  "The adaptation must never kill by process name."
+ ]
+}

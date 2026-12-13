@@ -1,0 +1,64 @@
+__pycache__/
+*.pyc
+*.blend1
+.DS_Store
+# heavy render frames never go in git; encoded review MP4s/JPGs are small and kept
+demos/renders/**/frames/
+productions/*/renders/**/frames/
+*.exr
+
+# --- added for the public GitHub repo (13 Dec 2026) ---
+# Private study media: never published (KNOWLEDGE_BASE/MASTER_IDENT_REFERENCES/README.md, rule 3).
+# The written analysis and the measurements stay; the recordings and every picture taken from them do not.
+/Screen Recording *.mov
+KNOWLEDGE_BASE/MASTER_IDENT_REFERENCES/_private_study_media/*
+!KNOWLEDGE_BASE/MASTER_IDENT_REFERENCES/_private_study_media/README.md
+KNOWLEDGE_BASE/MASTER_IDENT_REFERENCES/*/3_rea_video_output/**/*.png
+KNOWLEDGE_BASE/MASTER_IDENT_REFERENCES/*/3_rea_video_output/**/*.jpg
+KNOWLEDGE_BASE/MASTER_IDENT_REFERENCES/*/3_rea_video_output/**/*.mp4
+KNOWLEDGE_BASE/MASTER_IDENT_REFERENCES/*/3_measurements/**/*.png
+
+# Rendered frame sequences, render logs and delivery masters stay on the production Mac
+**/frames/**/*.png
+**/frames/**/*.jpg
+**/frames/**/*.npz
+**/frames/**/*.npy
+**/frames_*/**/*.png
+**/frames_*/**/*.jpg
+**/frames_*/**/*.npz
+**/frames_*/**/*.npy
+*.log
+*_ProRes*.mov
+KNOWLEDGE_BASE/**/renders/id_v*/*.png
+KNOWLEDGE_BASE/**/renders/motion_eevee_v*/*.png
+productions/**/raw/*.png
+productions/**/id/*.png
+productions/**/mist/*.png
+productions/**/mist/*.np[yz]
+productions/**/beauty/*.png
+productions/**/depth/*.png
+productions/**/sim_composite_v*/*.png
+productions/**/sim_plate_v*/*.png
+productions/**/hybrid_sim_composite_*/*.png
+productions/**/prores_decoded/
+productions/**/06_masks/*/*.png
+productions/**/TestC_*/*.png
+productions/**/testA_*_v*/*.png
+productions/tipsy_hybrid01/hero/motion/*/wb/*.png
+productions/micaf_ident01/stages/blocking/*/comp/*.png
+productions/micaf_ident01/stages/blocking/v11/diag/r5_on_v11_clock/*.png
+productions/micaf_ident01/stages/blocking/*/render[0-9]*_f[0-9]*/*.png
+productions/micaf_ident01/stages/blocking/*/pass[0-9]*_f[0-9]*/*.png
+sandbox/**/TestC_*/*.png
+sandbox/**/testA_*_v*/*.png
+sandbox/**/out/*.png
+sandbox/**/prores_decoded/
+sandbox/**/beauty/*.png
+sandbox/**/mist/*.png
+sandbox/**/out_v*_bad/*.png
+demos/renders/**/reference/*.png
+
+# Local machine settings and secrets
+.env
+.env.*
+.claude/settings.local.json

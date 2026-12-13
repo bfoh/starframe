@@ -1,0 +1,43 @@
+{
+ "id": "BSK-LOOP-SEAM",
+ "status": "candidate",
+ "skill": "studio-identity-typography",
+ "adopt": "idea only: already re-implemented in emblem_reveal.loop_turntable; add an automated seam assertion",
+ "source_urls": [
+  "https://github.com/kevinbadi/blender-skills (commit b2f0f816d320b56ae86d52597a35284e0e6cc929) perfect-loop/SKILL.md:18-24, 56-100",
+  "https://github.com/kevinbadi/blender-skills (commit b2f0f816d320b56ae86d52597a35284e0e6cc929) dynamic-full-loop/SKILL.md:67, 73, 84 (seam violation)",
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) scripts/anim_lib.py:693-710; scripts/recipes/turntable.py:1-94 (same rule, MIT)",
+  "research/repo_blender-skills.md B-02 and section 8",
+  "research/repo_claude-animation-skill.md A-09"
+ ],
+ "license": "No licence (GitHub licence API 404, no LICENSE file, metadata licence null): all rights reserved by default. Ideas may be re-implemented; code must never be copied into STARFRAME. The same rule appears in claude-animation-skill A-09 (MIT, Copyright (c) 2026 DisturbedMediaGroup), which the audit calls the better reference.",
+ "accomplishes": "A seamless rotation loop: key 360 deg at frame N+1 (one past the render range), every key LINEAR, render frames 1..N, so no frame is duplicated at the seam.",
+ "when_to_use": "An internal inspection turntable (designed back, bevel highlights) or a looping end-card idle; never the ident lock-up.",
+ "camera": "perfect-loop: 50 mm, distance 4.0, height 2.0; distance, height and lens must not be keyed (perfect-loop/SKILL.md:18-24, 56-100).",
+ "geometry": "not specified in source",
+ "timing_easing": "5 s at 24 fps: frames 1-120 rendered, 360 deg keyed at frame 121, every key LINEAR (perfect-loop/SKILL.md:61-74). claude-animation-skill A-09: 12 s = 288 frames (30 deg/s, 'catalog') or 8 s (45 deg/s); LINEAR interpolation, VECTOR handles, LINEAR extrapolation. STARFRAME rule: exact per-frame angle 360*(f-1)/N, LINEAR bake; assert pose(N+1) == pose(1) and velocity(N) ~ velocity(1).",
+ "lighting_materials": "not specified in source (claude-animation-skill turntable: packshot f/9, fill 0.68).",
+ "implementation": "STARFRAME equivalent: .claude/skills/studio-identity-typography/scripts/emblem_reveal.py loop_turntable (frames 1..N rendered, pose N+1 == pose 1; re-implemented from the rule, no code copied). Remaining gap: a test that frame N+1 equals frame 1 and that no frame is duplicated.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "Covers only constant-rate rotation; the source has no recipe for eased or periodic loops (sample a period-N function on frames 1..N) (INTERPRETATION).",
+  "No automatic check in the source that frame N+1 equals frame 1; its only check is 'play the video on repeat' (perfect-loop/SKILL.md:99).",
+  "The sibling dynamic-full-loop skill breaks the rule: frame 1 = 0 deg and frame 240 = 360 deg with frame_end = 240, two identical frames at the seam, AUTO_CLAMPED end keys at zero velocity (VERIFIED).",
+  "claude-animation-skill A-09 bug: keys are absolute ((f_start, 0.0), anim_lib.py:705), so spinning the product overwrites its hero Z angle (VERIFIED); a fractional seam frame if duration*fps is not an integer (INTERPRETATION).",
+  "Director: 'Avoid generic spinning logos' (STARBOY audit, as cited in research/repo_claude-animation-skill.md A-09): inspection only.",
+  "The blender-skills snippets use the layered-Action API (action.layers[0].strips[0].channelbags), which does not exist in Blender 3.6, and run through the blender-mcp socket in an interactive Blender.",
+  "STARFRAME constraints: Blender 3.6.23 headless, Cycles CPU under nice -n 19 (no GPU); prove at blocking 320x180 then motion 480x270; nothing at or above 1920 px wide or 1080 px high without the Director's recorded approval in gates.json."
+ ],
+ "verified_facts": [
+  "Key 360 deg at frame N+1, all keys LINEAR, render 1..N; distance, height and lens not keyed (perfect-loop/SKILL.md:56-100).",
+  "5 s, 24 fps, 1-120 rendered, 360 deg at 121 (perfect-loop/SKILL.md:61-74).",
+  "dynamic-full-loop keys 360 deg at frame 240 with frame_end = 240 (dynamic-full-loop/SKILL.md:67, 73, 84).",
+  "Six camera skills contain no script files; snippets live in SKILL.md (tree listing)."
+ ],
+ "interpretations": [
+  "Eased or periodic loops need a period-N function sampled on 1..N.",
+  "A per-frame LINEAR bake makes the seam trivial in STARFRAME."
+ ]
+}

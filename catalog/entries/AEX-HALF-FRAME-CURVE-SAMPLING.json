@@ -1,0 +1,33 @@
+{
+ "id": "AEX-HALF-FRAME-CURVE-SAMPLING",
+ "status": "candidate",
+ "skill": "animation-motion",
+ "adopt": "re-implement independently as half-frame F-curve sampling against the motion_plan / easing reference (idea only from repo B)",
+ "source_urls": [
+  "https://github.com/epol1/cc-mcp-public (commit cc7ec2b0fdda98524d7d236ee3c814f4a7b5e2a0) tests/integration/ease-verify.ts:19-30, 53-73",
+  "research/after_effects_integration.md sections 6 and 9"
+ ],
+ "license": "Repo B (epol1/cc-mcp-public): no licence (GitHub API none, no LICENSE/COPYING, package.json 'private': true): all rights reserved, ideas only; its code, docs and examples must never be copied into STARFRAME. Repo A (solomondivyananth/aftereffects-mcp): MIT, Copyright (c) 2026 Solomon Divyananth.",
+ "accomplishes": "Samples the host's own evaluated curve (valueAtTime) at every half frame and compares it with the reference easing curve within 0.01-0.15 px.",
+ "when_to_use": "Verifying that the keys actually written reproduce the designed timing curve, including between frames.",
+ "camera": "not specified in source",
+ "geometry": "not specified in source",
+ "timing_easing": "Every half frame; tolerance 0.01-0.15 px (ease-verify.ts:19-30, 53-73).",
+ "lighting_materials": "not specified in source",
+ "implementation": "Proposed, written from scratch: after building, evaluate the object's F-curves at half-frame times and compare with the motion_plan / easing reference values; report as a new check ID (to be defined). Not in STARFRAME.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "Repo B has no licence: ideas only, no code copied.",
+  "The tolerances are AE screen pixels and must be re-derived for Blender units or projected screen positions.",
+  "Nothing was executed anywhere in this audit; the test's behaviour is known by reading only.",
+  "Neither repository can run on this Mac: After Effects is not installed, AE 27+ requires Apple silicon (Adobe announcement, 27 Jul 2026) and the 4th-gen Intel CPU is below AE 26.x's reported 6th-gen minimum (UNVERIFIED page); repo B is Windows-only. Any AE use is a Director decision behind gates G1-G6."
+ ],
+ "verified_facts": [
+  "ease-verify.ts samples valueAtTime at every half frame and compares with the reference curve within 0.01-0.15 px (ease-verify.ts:19-30, 53-73)."
+ ],
+ "interpretations": [
+  "Sampling the host's evaluated curve transfers to Blender as evaluated F-curves compared with motion_plan.py's intent."
+ ]
+}

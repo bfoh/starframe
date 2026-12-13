@@ -1,0 +1,38 @@
+{
+ "id": "CAE-RACK-FOCUS",
+ "status": "candidate",
+ "skill": "cinematography",
+ "adopt": "re-implement as a per-frame focus channel in bl.bake plus a rack_focus plan with endpoint holds and an asymmetric curve",
+ "source_urls": [
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) scripts/anim_lib.py:56, 767-796",
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) references/camera-moves.md:189-206",
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) scripts/recipes/hero_reveal.py:106-121, 142-144",
+  "research/repo_claude-animation-skill.md A-08 and section 8 item 5"
+ ],
+ "license": "MIT, Copyright (c) 2026 DisturbedMediaGroup (LICENSE:1-11). Code may be adapted only if the copyright and permission notice travel with any substantial portion. Recommended: re-implement in STARFRAME's per-frame LINEAR-bake style rather than copy; if a function is ever copied verbatim, add the MIT notice and record it in references/SOURCES.md.",
+ "accomplishes": "Redirects attention between depth layers without a cut. A focus Empty is animated rather than focus_distance because 'the endpoints stay attached to geometry'.",
+ "when_to_use": "An ident beat that moves attention from a foreground element to the logo (or back), only after the Cycles CPU cost of shallow DOF is measured.",
+ "camera": "Aperture f/1.8-2.8 (preset f/2.2, anim_lib.py:56). Duration 0.6-1.5 s energetic, 1.5-3 s luxury. Hold each sharp endpoint 8-12 frames (default hold_frames = 10).",
+ "geometry": "Two focus targets at different depths (focus Empty moved between them).",
+ "timing_easing": "Smoothstep or an asymmetric S with 20-30 % ease at each end: focus should 'leave the first subject decisively, travel fastest through the unusable middle, and land gently' (camera-moves.md:189-206). Source keys (f0-hold, A) (f0, A) (f1, B) (f1+hold, B), BEZIER, EASE_IN_OUT, AUTO_CLAMPED (anim_lib.py:784-795). Proposed STARFRAME curve: asymmetric (e.g. easing.cubic_bezier), fast departure, gentle landing, keyed per frame.",
+ "lighting_materials": "Shallow DOF raises noise per sample on Cycles CPU (INTERPRETATION): run render_bench.py at the motion stage before any use.",
+ "implementation": "Proposed: a 'focus' entry in bl.bake (focus_distance keyed per frame, measured along the view axis to a focus point) and a rack_focus plan with 8-12-frame endpoint holds. STARFRAME equivalent (partial: focus FOLLOWS one point, it does not rack between two): .claude/skills/cinematography/scripts/shot_rigs.py closeup_reveal keys Cycles focus_distance and f-stop per frame.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "Bug (VERIFIED): unintended focus drift in hero_reveal. The beat-4 rack ends on hero_face (hero_reveal.py:120-121, last key at f(7.2)+10 = about frame 184); the final rack begins from 'detail' (:143, first key at f(11.8)-6 = about frame 278). The Bezier segment between them drags focus from the hero face to the detail over about 94 frames (3.9 s), then racks back: focus moves twice where the docstring intends one landing ('Focus lands last of all', :142).",
+  "The source curve is symmetric, which its own doc calls a waste of screen time on a blurry midpoint (camera-moves.md:199-201) (INTERPRETATION).",
+  "DOF render cost on Cycles CPU is unmeasured.",
+  "STARFRAME constraints: Blender 3.6.23 headless, Cycles CPU under nice -n 19 (no GPU); prove at blocking 320x180 then motion 480x270; nothing at or above 1920 px wide or 1080 px high without the Director's recorded approval in gates.json."
+ ],
+ "verified_facts": [
+  "Duration 0.6-1.5 s / 1.5-3 s; endpoint holds 8-12 frames, default 10; f/1.8-2.8, preset f/2.2.",
+  "Four keys per axis, BEZIER EASE_IN_OUT AUTO_CLAMPED (anim_lib.py:784-795).",
+  "hero_reveal focus drifts from hero_face to detail between about frame 184 and 278 (hero_reveal.py:120-121, 143)."
+ ],
+ "interpretations": [
+  "A symmetric curve wastes screen time on the blurry midpoint.",
+  "Shallow DOF increases Cycles CPU noise per sample."
+ ]
+}

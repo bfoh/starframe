@@ -1,0 +1,41 @@
+{
+ "id": "ESC-CUE-SHEET-SYNC",
+ "status": "candidate",
+ "skill": "film-quality-production",
+ "adopt": "re-implement as edit/cues.json relative to shot starts with peak alignment and a SYNC-PEAK check; music offset scan only later, written from scratch",
+ "source_urls": [
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) tools/make_cues.py:3, 5-27, 34-54, 123-146",
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) tools/mix.py:36-126, 171-175, 201-207",
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) shots/act2_car.py:125; edit/edl.json (2B in = 7)",
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) audio/music_analysis.json; audio/manifest.json",
+  "research/repo_escapement.md ESC-17, ESC-18, section 9 proposal C"
+ ],
+ "license": "MIT, Copyright (c) 2026 Leon Lin (LICENSE; README:62-64). Code reuse allowed only with the copyright and permission notice kept in the copied file; in practice re-implement, because the code targets Blender 5.2/EEVEE/Windows. The project's music and sound effects are NOT MIT (Mixkit / Freesound licences, README:45, 58) and must not be taken. Take no audio from this project: its sounds are Mixkit / Freesound / CC0 items under their own terms ('the Mixkit license doesn't allow redistributing them as standalone files', README:45). Any sound needs its own licence decision by the Director.",
+ "accomplishes": "Retiming the picture never desyncs the sound: cue times are written relative to shot starts, transients are peak-aligned to the impact frame, the music offset is chosen by a scan, and later edits change the music only by whole bars.",
+ "when_to_use": "Any production with sound design or music, in the editor-audio step.",
+ "camera": "not specified in source",
+ "geometry": "not specified in source",
+ "timing_easing": "at(shot, i) = starts[shot] + i (make_cues.py:18-19); metronome tick every 12 frames (120 BPM at 24 fps) (:34-35); 2B slams cued at f in (11, 23, 35, 47, 59) = render frames SLAMS [18, 30, 42, 54, 66] minus in-point 7 (act2_car.py:125; edl.json) with align='peak', which shifts the file earlier by argmax(|x|) (mix.py:171-175); bar-locked splices REP = at('4B') - 604 with assert REP % 48 == 0 (whole 48-frame bars) (make_cues.py:123-144); music offset scan in 10 ms steps on 9 weighted criteria: epical_drums_02 at 32.64 s scored 5.69 vs 4.29 and 3.42; '11 of 26' cuts within 1 frame of a beat (music_analysis.json).",
+ "lighting_materials": "not specified in source",
+ "implementation": "Proposed: productions/NAME/edit/cues.json [{shot, offset, file, align: start|peak|end, gain_db}] relative to shot starts, plus a proposed check SYNC-PEAK (the measured audio onset lies within +-1 frame of the intended frame). media_inspect.py already checks LUFS and true peak; nothing in STARFRAME places or verifies sound against picture events. Music offset scan only when a production has music; the source's analysis script is not public ('kept in the session scratchpad'), so write it from scratch.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "Source mixer prints peak and RMS only: no LUFS measurement (mix.py) (VERIFIED).",
+  "Inconsistency (VERIFIED): make_cues.py:3 says 'never self-synthesized sounds' but the manifest counts 13 'Original synthesis (numpy)' items.",
+  "Only 11 of 26 cuts land on a beat in the source (music_analysis.json).",
+  "Analysis script absent from the repo.",
+  "No audio may be taken from the repo (licences above)."
+ ],
+ "verified_facts": [
+  "'Cue times are written relative to shot starts so the sound follows any re-trim of the edit' (make_cues.py:5).",
+  "Peak alignment by argmax(|x|) (mix.py:171-175).",
+  "REP % 48 == 0 bar lock (make_cues.py:123-144).",
+  "Limiter: block 64, 4 look-ahead blocks, release 150 ms, tanh knee above 0.85 of the ceiling; master +1.5 dB, -1.6 dB ceiling (mix.py:36-126, 201-207; make_cues.py:146)."
+ ],
+ "interpretations": [
+  "Picture and sound sharing one frame number is what keeps slams in sync after trims.",
+  "STARFRAME should take no audio through this repo."
+ ]
+}

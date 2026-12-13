@@ -1,0 +1,26 @@
+{
+ "source_urls": [
+  "STARFRAME (this repository), supplement directive Part C, 20 Nov 2026"
+ ],
+ "license": "STARFRAME original: written in this repository for STARBOY MOVIES / HOME MADE PRODUCTIONS; no third-party code copied",
+ "status": "proof_rendered",
+ "verified_facts": [],
+ "interpretations": [],
+ "id": "SF-GEOMETRY-INSPECTION-VIEWS",
+ "skill": "studio-identity-typography",
+ "adopt": "adopt as a standard check before any emblem look-dev",
+ "accomplishes": "Proves front, rear and three-quarter geometry: orthographic face-class renders (front red / wall green / back blue) and clay views at yaws 0/35/90/145/180, measured by view_qc.",
+ "when_to_use": "Any emblem or logo solid that will be seen off-axis (supplement Skill 2: 'verify front, rear and three-quarter geometry').",
+ "camera": "Orthographic SF_InspectCam, short side spans 1.25 x the subject's largest extent; deterministic settings (16 spp, no denoise, no motion blur) restored afterwards.",
+ "geometry": "Inspects the TRUE solids (same builder, no ray_align).",
+ "timing_easing": "n/a (stills)",
+ "lighting_materials": "Emission class materials, Standard view transform, transparent RGBA film; clay mode uses the shot lights.",
+ "implementation": "emblem_reveal.inspection + view_qc.py (VIEW-COVERAGE, FRONT-WALLS, REAR-MIRROR, REAR-FINISH, 3Q-THICKNESS, SIDE-PROFILE).",
+ "script": ".claude/skills/studio-identity-typography/scripts/view_qc.py",
+ "demo_render": "productions/bench_homemade/stages/motion/c2_emblem_reveal_v2/views",
+ "evaluation": "MEASURED on c2 v2: 6/6 PASS (values in SF-EMBLEM-TURNTABLE-REVEAL). Regression: v1 empty views (camera bug) now FAIL VIEW-COVERAGE; unit tests catch a wall leak and blank frames; Blender test checks coverage and restored settings. QC only (stills); normal-speed viewing not applicable.",
+ "limitations": [
+  "Thresholds (FRONT-WALLS 0.5 %, REAR-MIRROR 0.99, 3Q 5-40 %) are engineering values, not sourced.",
+  "Class by local normal: bevel faces steeper than 0.3 count as wall."
+ ]
+}

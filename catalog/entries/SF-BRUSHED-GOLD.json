@@ -1,0 +1,27 @@
+{
+ "source_urls": [
+  "STARFRAME (this repository), supplement directive Part C, 20 Nov 2026"
+ ],
+ "license": "STARFRAME original: written in this repository for STARBOY MOVIES / HOME MADE PRODUCTIONS; no third-party code copied",
+ "status": "proof_rendered",
+ "verified_facts": [],
+ "interpretations": [],
+ "id": "SF-BRUSHED-GOLD",
+ "skill": "cinematic-lighting-vfx",
+ "adopt": "candidate look; generic mark only",
+ "accomplishes": "Brushed gold (anisotropic, edge polish) for Blender 3.6 Cycles CPU (supplement Skill 5: materials stay legible without excessive glow).",
+ "when_to_use": "Gold titles and emblems in a dark studio; tune per subject.",
+ "camera": "per demo",
+ "geometry": "looks.generic_lockup (no client logo)",
+ "timing_easing": "n/a (stills) except the beam shot",
+ "lighting_materials": "looks.py / title_comp.py; see references/ recipes.",
+ "implementation": "looks.py, title_comp.py, light_qc.py additions (built by the lighting-vfx agent, re-verified: 58/58 tests pass on re-run 20 Nov 2026).",
+ "script": ".claude/skills/cinematic-lighting-vfx/scripts/looks.py",
+ "demo_render": "demos/renders/cinematic-lighting-vfx/gold_brushed/frames",
+ "evaluation": "MEASURED (480x270, 48 spp, load 128-304): PASS halo 0.054, edge 0.307, clip 0.0001, hue 47.1, sat 0.397; 87 s/frame at 48 spp. QC values from light_qc. Stills: normal-speed viewing not applicable.",
+ "limitations": [
+  "Thresholds are engineering limits to calibrate with the Director.",
+  "OBSERVED weakness: brushing streaks read as mottling at 480 px",
+  "OBSERVED weakness: differs only subtly from polished at 480 px"
+ ]
+}

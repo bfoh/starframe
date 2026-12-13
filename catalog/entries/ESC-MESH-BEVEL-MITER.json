@@ -1,0 +1,36 @@
+{
+ "id": "ESC-MESH-BEVEL-MITER",
+ "status": "candidate",
+ "skill": "3d-modeling-materials",
+ "adopt": "re-implement as a lesson + mesh Bevel-modifier path (clamp overlap) in emblem_builder/logo_to_3d; reject per-letter offset changes",
+ "source_urls": [
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) shots/act1_gears.py:747-803 (750-754, 761, 767-795, 793-802)",
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) notes/act1.md:85, 91-92",
+  "research/repo_escapement.md ESC-10, section 9 item F"
+ ],
+ "license": "MIT, Copyright (c) 2026 Leon Lin (LICENSE; README:62-64). Code reuse allowed only with the copyright and permission notice kept in the copied file; in practice re-implement, because the code targets Blender 5.2/EEVEE/Windows. The project's music and sound effects are NOT MIT (Mixkit / Freesound licences, README:45, 58) and must not be taken.",
+ "accomplishes": "Removes the 'light spike' that a curve bevel creates on acute vertices: 'the CURVE bevel mitres the acute V. Title is now converted to a mesh (extrude only) and bevelled with a Bevel modifier, use_clamp_overlap=True'.",
+ "when_to_use": "Any bevelled lettering or emblem with acute corners (V, M, star points) where a highlight spike appears under a moving light.",
+ "camera": "not specified in source",
+ "geometry": "Text size 0.15, space_character 1.6, extrude 0.035, offset 0.0035; the M uses offset 0.0012 'to avoid the miter spike'; Bevel modifier 0.009 x 4 segments at 30 deg with clamp overlap (act1_gears.py:750-754, 761, 793-802); the mesh is split into letter islands sorted by x (:767-795).",
+ "timing_easing": "not specified in source",
+ "lighting_materials": "The spike shows as a highlight artefact under the title sweep (notes/act1.md:85, 91-92).",
+ "implementation": "Proposed: extrude the traced outline as a mesh and bevel it with a Bevel modifier (clamp overlap) instead of a curve bevel wherever acute corners spike; verify with mesh_integrity (bevel highlights) and a raking-light still. Lesson candidate for lessons.py (cause suspected, not reproduced in STARFRAME). Partly in STARFRAME: logo_to_3d.py and emblem_builder.py build from traced outlines.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "The source's per-letter offset (M 0.0012 vs 0.0035) gives one letter a different stroke weight (VERIFIED act1_gears.py:761, 793-795): under STARFRAME rule 6 that is a proportion change needing the Director (INTERPRETATION). Do not adopt per-letter offsets.",
+  "Cause not reproduced in STARFRAME: record as suspected until a test reproduces it.",
+  "The source is font-based (Bahnschrift, C:/Windows/Fonts); STARFRAME brand glyphs come from the traced logo, not a font.",
+  "The source targets Blender 5.2.2, EEVEE 'Next' and Windows (BRIEF.md:95; README:42); its shot and lib code uses 5.x-only API, so it cannot run on Blender 3.6 as written: re-implement, do not copy."
+ ],
+ "verified_facts": [
+  "'the CURVE bevel mitres the acute V. Title is now converted to a mesh (extrude only) and bevelled with a Bevel modifier, use_clamp_overlap=True' (notes/act1.md:85, 91-92).",
+  "Bevel 0.009 x 4 segments at 30 deg, clamp overlap; M offset 0.0012 (act1_gears.py:750-754, 761, 793-802)."
+ ],
+ "interpretations": [
+  "The per-letter offset is a rule-6 proportion change.",
+  "The lesson applies to emblem_builder / logo_to_3d bevels."
+ ]
+}

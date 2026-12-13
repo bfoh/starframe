@@ -1,0 +1,1 @@
+{"date": "2026-11-20T19:20:16", "load_before": [143.5, 171.2, 182.7], "cores": 8, "blender": "3.6.23", "machine": "i386", "median_s": 8.87, "first_frame_s": 8.872, "contaminated": true, "scene": "demo_metal_emblem lookdev 480x270 32spp"}

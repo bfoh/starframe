@@ -1,0 +1,37 @@
+{
+ "id": "MAE-SPECULAR-SWEEP",
+ "status": "candidate",
+ "skill": "cinematic-lighting-vfx",
+ "adopt": "idea only: build as ESC-TITLE-LIGHT-SWEEP (true-3D strip light or rotated environment), one pass across the bevels",
+ "source_urls": [
+  "https://maeditz.com/logo-intro-after-effect-template/ (L1, 'smooth light effects'; Videohive 54409835 INFERRED from the download filename)",
+  "https://maeditz.com/best-15-after-logo-intro-in-2026/ (fetched 20 Nov 2026) #4 Light Streak Reveal, #11 Glass and Shine",
+  "https://maeditz.com/3d-neon-glass-logo-reveal-after-effects-template/ (L5)",
+  "research/maeditz.md sections 3.4 and 5 item 1"
+ ],
+ "license": "Do not use the files. maeditz states no licence for any template; the originals are paid Videohive items under the Envato Regular/Extended licence, whose Regular clause 8 says 'You can't re-distribute the Item as stock, in a tool or template, or with source files' (https://videohive.net/licenses/terms/regular). The maeditz downloads (file lockers, '<VideohiveID>-...-ShareAE.com.zip') are very likely unlicensed re-hosts (INFERRED). Nothing was downloaded; only ADVERTISED one-line descriptions and general craft knowledge were used, and the idea is rebuilt from scratch.",
+ "accomplishes": "One specular light sweep across a bevelled true-3D logo: a moving strip light or a rotated environment makes the highlight travel the bevels once ('a light streak sweeps across to reveal the logo'; 'a shine sweeps over a glossy logo', ADVERTISED). The audit calls it the most 'premium' idea in the set.",
+ "when_to_use": "The lock-up beat of a script-built metal logo; once per ident.",
+ "camera": "not specified in source",
+ "geometry": "Script-built bevelled metal logo traced from the approved mark; a bevel is what catches the line (3d-modeling-materials/references/metal-emblem-modeling.md).",
+ "timing_easing": "not specified in source (the ADVERTISED Videohive durations of the single-logo stings L1-L8 have a median of 8 s).",
+ "lighting_materials": "AE builds (GENERAL CRAFT KNOWLEDGE, not seen in these templates): (a) CC Light Sweep (Center, Direction, Shape Linear/Smooth/Sharp, Width, Sweep Intensity, Edge Intensity, Edge Thickness, Light Color) with the Center keyframed across the logo at about 20-40 deg; (b) a gradient track-matte band blended Add/Screen, often with a wider, dimmer trailing band; (c) in true 3D a moving light or rotating reflection map so the highlight travels the bevels physically. STARFRAME uses (c): a long thin area-light strip, or the world rotated through a Mapping node, so the specular line crosses the bevels once (cinematic-lighting-vfx/references/metal-and-gold-lighting.md).",
+ "implementation": "Idea only; build it as the proposed lighting_rigs.metal_sweep (ESC-TITLE-LIGHT-SWEEP) and measure every frame of the sweep with light_qc (clip, highlights). Related STARFRAME pieces: .claude/skills/cinematic-lighting-vfx/scripts/looks.py face_glint / bevel_ring (static highlights).",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "Evidence is thin ADVERTISED marketing copy, returned as model-written summaries by WebFetch (quotes short, not checked against raw HTML); no motion was seen.",
+  "2D options (a) and (b) are not used: STARFRAME builds true 3D geometry.",
+  "Never download or open the maeditz files (likely unlicensed redistributions).",
+  "STARFRAME constraints: Blender 3.6.23 headless, Cycles CPU under nice -n 19 (no GPU); prove at blocking 320x180 then motion 480x270; nothing at or above 1920 px wide or 1080 px high without the Director's recorded approval in gates.json."
+ ],
+ "verified_facts": [
+  "No claim in research/maeditz.md is marked VERIFIED: it labels evidence ADVERTISED (seller's words, unverified), INFERRED or GENERAL CRAFT KNOWLEDGE. No .aep, timeline, keyframe, curve or preview video was opened or watched."
+ ],
+ "interpretations": [
+  "ADVERTISED: 'smooth light effects' (L1); 'a light streak sweeps across to reveal the logo' (Best-15 #4); 'a shine sweeps over a glossy logo' (Best-15 #11); tags light, glow, glossy, shiny (L1, L6, L8).",
+  "GENERAL CRAFT KNOWLEDGE: the three AE builds (a) CC Light Sweep, (b) gradient track matte, (c) true-3D moving light.",
+  "INFERRED: option (c) is physically real in 3D rather than a 2D matte trick."
+ ]
+}

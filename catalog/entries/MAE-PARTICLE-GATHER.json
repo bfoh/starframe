@@ -1,0 +1,37 @@
+{
+ "id": "MAE-PARTICLE-GATHER",
+ "status": "rejected",
+ "skill": "studio-identity-typography",
+ "adopt": "reject: particles assembling the logo (rule 6) and the template motion-graphics family (shape burst, liquid, paper fold, energy pulse, 2.5D fake extrusion)",
+ "source_urls": [
+  "https://maeditz.com/best-15-after-logo-intro-in-2026/ (fetched 20 Nov 2026) #5 Particle Logo, #2 Modern Shape Burst, #6 Liquid, #12 Paper Fold, #13 Energy Pulse",
+  "https://maeditz.com/mystical-magic-glass-sphere-logo-after-effects-template/ (L9)",
+  "https://maeditz.com/earth-logo-opener-after-effect-template/ (L10)",
+  "research/maeditz.md sections 3.3, 3.6, 3.7 and 5 'Cliches to avoid'"
+ ],
+ "license": "Do not use the files. maeditz states no licence for any template; the originals are paid Videohive items under the Envato Regular/Extended licence, whose Regular clause 8 says 'You can't re-distribute the Item as stock, in a tool or template, or with source files' (https://videohive.net/licenses/terms/regular). The maeditz downloads (file lockers, '<VideohiveID>-...-ShareAE.com.zip') are very likely unlicensed re-hosts (INFERRED). Nothing was downloaded; only ADVERTISED one-line descriptions and general craft knowledge were used, and the idea is rebuilt from scratch.",
+ "accomplishes": "'Particles gather into the logo' (ADVERTISED, Best-15 #5); in AE usually a particle burst run in reverse into the logo's alpha with Particular or CC Particle World, or faked with Shape Repeaters (GENERAL CRAFT KNOWLEDGE).",
+ "when_to_use": "Never for the brand mark.",
+ "camera": "not specified in source",
+ "geometry": "The logo would be generated from particles rather than shown as the traced geometry. 2.5D fake extrusion (N stacked duplicates with small Z offsets, Bevel Alpha, CC Glass) is the related depth illusion (GENERAL CRAFT KNOWLEDGE).",
+ "timing_easing": "not specified in source",
+ "lighting_materials": "not specified in source",
+ "implementation": "Do not build. STARFRAME: brand geometry traced and built by script (logo_reconstruct.py, logo_to_3d.py); sparse, out-of-focus atmosphere is acceptable instead (audit section 5).",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: rejected on the audit's evidence; nothing was built or rendered in STARFRAME.",
+ "limitations": [
+  "REJECTED: rule 6 tension (the logo is generated from particles rather than shown as the traced geometry), and it is 'the most template-looking reveal'.",
+  "REJECTED in the same family: shape burst, paper fold, liquid and energy pulse (social-media motion-graphics vocabulary, not cinema); genre set-pieces (crystal ball and silk cloth L9, Earth from space L10 with a strong existing studio-ident association, grunge scribble L2); 2.5D fake extrusion, unnecessary because STARFRAME builds real geometry and it falls apart under any camera move.",
+  "Particular is a paid plugin.",
+  "Never download or open the maeditz files."
+ ],
+ "verified_facts": [
+  "No claim in research/maeditz.md is marked VERIFIED: it labels evidence ADVERTISED (seller's words, unverified), INFERRED or GENERAL CRAFT KNOWLEDGE. No .aep, timeline, keyframe, curve or preview video was opened or watched."
+ ],
+ "interpretations": [
+  "ADVERTISED: 'particles gather into the logo' (#5); tags particles/sparks on L1, L6, L7, L8.",
+  "GENERAL CRAFT KNOWLEDGE: reversed particle burst into the logo alpha.",
+  "INFERRED: rule-6 tension and template look."
+ ]
+}

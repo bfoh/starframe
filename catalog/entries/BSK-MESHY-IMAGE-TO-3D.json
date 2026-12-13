@@ -1,0 +1,37 @@
+{
+ "id": "BSK-MESHY-IMAGE-TO-3D",
+ "status": "rejected",
+ "skill": "3d-modeling-materials",
+ "adopt": "reject: paid generation that uploads images to a third party and regenerates brand geometry (rules 2 and 6)",
+ "source_urls": [
+  "https://github.com/kevinbadi/blender-skills (commit b2f0f816d320b56ae86d52597a35284e0e6cc929) image-to-3d/SKILL.md:19, 36-50, 70-71, 81-83, 86, 104, 116",
+  "https://github.com/kevinbadi/blender-skills (commit b2f0f816d320b56ae86d52597a35284e0e6cc929) multi-image-to-3d/SKILL.md:20, 58, 64-70, 100-102, 153",
+  "research/repo_blender-skills.md B-12 and sections 3-4"
+ ],
+ "license": "No licence (GitHub licence API 404, no LICENSE file, metadata licence null): all rights reserved by default. Ideas may be re-implemented; code must never be copied into STARFRAME. Meshy itself is a paid third-party service with its own terms.",
+ "accomplishes": "Generates a textured 3D model from one or several images through the paid Meshy AI REST API, then imports the GLB into the scene.",
+ "when_to_use": "Never for STARFRAME brand geometry or client material.",
+ "camera": "not specified in source",
+ "geometry": "ai_model meshy-6; target_polycount 30000 (allowed 100-300000); topology quad; enable_pbr; should_texture ('costs extra credits'); remove_lighting.",
+ "timing_easing": "not specified in source (generation job polled every 10 s or 15 s; not an animation).",
+ "lighting_materials": "enable_pbr and remove_lighting flags only.",
+ "implementation": "Do not use. STARFRAME equivalent: brand geometry is traced from the approved logo (.claude/skills/studio-identity-typography/scripts/logo_reconstruct.py, fidelity >= 0.99) and built by script (logo_to_3d.py; .claude/skills/3d-modeling-materials/scripts/emblem_builder.py).",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: rejected on the audit's evidence; nothing was built or rendered in STARFRAME.",
+ "limitations": [
+  "REJECTED: paid credits (HTTP 402 means 'insufficient credits'): rule 2 forbids paid generation without the Director's recorded authorization.",
+  "REJECTED: uploads the user's images as base64 to a third party; generated (not traced) geometry for a brand breaks rule 6.",
+  "Needs MESHY_API_KEY from the environment or 'Retrieved from memory (reference_meshy_api.md)', i.e. an API key kept in an agent memory file.",
+  "Deletes every object in the scene before import (image-to-3d/SKILL.md:81-83; multi-image-to-3d/SKILL.md:100-102); hard-coded personal output path (image-to-3d/SKILL.md:71, 86)."
+ ],
+ "verified_facts": [
+  "Meshy parameters meshy-6, 30000 polys (100-300000), quad, PBR, should_texture costs extra credits, remove_lighting.",
+  "HTTP 402 = insufficient credits.",
+  "Images uploaded as base64.",
+  "Scene objects deleted before import."
+ ],
+ "interpretations": [
+  "Using it on a client logo would break rules 2 and 6 (policy reading by the auditor)."
+ ]
+}

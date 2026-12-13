@@ -1,0 +1,38 @@
+{
+ "id": "ESC-NONKEYABLE-HANDLER",
+ "status": "candidate",
+ "skill": "film-quality-production",
+ "adopt": "re-implement as a logged per-frame settings table applied by a frame_change_pre handler, bounded by set_stage/guard_resolution",
+ "source_urls": [
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) shots/act1_gears.py:532-546",
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) shots/act5_desk.py:845, 861-883",
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) shots/act3_canyon.py:37-40",
+  "research/repo_escapement.md ESC-14"
+ ],
+ "license": "MIT, Copyright (c) 2026 Leon Lin (LICENSE; README:62-64). Code reuse allowed only with the copyright and permission notice kept in the copied file; in practice re-implement, because the code targets Blender 5.2/EEVEE/Windows. The project's music and sound effects are NOT MIT (Mixkit / Freesound licences, README:45, 58) and must not be taken.",
+ "accomplishes": "Changes settings that cannot be keyframed (motion-blur steps, samples, view transform, volumetric range) per frame through a frame_change_pre handler.",
+ "when_to_use": "A fast beat that needs more motion-blur steps or samples than the rest of the shot, or a per-frame view-transform switch for a 1:1 handoff (ESC-HANDOFF-CONTRACT T4).",
+ "camera": "not specified in source",
+ "geometry": "not specified in source",
+ "timing_easing": "MB_STEPS_1E = [(1,3),(46,8)] (act1_gears.py:532); 5A whip frames 9-18: motion-blur steps 4 and samples 64; 5A frames <= 9: Standard view transform + compositor bypass (act5_desk.py:845, 861-883).",
+ "lighting_materials": "View transform switched per frame (AgX -> Standard) for the photo handoff (act5_desk.py:845, 861-883).",
+ "implementation": "Proposed: a per-frame settings table applied by a frame_change_pre handler registered in the rendering process, recorded in the render_log settings, and never able to raise resolution or stage beyond what bl.set_stage / bl.guard_resolution allow. No handler pattern exists in STARFRAME (grep found none).",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "Handlers must be registered in the rendering process and are invisible in the .blend UI (INTERPRETATION).",
+  "Source settings are EEVEE 5.x; the Cycles 3.6 equivalents (motion-blur steps, samples) must be checked in Blender 3.6 before use.",
+  "The source targets Blender 5.2.2, EEVEE 'Next' and Windows (BRIEF.md:95; README:42); its shot and lib code uses 5.x-only API, so it cannot run on Blender 3.6 as written: re-implement, do not copy.",
+  "STARFRAME constraints: Blender 3.6.23 headless, Cycles CPU under nice -n 19 (no GPU); prove at blocking 320x180 then motion 480x270; nothing at or above 1920 px wide or 1080 px high without the Director's recorded approval in gates.json."
+ ],
+ "verified_facts": [
+  "MB_STEPS_1E = [(1,3),(46,8)] (act1_gears.py:532).",
+  "5A frames 9-18: motion-blur steps 4, samples 64 (act5_desk.py:861-883).",
+  "Standard view transform and compositor bypass on 5A frames <= 9 (act5_desk.py:845, 861-883)."
+ ],
+ "interpretations": [
+  "Handlers are invisible in the UI and must live in the rendering process.",
+  "Cycles motion steps and per-frame samples are not keyable, so the pattern fills a real gap."
+ ]
+}

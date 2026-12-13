@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Write|Edit|NotebookEdit|mcp__kling__.*|mcp__byteplus-seedance__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/starframe_guard.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

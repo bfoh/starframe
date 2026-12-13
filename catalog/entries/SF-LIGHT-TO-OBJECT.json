@@ -1,0 +1,34 @@
+{
+ "source_urls": [
+  "STARFRAME (this repository), supplement directive Part C, 20 Nov 2026"
+ ],
+ "license": "STARFRAME original: written in this repository for STARBOY MOVIES / HOME MADE PRODUCTIONS; no third-party code copied",
+ "status": "proof_rendered",
+ "verified_facts": [
+  "v1 sweep went 5->95 % in 1.375 s; the area-uniform mapping gives the planned 2.5 s (measured).",
+  "Studio rise with dense haze swells the beam: A/B at f126 halo 0.215 vs 0.085 with the studio held (alpha mask).",
+  "The visible beam was the rig scattering in the haze: rig invisible to volume, f30 halo 0.060 -> 0.003."
+ ],
+ "interpretations": [],
+ "id": "SF-LIGHT-TO-OBJECT",
+ "skill": "studio-identity-typography",
+ "adopt": "candidate for HOME MADE projected-light transformation",
+ "accomplishes": "Projected light becomes a solid metal object: a projector beam's front grows through haze, the object appears as translucent light where the beam reaches it, a bounded forming edge sweeps across it along the beam (area-uniform so the solid share grows evenly), leaving gold behind; the beam is spent and fades while the studio comes up; the object holds at the brand lock-up.",
+ "when_to_use": "Supplement Skill 4 / HOME MADE gold-reel benchmark: a transformation that must be SEEN (>= 2 s), never hidden in a flash.",
+ "camera": "85 mm brand-framed lock-up camera, camera_settle yaw -6, pitch 2, distance x1.1 to frame 150; hold 150-188.",
+ "geometry": "Traced reel, side arc and play glyphs (9, 8, 14) via emblem_reveal.build_parts, ray-aligned; final silhouette checked against trace_ref at 1600x900.",
+ "timing_easing": "beam front 1-56 ease_out_cubic; spot rises 30-56 then x (1 - share^2); haze density 1 - share; light 30-60 up, hold, 144-152 down; solid share 62-146 ease_in_out_sine through the area CDF; edge 60-72 up, 132-148 down; studio (surface) 0.15 + 0.85 x share (v4), haze copies of the rig on the v3 timing (0.15 until 140). End 208, hold 1.58 s.",
+ "lighting_materials": "Spot 900 W, cone 13 deg, volume density 0.16 with noise; light-form material: Transparent/Emission light -> gold Principled (roughness 0.22) + emissive forming band. v1: metal_studio + 60 W front card (gold FAIL); v2: Skill 5 title rig ring 50, card 0.2, glint 2, no pool (look test passes every gold check). v4: every rig light split into a haze-only copy and a surface-only original (Cycles ray visibility); without the haze copies the beam vanished (look test F: f30 halo 0.060 -> 0.003).",
+ "implementation": "light_to_object.py (FX tracks, beam, sweep_frame, light_form_material, area_cdf, front_for_fraction); demo_light_to_object.py (variant=flash negative control, look=rig); QC transform_qc.py (+ --mask), trace_ref.py.",
+ "script": ".claude/skills/studio-identity-typography/scripts/light_to_object.py",
+ "demo_render": "productions/bench_homemade/stages/motion/c4_light_to_object_v4/review/review.mp4",
+ "evaluation": "MEASURED c4 v4 (480x270, 208 frames, 867.6 s, 3.79 s/frame with other renders running): transform_qc 7/7 PASS (FLASH-SUBJECT 0.052, HOLD 1.58 s); camera_qc PASS; light_qc --gold f208 PASS (CLIP 0, HIGHLIGHTS 0.268, FORM 0.616, SEPARATION 0.508, HUE 47.1, SAT 0.441); SEQ-CLIP 0.0007 PASS; halo peak after f100 0.062 (v2 0.220); reel mean luma never below 0.524 after f100 (v3 0.320); silhouette IoU 0.990 PASS, BOUNDARY-P95 0.513 FAIL (geometry, unchanged since v2). Critic history: v2 'the beam swells'; v3 'light draining off the reel'; v4 'the studio never comes up' (by design the studio now rises during the sweep, a conflict with the intent wording, for the Director), a 2-frame negative-to-positive flip at f31-33 (also v3), and the beam fades by about f108 with the reel half gold. Not watched at normal speed by the Director.",
+ "limitations": [
+  "Boundary p95 0.513 px narrowly fails (IoU 0.990 passes).",
+  "TX-FLASH-SUBJECT limit 0.08 calibrated on one good/bad pair.",
+  "Render cost of the rig look unmeasured cleanly (concurrent renders).",
+  "Tested on the HOME MADE reel only; not watched at normal speed.",
+  "Face card emission is a linked input: it never followed the studio track in v1-v4 (stays full).",
+  "Open critic notes: f31-33 flip; beam fades before the sweep ends; soft colour wipe rather than an edge; the play triangle lags."
+ ]
+}

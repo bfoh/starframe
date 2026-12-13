@@ -1,0 +1,39 @@
+{
+ "id": "AEX-SAMPLED-REVIEW-PREVIEW",
+ "status": "rejected",
+ "skill": "film-quality-production",
+ "adopt": "reject: re-timed 12-15 fps sample previews fail the normal-speed review rule; the AE bridges are not usable here",
+ "source_urls": [
+  "https://github.com/solomondivyananth/aftereffects-mcp (commit 2ed42650a435f7401bce25e69df6880894d68bcb) mcp/ae-mcp.js:877-881, 914-916 (ae_review_motion)",
+  "https://github.com/epol1/cc-mcp-public (commit cc7ec2b0fdda98524d7d236ee3c814f4a7b5e2a0) src/visual/preview.ts:25 (render_preview)",
+  "https://github.com/solomondivyananth/aftereffects-mcp (commit 2ed42650a435f7401bce25e69df6880894d68bcb) mcp/ae-mcp.js:565-566, 1033 (1920x1080 default comps)",
+  "research/after_effects_integration.md sections 5, 7 and 8"
+ ],
+ "license": "Repo A: MIT, Copyright (c) 2026 Solomon Divyananth. Repo B: no licence, all rights reserved, ideas only.",
+ "accomplishes": "Quick motion reviews built from sampled frames: repo A's ae_review_motion takes 16 samples by default (max 48) spread over the range, encodes them at 12 fps and downscales 1/4; repo B's render_preview uses fps = min(15, comp fps) at half scale.",
+ "when_to_use": "Never as a STARFRAME proof or review.",
+ "camera": "not specified in source",
+ "geometry": "not specified in source",
+ "timing_easing": "A: 16 samples (max 48) at 12 fps; B: min(15, comp fps), half scale.",
+ "lighting_materials": "not specified in source",
+ "implementation": "Do not use. STARFRAME equivalent: .claude/skills/film-quality-production/scripts/review_pack.py writes the shot at its TRUE frame rate (review.mp4, strips of every frame, compare with the previous version).",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: rejected on the audit's evidence; nothing was built or rendered in STARFRAME.",
+ "limitations": [
+  "REJECTED: both are re-timed samples, not the shot at its true frame rate, so they fail STARFRAME's normal-speed review rule.",
+  "Both repos default to 1920x1080 comps; bl.guard_resolution covers Blender only, so AE renders would bypass rule 3 unless a new gate is added.",
+  "Repo A security HIGH as shipped: ae_run_jsx/ae_menu_command run arbitrary ExtendScript with 'Allow raw scripts' on by default; ae_batch bypasses the raw-script switch; panel/.debug ships an active debug port 8088; guard state lives in a file the agent can edit; aerender spawned without nice; render cancel can signal a reused PID (could hit a client Blender render, rule 5).",
+  "Repo B: no licence, Windows-only, HIGH security.",
+  "Neither repository can run on this Mac: After Effects is not installed, AE 27+ requires Apple silicon (Adobe announcement, 27 Jul 2026) and the 4th-gen Intel CPU is below AE 26.x's reported 6th-gen minimum (UNVERIFIED page); repo B is Windows-only. Any AE use is a Director decision behind gates G1-G6."
+ ],
+ "verified_facts": [
+  "ae_review_motion: 16 samples default, max 48, 12 fps, 1/4 scale (ae-mcp.js:877-881, 914-916).",
+  "render_preview fps = min(15, comp fps), half scale (preview.ts:25).",
+  "1920x1080 default comps (ae-mcp.js:565-566, 1033)."
+ ],
+ "interpretations": [
+  "Sampled re-timed previews cannot show true motion speed.",
+  "PID reuse could signal an unrelated process."
+ ]
+}

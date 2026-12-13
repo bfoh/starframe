@@ -1,0 +1,41 @@
+{
+ "id": "BLA-REGRESSION-TESTS",
+ "status": "candidate",
+ "skill": "film-quality-production",
+ "adopt": "re-implement as per-recipe 'bug-that-happened' invariant tests plus 'log every setting you could not apply'",
+ "source_urls": [
+  "https://github.com/plastdrake/blend-logo-anim-creator (commit cc93323fca6ccd3253f6924a5b62e4f645588aaa) tools/smoke_test.py:83-171 (99-160, 123, 164-171)",
+  "https://github.com/plastdrake/blend-logo-anim-creator (commit cc93323fca6ccd3253f6924a5b62e4f645588aaa) tools/verify_install.py:34-67",
+  "https://github.com/plastdrake/blend-logo-anim-creator (commit cc93323fca6ccd3253f6924a5b62e4f645588aaa) tools/check_manifest.py; .github/workflows/ci.yml:9-23",
+  "https://github.com/plastdrake/blend-logo-anim-creator (commit cc93323fca6ccd3253f6924a5b62e4f645588aaa) CHANGELOG.md:38-40, 45-48",
+  "https://github.com/plastdrake/blend-logo-anim-creator (commit cc93323fca6ccd3253f6924a5b62e4f645588aaa) fx.py:26-38; compositing.py:36-71; animation.py:11-32; output.py:13-35 (tolerant setters)",
+  "research/repo_blend-logo-anim-creator.md BLA-11, BLA-15 and section 9 tests"
+ ],
+ "license": "MIT, Copyright (c) 2026 Sebastian Svensson (blender_manifest.toml:14-16 'SPDX:MIT'; __init__.py:1; relicensed to MIT per CHANGELOG.md:9-11). Keep the copyright and permission notice in any copied file; re-implementation preferred because the add-on targets Blender 4.2-5.x.",
+ "accomplishes": "Structural invariants that had broken before are asserted on every build, the installed copy (not the source tree) is verified, and the author's lesson is kept: silently tolerant setters hid failures.",
+ "when_to_use": "Every STARFRAME recipe's tests/ folder, run by tools/run_tests.py.",
+ "camera": "not specified in source",
+ "geometry": "Source invariants: cord root within 0.02 of the cable end; cord leaves along the plug axis (dz < 0.35*dx); cord radius matches the boot tip within 0.02; each leaf covers its branch tip (gap < 0.16); leaves in front of the vines; the sweep is a LIGHT; >= 2 glare nodes; >= 3 instanced emitters (smoke_test.py:99-160).",
+ "timing_easing": "not specified in source",
+ "lighting_materials": "Source asserts the sweep object is a LIGHT (smoke_test.py:116-121).",
+ "implementation": "Proposed STARFRAME invariants per recipe: hold frames static (motion_qc / letter_qc LA-HOLD); end frame matches the logo (silhouette_compare >= threshold); beat fractions monotonic and action window >= 1 s; the sweep light is a LIGHT and not visible to the camera; every setting a stage could not apply is reported, never swallowed. STARFRAME equivalent for the settings log: lib/starframe/bl.py set_stage returns the applied settings; tests run via tools/run_tests.py.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "The source checks only that each still exists with size > 0, not its content (smoke_test.py:164-171) (VERIFIED).",
+  "The PLUG branch reads scene.compositing_node_group, which exists only on 5.x, so the smoke test would fail on 4.2-4.5 although the manifest claims 4.2 (INTERPRETATION).",
+  "CI runs byte-compile and the manifest check only; the full suite 'needs Blender and a GPU, so it runs locally' (README.md:161-163).",
+  "Author's lessons: 'previously the settings silently failed and no glow was rendered at all' (CHANGELOG.md:38-40); 'one unsupported property aborted the rest of the particle setup' (CHANGELOG.md:47-48); 'Installed extension was missing every module except __init__.py' (CHANGELOG.md:45-46).",
+  "The source targets Blender 4.2-5.x with EEVEE on a GPU (its Cycles branch forces cycles.device = 'GPU', scene_setup.py:144-150); several paths will not run on 3.6: re-implement, do not copy."
+ ],
+ "verified_facts": [
+  "Invariant list (smoke_test.py:99-160).",
+  "verify_install enables the installed copy and renders one still (verify_install.py:34-67).",
+  "Changelog lessons on silent setting failures (CHANGELOG.md:38-40, 45-48)."
+ ],
+ "interpretations": [
+  "Any adaptation must log every skipped setting, the way set_stage returns its applied settings.",
+  "Image-content checks are missing from the source and must come from STARFRAME's QC."
+ ]
+}

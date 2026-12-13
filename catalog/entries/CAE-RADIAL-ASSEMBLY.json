@@ -1,0 +1,44 @@
+{
+ "id": "CAE-RADIAL-ASSEMBLY",
+ "status": "candidate",
+ "skill": "animation-motion",
+ "adopt": "re-implement as a radial assembly helper for multi-part emblems: inward-first order, motion_plan.arrival seating, no overshoot along the insertion axis",
+ "source_urls": [
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) scripts/recipes/exploded_view.py:1-171 (cited: 42, 72-92, 99, 104-115, 119-127, 133-138, 141-156)",
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) scripts/anim_lib.py:62-67, 286-311 (overshoot templates)",
+  "https://github.com/DisturbedMediaGroup/claude-animation-skill (commit f7db48fb1ff26da363f0f3359834bf2d35915e32) SKILL.md:22, 161-168",
+  "research/repo_claude-animation-skill.md A-10, A-12 and section 8 item 8"
+ ],
+ "license": "MIT, Copyright (c) 2026 DisturbedMediaGroup (LICENSE:1-11). Code may be adapted only if the copyright and permission notice travel with any substantial portion. Recommended: re-implement in STARFRAME's per-frame LINEAR-bake style rather than copy; if a function is ever copied verbatim, add the MIT notice and record it in references/SOURCES.md.",
+ "accomplishes": "Staggered radial explode or assembly of a multi-part object: each part's direction = its origin minus the mean of all part origins; out position = home + offset * 1.8; ordered by offset length.",
+ "when_to_use": "Multi-part emblems (tiers, rings) that assemble into the lock-up, where the parts are the traced logo's own pieces.",
+ "camera": "35 mm, f/5.6, framed on spread = max offset * 1.8 * 2.2 at fill 0.75, raised 0.25*spread, with a 20 deg counter-orbit (-10 -> +10 deg) over the whole shot (exploded_view.py:141-156).",
+ "geometry": "EXPLODE_DISTANCE 1.8 x each part's centre offset (:72-90); order OUTWARD = largest offset first (:92); 'heavy' if offset > 0.5 scene units, else 'prop' (:104-110). STARFRAME: direction = part bounding-box centre - assembly centre, converted into parent space.",
+ "timing_easing": "Starts at frame_start + 4 + i*5 (stagger 5 frames; '3-8 readable', :42, :99); explode 1.2 s with the 'camera' profile (:111-115); assemble uses the keyed overshoot template (:104-110); secondary tumble +-8 deg with alternating sign starting 2 frames after translation (:119-127); final hold 2 s after the last arrival (:133-138). Proposed STARFRAME timing: motion_plan.stagger for starts, motion_plan.arrival for seating, inward-first order, tumble lagging translation by 2 frames.",
+ "lighting_materials": "not specified in source",
+ "implementation": "Proposed helper (not built): radial directions in parent space, inward-first assembly order, arrivals through motion_plan.arrival with no overshoot along the insertion axis, +-8 deg alternating tumble lagging translation by 2 frames; prove with MOT-CLEARANCE and MOT-FINAL-POS. Partly in STARFRAME: .claude/skills/animation-motion/scripts/lettering.py solves letters backward from the lock-up and motion_plan.stagger supports accelerando.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "Bug (VERIFIED): parented parts land in the wrong place: home is read from matrix_world.translation (:79) but keyed into local location (:109, :114).",
+  "Assembly overshoot passes the seat: the 'prop' template travels 105 % of the distance, so a part passes its seat by 5 % of travel = 9 % of its centre offset ('heavy': 4.5 %) toward the centre (arith.); interpenetration unless there is clearance (INTERPRETATION).",
+  "MOVE_DURATION_S is ignored when REVERSE = True; arrival time comes from the template, 22 or 32 frames (VERIFIED).",
+  "REVERSE keeps OUTWARD order, so outer shells seat before inner parts: physically backwards (INTERPRETATION).",
+  "The 0.5-unit weight threshold is scale-dependent (VERIFIED).",
+  "Do not import the keyed overshoot templates (anim_lib.py:62-67, 286-311: snappy 1.08/0.98 keys 0,6,9,13; prop 1.05/0.985 keys 0,12,16,22; heavy 1.025/0.995 keys 0,16,22,32; camera 1.01/0.998 keys 0,18,23,30): superseded by motion_plan.arrival / easing.spring_for, which are parametric and measurable.",
+  "Brand integrity (rule 6): parts must be the traced logo's geometry with unchanged proportions.",
+  "STARFRAME constraints: Blender 3.6.23 headless, Cycles CPU under nice -n 19 (no GPU); prove at blocking 320x180 then motion 480x270; nothing at or above 1920 px wide or 1080 px high without the Director's recorded approval in gates.json."
+ ],
+ "verified_facts": [
+  "Direction = origin - mean of origins; out = home + offset*1.8 (exploded_view.py:72-90).",
+  "Stagger frame_start + 4 + i*5 (:42, :99); explode 1.2 s (:111-115); tumble +-8 deg, 2-frame lag (:119-127); hold 2 s (:133-138).",
+  "Camera 35 mm f/5.6, spread*2.2 at fill 0.75, 20 deg counter-orbit (:141-156).",
+  "Parented-part bug: matrix_world read, local location keyed (:79, :109, :114).",
+  "MOVE_DURATION_S ignored when REVERSE."
+ ],
+ "interpretations": [
+  "Seat overshoot causes interpenetration without clearance.",
+  "Outward-first assembly is physically backwards."
+ ]
+}

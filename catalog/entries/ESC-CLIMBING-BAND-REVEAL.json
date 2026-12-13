@@ -1,0 +1,37 @@
+{
+ "id": "ESC-CLIMBING-BAND-REVEAL",
+ "status": "candidate",
+ "skill": "cinematic-lighting-vfx",
+ "adopt": "re-implement as a Cycles-native band light (gobo spot or narrow area light) climbing the subject from black",
+ "source_urls": [
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) shots/act1_gears.py:185-213 (186-187, 192-200, 203-207)",
+  "https://github.com/Leonxlnx/escapement (commit 02cf7a489e10975f6e18ab3af68d103758220b36) shotlist.json:6-16 (1A desc)",
+  "research/repo_escapement.md ESC-09"
+ ],
+ "license": "MIT, Copyright (c) 2026 Leon Lin (LICENSE; README:62-64). Code reuse allowed only with the copyright and permission notice kept in the copied file; in practice re-implement, because the code targets Blender 5.2/EEVEE/Windows. The project's music and sound effects are NOT MIT (Mixkit / Freesound licences, README:45, 58) and must not be taken.",
+ "accomplishes": "A reveal from black: an elongated spot (scaled 0.22 in Y to make a horizontal band) climbs the subject and reveals detail one row at a time 'with darkness on both sides'; a cool back-haze is present from frame 1 so black is never empty.",
+ "when_to_use": "The opening beat of an emblem or a tall subject that should emerge from darkness before the lock-up.",
+ "camera": "not specified in source beyond the 1A shot description 'Reveal: light sweep across giant brass teeth from black, dust motes, slow push' (shotlist.json:6-16).",
+ "geometry": "A tall stack (the source's gear-tooth stack) revealed row by row.",
+ "timing_easing": "Target keys at frames 3, 30 and 60 (BEZIER); sweep energy (2,0) (5,380) (34,380) (50,240) (60,200); warm key only after the sweep has crossed: (20,0) (40,45) (60,55) (act1_gears.py:192-200).",
+ "lighting_materials": "Spot scaled 0.22 in Y to form a band; cool back-haze from frame 1 (act1_gears.py:203-207). In Cycles use a spot with a gobo or a narrow area light rather than a scaled spot (INTERPRETATION).",
+ "implementation": "Proposed: a band-reveal light in lighting_rigs keyed per frame (gobo spot or narrow area light), measured with light_qc on the reveal frames and costed with render_bench (haze volumes). Not in STARFRAME.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "Spot scaling to shape a beam is an EEVEE habit; Cycles needs a gobo or a narrow area light (INTERPRETATION).",
+  "Energies tuned for the source scene, not transferable as numbers.",
+  "The source targets Blender 5.2.2, EEVEE 'Next' and Windows (BRIEF.md:95; README:42); its shot and lib code uses 5.x-only API, so it cannot run on Blender 3.6 as written: re-implement, do not copy.",
+  "STARFRAME constraints: Blender 3.6.23 headless, Cycles CPU under nice -n 19 (no GPU); prove at blocking 320x180 then motion 480x270; nothing at or above 1920 px wide or 1080 px high without the Director's recorded approval in gates.json."
+ ],
+ "verified_facts": [
+  "Spot scaled 0.22 in Y; reveals 'with darkness on both sides' (act1_gears.py:186-187).",
+  "Energy and target keys (act1_gears.py:192-200).",
+  "Cool back-haze from frame 1 (act1_gears.py:203-207)."
+ ],
+ "interpretations": [
+  "Cycles equivalent is a gobo or narrow area light.",
+  "Same family as ESC-08 (title sweep)."
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "MAE-LINE-TRACE-THEN-FILL",
+ "status": "candidate",
+ "skill": "studio-identity-typography",
+ "adopt": "re-implement as an eased outline-trace primitive along the traced logo outline, then bring in the metal (extends letter_arrival.rule_draw)",
+ "source_urls": [
+  "https://maeditz.com/best-15-after-logo-intro-in-2026/ (fetched 20 Nov 2026) #8 Line Draw",
+  "https://maeditz.com/dark-scribble-logo-reveal-after-effects-template/ (L2; Videohive 46914076)",
+  "https://github.com/plastdrake/blend-logo-anim-creator (commit cc93323fca6ccd3253f6924a5b62e4f645588aaa) curves.py:11-109 (bevel_factor_end draw-on, MIT)",
+  "research/maeditz.md sections 3.3 and 5 item 2",
+  "research/repo_blend-logo-anim-creator.md BLA-07"
+ ],
+ "license": "Do not use the files. maeditz states no licence for any template; the originals are paid Videohive items under the Envato Regular/Extended licence, whose Regular clause 8 says 'You can't re-distribute the Item as stock, in a tool or template, or with source files' (https://videohive.net/licenses/terms/regular). The maeditz downloads (file lockers, '<VideohiveID>-...-ShareAE.com.zip') are very likely unlicensed re-hosts (INFERRED). Nothing was downloaded; only ADVERTISED one-line descriptions and general craft knowledge were used, and the idea is rebuilt from scratch. The bevel_factor_end draw-on mechanism comes from blend-logo-anim-creator: MIT, Copyright (c) 2026 Sebastian Svensson.",
+ "accomplishes": "Thin lines trace the approved logo outline, then the fill (metal) comes in under the stroke ('thin lines trace the outline, then fill with color', ADVERTISED). Brand-safe because the line IS the approved outline.",
+ "when_to_use": "Only if a Director brief asks for a line-draw reveal; slow and used once.",
+ "camera": "not specified in source",
+ "geometry": "The stroke follows the traced outline from logo_reconstruct. BLA-07 mechanism: a sampled Bezier converted to a poly curve, a profile through a taper object, bevel_factor_end keyed 0 -> 1 (curves.py:94-109).",
+ "timing_easing": "not specified in source; BLA-07's draw-on is LINEAR, so an ease must be added (STARFRAME easing curve, baked per frame).",
+ "lighting_materials": "not specified in source",
+ "implementation": "Proposed: animate the curve bevel factor (or a Grease Pencil Build) along the traced outline with an eased curve, then bring in the metal. STARFRAME equivalent (partial): .claude/skills/studio-identity-typography/scripts/letter_arrival.py rule_draw draws a rule/underline outward from its inner end.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "Evidence is thin ADVERTISED marketing copy, returned as model-written summaries by WebFetch (quotes short, not checked against raw HTML); no motion was seen.",
+  "A curve bevel at acute corners can spike (ESCAPEMENT notes/act1.md:91-92; see ESC-MESH-BEVEL-MITER) (INTERPRETATION).",
+  "The AE builds (Trim Paths on shapes from 'Create Shapes from Vector Layer', Stroke/Saber on a mask path) are general craft knowledge only.",
+  "The grunge/scribble style of L2 is a genre set-piece and is not adopted.",
+  "Never download or open the maeditz files.",
+  "STARFRAME constraints: Blender 3.6.23 headless, Cycles CPU under nice -n 19 (no GPU); prove at blocking 320x180 then motion 480x270; nothing at or above 1920 px wide or 1080 px high without the Director's recorded approval in gates.json."
+ ],
+ "verified_facts": [
+  "No claim in research/maeditz.md is marked VERIFIED: it labels evidence ADVERTISED (seller's words, unverified), INFERRED or GENERAL CRAFT KNOWLEDGE. No .aep, timeline, keyframe, curve or preview video was opened or watched.",
+  "From the blend-logo-anim-creator audit (VERIFIED there): bevel_factor_end keyed 0 -> 1, LINEAR (curves.py:94-109)."
+ ],
+ "interpretations": [
+  "ADVERTISED: 'thin lines trace the outline, then fill with color' (Best-15 #8); L2 'just import your vector logo', tags drawing, scribble, sketch, stroke.",
+  "INFERRED: brand-safe because the line is the approved outline; elegant when slow and used once."
+ ]
+}

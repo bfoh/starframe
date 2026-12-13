@@ -1,0 +1,9 @@
+[
+ {"tool": "open_project", "args": {"new": true}},
+ {"tool": "execute_command", "args": {"command": "comp.new", "params": {"name": "Hello", "width": 960, "height": 540, "frameRate": 24, "duration": 2, "background": "#080E27", "open": true}}},
+ {"tool": "execute_command", "args": {"command": "layer.newText", "params": {"text": "HELLO", "name": "Title", "position": [480, 290], "size": 96, "fill": "#F7F6F2", "tracking": 120}}},
+ {"tool": "add_keyframe", "args": {"layer": "Title", "path": "transform/opacity", "interpolation": "easyEase", "keys": [{"time": 0, "value": 0}, {"time": 1, "value": 100}]}},
+ {"tool": "get_property", "args": {"layer": "Title", "path": "transform/opacity", "time": 0.5}},
+ {"tool": "render_frame", "args": {"time": 0.5, "inline": false, "max_side": 0, "path": "/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/examples/hello_t050.png"}},
+ {"tool": "save_project", "args": {"path": "/Users/ebenezerbarning/Desktop/STARFRAME/sandbox/effectcraft/examples/hello.ecproj"}}
+]

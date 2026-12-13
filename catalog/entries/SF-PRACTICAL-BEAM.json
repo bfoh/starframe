@@ -1,0 +1,27 @@
+{
+ "source_urls": [
+  "STARFRAME (this repository), supplement directive Part C, 20 Nov 2026"
+ ],
+ "license": "STARFRAME original: written in this repository for STARBOY MOVIES / HOME MADE PRODUCTIONS; no third-party code copied",
+ "status": "proof_rendered",
+ "verified_facts": [],
+ "interpretations": [],
+ "id": "SF-PRACTICAL-BEAM",
+ "skill": "cinematic-lighting-vfx",
+ "adopt": "candidate look; generic mark only",
+ "accomplishes": "Motivated volumetric beam from a lamp in frame for Blender 3.6 Cycles CPU (supplement Skill 5: materials stay legible without excessive glow).",
+ "when_to_use": "Gold titles and emblems in a dark studio; tune per subject.",
+ "camera": "per demo",
+ "geometry": "looks.generic_lockup (no client logo)",
+ "timing_easing": "n/a (stills) except the beam shot",
+ "lighting_materials": "looks.py / title_comp.py; see references/ recipes.",
+ "implementation": "looks.py, title_comp.py, light_qc.py additions (built by the lighting-vfx agent, re-verified: 58/58 tests pass on re-run 20 Nov 2026).",
+ "script": ".claude/skills/cinematic-lighting-vfx/scripts/looks.py",
+ "demo_render": "demos/renders/cinematic-lighting-vfx/practical_beam/review/review.mp4",
+ "evaluation": "MEASURED (480x270, 48 spp, load 128-304): still (f40, 480x270) PASS halo 0.190, edge 0.249, legibility 0.991, beam 0.192; blocking 320x180 48 frames FAIL GLOW-HALO 0.264 (limit 0.25) and HIGHLIGHTS 0.0007; 5.1 s/frame blocking. QC values from light_qc. Normal-speed review.mp4 built at 24 fps; NOT yet watched at normal speed by anyone (my review used every-frame strips and contact sheets, which do not count).",
+ "limitations": [
+  "Thresholds are engineering limits to calibrate with the Director.",
+  "OBSERVED weakness: haze bunches into a bright patch beside the ring",
+  "OBSERVED weakness: lamp housing nearly invisible"
+ ]
+}

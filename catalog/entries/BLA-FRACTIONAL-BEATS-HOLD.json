@@ -1,0 +1,39 @@
+{
+ "id": "BLA-FRACTIONAL-BEATS-HOLD",
+ "status": "candidate",
+ "skill": "animation-motion",
+ "adopt": "re-implement as beats expressed as fractions of the action window with an enforced, measured still hold",
+ "source_urls": [
+  "https://github.com/plastdrake/blend-logo-anim-creator (commit cc93323fca6ccd3253f6924a5b62e4f645588aaa) style_plug.py:191-206",
+  "https://github.com/plastdrake/blend-logo-anim-creator (commit cc93323fca6ccd3253f6924a5b62e4f645588aaa) style_studio.py:56",
+  "https://github.com/plastdrake/blend-logo-anim-creator (commit cc93323fca6ccd3253f6924a5b62e4f645588aaa) tools/verify_install.py:24, 51",
+  "research/repo_blend-logo-anim-creator.md BLA-02 and section 9"
+ ],
+ "license": "MIT, Copyright (c) 2026 Sebastian Svensson (blender_manifest.toml:14-16 'SPDX:MIT'; __init__.py:1; relicensed to MIT per CHANGELOG.md:9-11). Keep the copyright and permission notice in any copied file; re-implementation preferred because the add-on targets Blender 4.2-5.x.",
+ "accomplishes": "Pacing scales with duration, and the last hold_seconds are left completely still 'so the finished logo can settle on screen'.",
+ "when_to_use": "One recipe serving 4 s, 6 s and 10 s cuts of the same ident.",
+ "camera": "not specified in source",
+ "geometry": "not specified in source",
+ "timing_easing": "A = max(30, F - round(hold_s*fps)); fly 0.02*A, land 0.20*A; grow 0.24-0.50*A, burst 0.51*A; letters 0.52-0.74*A; sweep 0.74-0.94*A, fade 0.90-0.97*A (style_plug.py:193-206). Proposed STARFRAME beats, e.g. {'reveal': (0.00, 0.35), 'assemble': (0.20, 0.75), 'sweep': (0.70, 0.95)}, hold_s 1.5, action window >= 1 s, fractions monotonic.",
+ "lighting_materials": "not specified in source",
+ "implementation": "Proposed: IdentConfig.beats as fractions of A = frames - hold, converted to frames by the director; hold >= N frames enforced (fail, never shrink) and measured as zero motion. STARFRAME equivalents for the hold measurement: .claude/skills/studio-identity-typography/scripts/letter_qc.py LA-HOLD (whole frame still >= 1.5 s) and transform_qc.py TX-HOLD / TX-HOLD-STILL.",
+ "script": "none",
+ "demo_render": "none",
+ "evaluation": "Not performed: no STARFRAME demo yet.",
+ "limitations": [
+  "When F - hold < 30, A is clamped to 30 and the hold shrinks silently: verify_install builds 40 frames, leaving a 10-frame hold instead of 60 at 30 fps (INTERPRETATION from verify_install.py:24, 51). STARFRAME must fail instead.",
+  "Integer truncation (int(.20*A)) can make adjacent beats collide on short durations (INTERPRETATION).",
+  "The source's STUDIO style does not use this method: fixed f_hit, f_settle = 32, 55 (style_studio.py:56) (VERIFIED).",
+  "The source's beats include glow bursts and fades whose look is not adopted.",
+  "The source targets Blender 4.2-5.x with EEVEE on a GPU (its Cycles branch forces cycles.device = 'GPU', scene_setup.py:144-150); several paths will not run on 3.6: re-implement, do not copy."
+ ],
+ "verified_facts": [
+  "A = max(30, F - round(hold_s*fps)) and the beat fractions (style_plug.py:193-206).",
+  "'the last hold_seconds are left completely still so the finished logo can settle on screen' (style_plug.py:191-192).",
+  "STUDIO uses fixed frames 32, 55 (style_studio.py:56)."
+ ],
+ "interpretations": [
+  "The hold silently shrinks for short durations.",
+  "Fractional beats let one recipe serve several cut lengths."
+ ]
+}

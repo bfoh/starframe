@@ -1,0 +1,37 @@
+{
+ "source_urls": [
+  "STARFRAME (this repository), supplement directive Part C, 20 Nov 2026"
+ ],
+ "license": "STARFRAME original: written in this repository for STARBOY MOVIES / HOME MADE PRODUCTIONS; no third-party code copied",
+ "status": "proof_rendered",
+ "verified_facts": [
+  "v1 seat angle 64-73 deg FAIL -> lead_y 1.0 gives 10-15 deg (measured).",
+  "Gate density 3.0/m left waiting letters at 16-39 % transmittance (computed from the track).",
+  "Rays from the lock-up camera slide 0.045-0.054 W while the camera settles; per-frame camera rays 0.007 W (LA-SLIDE, track).",
+  "A volumetric gate crossed at peak speed goes 10 -> 90 % in 0-1 frames (track).",
+  "On Filmic the white letters read 88 % lit at linear visibility 0.5; their bright part rises in 3-4 frames on a 12-frame key (pixels).",
+  "A 30 deg yaw turn on the small gold PRODUCTIONS letters flashes up to 4.6x their landed rise; yaw 0: 0.64 (A/B look test)."
+ ],
+ "interpretations": [
+  "The accelerando + seat-down reads as weight; to be confirmed by the Director at normal speed."
+ ],
+ "id": "SF-LETTER-ARRIVAL",
+ "skill": "studio-identity-typography",
+ "adopt": "house technique candidate for dimensional word-mark arrivals (HOME MADE tested only)",
+ "accomplishes": "Each letter of a traced logo arrives out of darkness in depth, decelerates and sets down vertically onto its baseline in reading order (accelerando), the second word follows faster, the rules draw outward, and the camera settles into the exact ray-aligned brand lock-up and holds.",
+ "when_to_use": "Dimensional letter arrival into an approved word-mark lock-up (supplement Skill 1, HOME MADE 'dimensional letter arrival'). Not for marks whose brand rules forbid depth or for letters that must never leave the plane.",
+ "camera": "85 mm lock-up camera framed by lens shift to the brand box (158,159,1600,800 at 1920x1080); camera_settle yaw 7 deg, pitch 3 deg, distance x1.15 -> 1.0, min_jerk, frames 1-112 of 150; it runs BEFORE baking so the letters' rays follow the camera at every frame.",
+ "geometry": "logo_to_3d.build from the trace (TRACE-IOU 0.9906): depth 3.5 % of logo height H, rim-only bevel min(0.4 % H, 0.25 x stroke width), ray_align so walls vanish at the lock-up lens.",
+ "timing_easing": "Premium cubic-bezier (0.33,0,0.12,1). HOME MADE: start 10, interval 5 (accelerando x0.92), travel 34 frames, depth 3.0 H along the render camera's ray, lift 0.02 H, yaw 40 deg, seat 0.04 H, lead (1,1,1). PRODUCTIONS: start 58, interval 2.2, travel 28, depth 3.0 H, yaw 0 (v5: 30), seat 0.02 H. light_up per letter over f0..f0+12 (min_jerk). Rules 88-112. Hold 112-150 (1.58 s).",
+ "lighting_materials": "White satin (value 0.86, roughness 0.32) for HOME MADE, gold roughness 0.22 for PRODUCTIONS/rules, metal_studio rig. Out of darkness: a per-letter mix with black (light_up, Attribute OBJECT sf_vis) plus a dense absorption 'curtain' BEHIND every start for a black ground. The old gate in front of the letters popped them in 0-1 frames.",
+ "implementation": "letter_arrival.py: plan_word(approach='ray'), seat_path, bake_plan(cam_locs=...), light_up(stops=...), depth_gate, rule_draw, camera_settle; demo_letter_arrival.py (variant=bad negative control; options approach, emerge, emerge_stops, yaw2, travel2, stills); QC letter_qc.py (15 checks on keyed values) and letter_emergence_px.py (4 checks on the pixels).",
+ "script": ".claude/skills/studio-identity-typography/scripts/letter_arrival.py",
+ "demo_render": "productions/bench_homemade/stages/motion/c1_letter_arrival_v6/review/review.mp4",
+ "evaluation": "MEASURED c1 v6 (motion 480x270, 150 frames, 462 s, 3.06 s/frame with other renders running): letter_qc PASS (VISIBLE-GROWTH 0.193, EMERGE 7, SLIDE 0.007; SCREEN-TRAVEL warn 0.009); camera_qc, motion_qc PASS; silhouette 1600x900 IoU 0.984 PASS. Pixel QC FAIL: LA-EMERGE-PX 4 (>= 6), LA-ARRIVAL-FLASH 0.64 (<= 0.25), LA-VISIBLE-GROWTH-PX 0.017 (thin I, 30 px; other PRODUCTIONS letters 0.08-0.37). HOME MADE letters pass all four on screen (emergence 7-12 frames, growth 0.24-0.57, no flash). Critic history: v2 'sideways type-on'; v3 'sideways slide-in'; v4 'parallel slide down-left, letters pop on'; v5 'PRODUCTIONS bright specks, HOME MADE snaps' (the snap is confirmed on the bright part: box p95 rises in 3-4 frames on a 12-frame key, Filmic shoulder on the white satin; the flash confirmed, 4.58 -> 0.64 with yaw 0); v6 critic: 'each HOME MADE letter ... makes its largest size and brightness change in a single frame at landing' (still open). Not watched at normal speed by the Director.",
+ "limitations": [
+  "mesh_integrity: 7 of 26 glyphs still fail (cap/bevel self-intersections); cause not verified.",
+  "Pixel emergence QC fails on PRODUCTIONS in v6; small letters (30-110 px own area) make single values noisy.",
+  "Open critic notes: half-arrived letters read as lowercase; lulls f1-10 and f47-59; still hold about 0.95 s.",
+  "Tested on HOME MADE only; 480x270 only. Thresholds (LA-EMERGE, LA-SLIDE, LA-ARRIVAL-FLASH, LA-PREROLL) are practice values."
+ ]
+}
