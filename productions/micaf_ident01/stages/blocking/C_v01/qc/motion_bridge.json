@@ -1,0 +1,51 @@
+{
+ "title": "Object motion QC",
+ "subject": "tracks/pieces.json",
+ "created": "2026-12-04T00:57:15",
+ "passed": true,
+ "checks": [
+  {
+   "id": "MOT-FINAL-POS:Bridge",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-ROT:Bridge",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK:Bridge",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jump outside a designed impact",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-DEPTH-SHARE:Bridge",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "warn",
+   "why": "travel along the lens axis reads as a lift / scale change",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "settle frames (within 1 % of travel): {\"Bridge\": 175}"
+ ]
+}

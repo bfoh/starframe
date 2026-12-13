@@ -1,0 +1,125 @@
+{
+ "title": "Media inspection",
+ "subject": "blocking_v13.mp4",
+ "created": "2026-12-03T21:07:15",
+ "passed": false,
+ "checks": [
+  {
+   "id": "MEDIA-DECODE",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "the file must decode cleanly end to end",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-FRAMES",
+   "value": 468,
+   "op": "==",
+   "threshold": 468,
+   "passed": true,
+   "severity": "fail",
+   "why": "every planned frame is in the file",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-FPS",
+   "value": 24.0,
+   "op": "==",
+   "threshold": 24.0,
+   "passed": true,
+   "severity": "fail",
+   "why": "timing authority frame rate",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-SIZE",
+   "value": "320x180",
+   "op": "==",
+   "threshold": "320x180",
+   "passed": true,
+   "severity": "fail",
+   "why": "delivery size",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-EVEN",
+   "value": true,
+   "op": "==",
+   "threshold": true,
+   "passed": true,
+   "severity": "fail",
+   "why": "H.264 4:2:0 needs even dimensions",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-PIXFMT",
+   "value": "yuv420p",
+   "op": "==",
+   "threshold": "yuv420p",
+   "passed": true,
+   "severity": "warn",
+   "why": "plays everywhere, matches review players",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-BLACK",
+   "value": [
+    {
+     "start": 0.0,
+     "end": 0.666667,
+     "dur": 0.666667
+    },
+    {
+     "start": 12.416667,
+     "end": 12.625,
+     "dur": 0.208333
+    },
+    {
+     "start": 12.875,
+     "end": 13.083333,
+     "dur": 0.208333
+    },
+    {
+     "start": 18.541667,
+     "end": 19.458333,
+     "dur": 0.916667
+    }
+   ],
+   "op": "empty",
+   "threshold": null,
+   "passed": false,
+   "severity": "fail",
+   "why": "black outside the planned fades = missing or failed frames",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-FREEZE",
+   "value": [
+    {
+     "start": 0.0,
+     "end": 0.583333
+    },
+    {
+     "start": 15.875,
+     "end": 16.416667
+    },
+    {
+     "start": 17.708333,
+     "end": 18.291667
+    }
+   ],
+   "op": "empty",
+   "threshold": null,
+   "passed": false,
+   "severity": "fail",
+   "why": "frozen picture outside planned holds = repeated / missing frames",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "probe: {\"path\": \"blocking_v13.mp4\", \"via\": \"ffmpeg -i (ffprobe missing)\", \"duration_s\": 19.5, \"video_codec\": \"h264\", \"pix_fmt\": \"yuv420p\", \"width\": 320, \"height\": 180, \"fps\": 24.0, \"has_audio\": false, \"decoded_frames\": 468}"
+ ]
+}

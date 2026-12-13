@@ -1,0 +1,19 @@
+max |difference| (code values) between v13's own render and the v12 render 2 frame it replaces
+v13 f136 vs v12 f136: 0
+v13 f137 vs v12 f137: 0
+v13 f138 vs v12 f138: 0
+v13 f139 vs v12 f139: 0
+v13 f307 vs v12 f275: 0
+v13 f308 vs v12 f276: 1
+v13 f309 vs v12 f277: 0
+v13 f310 vs v12 f278: 0
+v13 f311 vs v12 f279: 1
+v13 f312 vs v12 f280: 1
+v13 f313 vs v12 f281: 1
+v13 f314 vs v12 f282: 0
+v13 f315 vs v12 f283: 0
+v13 f316 vs v12 f284: 1
+v13 f317 vs v12 f285: 1
+v13 f318 vs v12 f286: 1
+v13 f319 vs v12 f287: 1
+v13 f320 vs v12 f288: 1

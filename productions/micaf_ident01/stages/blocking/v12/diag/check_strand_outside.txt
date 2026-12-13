@@ -1,0 +1,9 @@
+v12 full render vs the same frames without the strand (SF_PLAN_SET LAST_STRAND false)
+f274: strand adds 0 px (luma +20); outside the keystone (+2 px): 0 px, largest luma there 0
+f279: strand adds 310 px (luma +20); outside the keystone (+2 px): 33 px, largest luma there 25
+f280: strand adds 80 px (luma +20); outside the keystone (+2 px): 3 px, largest luma there 22
+f281: strand adds 36 px (luma +20); outside the keystone (+2 px): 0 px, largest luma there 0
+f282: strand adds 27 px (luma +20); outside the keystone (+2 px): 0 px, largest luma there 0
+f283: strand adds 12 px (luma +20); outside the keystone (+2 px): 0 px, largest luma there 0
+f284: strand adds 28 px (luma +20); outside the keystone (+2 px): 0 px, largest luma there 0
+f286: strand adds 12 px (luma +20); outside the keystone (+2 px): 0 px, largest luma there 0

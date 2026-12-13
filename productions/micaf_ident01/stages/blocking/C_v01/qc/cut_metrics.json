@@ -1,0 +1,166 @@
+{
+ "cuts": [
+  {
+   "frame": 53,
+   "kind": "break",
+   "from": "S1",
+   "to": "S2",
+   "screen_a": [
+    0.4244724644346457,
+    0.14423196098079738
+   ],
+   "screen_b": [
+    0.4258510507685031,
+    0.31696059371649415
+   ],
+   "pos_jump_w": 0.07198346580064632,
+   "subject_speed_a": 0.021021366119384766,
+   "subject_speed_b": 0.022949695587158203,
+   "screen_dir_a": null,
+   "screen_dir_b": null
+  },
+  {
+   "frame": 82,
+   "kind": "break",
+   "from": "S2",
+   "to": "S3",
+   "screen_a": [
+    0.432618829966477,
+    0.2861785498523607
+   ],
+   "screen_b": [
+    0.4535970603834044,
+    0.3098647834017173
+   ],
+   "pos_jump_w": 0.0231837987161484,
+   "subject_speed_a": 0.04168260097503662,
+   "subject_speed_b": 0.04234492778778076,
+   "screen_dir_a": null,
+   "screen_dir_b": null
+  },
+  {
+   "frame": 115,
+   "kind": "break",
+   "from": "S3",
+   "to": "S4",
+   "screen_a": [
+    0.46812058945674623,
+    0.3606145819662081
+   ],
+   "screen_b": [
+    0.507580414862207,
+    0.37883159219676354
+   ],
+   "pos_jump_w": 0.04018323420177734,
+   "subject_speed_a": 0.043625324964523315,
+   "subject_speed_b": 0.0425737202167511,
+   "screen_dir_a": null,
+   "screen_dir_b": null
+  },
+  {
+   "frame": 142,
+   "kind": "break",
+   "from": "S4",
+   "to": "S5",
+   "screen_a": [
+    0.5206332596356594,
+    0.4166119480502661
+   ],
+   "screen_b": [
+    0.48513719367003044,
+    0.4135534585405807
+   ],
+   "pos_jump_w": 0.035518934662183116,
+   "subject_speed_a": 0.026933670043945312,
+   "subject_speed_b": 0.026542246341705322,
+   "screen_dir_a": null,
+   "screen_dir_b": null
+  },
+  {
+   "frame": 166,
+   "kind": "break",
+   "from": "S5",
+   "to": "S6",
+   "screen_a": [
+    0.49215663067777,
+    0.4372931780989536
+   ],
+   "screen_b": [
+    0.0004604523760826096,
+    -0.11115535236510732
+   ],
+   "pos_jump_w": 0.5422053330377459,
+   "subject_speed_a": 0.024773597717285156,
+   "subject_speed_b": 0.02117067575454712,
+   "screen_dir_a": null,
+   "screen_dir_b": null
+  },
+  {
+   "frame": 183,
+   "kind": "break",
+   "from": "S6",
+   "to": "S7",
+   "screen_a": [
+    -0.03404691335952292,
+    -0.23020462351977766
+   ],
+   "screen_b": [
+    0.5009438373665864,
+    0.4974030250768617
+   ],
+   "pos_jump_w": 0.6149203716607353,
+   "subject_speed_a": 0.0,
+   "subject_speed_b": 0.0,
+   "screen_dir_a": null,
+   "screen_dir_b": null
+  }
+ ],
+ "shots": [
+  {
+   "name": "S1",
+   "frames_outside": []
+  },
+  {
+   "name": "S2",
+   "frames_outside": []
+  },
+  {
+   "name": "S3",
+   "frames_outside": []
+  },
+  {
+   "name": "S4",
+   "frames_outside": []
+  },
+  {
+   "name": "S5",
+   "frames_outside": []
+  },
+  {
+   "name": "S6",
+   "frames_outside": [
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182
+   ]
+  },
+  {
+   "name": "S7",
+   "frames_outside": []
+  }
+ ]
+}

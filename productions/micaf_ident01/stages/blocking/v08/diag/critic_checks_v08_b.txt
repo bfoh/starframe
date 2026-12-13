@@ -1,0 +1,21 @@
+[gold] px within 2 px of where the lone strand is at f196 (offset from its line)
+  f176: 294 lit px on the line; mean RGB (214, 70, 41); hue 10, sat 0.80
+  f178: 274 lit px on the line; mean RGB (219, 76, 44); hue 11, sat 0.80
+  f180: 291 lit px on the line; mean RGB (221, 77, 45); hue 11, sat 0.80
+  f182: 361 lit px on the line; mean RGB (221, 80, 46); hue 12, sat 0.79
+  f184: 433 lit px on the line; mean RGB (218, 75, 42); hue 11, sat 0.81
+  f186: 359 lit px on the line; mean RGB (211, 81, 42); hue 14, sat 0.80
+  f188: 391 lit px on the line; mean RGB (218, 83, 39); hue 15, sat 0.82
+  f190: nothing lit on the line
+  f192: nothing lit on the line
+  f194: 305 lit px on the line; mean RGB (192, 156, 97); hue 37, sat 0.50
+  f196: 688 lit px on the line; mean RGB (205, 176, 108); hue 42, sat 0.47
+  f198: 271 lit px on the line; mean RGB (187, 149, 97); hue 35, sat 0.48
+  f189: 394 lit px on the line; mean RGB (171, 59, 26); hue 14, sat 0.85
+  f191: nothing lit on the line
+[side] negative offsets lie at mean x 271 ; positive at 64
+  f191: px with offset < -50: 1430, mean x 258.04755244755245, mean luma 102
+  f192: px with offset < -50: 1328, mean x 259.90210843373495, mean luma 90
+  f193: px with offset < -50: 743, mean x 260.19650067294754, mean luma 73
+[roll] v07 angle (deg) f172-188: [(172, 21.0), (173, 24.4), (174, 27.4), (175, 30.3), (176, 33.0), (177, 35.6), (178, 38.0), (179, 40.3), (180, 42.4), (181, 44.3), (182, 46.1), (183, 47.8), (184, 49.2), (185, 50.5), (186, 51.6), (187, 52.6), (188, 53.4)]
+[roll] v08 angle (deg) f172-188: [(172, 21.0), (173, 24.4), (174, 27.4), (175, 30.3), (176, 33.0), (177, 35.6), (178, 38.0), (179, 40.3), (180, 42.4), (181, 44.3), (182, 46.1), (183, 47.8), (184, 49.2), (185, 50.4), (186, 51.6), (187, 52.6), (188, 53.4)]

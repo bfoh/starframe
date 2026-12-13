@@ -1,0 +1,33 @@
+{
+ "cuts": [
+  {
+   "frame": 199,
+   "kind": "break",
+   "from": "A",
+   "to": "B",
+   "screen_a": [
+    0.4959478502411924,
+    0.6048930847070236
+   ],
+   "screen_b": [
+    0.44298766013794827,
+    0.5103104210385763
+   ],
+   "pos_jump_w": 0.07506872960082356,
+   "subject_speed_a": 0.0,
+   "subject_speed_b": 0.0,
+   "screen_dir_a": null,
+   "screen_dir_b": null
+  }
+ ],
+ "shots": [
+  {
+   "name": "A",
+   "frames_outside": []
+  },
+  {
+   "name": "B",
+   "frames_outside": []
+  }
+ ]
+}

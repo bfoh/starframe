@@ -1,0 +1,245 @@
+{
+ "note": "2D gaps between the pieces while they arrive (f1-24); negative = overlap; blocking_b.arrive + blocking_c.clearance",
+ "frames": [
+  {
+   "f": 1,
+   "gap_red_bridge_mm": 67.246,
+   "gap_bridge_orange_mm": 69.921,
+   "levels": {
+    "RedPillar": 0.0,
+    "Bridge": 0.0,
+    "OrangePillar": 0.0
+   }
+  },
+  {
+   "f": 2,
+   "gap_red_bridge_mm": 65.714,
+   "gap_bridge_orange_mm": 69.921,
+   "levels": {
+    "RedPillar": 0.001,
+    "Bridge": 0.0,
+    "OrangePillar": 0.0
+   }
+  },
+  {
+   "f": 3,
+   "gap_red_bridge_mm": 48.552,
+   "gap_bridge_orange_mm": 69.921,
+   "levels": {
+    "RedPillar": 0.084,
+    "Bridge": 0.0,
+    "OrangePillar": 0.0
+   }
+  },
+  {
+   "f": 4,
+   "gap_red_bridge_mm": 34.809,
+   "gap_bridge_orange_mm": 69.921,
+   "levels": {
+    "RedPillar": 0.273,
+    "Bridge": 0.0,
+    "OrangePillar": 0.0
+   }
+  },
+  {
+   "f": 5,
+   "gap_red_bridge_mm": 24.107,
+   "gap_bridge_orange_mm": 69.921,
+   "levels": {
+    "RedPillar": 0.514,
+    "Bridge": 0.0,
+    "OrangePillar": 0.0
+   }
+  },
+  {
+   "f": 6,
+   "gap_red_bridge_mm": 16.064,
+   "gap_bridge_orange_mm": 69.921,
+   "levels": {
+    "RedPillar": 0.751,
+    "Bridge": 0.0,
+    "OrangePillar": 0.0
+   }
+  },
+  {
+   "f": 7,
+   "gap_red_bridge_mm": 9.698,
+   "gap_bridge_orange_mm": 69.319,
+   "levels": {
+    "RedPillar": 0.931,
+    "Bridge": 0.064,
+    "OrangePillar": 0.0
+   }
+  },
+  {
+   "f": 8,
+   "gap_red_bridge_mm": 5.343,
+   "gap_bridge_orange_mm": 68.827,
+   "levels": {
+    "RedPillar": 1.0,
+    "Bridge": 0.227,
+    "OrangePillar": 0.0
+   }
+  },
+  {
+   "f": 9,
+   "gap_red_bridge_mm": 2.608,
+   "gap_bridge_orange_mm": 68.435,
+   "levels": {
+    "RedPillar": 1.0,
+    "Bridge": 0.445,
+    "OrangePillar": 0.0
+   }
+  },
+  {
+   "f": 10,
+   "gap_red_bridge_mm": 1.102,
+   "gap_bridge_orange_mm": 68.132,
+   "levels": {
+    "RedPillar": 1.0,
+    "Bridge": 0.673,
+    "OrangePillar": 0.0
+   }
+  },
+  {
+   "f": 11,
+   "gap_red_bridge_mm": 0.433,
+   "gap_bridge_orange_mm": 52.39,
+   "levels": {
+    "RedPillar": 1.0,
+    "Bridge": 0.867,
+    "OrangePillar": 0.053
+   }
+  },
+  {
+   "f": 12,
+   "gap_red_bridge_mm": 0.209,
+   "gap_bridge_orange_mm": 38.283,
+   "levels": {
+    "RedPillar": 1.0,
+    "Bridge": 0.984,
+    "OrangePillar": 0.203
+   }
+  },
+  {
+   "f": 13,
+   "gap_red_bridge_mm": 0.104,
+   "gap_bridge_orange_mm": 26.976,
+   "levels": {
+    "RedPillar": 1.0,
+    "Bridge": 1.0,
+    "OrangePillar": 0.412
+   }
+  },
+  {
+   "f": 14,
+   "gap_red_bridge_mm": 0.042,
+   "gap_bridge_orange_mm": 18.158,
+   "levels": {
+    "RedPillar": 1.0,
+    "Bridge": 1.0,
+    "OrangePillar": 0.636
+   }
+  },
+  {
+   "f": 15,
+   "gap_red_bridge_mm": 0.011,
+   "gap_bridge_orange_mm": 11.516,
+   "levels": {
+    "RedPillar": 1.0,
+    "Bridge": 1.0,
+    "OrangePillar": 0.836
+   }
+  },
+  {
+   "f": 16,
+   "gap_red_bridge_mm": 0.001,
+   "gap_bridge_orange_mm": 6.738,
+   "levels": {
+    "RedPillar": 1.0,
+    "Bridge": 1.0,
+    "OrangePillar": 0.969
+   }
+  },
+  {
+   "f": 17,
+   "gap_red_bridge_mm": 0.0,
+   "gap_bridge_orange_mm": 3.51,
+   "levels": {
+    "RedPillar": 1.0,
+    "Bridge": 1.0,
+    "OrangePillar": 1.0
+   }
+  },
+  {
+   "f": 18,
+   "gap_red_bridge_mm": 0.0,
+   "gap_bridge_orange_mm": 1.524,
+   "levels": {
+    "RedPillar": 1.0,
+    "Bridge": 1.0,
+    "OrangePillar": 1.0
+   }
+  },
+  {
+   "f": 19,
+   "gap_red_bridge_mm": 0.0,
+   "gap_bridge_orange_mm": 0.478,
+   "levels": {
+    "RedPillar": 1.0,
+    "Bridge": 1.0,
+    "OrangePillar": 1.0
+   }
+  },
+  {
+   "f": 20,
+   "gap_red_bridge_mm": 0.0,
+   "gap_bridge_orange_mm": 0.071,
+   "levels": {
+    "RedPillar": 1.0,
+    "Bridge": 1.0,
+    "OrangePillar": 1.0
+   }
+  },
+  {
+   "f": 21,
+   "gap_red_bridge_mm": 0.0,
+   "gap_bridge_orange_mm": 0.0,
+   "levels": {
+    "RedPillar": 1.0,
+    "Bridge": 1.0,
+    "OrangePillar": 1.0
+   }
+  },
+  {
+   "f": 22,
+   "gap_red_bridge_mm": 0.0,
+   "gap_bridge_orange_mm": 0.0,
+   "levels": {
+    "RedPillar": 1.0,
+    "Bridge": 1.0,
+    "OrangePillar": 1.0
+   }
+  },
+  {
+   "f": 23,
+   "gap_red_bridge_mm": 0.0,
+   "gap_bridge_orange_mm": 0.0,
+   "levels": {
+    "RedPillar": 1.0,
+    "Bridge": 1.0,
+    "OrangePillar": 1.0
+   }
+  },
+  {
+   "f": 24,
+   "gap_red_bridge_mm": 0.0,
+   "gap_bridge_orange_mm": 0.0,
+   "levels": {
+    "RedPillar": 1.0,
+    "Bridge": 1.0,
+    "OrangePillar": 1.0
+   }
+  }
+ ]
+}

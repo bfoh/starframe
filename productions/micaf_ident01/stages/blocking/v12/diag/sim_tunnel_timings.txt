@@ -1,0 +1,9 @@
+k=1 {"TUNNEL_Q": [190, 218, 250, 1.12], "COMB_ROLL": [150, 188, 216, 254]}
+SUMMARY max 5.67 p99max 4.11
+MEDIAN peak 1.444 at f203; frames with median > 0.4: 18
+k=1.5 {"TUNNEL_Q": [191, 233, 281, 1.12], "COMB_ROLL": [150, 188, 230, 287]}
+SUMMARY max 4.07 p99max 2.84
+MEDIAN peak 1.008 at f210; frames with median > 0.4: 18
+k=2 {"TUNNEL_Q": [192, 248, 312, 1.12], "COMB_ROLL": [150, 188, 244, 320]}
+SUMMARY max 3.17 p99max 2.16
+MEDIAN peak 0.768 at f217; frames with median > 0.4: 17

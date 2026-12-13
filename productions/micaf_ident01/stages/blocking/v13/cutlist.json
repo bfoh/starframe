@@ -1,0 +1,20 @@
+{
+ "track": "track_A.json",
+ "subject": "Focus",
+ "shots": [
+  {
+   "name": "A",
+   "camera": "CamA",
+   "start": 1,
+   "end": 306
+  },
+  {
+   "name": "B",
+   "camera": "CamB",
+   "start": 307,
+   "end": 468,
+   "track": "track_B.json",
+   "cut_in": "break"
+  }
+ ]
+}

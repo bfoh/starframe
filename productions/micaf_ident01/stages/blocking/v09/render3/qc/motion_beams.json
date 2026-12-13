@@ -1,0 +1,131 @@
+{
+ "title": "Object motion QC",
+ "subject": "track_beams.json",
+ "created": "2026-12-02T20:43:11",
+ "passed": true,
+ "checks": [
+  {
+   "id": "MOT-FINAL-POS:Beam_R_042",
+   "value": 9.313225746154785e-10,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-ROT:Beam_R_042",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK:Beam_R_042",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jump outside a designed impact",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-POS:Beam_O_009",
+   "value": 6.05359673500061e-09,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-ROT:Beam_O_009",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK:Beam_O_009",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jump outside a designed impact",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-POS:Beam_R_056",
+   "value": 2.3283064365386963e-10,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-ROT:Beam_R_056",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK:Beam_R_056",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jump outside a designed impact",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-POS:Beam_O_015",
+   "value": 2.244975233448883e-08,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-ROT:Beam_O_015",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK:Beam_O_015",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jump outside a designed impact",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "settle frames (within 1 % of travel): {\"Beam_R_042\": 215, \"Beam_O_009\": 221, \"Beam_R_056\": 225, \"Beam_O_015\": 231}"
+ ]
+}

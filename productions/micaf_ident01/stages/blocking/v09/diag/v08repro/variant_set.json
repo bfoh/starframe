@@ -1,0 +1,6 @@
+{
+ "STRAND_BURST_EDGE": "None",
+ "STRAND_BURST_SWEEP": "None",
+ "STRAND_EMA_PX": "(1.0, 2.2)",
+ "RIM_A": "[(1, 0.0), (100, 0.0), (106, 1.0), (141, 1.0), (146, 0.0), (180, 0.0)]"
+}

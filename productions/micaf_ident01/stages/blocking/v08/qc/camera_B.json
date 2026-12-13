@@ -1,0 +1,101 @@
+{
+ "title": "Camera path QC",
+ "subject": "track_B.json",
+ "created": "2026-12-02T02:45:41",
+ "passed": false,
+ "checks": [
+  {
+   "id": "CAM-ACCEL-KICK",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "isolated acceleration spike = velocity jump (mismatched keys, uneven path points)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-STEP-JUMP",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "per-frame move changes > 2x between frames while moving: frozen/duplicated frame or teleport",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-JERK-KICK",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "isolated jerk spike = acceleration jump (linear key meets eased key)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-ANG-KICK",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "aim whips: the view direction changes speed abruptly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-ROLL",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "fail",
+   "why": "unintended roll tilts the horizon",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-EASE-ENDS-START",
+   "value": 0.3018208792776893,
+   "op": "<=",
+   "threshold": 0.02,
+   "passed": false,
+   "severity": "fail",
+   "why": "move should start from rest",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-EASE-ENDS-END",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.02,
+   "passed": true,
+   "severity": "fail",
+   "why": "move should land at rest",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SUBJ-IN-FRAME",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "subject leaves the frame",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SUBJ-IN-SAFE",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "subject centre outside the 90 % safe box",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "path length 2.992, max speed 2.493/s, max view rotation 0.00 deg/s"
+ ]
+}

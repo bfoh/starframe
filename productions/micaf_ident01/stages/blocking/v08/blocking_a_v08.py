@@ -1,0 +1,1642 @@
+"""MICAF ident 01, Direction A theatrical BLOCKING (360 f @ 24, 320x180, Cycles CPU, headless).
+
+    export SF_GATES=productions/micaf_ident01/gates.json
+    nice -n 19 blender36 -b --factory-startup --python-exit-code 1 --python blocking_a.py -- \
+        --out stages/blocking/v08 [--frames every4|all|1,25,49] [--no-render]
+
+v08 (2 Dec 2026): the Director: "Yes, build v08" (V28 first, then V29-V31 of the v07 report; stages/blocking/v08/
+V08_DESIGN.md). V28 the faces clear over f131-143 and dim f135-144, and the depth beyond the mark's plane opens
+f128-142 with them, so the faces leave over ten frames, not two (plan values only). V29 every wall strand lit when
+the push starts is scheduled (STRAND_GATHER_ALL), front-loaded over f185-194 (STRAND_GATHER_SHAPE), never later than
+the push's cut. V30 the end spark flares and fades, V31 the letters go out in the reverse of their arrival (plan
+values only). v07 is stages/blocking/v07/blocking_a_v07.py.
+
+v07 (2 Dec 2026): the Director: "Yes, build v07" (V23 first, then V24-V27 of the v06 report; stages/blocking/v07/
+V07_DESIGN.md). V23 the bundle's turn starts at f143 along one monotone path (micaf_plan.strand_turn), overlapping the
+dissolve, and a faint brightness pulse fixed in the world runs along every strand f130-168 (add_pulse), so the
+pass-through never stops (v06: mean |dY| 1.4 at f146). V24 the roll starts at f167, while the turn eases out. V25 the 8
+strands nearest the gold strand go out one a frame (f189-196) and the lone strand slides 6 px into its join,
+accelerating. V26 the exit hairline is a segment that appears inside the closing V's remnant and runs into T1, and the
+pieces' specular goes to 0 after their exit (the denoiser's green, VERIFIED by diag/tint_test3). V27 the seal's rim at
+1.2, going out as the cut fills. v06 is stages/blocking/v06/blocking_a_v06.py.
+
+v06 (1 Dec 2026): the Director: "Yes, build v06", then "let the strands emanate from the M" (stages/blocking/v06/
+V06_DESIGN.md). V22 strand_emanate(): every strand leaves the M's face at its own point, in the face's colour there,
+and runs toward the lens (cone strands, apex at the camera, so 1.0-2.2 px on screen from root to lens); the bundle's
+axis is camera A's travel, so its vanishing point stays on the cut's centroid; groups leave the face outward from the
+cut f108-132, the first strand from T1 in a deeper gold (V19); the lines beyond the plane show as the faces clear
+(Transparent mix, f137-146) and fade (f141-146, V16); a quarter spin about the axis f148-168 maps the face below the cut
+onto the wall, sorted red -> orange. V20 the rims at 1.0 (Fog Glow had filled the window). V21 the last strand is a thin
+edge-to-edge strip (BridgeStrand in shot B, LastBar its homothety in shot A, widening with the push). V14 the exit
+spark at 3x radius f347-354. V15 the glint's peak 6 (diag/glint_test). V17 camera B lands f247. v05 is
+stages/blocking/v05/blocking_a_v05.py.
+
+v05 (1 Dec 2026): V8-a, V9-V12 of the v04 report (stages/blocking/v05/V05_DESIGN.md). The Director: "Yes, build v05".
+V8-a no shred: the faces stay whole and lit until the camera crosses the mark's plane, so the bar field is seen only
+through the cut, and the cut's interior clears as an iris from its centroid outward; V9 the type builds faster (STUDIOS
+with MICAF's 2nd letter, 0.25 s a letter), so the exit starts at f330 and each exit event has >= 4 frames, ending on a
+spark at strength 40 alone for 3 frames; V10 the last bars go out 3 f earlier, so the gold bar is alone f177-180; V11
+the glint's head starts 5 cm inside the face with its tail growing behind it, and fades in; V12 deeper near reds.
+v04 is stages/blocking/v04/blocking_a_v04.py.
+
+v04 (1 Dec 2026): V1-V7 of the v03 report, V1-a for the entry (stages/blocking/v04/V04_DESIGN.md). The Director: "Yes,
+build v04". V1-a the cut's light moves to a screen-constant rim and its interior clears, so the camera enters a lit
+window onto the bar field; V2 narrower bars, a saturated gold instead of white-gold, light bars fade through orange, the
+12 most visible go out one a frame nearest first; V3 the cut lights after the keystone's seal, rim first; V4 the lower
+cut goes first, the upper closes into its hairline, back into T1, last spark, 9 f of black; V5 camera B leaves the cut
+moving, the Bridge of light has a glowing rim; V6 the faces fill (and leave) by a sweep, and the cut's glow is lowered
+after the ignition; V7 the glint is a streak along the cut's edge over the face. v03 is stages/blocking/v03/
+blocking_a_v03.py.
+
+v03 (30 Nov 2026): back to the Netflix reference, in MICAF form (stages/blocking/v03/V03_DESIGN.md). The Director:
+"note that the second is deviating from the netflix reference. let v3 return to the reference with much improvements"
+after "Yes, build v03" (the v02 report's P1-P9).
+Shot A (CamA, f1-180): locked opening; two strikes 7 f apart (P7); push along the line to the CENTROID of the notch (P2,
+fixed orientation, so that point is the focus of expansion); the M shreds into strands of its own colours while its
+faces dissolve (no hard hide, P1); through the notch into a wall-to-wall field of slanted bars (lens-facing, the M's
+own angles, red near -> gold far); the bars go out one by one until one white-gold bar is left.
+Join f180|181: a cut on that bar. It is a scaled copy (about each camera) of shot B's first frame of the Bridge light,
+so it lands on the same pixels.
+Shot B (CamB, f181-360): pull-back on the line T1 -> lock-up camera (minimum-jerk on distance, T1 holds its pixel); the
+bar widens into the Bridge made of light; beams converge along the slash angle to form the pillars, which fill from
+light to their gradient; the Bridge turns to its gradient LAST and its light goes out on the seat frame (seal, P5);
+type f251-284; glint; exit: faces and type first, then the cut closes back into its hairline, the hairline runs back
+into T1 and a last spark goes out (P9). All numbers: micaf_plan.py. Geometry and lock-up camera: micaf_scene.py.
+
+Blocking deviations from the stage preset, logged in blocking_log.json:
+- no clay override: in this film the light IS the subject (emissive cuts, bars, strands); clay would render black;
+- Standard view transform + Fog Glow above 1.02 (as the storyboard and the identity check), not Filmic;
+- transparent_max_bounces 32: the bars are additive light (transparent + emission) and overlap;
+- dither 0, so the first and last frames are true black.
+v01 and v02 are kept as stages/blocking/v01/blocking_a_v01.py and stages/blocking/v02/blocking_a_v02.py.
+"""
+import json
+import math
+import pathlib
+import random
+import shutil
+import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import bmesh  # noqa: E402
+import bpy  # noqa: E402
+from mathutils import Matrix, Vector  # noqa: E402
+
+import micaf_plan as P  # noqa: E402
+import micaf_scene as MS  # noqa: E402
+from starframe import bl  # noqa: E402
+
+ALL = range(1, P.F_END + 1)
+A_FR = range(1, P.CUT)
+B_FR = range(P.CUT, P.F_END + 1)
+
+
+def lvl(x):
+    return max(0.0, x) ** 2.2
+
+
+def mix_hex(h1, h2, t):
+    a, b = MS.srgb2lin(h1), MS.srgb2lin(h2)
+    return tuple(x + (y - x) * t for x, y in zip(a, b))
+
+
+def key_input(sock, f, value):
+    sock.default_value = value
+    sock.keyframe_insert("default_value", frame=f)
+
+
+def key_visible(objs, shown_frames):
+    shown = set(shown_frames)
+    for o in objs:
+        prev = None
+        for f in ALL:
+            h = f not in shown
+            if h != prev:
+                o.hide_render = h
+                o.keyframe_insert("hide_render", frame=f)
+                prev = h
+
+
+# ------------------------------------------------------------------ light objects
+def additive_material(name, hexcol, strength):
+    """Light-blade: transparent + emission, so a blade ADDS light and never occludes (no dark stripes at low gain)."""
+    mat = bpy.data.materials.new(name)
+    mat.use_nodes = True
+    nt = mat.node_tree
+    nt.nodes.clear()
+    e = nt.nodes.new("ShaderNodeEmission")
+    e.name = "emit"
+    e.inputs["Color"].default_value = (*MS.srgb2lin(hexcol), 1)
+    e.inputs["Strength"].default_value = strength
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+    add = nt.nodes.new("ShaderNodeAddShader")
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    nt.links.new(tr.outputs[0], add.inputs[0])
+    nt.links.new(e.outputs[0], add.inputs[1])
+    nt.links.new(add.outputs[0], out.inputs["Surface"])
+    mat["base"] = strength
+    return mat
+
+
+def lin_col(c):
+    return MS.srgb2lin(c) if isinstance(c, str) else tuple(c)
+
+
+def ramp_lin(u):
+    """The brand gradient (MS.RAMP) at u in 0..1, linear light."""
+    st = MS.RAMP
+    u = max(0.0, min(1.0, u))
+    for (p0, h0), (p1, h1) in zip(st, st[1:]):
+        if u <= p1:
+            return mix_hex(h0, h1, (u - p0) / (p1 - p0) if p1 > p0 else 0.0)
+    return MS.srgb2lin(st[-1][1])
+
+
+def add_pulse(nt, s, m, pulse):
+    """V23 (b) (v07): multiply the strength `s` by a travelling brightness pulse along the strand. Phase = (the strand
+    mesh's local y + the camera's travel) / lambda + the strand's own phase (UV map "ph", u), so the pattern is fixed in
+    the world while the camera-attached rig travels: the pulses stream toward the lens at the camera's speed. The
+    multiplier is 1 - A + 2 A (0.5 + 0.5 cos 2 pi phase), mean 1; A and the travel are keyed Value nodes."""
+    lam, amp, trav = pulse
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    sx = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(tc.outputs["Object"], sx.inputs[0])
+    uvp = nt.nodes.new("ShaderNodeUVMap")
+    uvp.uv_map = "ph"
+    sp = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(uvp.outputs["UV"], sp.inputs[0])
+    tv, av = nt.nodes.new("ShaderNodeValue"), nt.nodes.new("ShaderNodeValue")
+    tv.name, av.name = "travel", "pulse_a"
+    for node, kk in ((tv, trav), (av, amp)):
+        for f, v in kk.items():
+            node.outputs[0].default_value = float(v)
+            node.outputs[0].keyframe_insert("default_value", frame=f)
+    ph = m("ADD", m("DIVIDE", m("ADD", sx.outputs["Y"], tv.outputs[0]), float(lam)), sp.outputs["X"])
+    g = m("MULTIPLY", m("ADD", m("COSINE", m("MULTIPLY", ph, 2.0 * math.pi), 0.0), 1.0), 0.5)
+    mod = m("ADD", m("SUBTRACT", 1.0, av.outputs[0]), m("MULTIPLY", m("MULTIPLY", av.outputs[0], 2.0), g))
+    return m("MULTIPLY", s, mod)
+
+
+def window_material(name, col, strength, r_in, r_out, gain=None, fade_col=None, clip=None, falloff=None, emanate=None,
+                    pulse=None):
+    """Additive light whose strength = strength * gain(f) * clamp((f - t0) / r_in) * clamp((t1 - f) / r_out), with t0,
+    t1 read per face from the UV map "tw" (u = t0, v = t1). One material serves many strips that each switch at their
+    own frame (the shred spreads, the bars go out one by one, each beam arrives and fades). gain: (frame, value) keys or
+    None (1). The frame number is a Value node keyed f1 = 1 .. f360 = 360 (linear). fade_col (V2): while going out the
+    colour moves to fade_col with the same factor as the strength (a light colour fading by strength alone reads grey)."""
+    mat = bpy.data.materials.new(name)
+    mat.use_nodes = True
+    nt = mat.node_tree
+    nt.nodes.clear()
+    uvn = nt.nodes.new("ShaderNodeUVMap")
+    uvn.uv_map = "tw"
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    fr = nt.nodes.new("ShaderNodeValue")
+    fr.name = "frame"
+    for f in (1, P.F_END):
+        fr.outputs[0].default_value = float(f)
+        fr.outputs[0].keyframe_insert("default_value", frame=f)
+    gn = nt.nodes.new("ShaderNodeValue")
+    gn.name = "gain"
+    gn.outputs[0].default_value = 1.0
+
+    def m(op, a, b, clamp=False):
+        n = nt.nodes.new("ShaderNodeMath")
+        n.operation = op
+        n.use_clamp = clamp
+        for i, x in enumerate((a, b)):
+            if isinstance(x, (int, float)):
+                n.inputs[i].default_value = float(x)
+            else:
+                nt.links.new(x, n.inputs[i])
+        return n.outputs[0]
+    nt.links.new(uvn.outputs["UV"], sep.inputs[0])
+    a = m("DIVIDE", m("SUBTRACT", fr.outputs[0], sep.outputs["X"]), r_in, True)
+    b = m("DIVIDE", m("SUBTRACT", sep.outputs["Y"], fr.outputs[0]), r_out, True)
+    s = m("MULTIPLY", m("MULTIPLY", m("MULTIPLY", a, b), gn.outputs[0]), strength)
+    if clip is not None:
+        # V13: hide what is nearer the camera than the keyed distance "clip" (the strands behind the mark plane)
+        cd = nt.nodes.new("ShaderNodeCameraData")
+        cl = nt.nodes.new("ShaderNodeValue")
+        cl.name = "clip"
+        for f, v in clip.items():
+            cl.outputs[0].default_value = float(v)
+            cl.outputs[0].keyframe_insert("default_value", frame=f)
+        s = m("MULTIPLY", s, m("MULTIPLY", m("SUBTRACT", cd.outputs["View Z Depth"], cl.outputs[0]), 40.0, True))
+    if falloff is not None:
+        # V13: light falls off with distance, k / (k + d) (NF_01: strands brighter near the lens, dim at the VP)
+        cd2 = nt.nodes.new("ShaderNodeCameraData")
+        s = m("MULTIPLY", s, m("DIVIDE", float(falloff), m("ADD", cd2.outputs["View Distance"], float(falloff))))
+    if emanate is not None:
+        # V22 (v06): a strand runs out of the mark's face toward the lens. Visible only between near and far (View Z):
+        #   near = face(f) * (1 - ease((f - t0) / grow) * reach(f)): from the face plane toward the lens as the strand
+        #          grows, at most to (1 - reach) of the face's distance (reach keyed: the rays lengthen as the camera nears);
+        #   far  = keyed: the face plane until the fill, then far away (the lines beyond the mark are revealed);
+        #   and it fades out nearer the lens than lens_near (View Distance), so nothing passes the lens as a giant bar.
+        grow, face_keys, far_keys, lens_near, reach_keys = emanate
+        cd3 = nt.nodes.new("ShaderNodeCameraData")
+        fv, rv, hv = nt.nodes.new("ShaderNodeValue"), nt.nodes.new("ShaderNodeValue"), nt.nodes.new("ShaderNodeValue")
+        fv.name, rv.name, hv.name = "face_z", "far_z", "reach"
+        for node, kk in ((fv, face_keys), (rv, far_keys), (hv, reach_keys)):
+            for f, v in kk.items():
+                node.outputs[0].default_value = float(v)
+                node.outputs[0].keyframe_insert("default_value", frame=f)
+        g = m("DIVIDE", m("SUBTRACT", fr.outputs[0], sep.outputs["X"]), float(grow), True)
+        one_m = m("SUBTRACT", 1.0, g)
+        ge = m("SUBTRACT", 1.0, m("MULTIPLY", one_m, one_m))                       # ease-out
+        near = m("MULTIPLY", fv.outputs[0], m("SUBTRACT", 1.0, m("MULTIPLY", ge, hv.outputs[0])))
+        zd = cd3.outputs["View Z Depth"]
+        s = m("MULTIPLY", s, m("MULTIPLY", m("SUBTRACT", zd, near), 40.0, True))
+        s = m("MULTIPLY", s, m("MULTIPLY", m("SUBTRACT", rv.outputs[0], zd), 40.0, True))
+        s = m("MULTIPLY", s, m("DIVIDE", m("SUBTRACT", cd3.outputs["View Distance"], float(lens_near)),
+                                float(lens_near), True))
+    if pulse is not None:
+        s = add_pulse(nt, s, m, pulse)
+    e = nt.nodes.new("ShaderNodeEmission")
+    e.name = "emit"
+    e.inputs["Color"].default_value = (*lin_col(col), 1)
+    nt.links.new(s, e.inputs["Strength"])
+    if fade_col is not None:
+        mix = nt.nodes.new("ShaderNodeMixRGB")
+        mix.inputs["Color1"].default_value = (*lin_col(fade_col), 1)
+        mix.inputs["Color2"].default_value = (*lin_col(col), 1)
+        nt.links.new(b, mix.inputs["Fac"])
+        nt.links.new(mix.outputs["Color"], e.inputs["Color"])
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+    add = nt.nodes.new("ShaderNodeAddShader")
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    nt.links.new(tr.outputs[0], add.inputs[0])
+    nt.links.new(e.outputs[0], add.inputs[1])
+    nt.links.new(add.outputs[0], out.inputs["Surface"])
+    if gain:
+        for f in ALL:
+            gn.outputs[0].default_value = P.keys(gain, f)
+            gn.outputs[0].keyframe_insert("default_value", frame=f)
+    mat["base"] = strength
+    return mat
+
+
+def add_sweep(mat, target, axis, soft, lit_behind):
+    """Multiply the socket `target` by a soft mask along `axis` (world position . axis compared with the keyed Value
+    node "thr"): lit_behind=True shows the surface where position < thr (the gradient behind the sweep), False where
+    position > thr (the light ahead of it). Returns the Value node "lvl" output that replaces the old keyed input."""
+    nt = mat.node_tree
+    geo = nt.nodes.new("ShaderNodeNewGeometry")
+    dot_ = nt.nodes.new("ShaderNodeVectorMath")
+    dot_.operation = "DOT_PRODUCT"
+    dot_.inputs[1].default_value = tuple(axis)
+    nt.links.new(geo.outputs["Position"], dot_.inputs[0])
+    thr = nt.nodes.new("ShaderNodeValue")
+    thr.name = "thr"
+    lv = nt.nodes.new("ShaderNodeValue")
+    lv.name = "lvl"
+    sub = nt.nodes.new("ShaderNodeMath")
+    sub.operation = "SUBTRACT"
+    if lit_behind:
+        nt.links.new(thr.outputs[0], sub.inputs[0])
+        nt.links.new(dot_.outputs["Value"], sub.inputs[1])
+    else:
+        nt.links.new(dot_.outputs["Value"], sub.inputs[0])
+        nt.links.new(thr.outputs[0], sub.inputs[1])
+    div = nt.nodes.new("ShaderNodeMath")
+    div.operation = "DIVIDE"
+    div.inputs[1].default_value = soft
+    nt.links.new(sub.outputs[0], div.inputs[0])
+    half = nt.nodes.new("ShaderNodeMath")          # +0.5 then clamp: the two masks of one sweep sum to exactly 1
+    half.operation = "ADD"                         # (sparse proof: two masks clamped at 0 left a dark seam)
+    half.use_clamp = True
+    half.inputs[1].default_value = 0.5
+    nt.links.new(div.outputs[0], half.inputs[0])
+    mul = nt.nodes.new("ShaderNodeMath")
+    mul.operation = "MULTIPLY"
+    nt.links.new(half.outputs[0], mul.inputs[0])
+    nt.links.new(lv.outputs[0], mul.inputs[1])
+    nt.links.new(mul.outputs[0], target)
+    return thr.outputs[0], lv.outputs[0]
+
+
+def add_iris(mat, target, centre, soft):
+    """V8-a: multiply `target` by a soft radial mask: 1 farther than the keyed radius "irs_thr" from `centre` (world),
+    0 inside it, so the surface clears from the centre outward. Returns (radius Value output, level Value output)."""
+    nt = mat.node_tree
+    geo = nt.nodes.new("ShaderNodeNewGeometry")
+    dist = nt.nodes.new("ShaderNodeVectorMath")
+    dist.operation = "DISTANCE"
+    dist.inputs[1].default_value = tuple(centre)
+    nt.links.new(geo.outputs["Position"], dist.inputs[0])
+    thr = nt.nodes.new("ShaderNodeValue")
+    thr.name = "irs_thr"
+    lv = nt.nodes.new("ShaderNodeValue")
+    lv.name = "irs_lvl"
+    sub = nt.nodes.new("ShaderNodeMath")
+    sub.operation = "SUBTRACT"
+    nt.links.new(dist.outputs["Value"], sub.inputs[0])
+    nt.links.new(thr.outputs[0], sub.inputs[1])
+    div = nt.nodes.new("ShaderNodeMath")
+    div.operation = "DIVIDE"
+    div.inputs[1].default_value = soft
+    nt.links.new(sub.outputs[0], div.inputs[0])
+    half = nt.nodes.new("ShaderNodeMath")
+    half.operation = "ADD"
+    half.use_clamp = True
+    half.inputs[1].default_value = 0.5
+    nt.links.new(div.outputs[0], half.inputs[0])
+    mul = nt.nodes.new("ShaderNodeMath")
+    mul.operation = "MULTIPLY"
+    nt.links.new(half.outputs[0], mul.inputs[0])
+    nt.links.new(lv.outputs[0], mul.inputs[1])
+    nt.links.new(mul.outputs[0], target)
+    return thr.outputs[0], lv.outputs[0]
+
+
+def quads_object(name, quads, tws, mat):
+    """One mesh of flat quads (4 world points each); every face carries its (t0, t1) in the UV map "tw"."""
+    bm = bmesh.new()
+    uv = bm.loops.layers.uv.new("tw")
+    for q, tw in zip(quads, tws):
+        f = bm.faces.new([bm.verts.new(p) for p in q])
+        for lp in f.loops:
+            lp[uv].uv = tw
+    me = bpy.data.meshes.new(name)
+    bm.to_mesh(me)
+    bm.free()
+    o = bl.link(bpy.data.objects.new(name, me))
+    o.data.materials.append(mat)
+    return o
+
+
+def quad(c, ang, length, width):
+    """Lens-facing quad (x-z plane) centred on c, long axis at `ang` (radians from +x toward +z)."""
+    u = Vector((math.cos(ang), 0, math.sin(ang)))
+    v = Vector((-math.sin(ang), 0, math.cos(ang)))
+    return [c + u * su * length / 2 + v * sv * width / 2 for su, sv in ((-1, -1), (1, -1), (1, 1), (-1, 1))]
+
+
+def inside(poly, x, z):
+    """Point in polygon (x-z), even-odd rule."""
+    c = False
+    for (x1, z1), (x2, z2) in zip(poly, poly[1:] + poly[:1]):
+        if (z1 > z) != (z2 > z) and x < x1 + (z - z1) * (x2 - x1) / (z2 - z1):
+            c = not c
+    return c
+
+
+def poly_centroid(pts):
+    a = cx = cz = 0.0
+    for (x0, z0), (x1, z1) in zip(pts, pts[1:] + pts[:1]):
+        k = x0 * z1 - x1 * z0
+        a += k
+        cx += (x0 + x1) * k
+        cz += (z0 + z1) * k
+    return cx / (3 * a), cz / (3 * a)
+
+
+def seg_dist(px, pz, ax, az, bx, bz):
+    dx, dz = bx - ax, bz - az
+    t = max(0.0, min(1.0, ((px - ax) * dx + (pz - az) * dz) / (dx * dx + dz * dz)))
+    return math.hypot(px - ax - t * dx, pz - az - t * dz)
+
+
+SLASH = [44, 45, 46, 53, 54, 55, 56, 57]     # the M's own angles (deg): V edges / cut edges 43-45, slashes 53.6-56.4
+
+
+def shred_field(poly, n, seed, uofx):
+    """Beat 5: strands of the M's own colours lying ON its faces (1.5-4 mm in front), every corner inside the outline,
+    at the M's angles; each starts at its own frame in SHRED_T0. Returns (objects, share of corners inside)."""
+    rnd = random.Random(seed)
+    xs, zs = [p[0] for p in poly], [p[1] for p in poly]
+    groups = {}
+    made = tries = 0
+    while made < n and tries < n * 200:
+        tries += 1
+        x, z = rnd.uniform(min(xs), max(xs)), rnd.uniform(min(zs), max(zs))
+        ang = math.radians(rnd.choice(SLASH) + rnd.uniform(-2, 2))
+        ln = math.exp(rnd.uniform(math.log(0.04), math.log(0.22)))
+        w = math.exp(rnd.uniform(math.log(0.004), math.log(0.016)))
+        q = quad(Vector((x, -0.0015 - rnd.uniform(0, 0.0025), z)), ang, ln, w)
+        if not all(inside(poly, p.x, p.z) for p in q):
+            continue
+        ci = min(7, int(uofx(x) * 8))
+        groups.setdefault(ci, ([], []))
+        groups[ci][0].append(q)
+        groups[ci][1].append((rnd.uniform(*P.SHRED_T0), 1e4))
+        made += 1
+    objs, corners, ins = [], 0, 0
+    for ci, (qs, tws) in sorted(groups.items()):
+        mat = window_material(f"Shred_mat{ci}", ramp_lin((ci + 0.5) / 8), 2.0, 4.0, 1.0, P.SHRED)
+        objs.append(quads_object(f"Shred_{ci}", qs, tws, mat))
+        for q in qs:
+            corners += 4
+            ins += sum(inside(poly, p.x, p.z) for p in q)
+    return objs, ins / max(1, corners)
+
+
+BAR_PAL = MS.WARM[:7] + ["#FFE6A8"]            # crimson, #E62226, vermilion, ..., #FE8F40, amber, gold, pale gold
+# V12 (v05): the near reds overlapped additively and clipped to salmon (v04 median saturation 0.73-0.77, f146-150).
+# Deeper reds with less green and blue, at lower strength (BAR_STR), keep their saturation when three overlap.
+BAR_PAL[1], BAR_PAL[2] = "#E3141C", "#E8301E"   # v04: #E62226, #EE4A2D
+# V2: the last bucket was white-gold #FFF0D6 (saturation 0.16): any dimmed or sub-pixel bar of it read grey (v03 dim-grey
+# share up to 0.24); #FFE6A8 is 0.34. The light buckets (5-7) go out through #FE8F40.
+BAR_FADE_COL = {5: "#FE8F40", 6: "#FE8F40", 7: "#FE8F40"}
+F_PX = 50.0 / 36.0 * 320                       # camera focal length in px at 320 wide (lens 50, sensor 36)
+
+
+def screen(cam, p, W=320, H=180):
+    """Pixel position and depth of world point p seen by a camera at `cam` looking along +y (both shots)."""
+    d = p - cam
+    if d.y <= 1e-6:
+        return None
+    return W / 2 + F_PX * d.x / d.y, H / 2 - F_PX * d.z / d.y, d.y
+BAR_STR = [1.6, 1.2, 1.2, 1.4, 1.3, 1.1, 0.95, 0.85]     # lighter colours dimmer, so overlaps do not clip to white
+                                                          # (V12: buckets 1-2 were 1.6, 1.5)
+
+
+def bar_field(n, seed, aim, d_push, y0, y1, clear, posA):
+    """Beats 6-7: lens-facing bars at the M's angles at depths y0..y1 behind the mark, spread about the push axis
+    (wider with depth, so the field is wall-to-wall), never nearer than `clear` to the axis (no bar floods the lens),
+    coloured by depth (red near -> gold far). V2: each goes out at its own frame in three tiers: the BAR_N_LAST bars
+    that stay most visible under camera A (posA) go out one a frame from BAR_LAST0, nearest first; the next BAR_N_MID
+    over BAR_MID; the rest over BAR_THIN."""
+    rnd = random.Random(seed)
+    recs = []
+    for _ in range(n):
+        y = y0 + (y1 - y0) * rnd.random() ** 1.4
+        ax = aim + d_push * (y / d_push.y)
+        X, Z = 0.2 + 0.4 * y, 0.12 + 0.28 * y
+        ang = math.radians(rnd.choice(SLASH) + rnd.uniform(-3, 3))
+        ln = math.exp(rnd.uniform(math.log(0.3), math.log(1.8)))
+        w = math.exp(rnd.uniform(math.log(P.BAR_W[0]), math.log(P.BAR_W[1])))
+        for _t in range(200):
+            x, z = ax.x + rnd.uniform(-X, X), ax.z + rnd.uniform(-Z, Z)
+            ux, uz = math.cos(ang) * ln / 2, math.sin(ang) * ln / 2
+            if seg_dist(ax.x, ax.z, x - ux, z - uz, x + ux, z + uz) - w / 2 >= clear:
+                break
+        fy = (y - y0) / 5.0
+        ci = max(0, min(7, int(fy * 8 + rnd.uniform(-0.8, 0.8))))
+        recs.append({"c": Vector((x, y, z)), "ang": ang, "ln": ln, "w": w, "ci": ci, "t1": rnd.uniform(*P.BAR_THIN),
+                     "r": rnd.random()})
+
+    def vis(rec, f):
+        """Projected size (px^2, length clipped to the frame width) of a bar under camera A at frame f if its centre is
+        in frame, it is >= 0.25 m ahead and >= 0.6 px wide; else 0."""
+        c = screen(posA[f], rec["c"])
+        if c is None or c[2] < 0.25 or not (4 <= c[0] <= 316 and 4 <= c[1] <= 176):
+            return 0.0
+        L = min(320.0, F_PX * rec["ln"] / c[2])
+        Wd = F_PX * rec["w"] / c[2]
+        return L * Wd if Wd >= 0.6 else 0.0
+    last_f = P.BAR_LAST0 + P.BAR_N_LAST - 1
+    for rec in recs:
+        rec["vis_end"] = min(vis(rec, f) for f in range(P.BAR_LAST0 - 1, last_f + 1))
+        rec["vis_mid"] = vis(rec, P.BAR_MID[0])
+    last = sorted([r_ for r_ in recs if r_["vis_end"] > 0], key=lambda r_: -r_["vis_end"])[:P.BAR_N_LAST]
+    for i, rec in enumerate(sorted(last, key=lambda r_: (r_["c"] - posA[P.BAR_LAST0]).y)):   # nearest first
+        rec["t1"] = P.BAR_LAST0 + i + 0.5            # out (strength 0) between frames: one bar a frame
+        rec["tier"] = "last"
+    mid = sorted([r_ for r_ in recs if "tier" not in r_ and r_["vis_mid"] > 0], key=lambda r_: -r_["vis_mid"])
+    for rec in mid[:P.BAR_N_MID]:
+        rec["t1"] = P.BAR_MID[0] + rec["r"] * (P.BAR_MID[1] - P.BAR_MID[0])
+        rec["tier"] = "mid"
+    groups = {}
+    for rec in recs:
+        groups.setdefault(rec["ci"], ([], []))
+        groups[rec["ci"]][0].append(quad(rec["c"], rec["ang"], rec["ln"], rec["w"]))
+        groups[rec["ci"]][1].append((0.0, rec["t1"]))
+    objs = []
+    for ci, (qs, tws) in sorted(groups.items()):
+        mat = window_material(f"Bar_mat{ci}", BAR_PAL[ci], BAR_STR[ci], 1.0, P.BAR_FADE, P.BAR_GAIN,
+                              BAR_FADE_COL.get(ci))
+        objs.append(quads_object(f"Bar_{ci}", qs, tws, mat))
+    tiers = {"last": [round(r_["t1"], 1) for r_ in recs if r_.get("tier") == "last"],
+             "n_mid": sum(1 for r_ in recs if r_.get("tier") == "mid"), "n_last": len(last)}
+    return objs, tiers
+
+
+def strand_act(posA, aim_w, lastbar_px, phi_end, mark_back_y):
+    """V13 (v05): NF_01 beats 1-6 (micaf_plan V13). One bundle of long parallel strands, built in camera space (camera
+    at the origin looking +y) and attached to camera A by the rig "StrandRig", whose rotation turns the bundle about the
+    camera (= the camera turning). The strands start collapsed onto one hairline 3 m below the camera, split out of it
+    in groups (shape keys), cross the frame as a burst, turn parallel and roll to the Bridge's angle, push in, and go out
+    toward the gold strand. Colours: MICAF's palette sorted across the wall (red -> pale gold)."""
+    rnd = random.Random(P.STRAND_SEED)
+    fW, L, h = 50.0 / 36.0, 150.0, 3.0
+    c0 = (0.0, -h)
+
+    def path_ok(x, z):                       # the opening path from the hairline must not pass the camera
+        dx, dz = x - c0[0], z - c0[1]
+        ln = math.hypot(dx, dz)
+        return ln < 1e-6 or abs(c0[0] * dz - c0[1] * dx) / ln >= 0.4
+    recs = [{"x": 0.0, "z": -h, "kind": "hair", "wfrac": 0.006}]
+    while len(recs) < 1 + P.STRAND_N_WALL:
+        d = math.exp(rnd.uniform(math.log(0.8), math.log(9.0)))
+        a = rnd.uniform(-0.48, 0.48)
+        if path_ok(-d, a * d):
+            recs.append({"x": -d, "z": a * d, "kind": "wall",
+                         "wfrac": math.exp(rnd.uniform(*[math.log(v) for v in P.STRAND_W]))})
+    while len(recs) < 1 + P.STRAND_N_WALL + P.STRAND_N_RING:
+        r = math.exp(rnd.uniform(math.log(0.6), math.log(9.0)))
+        th = rnd.uniform(0, 2 * math.pi)
+        x, z = r * math.cos(th), r * math.sin(th)
+        if x < 0 and abs(z) < 0.5 * abs(x):
+            continue
+        recs.append({"x": x, "z": z, "kind": "ring", "wfrac": math.exp(rnd.uniform(*[math.log(v) for v in P.STRAND_W])),
+                     "static": not path_ok(x, z)})   # sparse proof 3: rejecting them left a black wedge above the VP
+    for rc in recs:
+        depth = abs(rc["x"]) if rc["kind"] == "wall" else math.hypot(rc["x"], rc["z"])
+        rc["w"] = max(0.002, rc["wfrac"] * depth / fW)
+    # rig pose per frame
+    yaw0 = math.degrees(math.atan(aim_w[0] / fW))
+    dirk = [(f, yaw0 if y is None else y, pt) for f, y, pt in P.STRAND_DIR]
+    wall_d = sorted(abs(rc["x"]) for rc in recs if rc["kind"] == "wall")
+    push_d = P.STRAND_PUSH_K * wall_d[len(wall_d) // 2]
+
+    def rot(f):
+        return (Matrix.Rotation(math.radians(-P.strand_roll(f, phi_end)), 3, "Y")
+                @ Matrix.Rotation(math.radians(-P.catmull(dirk, f, 1)), 3, "Z")
+                @ Matrix.Rotation(math.radians(P.catmull(dirk, f, 2)), 3, "X"))
+
+    def cam_space(f, p):                     # rig-local point -> camera space (camera A at the origin)
+        return Vector((0.0, -push_d * P.strand_push(f), 0.0)) + rot(f) @ p
+
+    def proj(q):
+        return Vector((160 + F_PX * q.x / q.y, 90 - F_PX * q.z / q.y))
+    # wall geometry at the settled frame: across position, distance from the gold strand's line, on screen or not
+    fref = P.STRAND_ROLL[1] + 1
+    centre = Vector((160.0, 90.0))
+    for rc in recs:
+        q1, q2 = cam_space(fref, Vector((rc["x"], 0, rc["z"]))), cam_space(fref, Vector((rc["x"], 1, rc["z"])))
+        rc["on"] = False
+        if q1.y > 0.05 and q2.y > 0.05:
+            s1, s2 = proj(q1), proj(q2)
+            dv = (s2 - s1).normalized()
+            n = Vector((-dv.y, dv.x)) if dv.x >= 0 else Vector((dv.y, -dv.x))
+            rc["across"] = n.dot(s1 - centre)
+            rc["d_bar"] = abs(n.dot(s1 - lastbar_px))
+            rc["on"] = abs(rc["across"]) < 160 * abs(n.x) + 90 * abs(n.y) + 2
+    # colours: every wall strand ranked by its across position at the push's start (roll 86 % done, no parallax yet),
+    # crimson on the left -> pale gold on the right, like the mark's faces. The first v05 render ranked only the 54
+    # strands on screen at fref (after the push, which reorders by depth) and the rest fell back to z / r, mostly
+    # crimson: PLAN-STRAND-ORDER 0.34 (VERIFIED by a Python replica of this function: bucket-vs-across Spearman
+    # -0.14..-0.26 over f180-188 as built, -0.88..-0.91 ranked at f184)
+    fcol = P.STRAND_PUSH[0]
+    for rc in recs:
+        if rc["kind"] != "wall":
+            continue
+        q1, q2 = cam_space(fcol, Vector((rc["x"], 0, rc["z"]))), cam_space(fcol, Vector((rc["x"], 1, rc["z"])))
+        s1, s2 = proj(q1), proj(q2)
+        dv = (s2 - s1).normalized()
+        n = Vector((-dv.y, dv.x)) if dv.x >= 0 else Vector((dv.y, -dv.x))
+        rc["across_c"] = n.dot(s1 - centre)
+    on = sorted([rc for rc in recs if rc["kind"] == "wall"], key=lambda r_: r_["across_c"])
+    for i, rc in enumerate(on):
+        rc["ci"] = (i / max(1, len(on) - 1)) ** P.STRAND_PAL_GAMMA * 7.999
+    zs = [(rc["x"] / math.hypot(rc["x"], rc["z"]), rc) for rc in recs if "ci" not in rc and rc["kind"] != "hair"]
+    for i, (_v, rc) in enumerate(sorted(zs, key=lambda t: t[0])):    # sparse proof 3: by z, the fan was all red
+        rc["ci"] = (i / max(1, len(zs) - 1)) ** P.STRAND_PAL_GAMMA * 7.999
+    for rc in recs:
+        if rc["kind"] == "hair":
+            rc["ci"] = 1
+            continue
+        c = int(max(0, min(7, rc["ci"] + rnd.uniform(-0.6, 0.6))))
+        rc["ci"] = 7 - c if rnd.random() < P.STRAND_ACCENT else c
+    # groups (beat 2): inner first, seen from the hairline (angle from straight down); the hairline is group 0
+    others = sorted([rc for rc in recs if rc["kind"] != "hair"], key=lambda r_: abs(math.atan2(r_["x"], -r_["z"])))
+    for i, rc in enumerate(others):
+        rc["g"] = 1 + int(i * (P.STRAND_GROUPS - 1) / len(others))
+    recs[0]["g"] = 0
+    g0 = {g: (P.STRAND_HAIR_T0 if g == 0 else P.STRAND_OPEN0 + P.STRAND_OPEN_STEP * (g - 1))
+          for g in range(P.STRAND_GROUPS)}
+    # going out (beat 6): the gather, farthest from the gold strand first; near strands before the push reaches them
+    G0, G1 = P.STRAND_GATHER
+    on_d = sorted([rc for rc in recs if rc["kind"] == "wall" and rc["on"]], key=lambda r_: -r_["d_bar"])
+    for i, rc in enumerate(on_d):
+        rc["t1"] = G0 + (G1 - G0) * i / max(1, len(on_d) - 1)
+    for rc in recs:
+        rc.setdefault("t1", G0 if rc["kind"] == "wall" else (166.0 if rc["kind"] == "hair" else 170.0))
+        if rc["kind"] == "wall":                 # out before the push brings it nearer than 0.4 of its depth
+            for f in range(P.STRAND_PUSH[0], P.STRAND_PUSH[1] + 1):
+                if abs(rc["x"]) - push_d * P.strand_push(f) < 0.4 * abs(rc["x"]):
+                    rc["t1"] = min(rc["t1"], f - P.STRAND_FADE_OUT)
+                    break
+        rc["t0"] = g0[rc["g"]]
+    # depth clip: before the crossing nothing nearer than the mark's back (the matte) shows
+    clip = {f: (mark_back_y + 0.02 - posA[f].y if posA[f].y < mark_back_y + 0.02 else -100.0) for f in A_FR}
+    pal = {ci: BAR_PAL[ci] for ci in range(8)}
+    mats = {ci: window_material(f"Strand_mat{ci}", pal[ci], P.STRAND_STR * P.STRAND_STR_C[ci], P.STRAND_FADE_IN,
+                                P.STRAND_FADE_OUT, clip=clip, falloff=P.STRAND_FALLOFF) for ci in range(8)}
+    mats["hair"] = window_material("Strand_mat_hair", MS.WARM[1], P.STRAND_HAIR_STR, 3.0, P.STRAND_FADE_OUT, clip=clip,
+                                   falloff=P.STRAND_FALLOFF)
+    rig = bl.link(bpy.data.objects.new("StrandRig", None))
+    objs = []
+    for key in list(range(8)) + ["hair"]:
+        mine = [rc for rc in recs if (rc["kind"] == "hair") == (key == "hair") and (key == "hair" or rc["ci"] == key)]
+        if not mine:
+            continue
+        bm = bmesh.new()
+        uv = bm.loops.layers.uv.new("tw")
+        finals = []
+        for rc in mine:
+            hw = rc["w"] / 2
+            corners = [(-hw, -hw), (hw, -hw), (hw, hw), (-hw, hw)]
+            vs = []
+            bx, bz = (rc["x"], rc["z"]) if rc.get("static") else c0
+            for yy in (-L, L):
+                for cx, cz in corners:
+                    vs.append(bm.verts.new((bx + cx, yy, bz + cz)))
+                    finals.append((Vector((rc["x"] + cx, yy, rc["z"] + cz)), rc["g"]))
+            for k in range(4):
+                fc = bm.faces.new([vs[k], vs[(k + 1) % 4], vs[4 + (k + 1) % 4], vs[4 + k]])
+                for lp in fc.loops:
+                    lp[uv].uv = (rc["t0"], rc["t1"])
+        me = bpy.data.meshes.new(f"Strands_{key}")
+        bm.to_mesh(me)
+        bm.free()
+        o = bl.link(bpy.data.objects.new(f"Strands_{key}", me))
+        o.data.materials.append(mats[key])
+        o.parent = rig
+        o.shape_key_add(name="Basis")
+        for g in range(1, P.STRAND_GROUPS):
+            if not any(gg == g for _p, gg in finals):
+                continue
+            kb = o.shape_key_add(name=f"open{g}", from_mix=False)   # from_mix=True would add the other groups' offsets
+            for i, (pf, gg) in enumerate(finals):
+                if gg == g and not mine[i // 8].get("static"):
+                    kb.data[i].co = pf
+            a = g0[g]
+            for f in range(a - 1, a + P.STRAND_OPEN_DUR + 2):
+                kb.value = 1 - (1 - min(1.0, max(0.0, (f - a) / P.STRAND_OPEN_DUR))) ** 2
+                kb.keyframe_insert("value", frame=f)
+        objs.append(o)
+    bl.bake(rig, A_FR, lambda f: {"loc": posA[f] + Vector((0.0, -push_d * P.strand_push(f), 0.0)),
+                                  "rot": rot(f).to_quaternion()})
+    vp = {}
+    for f in range(P.STRAND_VIS[0], P.STRAND_VIS[1] + 1):
+        d = rot(f) @ Vector((0, 1, 0))
+        vp[f] = [round(160 + F_PX * d.x / d.y, 1), round(90 - F_PX * d.z / d.y, 1)] if d.y > 1e-4 else None
+    log = {"n": len(recs), "n_on_wall": sum(1 for rc in recs if rc["kind"] == "wall" and rc["on"]), "n_ranked": len(on),
+           "colour_frame": fcol, "push_d": round(push_d, 3), "h": h, "yaw0": round(yaw0, 2),
+           "phi_end": round(phi_end, 2), "lastbar_px": [round(lastbar_px.x, 1), round(lastbar_px.y, 1)],
+           "vp_px": vp, "groups": {g: sum(1 for rc in recs if rc["g"] == g) for g in range(P.STRAND_GROUPS)},
+           "colours": {ci: sum(1 for rc in recs if rc["ci"] == ci) for ci in range(8)},
+           "gather_t1": sorted(round(rc["t1"], 1) for rc in on_d)}
+    return objs, rig, log
+
+
+def add_fade_alpha(mat, fac_of, frames):
+    """V16/V22 (v06): mix the material's surface with a transparent BSDF, fac keyed per frame (1 opaque, 0 clear), so
+    a fading face stops hiding what is behind it (proof 3: the faces went dark but stayed opaque, so the strands
+    beyond the mark appeared only when the cut filled the frame: mean luma +11.7 a frame at f144-146)."""
+    nt = mat.node_tree
+    out = next(n for n in nt.nodes if n.type == "OUTPUT_MATERIAL")
+    src = out.inputs["Surface"].links[0].from_socket
+    mix = nt.nodes.new("ShaderNodeMixShader")
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+    nt.links.new(tr.outputs[0], mix.inputs[1])
+    nt.links.new(src, mix.inputs[2])
+    nt.links.new(mix.outputs[0], out.inputs["Surface"])
+    for f in frames:
+        key_input(mix.inputs["Fac"], f, fac_of(f))
+    return mix
+
+
+def strand_emanate(posA, d_push, lastbar_px, phi_end, geo):
+    """V22 (v06): the Director, "let the strands emanate from the M". The same bundle, rig and beats 3-6 as V13
+    (strand_act), but the strands are BORN ON THE MARK: each leaves the M's face at its own point, in the face's colour
+    there, and runs out toward the lens (a depth window in the material grows from the face plane to the lens). The
+    bundle's axis is camera A's travel, so the camera-attached rig is fixed to the mark while the camera pushes, and the
+    vanishing point is the cut's centroid. The first strand leaves T1 in gold; groups follow outward from the cut.
+    The lines beyond the mark's plane are revealed as the faces fade (STRAND_FILL). After the crossing the bundle opens
+    from the mark's size to the wall's (shape key "spread", radial in the rig) while it turns a quarter about its own
+    axis (STRAND_SPIN), so the strands from the face BELOW the cut become the wall, sorted by the face's colour."""
+    rnd = random.Random(P.STRAND_SEED)
+    fW, L = 50.0 / 36.0, 150.0
+    W = geo["W"]
+    yaw0 = math.degrees(math.atan2(d_push.x, d_push.y))
+    p_aim = math.degrees(math.asin(d_push.z))
+    R_d = Matrix.Rotation(math.radians(-yaw0), 3, "Z") @ Matrix.Rotation(math.radians(p_aim), 3, "X")
+    a0, a1, sig0 = P.STRAND_SPIN
+    if (Matrix.Rotation(math.radians(-sig0), 3, "Y") @ Vector((0, 0, -1))).x > 0:
+        sig0 = -sig0                     # the face below the cut must land on the wall's side (rig-local x < 0)
+    Rsp = Matrix.Rotation(math.radians(-sig0), 3, "Y")                 # e-frame (about the axis, at birth) -> rig-local
+
+    def sigma(f):
+        return sig0 * (1.0 - P.smooth((f - a0) / (a1 - a0)))
+    fe = P.STRAND_EMA_T0
+    yf = geo["y_face"]
+
+    def e_of(pw):                        # world point -> lateral position about the bundle's axis
+        q = R_d.transposed() @ (pw - posA[fe])
+        return Vector((q.x, 0.0, q.z))
+
+    def w_of(e):                         # lateral position -> the point where that line meets the face plane
+        a, b = R_d @ e, R_d @ Vector((0, 1, 0))
+        return posA[fe] + a + b * ((yf - posA[fe].y - a.y) / b.y)
+    polys = [geo["mark"]] + geo["cuts"]
+
+    def on_face(x, z, margin=0.006):
+        if not inside(geo["mark"], x, z) or any(inside(c, x, z) for c in geo["cuts"]):
+            return False
+        return all(seg_dist(x, z, ax, az, bx, bz) >= margin
+                   for pg in polys for (ax, az), (bx, bz) in zip(pg, pg[1:] + pg[:1]))
+
+    def wfrac():
+        return math.exp(rnd.uniform(*[math.log(v) for v in P.STRAND_W]))
+
+    def w_e():                           # screen width at birth (px): the strand is a cone with its apex at the camera
+        return math.exp(rnd.uniform(*[math.log(v) for v in P.STRAND_EMA_PX])) / F_PX
+    recs = []
+    # the first strand: out of the cut at T1 (the opening spark's point), gold
+    t1w, aim = geo["T1"], geo["AIM"]
+    dv = Vector((t1w.x - aim.x, 0, t1w.z - aim.z)).normalized()
+    hp = next(Vector((t1w.x, yf, t1w.z)) + dv * 0.002 * k for k in range(1, 300)
+              if on_face(t1w.x + dv.x * 0.002 * k, t1w.z + dv.z * 0.002 * k))
+    e = e_of(hp)
+    recs.append({"kind": "hair", "pw": hp, "b": Rsp @ e, "fin": Rsp @ e, "we": P.STRAND_EMA_PX[1] / F_PX,
+                 "wf": P.STRAND_EMA_PX[1] / F_PX, "ci": "hair"})
+    # the wall: leaves the face on a band below the cut; its rig-local final place is v05's (x = -d, z = a d), on the
+    # same ray, so the spread is radial and the wall's order across = the face's x order (the brand gradient)
+    tries = 0
+    while sum(1 for r_ in recs if r_["kind"] == "wall") < P.STRAND_N_WALL:
+        tries += 1
+        r, a = rnd.uniform(*P.STRAND_WALL_R), rnd.uniform(-0.48, 0.48)
+        # V22: the wall leaves a wider fan of the face than it fills (x STRAND_WALL_FAN), so its colours span more of
+        # the gradient; the spread narrows the fan back to the wall's (a small swing, not radial)
+        de = math.atan(a) * P.STRAND_WALL_FAN
+        e = Rsp.transposed() @ (Vector((-math.cos(de), 0.0, math.sin(de))) * r)
+        pw = w_of(e)
+        if not on_face(pw.x, pw.z):
+            continue
+        d = math.exp(rnd.uniform(math.log(0.8), math.log(9.0)))
+        recs.append({"kind": "wall", "pw": pw, "b": Rsp @ e, "fin": Vector((-d, 0.0, a * d)), "we": w_e(),
+                     "wf": max(0.002, wfrac() * d / fW)})
+    xs, zs = [p[0] for p in geo["mark"]], [p[1] for p in geo["mark"]]
+    n_gap = int(round(P.STRAND_N_RING * 0.3))
+    ring_n = 0
+    while ring_n < P.STRAND_N_RING - n_gap:            # the burst: anywhere on the face outside the wall's band
+        x, z = rnd.uniform(min(xs), max(xs)), rnd.uniform(min(zs), max(zs))
+        if not on_face(x, z):
+            continue
+        pw = Vector((x, yf, z))
+        b = Rsp @ e_of(pw)
+        if b.x < 0 and abs(b.z) < 0.5 * abs(b.x):
+            continue                                   # that wedge is the wall's (as v05)
+        rr = math.exp(rnd.uniform(math.log(0.6), math.log(9.0)))
+        recs.append({"kind": "ring", "pw": pw, "b": b, "fin": b.normalized() * rr, "we": w_e(),
+                     "wf": max(0.002, wfrac() * rr / fW)})
+        ring_n += 1
+    # the cut opens to the top edge, so no face lies above it: 30 % of the burst leave the top corners and fan into
+    # that sector while the bundle opens (the only strands whose spread is not radial)
+    top = max(zs)
+    corners = {1: (W["VR"].x + 0.01, W["TR"].x - 0.01), -1: (W["TL"].x + 0.01, W["VL"].x - 0.01)}
+    while ring_n < P.STRAND_N_RING:
+        th = rnd.uniform(math.radians(28), math.radians(152))
+        side = 1 if th < math.pi / 2 else -1
+        x, z = rnd.uniform(*corners[side]), rnd.uniform(top - 0.14, top - 0.008)
+        if not on_face(x, z):
+            continue
+        pw = Vector((x, yf, z))
+        rr = math.exp(rnd.uniform(math.log(0.6), math.log(9.0)))
+        recs.append({"kind": "ring", "gap": True, "pw": pw, "b": Rsp @ e_of(pw),
+                     "fin": Rsp @ (Vector((math.cos(th), 0, math.sin(th))) * rr), "we": w_e(),
+                     "wf": max(0.002, wfrac() * rr / fW)})
+        ring_n += 1
+    # gold accents: 5 % of the burst leave the cut's edges (the cut's light) instead of the face
+    rims_ = [geo["cuts"][0], geo["cuts"][1]]           # VL-VA-T1-VR and B1-T2-B2 (the open sides excluded)
+    ring = [r_ for r_ in recs if r_["kind"] == "ring" and not r_.get("gap")]
+    for rc in rnd.sample(ring, int(round(P.STRAND_ACCENT * P.STRAND_N_RING))):
+        for _t in range(500):
+            pts = rnd.choice(rims_)
+            i = rnd.randrange(len(pts) - 1)
+            u = rnd.random()
+            px, pz = (pts[i][0] + u * (pts[i + 1][0] - pts[i][0]), pts[i][1] + u * (pts[i + 1][1] - pts[i][1]))
+            q = Vector((px - aim.x, 0, pz - aim.z)).normalized() * 0.012
+            if on_face(px + q.x, pz + q.z, 0.004):
+                rc["pw"] = Vector((px + q.x, yf, pz + q.z))
+                rc["b"] = Rsp @ e_of(rc["pw"])
+                rc["fin"] = rc["b"].normalized() * rc["fin"].length
+                rc["ci"] = "gold"
+                break
+    for rc in recs:
+        rc.setdefault("ci", max(0, min(7, int(geo["uofx"](rc["pw"].x) * 8))))
+    # groups: the first strand (0), then outward from the cut (distance of the origin from the upper cut's edges)
+    cu = geo["cuts"][0]
+    others = sorted([r_ for r_ in recs if r_["kind"] != "hair"],
+                    key=lambda r_: min(seg_dist(r_["pw"].x, r_["pw"].z, ax, az, bx, bz)
+                                       for (ax, az), (bx, bz) in zip(cu, cu[1:] + cu[:1])))
+    for i, rc in enumerate(others):
+        rc["g"] = 1 + int(i * (P.STRAND_GROUPS - 1) / len(others))
+        rc["t0"] = P.STRAND_OPEN0 + P.STRAND_OPEN_STEP * (rc["g"] - 1) + rnd.uniform(0, P.STRAND_OPEN_STEP)
+    recs[0]["g"], recs[0]["t0"] = 0, float(fe)
+    # rig pose per frame (as strand_act, plus the spin about the bundle's own axis)
+    dirk = [(f, yaw0 if y is None else y, p_aim if pt == "AIM" else pt) for f, y, pt in P.STRAND_DIR]
+    wall_d = sorted(abs(rc["fin"].x) for rc in recs if rc["kind"] == "wall")
+    push_d = P.STRAND_PUSH_K * wall_d[len(wall_d) // 2]
+
+    hold = P.STRAND_DIR[1][0]
+    path = getattr(P, "STRAND_TURN_PATH", None)
+
+    def rot(f):                          # held exactly on the travel until f146 (Catmull-Rom dipped 1.7 px at f120)
+        if path is not None:             # V23 (v07): one monotone path from f143, held exactly before and after
+            yw, pt = P.strand_turn(f, yaw0, p_aim)
+        else:
+            yw, pt = (yaw0, p_aim) if f <= hold else (P.catmull(dirk, f, 1), P.catmull(dirk, f, 2))
+        return (Matrix.Rotation(math.radians(-P.strand_roll(f, phi_end)), 3, "Y")
+                @ Matrix.Rotation(math.radians(-yw), 3, "Z")
+                @ Matrix.Rotation(math.radians(pt), 3, "X")
+                @ Matrix.Rotation(math.radians(sigma(f)), 3, "Y"))
+
+    def cam_space(f, p):
+        return Vector((0.0, -push_d * P.strand_push(f), 0.0)) + rot(f) @ p
+
+    def proj(q):
+        return Vector((160 + F_PX * q.x / q.y, 90 - F_PX * q.z / q.y))
+    centre = Vector((160.0, 90.0))
+    fref, fcol = P.STRAND_ROLL[1] + 1, P.STRAND_PUSH[0]
+    for rc in recs:
+        rc["on"] = False
+        for f, key in ((fref, ""), (fcol, "_c")):
+            q1, q2 = cam_space(f, rc["fin"]), cam_space(f, rc["fin"] + Vector((0, 1, 0)))
+            if q1.y > 0.05 and q2.y > 0.05:
+                s1, s2 = proj(q1), proj(q2)
+                dv_ = (s2 - s1).normalized()
+                n = Vector((-dv_.y, dv_.x)) if dv_.x >= 0 else Vector((dv_.y, -dv_.x))
+                rc["across" + key] = n.dot(s1 - centre)
+                if key == "":
+                    rc["d_bar"] = abs(n.dot(s1 - lastbar_px))
+                    rc["on"] = abs(rc["across"]) < 160 * abs(n.x) + 90 * abs(n.y) + 2
+                else:                    # V29 (v08): also lit on screen when the push starts
+                    rc["on_c"] = abs(rc["across_c"]) < 160 * abs(n.x) + 90 * abs(n.y) + 2
+    for rc in recs:                      # wall strands that are off screen on the wall appear in the tunnel, not on the face
+        if rc["kind"] == "wall" and not rc["on"]:
+            rc["t0"], rc["g"] = float(P.STRAND_TUNNEL_T0), P.STRAND_GROUPS - 1
+    # going out (beat 6), as strand_act
+    G0, G1 = P.STRAND_GATHER
+    gall = getattr(P, "STRAND_GATHER_ALL", False)   # V29 (v08): v07 scheduled only the strands on screen at fref; the
+    #                                                 rest of the lit wall defaulted to G0 (-38 % of the light at f186)
+    on_d = sorted([rc for rc in recs if rc["kind"] == "wall" and (rc["on"] or (gall and rc.get("on_c")))],
+                  key=lambda r_: -r_.get("d_bar", 0.0))
+    n_last = getattr(P, "STRAND_LAST_N", 0)
+    last8 = []
+    if n_last:
+        # V25 (v07): the n_last strands nearest the gold strand's line, among those the push does not cut before their
+        # turn, go out one a frame from STRAND_LAST_T1 (v06: the last 10 went out together at f195)
+        def t_cut(rc):
+            for f in range(P.STRAND_PUSH[0], P.STRAND_PUSH[1] + 1):
+                if abs(rc["fin"].x) - push_d * P.strand_push(f) < 0.4 * abs(rc["fin"].x):
+                    return f - P.STRAND_FADE_OUT
+            return 1e9
+        ok = [rc for rc in on_d if rc["on"] and t_cut(rc) >= P.STRAND_LAST_T1 + n_last]   # on screen at the join
+        last8 = sorted(ok, key=lambda r_: r_["d_bar"])[:n_last][::-1]       # farthest of them first
+        for k, rc in enumerate(last8):
+            rc["t1"] = float(P.STRAND_LAST_T1 + k)
+        on_d = [rc for rc in on_d if all(rc is not q for q in last8)]
+    for i, rc in enumerate(on_d):
+        rc["t1"] = G0 + (G1 - G0) * i / max(1, len(on_d) - 1)
+    for rc in recs:
+        rc.setdefault("t1", G0 if rc["kind"] == "wall" else (166.0 if rc["kind"] == "hair" else 170.0))
+        if rc["kind"] == "wall":
+            for f in range(P.STRAND_PUSH[0], P.STRAND_PUSH[1] + 1):
+                if abs(rc["fin"].x) - push_d * P.strand_push(f) < 0.4 * abs(rc["fin"].x):
+                    rc["cap"] = f - P.STRAND_FADE_OUT
+                    rc["t1"] = min(rc["t1"], rc["cap"])
+                    break
+    ga = getattr(P, "STRAND_GATHER_SHAPE", 0.0)
+    if ga and len(on_d) > 1:
+        # V29 (v08): a schedule linear in count takes the same number of strands each frame, so each frame takes a
+        # larger share of what is left (v08 proof g1: -19, -20, -34, -50, -42 %). Front-loaded instead, so the count
+        # left falls by about the same share each frame (e^(-a/6) for a 6-frame gather):
+        # t(i) = G0 + (G1 - G0) (-ln(1 - (1 - e^-a) i / (N - 1)) / a), in the order the strands already go out (after
+        # the push's cuts), and never later than a strand's cut. (Proof g2 used the concave inverse by mistake: 44 of
+        # 118 strands in f191, -73 % at f192.)
+        order = sorted(range(len(on_d)), key=lambda j: (on_d[j]["t1"], j))
+        nn = len(order) - 1
+        for i, j in enumerate(order):
+            t = G0 + (G1 - G0) * (-math.log(1.0 - (1.0 - math.exp(-ga)) * i / nn) / ga)
+            on_d[j]["t1"] = min(t, on_d[j].get("cap", 1e9))
+    # the depth window: the face plane's View Z (camera A looks along +y) and the far limit (the fill)
+    fa, fb = P.STRAND_FILL
+    face_z = {f: yf - posA[f].y for f in A_FR}
+    far_z = {}
+    for f in A_FR:
+        u = min(1.0, max(0.0, (f - fa) / (fb - fa)))
+        far_z[f] = face_z[f] + 0.002 if u <= 0 else (1000.0 if u >= 1 else face_z[f] + 0.02 * (50000.0 ** u))
+    ema = (P.STRAND_GROW, face_z, far_z, P.STRAND_NEAR, {f: P.keys(P.STRAND_REACH, f) for f in A_FR})
+    cols = {ci: ramp_lin((ci + 0.5) / 8) for ci in range(8)}
+    cols["gold"] = cols["hair"] = P.STRAND_EMA_GOLD
+    strs = {ci: P.STRAND_STR * P.STRAND_STR_C[ci] for ci in range(8)}
+    strs["gold"], strs["hair"] = P.STRAND_STR * 1.0, P.STRAND_EMA_HAIR_STR
+    pulse = None
+    if hasattr(P, "PULSE_A"):                                         # V23 (b) (v07)
+        rph = random.Random(P.PULSE_SEED)                             # its own stream: the layout above is unchanged
+        for rc in recs:
+            rc["ph"] = rph.random()
+        pulse = (P.PULSE_LAMBDA, {f: P.keys(P.PULSE_A, f) for f in A_FR},
+                 {f: (posA[f] - posA[A_FR[0]]).dot(d_push) for f in A_FR})
+    mats = {k: window_material(f"Strand_mat{k}", cols[k], strs[k], P.STRAND_FADE_IN if k != "hair" else 3.0,
+                               P.STRAND_FADE_OUT, falloff=P.STRAND_FALLOFF_E, emanate=ema, pulse=pulse) for k in cols}
+    rig = bl.link(bpy.data.objects.new("StrandRig", None))
+    objs = []
+    for key in cols:
+        mine = [rc for rc in recs if rc["ci"] == key]
+        if not mine:
+            continue
+        bm = bmesh.new()
+        uv = bm.loops.layers.uv.new("tw")
+        uvp = bm.loops.layers.uv.new("ph") if pulse is not None else None
+        finals = []
+        for rc in mine:
+            hf = rc["wf"] / 2
+            vs = []
+            for yy in (-L, 0.0, L):                    # birth: a cone, width = we * |y| (constant on screen)
+                he = rc["we"] * abs(yy) / 2
+                for cx, cz in ((-1, -1), (1, -1), (1, 1), (-1, 1)):
+                    vs.append(bm.verts.new((rc["b"].x + cx * he, yy, rc["b"].z + cz * he)))
+                    finals.append(Vector((rc["fin"].x + cx * hf, yy, rc["fin"].z + cz * hf)))
+            for seg in (0, 4):
+                for k in range(4):
+                    fc = bm.faces.new([vs[seg + k], vs[seg + (k + 1) % 4], vs[seg + 4 + (k + 1) % 4], vs[seg + 4 + k]])
+                    for lp in fc.loops:
+                        lp[uv].uv = (rc["t0"], rc["t1"])
+                        if uvp is not None:
+                            lp[uvp].uv = (rc["ph"], 0.0)
+        me = bpy.data.meshes.new(f"Strands_{key}")
+        bm.to_mesh(me)
+        bm.free()
+        o = bl.link(bpy.data.objects.new(f"Strands_{key}", me))
+        o.data.materials.append(mats[key])
+        o.parent = rig
+        o.shape_key_add(name="Basis")
+        kb = o.shape_key_add(name="spread", from_mix=False)
+        for i, pf in enumerate(finals):
+            kb.data[i].co = pf
+        sa, sb = P.STRAND_SPREAD
+        for f in range(sa - 1, sb + 2):
+            kb.value = P.smooth((f - sa) / (sb - sa))
+            kb.keyframe_insert("value", frame=f)
+        objs.append(o)
+    bl.bake(rig, A_FR, lambda f: {"loc": posA[f] + Vector((0.0, -push_d * P.strand_push(f), 0.0)),
+                                  "rot": rot(f).to_quaternion()})
+    vp = {}
+    for f in range(P.STRAND_VIS[0], P.STRAND_VIS[1] + 1):
+        d = rot(f) @ Vector((0, 1, 0))
+        vp[f] = [round(160 + F_PX * d.x / d.y, 1), round(90 - F_PX * d.z / d.y, 1)] if d.y > 1e-4 else None
+
+    def spearman(a, b):
+        ra = {v: i for i, v in enumerate(sorted(range(len(a)), key=lambda k: a[k]))}
+        rb = {v: i for i, v in enumerate(sorted(range(len(b)), key=lambda k: b[k]))}
+        n = len(a)
+        return 1 - 6 * sum((ra[i] - rb[i]) ** 2 for i in range(n)) / (n * (n * n - 1)) if n > 2 else None
+    wc = [rc for rc in recs if rc["kind"] == "wall" and "across_c" in rc]
+    log = {"mode": "emanate (V22)", "n": len(recs), "n_on_wall": sum(1 for rc in recs if rc["kind"] == "wall" and rc["on"]),
+           "push_d": round(push_d, 3), "yaw0": round(yaw0, 2), "pitch_aim": round(p_aim, 2), "spin0": sig0,
+           "phi_end": round(phi_end, 2), "lastbar_px": [round(lastbar_px.x, 1), round(lastbar_px.y, 1)], "vp_px": vp,
+           "first_strand_origin": [round(v, 4) for v in hp], "n_gap": n_gap,
+           "groups": {g: sum(1 for rc in recs if rc.get("g") == g) for g in range(P.STRAND_GROUPS)},
+           "group_t0": {g: round(min(rc["t0"] for rc in recs if rc.get("g") == g), 1) for g in range(P.STRAND_GROUPS)},
+           "colours": {str(k): sum(1 for rc in recs if rc["ci"] == k) for k in cols},
+           "wall_u": [round(min(geo["uofx"](rc["pw"].x) for rc in recs if rc["kind"] == "wall"), 3),
+                      round(max(geo["uofx"](rc["pw"].x) for rc in recs if rc["kind"] == "wall"), 3)],
+           "wall_spearman_x_vs_across_f184": round(spearman([rc["pw"].x for rc in wc], [rc["across_c"] for rc in wc]), 3),
+           "origins_on_face": all(on_face(rc["pw"].x, rc["pw"].z, 0.0) for rc in recs),
+           "tries_wall": tries, "gather_t1": sorted(round(rc["t1"], 1) for rc in on_d)}
+    if path is not None or last8 or pulse is not None:               # v07
+        log["v07"] = {"turn_path": P.STRAND_TURN_PATH,
+                      "turn_deg": {f: [round(v, 2) for v in P.strand_turn(f, yaw0, p_aim)] for f in range(141, 176)},
+                      "last8_t1": [rc["t1"] for rc in last8], "last8_d_bar": [round(rc["d_bar"], 1) for rc in last8],
+                      "pulse": [P.PULSE_LAMBDA, P.PULSE_A] if pulse is not None else None,
+                      "travel_f146": round(pulse[2][146], 3) if pulse is not None else None}
+    return objs, rig, log
+
+
+def poly_inward(pts):
+    """Inward unit normals (x-z) of each edge of a polygon given as world Vectors."""
+    a2 = sum(p.x * q.z - q.x * p.z for p, q in zip(pts, pts[1:] + pts[:1]))
+    out = []
+    for p, q in zip(pts, pts[1:] + pts[:1]):
+        d = q - p
+        n = Vector((-d.z, 0, d.x)) if a2 > 0 else Vector((d.z, 0, -d.x))
+        out.append(n.normalized())
+    return out
+
+
+def rim_object(name, pts, w_basis, keyed, mat, skip=()):
+    """V1-a / V5: a rim of light = one quad per polygon edge, from the edge `w_basis` m inward. `keyed`: {shape key
+    name: (pts, width)} for shape keys (same topology), e.g. a wider rim or the Bridge's thin bar. `skip`: edge indices
+    left dark (a cut's open side on the block's outline: sparse proof v04, a lit top edge drew a white bar across the
+    frame at f138-142)."""
+    def quads_for(pp, w):
+        ns = poly_inward(pp)
+        return [[p, q, q + n * w, p + n * w] for i, ((p, q), n) in enumerate(zip(zip(pp, pp[1:] + pp[:1]), ns))
+                if i not in skip]
+    bm = bmesh.new()
+    for qd in quads_for(pts, w_basis):
+        bm.faces.new([bm.verts.new(p) for p in qd])
+    me = bpy.data.meshes.new(name)
+    bm.to_mesh(me)
+    bm.free()
+    o = bl.link(bpy.data.objects.new(name, me))
+    o.data.materials.append(mat)
+    o.shape_key_add(name="Basis")
+    kbs = {}
+    for kname, (kp, kw) in keyed.items():
+        kb = o.shape_key_add(name=kname)
+        flat = [p for qd in quads_for(kp, kw) for p in qd]
+        for i, p in enumerate(flat):
+            kb.data[i].co = p
+        kbs[kname] = kb
+    return o, kbs
+
+
+def strip(name, start, end, width, inward, y, hexcol):
+    """Hairline: unit-length quad from `start` toward `end` (world), offset `inward` m into the cut; its length is
+    animated with scale.x (the object's local x runs along the edge)."""
+    d = end - start
+    L = d.length
+    me = bpy.data.meshes.new(name)
+    bm = bmesh.new()
+    for vx, vz in ((0, -width / 2), (1, -width / 2), (1, width / 2), (0, width / 2)):
+        bm.verts.new((vx, 0, vz))
+    bm.faces.new(bm.verts)
+    bm.to_mesh(me)
+    bm.free()
+    o = bl.link(bpy.data.objects.new(name, me))
+    perp = Vector((-d.z, 0, d.x)).normalized()
+    o.location = start + perp * inward + Vector((0, y, 0))
+    o.rotation_euler = (0, math.atan2(-d.z, d.x), 0)
+    o.data.materials.append(MS.emit_material(name + "_mat", hexcol, 0.0))
+    o["length"] = L
+    return o
+
+
+def dot(name, loc, radius, hexcol):
+    bm = bmesh.new()
+    bmesh.ops.create_uvsphere(bm, u_segments=12, v_segments=8, radius=radius)
+    me = bpy.data.meshes.new(name)
+    bm.to_mesh(me)
+    bm.free()
+    o = bl.link(bpy.data.objects.new(name, me))
+    o.location = loc
+    o.data.materials.append(MS.emit_material(name + "_mat", hexcol, 0.0))
+    return o
+
+
+def path_point(pts, u):
+    """Point at arc-length fraction u along a polyline."""
+    segs = [(a, b, (b - a).length) for a, b in zip(pts, pts[1:])]
+    tot = sum(s[2] for s in segs)
+    t = max(0.0, min(1.0, u)) * tot
+    for a, b, ln in segs:
+        if t <= ln:
+            return a + (b - a) * (t / ln if ln else 0)
+        t -= ln
+    return pts[-1].copy()
+
+
+def empty(name, loc):
+    o = bl.add_empty(name, location=loc, size=0.02)
+    return o
+
+
+def matte(name, corners, y, size=(14.0, 10.0)):
+    """Black, opaque plane at depth y with a hole = the mark's rectangle (corners TL, TR, BR, BL in world x/z), so the
+    light behind the mark is seen only through the cut, the gaps between pieces and the open keystone slot."""
+    cx = sum(c.x for c in corners) / 4
+    cz = sum(c.z for c in corners) / 4
+    hw, hh = size[0] / 2, size[1] / 2
+    outer = [Vector((cx - hw, y, cz + hh)), Vector((cx + hw, y, cz + hh)), Vector((cx + hw, y, cz - hh)),
+             Vector((cx - hw, y, cz - hh))]
+    inner = [Vector((c.x, y, c.z)) for c in corners]
+    bm = bmesh.new()
+    vo = [bm.verts.new(p) for p in outer]
+    vi = [bm.verts.new(p) for p in inner]
+    for k in range(4):
+        bm.faces.new([vo[k], vo[(k + 1) % 4], vi[(k + 1) % 4], vi[k]])
+    me = bpy.data.meshes.new(name)
+    bm.to_mesh(me)
+    bm.free()
+    o = bl.link(bpy.data.objects.new(name, me))
+    o.data.materials.append(MS.emit_material(name + "_mat", "#000000", 0.0))
+    return o
+
+
+def add_closed_key(obj, a, b, inward):
+    """Shape key "closed": every vertex of a cut card moved onto its hairline (the segment a->b, offset `inward` into
+    the cut, as strip() places it). Value 1 = closed (a line), 0 = the card's full shape."""
+    obj.shape_key_add(name="Basis")
+    k = obj.shape_key_add(name="closed")
+    d = b - a
+    perp = Vector((-d.z, 0, d.x)).normalized()
+    M, Mi = obj.matrix_world, obj.matrix_world.inverted()
+    for i, v in enumerate(obj.data.vertices):
+        p = M @ v.co
+        t = max(0.0, min(1.0, (p - a).dot(d) / d.length_squared))
+        q = a + d * t + perp * inward
+        k.data[i].co = Mi @ Vector((q.x, p.y, q.z))
+    return k
+
+
+# ------------------------------------------------------------------ build
+def build():
+    bl.reset(fps=P.FPS, frame_start=1, frame_end=P.F_END)
+    sc = bpy.context.scene
+    ids = MS.build_identity()
+    one, pieces = ids["one"], {o.name: o for o in ids["pieces"]}
+    C, W = MS.C, MS.W
+    # --- key points (world) ---
+    ys = [p[1] for p in MS._MARK]
+    MC = MS.world(((MS.XL + MS.XR) / 2, (max(ys) + min(ys)) / 2))     # mark centre
+    P0 = Vector((MC.x, -MS.D, MC.z))                                   # opening camera: mark centred, lock-up size
+    LOCK = Vector((0.0, -MS.D, MS.ZC))
+    T1, T2 = W["T1"], W["T2"]
+    notch = [(W[k].x, W[k].z) for k in MS.CUTS["CutUpper"]]
+    ax_, az_ = poly_centroid(notch)
+    AIM = Vector((ax_, 0.0, az_))                                      # P2: the push aims at the notch's centroid
+    AIM_B = (T1 + T2) / 2                                              # a point on the Bridge band's centre line
+    mark_poly = [(W2.x, W2.z) for W2 in (MS.world(p) for p in MS._MARK)]
+
+    def uofx(x):                                                       # brand gradient coordinate of a world x
+        return (x + MS.CX_M - MS.XL) / MS.MARK_W_M
+    # keystone axis: bisector of the two slashes (upper slash S1->T1, lower slash T2->S2), pointing up the slot
+    u_key = ((W["T1"] - W["S1"]).normalized() + (W["S2"] - W["T2"]).normalized()).normalized()
+    nb = Vector((-u_key.z, 0, u_key.x))
+    # --- materials ---
+    matA = MS.brand_material("MarkA")
+    one.data.materials.append(matA)
+    matP = {}
+    for n, o in pieces.items():
+        matP[n] = MS.brand_material("MarkB_" + n)                       # v03: each piece fills on its own clock
+        o.data.materials.append(matP[n])
+    letters = []
+    for o in ids["micaf"]:
+        o.data.materials.append(MS.emit_material("Type_" + o.name, MS.MICAF_C, 0.0))
+        letters.append(o)
+    for o in ids["studios"]:
+        o.data.materials.append(MS.emit_material("Type_" + o.name, MS.STUDIOS_C, 0.0))
+        letters.append(o)
+    cut_u, cut_l = ids["cuts"]
+    for o in ids["cuts"]:                       # additive, so the light behind the mark shows through the cut
+        o.data.materials.append(additive_material(o.name + "_mat", MS.CUT_STRIKE, 0.0))
+    spark = dot("Spark", T1 + Vector((0, -0.004, 0)), 0.0045, "#FFF6E8")
+    hair_u = strip("HairU", T1, W["VR"], 0.008, 0.006, -0.003, MS.CUT_STRIKE)
+    hair_l = strip("HairL", T2, W["B1"], 0.008, 0.006, -0.003, MS.CUT_STRIKE)
+    key_u = add_closed_key(cut_u, T1, W["VR"], 0.006)
+    key_l = add_closed_key(cut_l, T2, W["B1"], 0.006)
+    for kb, win, wh in ((key_u, P.TEAR_U, "U"), (key_l, P.TEAR_L, "L")):
+        for f in ALL:
+            kb.value = max(P.tear_closed(f, win), P.cut_closed(f, wh))   # the tear opens it; V4: the exit closes it
+            kb.keyframe_insert("value", frame=f)
+    # V8-a: each cut's interior clears as an iris from its own centroid (shot A); shot B keeps the mask open (radius < 0)
+    iris = {}
+    for o, names in ((cut_u, MS.CUTS["CutUpper"]), (cut_l, MS.CUTS["CutLower"])):
+        cen = sum((W[k] for k in names), Vector()) / len(names)
+        rmax = max((W[k] - cen).length for k in names)
+        soft = 0.12 * rmax
+        em = o.data.materials[0].node_tree.nodes["emit"]
+        thr_i, lvl_i = add_iris(o.data.materials[0], em.inputs["Strength"], cen, soft)
+        iris[o.name] = (thr_i, lvl_i, -soft, rmax + soft, rmax)
+    depth = ids["depth"]
+    mte = matte("Matte", [W["TL"], W["TR"], W["BR"], W["BL"]], depth + 0.003)
+    glint = quads_object("Glint", [quad(Vector((0, 0, 0)), 0.0, P.GLINT_LEN, P.GLINT_W)], [(0.0, 1e4)],
+                         additive_material("Glint_mat", MS.CUT_STRIKE, 0.0))
+    t_ = (C["VA"][1] - C["T1"][1]) / (C["VR"][1] - C["T1"][1])
+    x_edge = C["T1"][0] + t_ * (C["VR"][0] - C["T1"][0])
+    PT = MS.world(((C["VA"][0] + x_edge) / 2, C["VA"][1]))           # the throat (v02's aim), for the glint path
+    top_mid = MS.world(((C["VL"][0] + C["VR"][0]) / 2, C["VL"][1] - 0.012), -0.003)
+    path_u = [top_mid, PT + Vector((0, -0.003, 0)), (PT + (T1 - PT) * 0.85) + Vector((0, -0.003, 0))]
+    bot_mid = MS.world(((C["B1"][0] + C["B2"][0]) / 2, C["B1"][1] + 0.012), -0.003)
+    path_l = [T2 + (bot_mid - T2) * 0.08 + Vector((0, -0.003, 0)), bot_mid]
+    # --- cameras (before the bars: V2 picks the last bars by what camera A sees) ---
+    lam = P.cam_a_lambda(MS.D)
+    posA = {f: AIM + (P0 - AIM) * lam[f] for f in A_FR}
+    posB = {f: T1 + (LOCK - T1) * P.cam_b_g(f) for f in B_FR}
+    # --- shot A light: the shred (beat 5) and the bar field (beats 6-7) ---
+    d_push = (AIM - P0).normalized()                                   # camera A's travel
+    shred_objs, shred_in = shred_field(mark_poly, 340, 5, uofx)
+    bar_objs, bar_tiers = (bar_field(P.BAR_N, 13, AIM, d_push, depth + 0.012, 7.0, 0.07, posA)
+                           if getattr(P, "BAR_ON", True) else ([], {}))
+    # --- V1-a / V3: rims of light on both cuts, held at RIM_PX on screen ---
+    RIM_Y, W_MIN, W_MAX = -0.0035, 0.0002, 0.04
+    rims, rim_keys = [], []
+    for cname in ("CutUpper", "CutLower"):
+        pts = [Vector((W[k].x, RIM_Y, W[k].z)) for k in MS.CUTS[cname]]
+        ro, kb = rim_object("Rim" + cname[3], pts, W_MIN, {"wide": (pts, W_MAX)},
+                            additive_material("Rim" + cname[3] + "_mat", MS.CUT_STRIKE, 0.0),
+                            skip=(len(pts) - 1,))           # VR->VL (top) / B2->B1 (bottom): the open side
+        rims.append(ro)
+        rim_keys.append(kb["wide"])
+
+    def rim_w(f):
+        cam = posA[f] if f < P.CUT else posB[f]
+        dist = RIM_Y - cam.y
+        return P.RIM_PX * (36.0 / 50.0) * dist / 320.0
+    for kb in rim_keys:
+        for f in ALL:
+            kb.value = max(0.0, min(1.0, (rim_w(f) - W_MIN) / (W_MAX - W_MIN)))
+            kb.keyframe_insert("value", frame=f)
+    camA = MS.lockup_camera("CamA")
+    camB = MS.lockup_camera("CamB")
+    bl.bake(camA, A_FR, lambda f: {"loc": posA[f]})
+    bl.bake(camB, B_FR, lambda f: {"loc": posB[f]})
+    for name, cam, f in (("A", camA, 1), ("B", camB, P.CUT)):
+        m = sc.timeline_markers.new(name, frame=f)
+        m.camera = cam
+    sc.camera = camA
+    # --- the Bridge made of light (shot B) and the last bar (shot A) ---
+    bpoly = [C[k] for k in MS.PIECES["Bridge"]]
+    blight = MS._flat("BridgeLight", bpoly, y=-0.003)
+    blight.data.materials.append(additive_material("BridgeLight_mat", P.BRIDGE_C, 0.0))
+    blight.shape_key_add(name="Basis")
+    kthin = blight.shape_key_add(name="thin")
+    thin_pts = []
+    for i, v in enumerate(blight.data.vertices):
+        w = (v.co - AIM_B).dot(nb)
+        kthin.data[i].co = v.co - nb * w * (1 - P.THIN_K)
+        thin_pts.append(kthin.data[i].co.copy())
+    for f in range(P.CUT - 1, P.BRIDGE_THIN[1] + 3):
+        kthin.value = P.thin(f)
+        kthin.keyframe_insert("value", frame=f)
+    cA, cB = posA[P.CUT - 1], posB[P.CUT]
+    kk = P.LAST_BAR_D / (thin_pts[0].y - cB.y)                         # homothety about each camera: same pixels
+    bridge_strand = None
+    if getattr(P, "LAST_STRAND", False):
+        # V21 (v06): the strand left before the cut is a thin, untapered strand running edge to edge like the wall's
+        # (v05: a tapered blade, the Bridge's thinned shape, static f195-199, which both critics read as another
+        # object). Shot B opens on the same strand (BridgeStrand); its ends draw in to the Bridge's length while the
+        # Bridge widens (BRIDGE_THIN). Shot A's LastBar is that strand's f199 shape scaled about each camera (same px).
+        y_s = -0.0035
+        ws = P.LAST_STRAND_PX * (AIM_B.y - cB.y) / F_PX
+        sb = [(Vector((v.co.x, 0, v.co.z)) - Vector((AIM_B.x, 0, AIM_B.z))).dot(u_key) for v in blight.data.vertices]
+        c0 = Vector((AIM_B.x, y_s, AIM_B.z))
+
+        def strip_pts(s0, s1, w):
+            return [c0 + u_key * s + nb * (sg * w / 2) for s, sg in ((s0, -1), (s1, -1), (s1, 1), (s0, 1))]
+        long_pts = strip_pts(-P.LAST_STRAND_HALF, P.LAST_STRAND_HALF, ws)
+        short_pts = strip_pts(min(sb), max(sb), ws)
+        bridge_strand = quads_object("BridgeStrand", [long_pts], [(0.0, 1e4)],
+                                     additive_material("BridgeStrand_mat", P.BRIDGE_C, 0.0))
+        bridge_strand.shape_key_add(name="Basis")
+        kr = bridge_strand.shape_key_add(name="draw_in")
+        for i, p in enumerate(short_pts):
+            kr.data[i].co = p
+        for f in range(P.CUT - 1, P.BRIDGE_THIN[1] + 3):
+            kr.value = 1.0 - P.thin(f)
+            kr.keyframe_insert("value", frame=f)
+        last_pts = [cA + (p - cB) * (P.LAST_BAR_D / (y_s - cB.y)) for p in long_pts]
+        last_bar = quads_object("LastBar", [last_pts], [(P.LAST_BAR_T0, 1e4)],
+                                window_material("LastBar_mat", P.BRIDGE_C, P.keys(P.BRIDGE_LIGHT, P.CUT), 6.0, 1.0))
+        # it keeps widening with the push until the cut (v05: static for 5 f): width x LAST_STRAND_NARROW at its start
+        last_bar.shape_key_add(name="Basis")
+        kn = last_bar.shape_key_add(name="narrow")
+        mid = [(last_pts[0] + last_pts[3]) / 2, (last_pts[1] + last_pts[2]) / 2]
+        for i, p in enumerate(last_pts):
+            m_ = mid[0] if i in (0, 3) else mid[1]
+            kn.data[i].co = m_ + (p - m_) * P.LAST_STRAND_NARROW
+        for f in range(P.LAST_BAR_T0 - 1, P.CUT + 1):
+            kn.value = 1.0 - P.smooth((f - P.LAST_BAR_T0) / (P.CUT - 1 - P.LAST_BAR_T0))
+            kn.keyframe_insert("value", frame=f)
+        if hasattr(P, "LAST_SLIDE"):
+            # V25 (v07): it slides into its join position, accelerating, from LAST_SLIDE px nearer the frame centre
+            # (v06: still for 4 frames). The offset is along the strand's screen normal, scaled to its depth.
+            sa_, sb_, spx = P.LAST_SLIDE
+            cen_w = sum(last_pts, Vector()) / 4
+            s0, s1 = screen(cA, last_pts[0]), screen(cA, last_pts[1])
+            ds = Vector((s1[0] - s0[0], s1[1] - s0[1])).normalized()
+            nrm = Vector((-ds.y, ds.x))
+            sc_ = screen(cA, cen_w)
+            if nrm.dot(Vector((sc_[0] - 160.0, sc_[1] - 90.0))) < 0:
+                nrm = -nrm                                             # points from the frame centre to the strand
+            slide_log = {}
+
+            def slide(f):
+                depth_ = (cen_w - posA[min(f, P.CUT - 1)]).y
+                d_px = -nrm * spx * P.last_slide(f)                    # toward the centre by the share left
+                slide_log[f] = round(spx * P.last_slide(f), 2)
+                return {"loc": Vector((d_px.x * depth_ / F_PX, 0.0, -d_px.y * depth_ / F_PX))}
+            bl.bake(last_bar, range(sa_ - 1, P.CUT + 1), slide)
+    else:
+        bm = bmesh.new()
+        uv = bm.loops.layers.uv.new("tw")
+        bv = [bm.verts.new(cA + (p - cB) * kk) for p in thin_pts]
+        for poly in blight.data.polygons:
+            fc = bm.faces.new([bv[i] for i in poly.vertices])
+            for lp in fc.loops:
+                lp[uv].uv = (P.LAST_BAR_T0, 1e4)
+        me = bpy.data.meshes.new("LastBar")
+        bm.to_mesh(me)
+        bm.free()
+        last_bar = bl.link(bpy.data.objects.new("LastBar", me))
+        last_bar.data.materials.append(window_material("LastBar_mat", P.BRIDGE_C, P.keys(P.BRIDGE_LIGHT, P.CUT), 6.0,
+                                                       1.0))
+    # --- V13 (v05): the strand act (NF_01 beats 1-6) ---
+    strand_objs, strand_log = [], {}
+    if getattr(P, "STRAND_ON", False):
+        lb = [screen(posA[P.CUT - 1], v.co) for v in last_bar.data.vertices]
+        lb_px = Vector((sum(q[0] for q in lb) / len(lb), sum(q[1] for q in lb) / len(lb)))
+        mu = sum(q[0] for q in lb) / len(lb), sum(-q[1] for q in lb) / len(lb)
+        sxx = sum((q[0] - mu[0]) ** 2 for q in lb)
+        szz = sum((-q[1] - mu[1]) ** 2 for q in lb)
+        sxz = sum((q[0] - mu[0]) * (-q[1] - mu[1]) for q in lb)
+        phi_end = math.degrees(0.5 * math.atan2(2 * sxz, sxx - szz))          # the gold strand's angle, up-positive
+        rel = AIM - P0
+        aim_w = (50.0 / 36.0 * rel.x / rel.y, 50.0 / 36.0 * rel.z / rel.y)
+        if getattr(P, "STRAND_EMANATE", False):                               # V22 (v06)
+            geo = {"mark": mark_poly, "cuts": [[(W[k].x, W[k].z) for k in MS.CUTS[c]] for c in ("CutUpper", "CutLower")],
+                   "W": W, "T1": T1, "AIM": AIM, "y_face": -0.001, "uofx": uofx}
+            strand_objs, strand_rig, strand_log = strand_emanate(posA, d_push, lb_px, phi_end, geo)
+        else:
+            strand_objs, strand_rig, strand_log = strand_act(posA, aim_w, lb_px, phi_end, depth + 0.003)
+    # V5: the Bridge of light's glowing rim (follows the bar's widening; leaves with the keystone's sweep)
+    bpts = [v.co.copy() for v in blight.data.vertices]
+    brim, bkb = rim_object("BridgeRim", [p + Vector((0, -0.0005, 0)) for p in bpts], P.BRIDGE_RIM_W,
+                           {"thin": ([p + Vector((0, -0.0005, 0)) for p in thin_pts], P.BRIDGE_RIM_W * P.THIN_K)},
+                           additive_material("BridgeRim_mat", P.BRIDGE_C, 0.0))
+    for f in range(P.CUT - 1, P.BRIDGE_THIN[1] + 3):
+        bkb["thin"].value = P.thin(f)
+        bkb["thin"].keyframe_insert("value", frame=f)
+    # --- sweeps: each piece shows its gradient behind a front moving along u_key (pillars trail their beams; the
+    # keystone rises last and pushes its light out of the top)
+    srange, lvl_p = {}, {}
+    for n in pieces:
+        sb = [MS.world(C[k]).dot(u_key) for k in MS.PIECES[n]]
+        sd, soft = P.SWEEP_DIR[n], P.SWEEP_SOFT[n]
+        srange[n] = (min(sb), max(sb))
+        a0, a1 = (min(sb) - soft, max(sb) + soft) if sd > 0 else (max(sb) + soft, min(sb) - soft)
+        thr_p, lvl_p[n] = add_sweep(matP[n], matP[n].node_tree.nodes["bsdf"].inputs["Emission Strength"], u_key, soft,
+                                    sd > 0)
+        socks = [thr_p]
+        if n == "Bridge":
+            thr_l, lvl_l = add_sweep(blight.data.materials[0],
+                                     blight.data.materials[0].node_tree.nodes["emit"].inputs["Strength"], u_key, soft,
+                                     False)
+            thr_r, lvl_r = add_sweep(brim.data.materials[0],
+                                     brim.data.materials[0].node_tree.nodes["emit"].inputs["Strength"], u_key, soft,
+                                     False)
+            socks += [thr_l, thr_r]
+        for f in B_FR:
+            for sk in socks:
+                key_input(sk, f, a0 + (a1 - a0) * P.sweep(f, n))
+    # --- beams converging on the pillars (beat 8) ---
+    beams, beam_log = [], []
+    for piece, (n, (l0, l1), sgn) in P.BEAMS.items():
+        poly = [(W[k].x, W[k].z) for k in MS.PIECES[piece]]
+        rnd = random.Random(23 if piece == "RedPillar" else 29)
+        xs, zs = [p[0] for p in poly], [p[1] for p in poly]
+        mats = {}
+        for i in range(n):
+            for _t in range(500):
+                x, z = rnd.uniform(min(xs), max(xs)), rnd.uniform(min(zs), max(zs))
+                ang = math.radians(rnd.choice([53, 54, 55, 56, 57]) + rnd.uniform(-1.5, 1.5))
+                ln = math.exp(rnd.uniform(math.log(0.05), math.log(0.16)))
+                wd = math.exp(rnd.uniform(math.log(0.006), math.log(0.018)))
+                q = quad(Vector((x, 0, z)), ang, ln, wd)
+                if all(inside(poly, p.x, p.z) for p in q):
+                    break
+            s_lo, s_hi = srange[piece]                                 # land at the sweep's front, 2 f ahead of it
+            frac = (x * u_key.x + z * u_key.z - s_lo) / (s_hi - s_lo)
+            frac = frac if sgn > 0 else 1.0 - frac
+            t_land = min(l1, max(l0, l0 + (l1 - l0) * frac + rnd.uniform(-1.5, 1.5)))
+            dur = rnd.uniform(*P.BEAM_DUR)
+            t0 = t_land - dur
+            dirv = Vector((math.cos(ang), 0, math.sin(ang))) * sgn
+            tgt = Vector((x, -0.003 - rnd.uniform(0, 0.0015), z))
+            start = tgt - dirv * rnd.uniform(*P.BEAM_DIST) + Vector((0, -rnd.uniform(0, 0.25), 0))
+            ci = min(5, int(uofx(x) * 6))
+            if ci not in mats:
+                mats[ci] = window_material(f"Beam_{piece}_mat{ci}", ramp_lin((ci + 0.5) / 6), P.BEAM_STR, 3.0,
+                                           float(P.BEAM_FADE))
+            o = quads_object(f"Beam_{piece[0]}_{i:03d}", [quad(Vector((0, 0, 0)), ang, ln, wd)],
+                             [(t0, t_land + P.BEAM_FADE)], mats[ci])
+            fr = range(int(math.floor(t0)), int(math.ceil(t_land)) + 1)
+            bl.bake(o, fr, lambda f, s0=start, s1=tgt, a=t0, d=dur: {"loc": s0 + (s1 - s0) * P._quintic((f - a) / d)})
+            key_visible([o], range(int(math.floor(t0)), int(math.ceil(t_land + P.BEAM_FADE)) + 1))
+            beams.append(o)
+            beam_log.append({"name": o.name, "t0": round(t0, 2), "t_land": round(t_land, 2), "target": list(tgt),
+                             "start": list(start)})
+    # --- QC markers ---
+    far = AIM + (P0 - AIM) * (-9.0 / (P0 - AIM).length)                 # on the push line, 9 m behind the mark
+    focus = empty("Focus", far)
+    bl.bake(focus, ALL, lambda f: {"loc": far if f < P.CUT else T1})
+    empty("Aim", AIM)
+    empty("T1", T1)
+    # --- V6: shot A's faces fill by a sweep left to right along the brand gradient ---
+    xs_m = [p[0] for p in mark_poly]
+    thr_a, lvl_a = add_sweep(matA, matA.node_tree.nodes["bsdf"].inputs["Emission Strength"], (1.0, 0.0, 0.0),
+                             P.FACE_SOFT_A, True)
+    fa0, fa1 = min(xs_m) - P.FACE_SOFT_A, max(xs_m) + P.FACE_SOFT_A
+    for f in A_FR:
+        key_input(thr_a, f, fa0 + (fa1 - fa0) * P.face_share_a(f))
+    if getattr(P, "STRAND_EMANATE", False):                            # V16/V22: the M dissolves into its own light
+        fa_, fb_ = P.FACE_CLEAR_A                                     # the faces clear a little ahead of their fade
+        add_fade_alpha(matA, lambda f: 1.0 - P.smooth((f - fa_) / (fb_ - fa_)), A_FR)
+    # --- light keys ---
+    eu = cut_u.data.materials[0].node_tree.nodes["emit"]
+    el = cut_l.data.materials[0].node_tree.nodes["emit"]
+    ms_, ss_ = P.letter_starts()
+    for f in ALL:
+        if f < P.CUT:
+            key_input(lvl_a, f, lvl(P.keys(P.FACE_LEVEL_A, f)))
+            for o, ck in ((cut_u, P.CUT_U), (cut_l, P.CUT_L)):
+                thr_i, lvl_i, r0, r1, _rm = iris[o.name]
+                key_input(lvl_i, f, P.keys(ck, f))
+                key_input(thr_i, f, r0 + (r1 - r0) * P.iris_a(f))
+            col = (*mix_hex(MS.CUT_STRIKE, "#FE8F40", P.keys(P.CUT_WARM, f)), 1)
+            rs = P.keys(P.RIM_A, f)
+        else:
+            for n in pieces:
+                key_input(lvl_p[n], f, lvl(P.piece_on(f, n)))
+            for o, wh in ((cut_u, "U"), (cut_l, "L")):
+                thr_i, lvl_i, r0, _r1, _rm = iris[o.name]
+                key_input(lvl_i, f, P.cut_b_strength(f, wh))
+                key_input(thr_i, f, r0)
+            col = (*mix_hex("#FFD08A", MS.CUT_LOCK, P.keys(P.CUT_WHITE, f)), 1)
+            key_input(lvl_l, f, max(0.0, P.keys(P.BRIDGE_LIGHT, f)))
+            if bridge_strand is not None:                              # V21: gone once it has drawn in
+                key_input(bridge_strand.data.materials[0].node_tree.nodes["emit"].inputs["Strength"], f,
+                          max(0.0, P.keys(P.BRIDGE_LIGHT, f)) * (1.0 - P.smooth((f - P.BRIDGE_THIN[1] + 2) / 3.0)))
+            key_input(lvl_r, f, max(0.0, P.keys(P.BRIDGE_RIM, f)))
+            rs = P.keys(P.RIM_B, f)
+        for ro in rims:
+            key_input(ro.data.materials[0].node_tree.nodes["emit"].inputs["Strength"], f, max(0.0, rs))
+        key_input(eu.inputs["Color"], f, col)
+        key_input(el.inputs["Color"], f, col)
+        key_input(spark.data.materials[0].node_tree.nodes["emit"].inputs["Strength"], f, P.keys(P.SPARK, f))
+        key_input(hair_u.data.materials[0].node_tree.nodes["emit"].inputs["Strength"], f, P.keys(P.HAIR_U_STR, f))
+        key_input(hair_l.data.materials[0].node_tree.nodes["emit"].inputs["Strength"], f, P.keys(P.HAIR_L_STR, f))
+        key_input(glint.data.materials[0].node_tree.nodes["emit"].inputs["Strength"], f, P.keys(P.GLINT_STR, f))
+        for o, st in zip(letters, ms_ + ss_):
+            key_input(o.data.materials[0].node_tree.nodes["emit"].inputs["Strength"], f, lvl(P.letter_level(f, st)))
+    for h, lk in ((hair_u, P.HAIR_U_LEN), (hair_l, P.HAIR_L_LEN)):
+        L = h["length"]
+        bl.bake(h, range(1, 60), lambda f, lk=lk, L=L: {"scale": (max(1e-4, P.keys(lk, f)) * L, 1, 1)})
+    L = hair_u["length"]
+    if hasattr(P, "HAIR_EXIT_SEG"):
+        # V26 (v07): the exit hairline is a segment (a, b) along T1 -> VR that appears inside what is left of the
+        # closing V and runs down into T1 (v06: the whole line lit at f345-346, longer than the V's remnant)
+        base, dv = hair_u.location.copy(), W["VR"] - T1
+
+        def hair_exit(f, L=L):
+            ab = P.hair_exit_seg(f)
+            if ab is None:
+                return {"loc": base, "scale": (L, 1, 1)}
+            a_, b_ = ab
+            return {"loc": base + dv * a_, "scale": (max(1e-4, b_ - a_) * L, 1, 1)}
+        bl.bake(hair_u, range(340, P.F_END + 1), hair_exit)
+        bl.bake(hair_u, [12], lambda f: {"loc": base})                 # the opening hairline keeps its place
+    else:
+        bl.bake(hair_u, range(340, P.F_END + 1),
+                lambda f, L=L: {"scale": (max(1e-4, P.keys(P.HAIR_EXIT_LEN, f)) * L, 1, 1)})
+    if hasattr(P, "PIECE_SPEC_OFF"):
+        # V26 (v07): the pieces' specular goes to 0 once their exit wipe is done (VERIFIED, diag/tint_test3: the
+        # denoiser at 4 samples turned the hairline's glow green-cyan beside the dark glossy pieces)
+        for n in pieces:
+            sp_ = matP[n].node_tree.nodes["bsdf"].inputs["Specular"]
+            key_input(sp_, P.PIECE_SPEC_OFF - 1, 0.35)
+            key_input(sp_, P.PIECE_SPEC_OFF, 0.0)
+
+    # V7: a streak along the cut's EDGE over the face (VL -> VA -> T1, then T2 -> B2), oriented along its path
+    yg = Vector((0, -0.004, 0))
+    off = P.GLINT_W / 2 + 0.003                       # sparse proof: half the streak sat on the white cut (unseen)
+    nu = poly_inward([W[k] for k in MS.CUTS["CutUpper"]])      # edges VL-VA (0), VA-T1 (1)
+    nl = poly_inward([W[k] for k in MS.CUTS["CutLower"]])      # edge T2-B2 (1)
+    gpath_u = [W["VL"] + yg - nu[0] * off, W["VA"] + yg - (nu[0] + nu[1]).normalized() * off, W["T1"] + yg - nu[1] * off]
+    gpath_l = [W["T2"] + yg - nl[1] * off, W["B2"] + yg - nl[1] * off]
+    # V11: the head starts GLINT_IN down VL->VA (VL is on the block's top edge) and the lower glint stops GLINT_IN short
+    # of B2 (on the bottom edge); the streak's tail grows behind the head, so it never reaches past the path's start
+    du = (gpath_u[1] - gpath_u[0]).normalized()
+    gpath_u[0] = gpath_u[0] + du * P.GLINT_IN
+    dl = (gpath_l[1] - gpath_l[0]).normalized()
+    gpath_l[1] = gpath_l[1] - dl * P.GLINT_IN
+
+    def plen(pts, u):
+        segs = [(b - a).length for a, b in zip(pts, pts[1:])]
+        return max(0.0, min(1.0, u)) * sum(segs)
+
+    def glint_u(f):
+        a0, a1 = P.GLINT_U
+        b0, b1 = P.GLINT_L
+        if f <= a1:
+            return gpath_u, P.smooth((f - a0) / (a1 - a0))
+        return gpath_l, P.smooth((f - b0) / (b1 - b0))
+
+    def glint_key(f):
+        pth, u = glint_u(f)
+        p = path_point(pth, u)                                    # the HEAD (v04: the streak's centre)
+        q = path_point(pth, min(1.0, u + 0.01)) if u < 0.99 else p + (p - path_point(pth, u - 0.01))
+        d = (q - p).normalized()
+        ln = max(0.01, min(P.GLINT_LEN, plen(pth, u) + 0.01))       # the tail grows behind the head
+        return {"loc": p - d * (ln / 2), "rot": (0.0, math.atan2(-d.z, d.x), 0.0), "scale": (ln / P.GLINT_LEN, 1, 1)}
+    bl.bake(glint, range(P.GLINT_U[0] - 2, P.GLINT_L[1] + 3), glint_key)
+    rest = {n: o.matrix_world.copy() for n, o in pieces.items()}
+    # --- visibility ---
+    key_visible([one], A_FR)
+    key_visible(list(pieces.values()), B_FR)
+    key_visible([spark], list(range(13, 41)) + list(range(348, 354)))
+    key_visible([hair_u], list(range(13, 30)) + list(range(344, 351)))
+    key_visible([hair_l], range(26, 37))
+    key_visible(rims, list(range(100, 150)) + list(range(246, 255)))
+    key_visible([brim], range(P.CUT, P.FILL["Bridge"][1] + 2))
+    key_visible(shred_objs, range(P.SHRED_T0[0], 151) if P.SHRED_ON else [])   # V8-a: hidden
+    key_visible(bar_objs, range(P.BAR_GAIN[1][0], P.CUT))
+    key_visible(strand_objs, range(P.STRAND_VIS[0], P.STRAND_VIS[1] + 1) if strand_objs else [])
+    key_visible([last_bar], range(P.LAST_BAR_T0, P.CUT))
+    if bridge_strand is not None:
+        key_visible([bridge_strand], range(P.CUT, P.BRIDGE_THIN[1] + 2))
+    if hasattr(P, "SPARK_EXIT_SCALE"):                                 # V14: the exit spark at 3x radius
+        sa_, sb_, sk_ = P.SPARK_EXIT_SCALE
+        bl.bake(spark, range(sa_ - 2, sb_ + 3), lambda f: {"scale": (sk_,) * 3 if sa_ <= f <= sb_ else (1.0,) * 3})
+    key_visible([blight], range(P.CUT, P.FILL["Bridge"][1] + 2))
+    key_visible([glint], range(P.GLINT_U[0] - 1, P.GLINT_L[1] + 1))
+    key_visible(letters, range(P.TYPE_START, P.F_END + 1))
+    for mat in bpy.data.materials:
+        if mat.node_tree:
+            MS.linear_keys(mat.node_tree)
+    for o in [cut_u, cut_l, blight, brim] + rims + ([bridge_strand, last_bar] if bridge_strand is not None else []):
+        for fc in o.data.shape_keys.animation_data.action.fcurves:
+            for kp in fc.keyframe_points:
+                kp.interpolation = "LINEAR"
+    bar_min_y = min(((o.matrix_world @ v.co).y for o in bar_objs for v in o.data.vertices), default=None)
+    notch_c = Vector((ax_, 0.0, az_))
+    return {"camA": camA, "camB": camB, "pieces": pieces, "rest": rest, "one": one, "beams": beams,
+            "points": {"AIM": list(AIM), "P0": list(P0), "MC": list(MC), "LOCK": list(LOCK), "AIM_B": list(AIM_B),
+                       "throat_v02": list(PT), "notch_centroid": list(notch_c), "u_key": list(u_key)},
+            "v03": {"depth": depth, "matte_y": depth + 0.003, "bar_min_y": bar_min_y, "d_push": list(d_push),
+                    "shred_inside": shred_in, "n_shred": sum(len(o.data.polygons) for o in shred_objs),
+                    "n_bars": sum(len(o.data.polygons) for o in bar_objs), "last_bar_scale": kk,
+                    "last_bar_cam_a": list(cA), "bridge_cam_b": list(cB), "beams": beam_log},
+            "v04": {"bar_tiers": bar_tiers, "rim_px": P.RIM_PX, "rim_w_f1": rim_w(1), "rim_w_f146": rim_w(146),
+                    "rim_w_f250": rim_w(250), "bar_w": P.BAR_W, "v0_b": P.V0_B, "face_sweep_a": P.FACE_SWEEP_A},
+            "v05": {"shred_on": P.SHRED_ON, "iris": {k: {"r_max": v[4], "r0": v[2], "r1": v[3]} for k, v in iris.items()},
+                    "bar_pal_12": BAR_PAL[1:3], "bar_str": BAR_STR, "glint_in": P.GLINT_IN, "v13": strand_log},
+            "camA_y": {f: posA[f].y for f in A_FR}}
+
+
+def setup_render(sc):
+    st = bl.set_stage("blocking")
+    bpy.context.view_layer.material_override = None
+    MS.standard_view(sc, glare=True)
+    sc.cycles.transparent_max_bounces = 32
+    sc.render.dither_intensity = 0.0
+    st["overrides"] = {"dither_intensity": "0: dither put 1/255 on 40 % of the black frames (v01 f1, f360)","material_override": "None: the light is the subject (emissive cuts, blades); clay renders black",
+                       "view_transform": "Standard + Fog Glow 1.02 (brand-exact emission, as the identity check)",
+                       "transparent_max_bounces": 32}
+    return st
+
+
+def frames_from(spec):
+    if spec == "all":
+        return list(ALL)
+    if spec == "every4":
+        extra = {13, 25, 32, 44, 49, 59, 72, 74, 103, 112, 118, 120, 122, 126, 130, 134, 138, 139, 140, 142, 144, 146, 147,
+                 148, 150, 156, 160, 166, 168, 170, 172, 174, 176, 178, 179, 180, 181, 182, 187, 190, 193, 196, 204,
+                 214, 230, 240, 244, 247, 248, 249, 250, 251, 283, 300, 313, 325, 337, 339, 341, 343, 345, 347, 348,
+                 349, 350, 351, 352, 353, 356, 358, 360}
+        return sorted(set(range(1, P.F_END + 1, 4)) | extra)
+    return sorted(int(x) for x in spec.split(","))
+
+
+def main():
+    a = bl.args_after_dashes()
+    out = pathlib.Path(a[a.index("--out") + 1]).resolve()
+    spec = a[a.index("--frames") + 1] if "--frames" in a else "every4"
+    out.mkdir(parents=True, exist_ok=True)
+    S = build()
+    sc = bpy.context.scene
+    settings = setup_render(sc)
+    # ---- plan exports (deterministic QC reads these) ----
+    sc.camera = S["camA"]
+    bl.export_track(str(out / "track_A.json"), ["CamA", "Focus", "Aim", "T1"], frames=list(A_FR))
+    sc.camera = S["camB"]
+    bl.export_track(str(out / "track_B.json"), ["CamB", "Focus", "T1"], frames=list(B_FR))
+    bm = S["v03"]["beams"]
+    pick = [b["name"] for b in sorted(bm, key=lambda b: b["t_land"])]
+    pick = [pick[0], pick[len(pick) // 3], pick[2 * len(pick) // 3], pick[-1]]
+    tg = {b["name"]: [1, 0, 0, b["target"][0], 0, 1, 0, b["target"][1], 0, 0, 1, b["target"][2], 0, 0, 0, 1]
+          for b in bm if b["name"] in pick}
+    bl.export_track(str(out / "track_beams.json"), pick, frames=list(B_FR), extra={"targets": tg})
+    cut = {"track": "track_A.json", "subject": "Focus",
+           "shots": [{"name": "A", "camera": "CamA", "start": 1, "end": P.CUT - 1},
+                     {"name": "B", "camera": "CamB", "start": P.CUT, "end": P.F_END, "track": "track_B.json",
+                      "cut_in": "break"}]}
+    (out / "cutlist.json").write_text(json.dumps(cut, indent=1))
+    log = {"settings": {k: v for k, v in settings.items() if isinstance(v, (int, float, str, list, tuple, bool, dict))},
+           "scene": MS.summary(), "plan": P.summary(), "points": S["points"], "v03": S["v03"], "v04": S["v04"], "v05": S["v05"],
+           "camA_y": {str(k): round(v, 4) for k, v in S["camA_y"].items()}, "frames": spec}
+    bl.save(str(out / "blocking_a.blend"))
+    if "--no-render" not in a:
+        fr = frames_from(spec)
+        fdir = out / "frames"
+        for shot, cam, rng in (("A", S["camA"], A_FR), ("B", S["camB"], B_FR)):
+            sub = [f for f in fr if f in rng]
+            if not sub:
+                continue
+            sc.camera = cam
+            r = bl.render_frames(str(fdir), sub, prefix="f", settings=log["settings"])
+            shutil.move(str(fdir / "render_log.json"), str(out / f"render_log_{shot}.json"))
+            log[f"render_{shot}"] = {k: r.get(k) for k in ("total_seconds", "median_s_per_frame", "stopped")}
+            if r.get("stopped"):
+                break
+    (out / "blocking_log.json").write_text(json.dumps(log, indent=1, default=str))
+    print("SF_DONE", out)
+
+
+main()

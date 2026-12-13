@@ -1,0 +1,13 @@
+max |difference| (code values) between v14's own render and v13's frame (no packets at these frames)
+v14 f138 vs v13 f138: 0
+v14 f139 vs v13 f139: 0
+v14 f140 vs v13 f140: 0
+v14 f290 vs v13 f290: 0
+v14 f291 vs v13 f291: 0
+v14 f292 vs v13 f292: 0
+the act (packets on), for reference: largest difference v14 vs v13
+  f150: 43
+  f188: 96
+  f212: 103
+  f247: 113
+  f280: 70

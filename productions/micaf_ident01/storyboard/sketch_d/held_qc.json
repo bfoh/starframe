@@ -1,0 +1,44 @@
+{
+ "frames": 89,
+ "segments": {
+  "still": [
+   1,
+   12
+  ],
+  "spinup": [
+   13,
+   41
+  ],
+  "strobe": [
+   42,
+   89
+  ]
+ },
+ "MAD_still": 0.0,
+ "MAD_spinup": 5.178,
+ "MAD_strobe": 1.63,
+ "STRUCTURE_MAD_still": 0.0,
+ "STRUCTURE_MAD_spinup": 1.761,
+ "STRUCTURE_MAD_strobe": 1.002,
+ "BAND_MAD_strobe": 3.352,
+ "BAND_MAD_still": 0.0,
+ "LOOP_MAD_24": 0.015,
+ "LOCK_VS_STILL_band": 18.37,
+ "mean_luma": {
+  "still": [
+   37.87,
+   37.87
+  ],
+  "spinup": [
+   37.87,
+   39.98
+  ],
+  "strobe": [
+   38.4,
+   40.49
+  ]
+ },
+ "max_step_strobe": 0.756,
+ "step_spinup_to_strobe": -0.102,
+ "note": "8-bit luma; 32 samples, denoised; the still segment's MAD is the render-noise floor"
+}

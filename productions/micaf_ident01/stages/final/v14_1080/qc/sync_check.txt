@@ -1,0 +1,10 @@
+MICAF_ident01_v14_1080p_soundA.mp4: 468 frames @ 24.00fps, 76 audio onsets (58 strong)
+
+visual event        nearest strong onset   offset   loudness jump   verdict
+cue         1.04s      0.98s             -62ms   + 8.5 dB       STARTLE
+cue         8.79s      8.80s           +    8ms   + 4.5 dB       ok
+cue        12.75s     12.81s           +   60ms   -0.2 dB       ok
+cue        14.79s     14.82s           +   28ms   + 7.3 dB       STARTLE
+cue        16.33s     16.59s           +  257ms   -4.3 dB       OFF-BEAT
+
+2/5 visual events land within ±100ms of a strong onset without a startle (>6 dB jump).

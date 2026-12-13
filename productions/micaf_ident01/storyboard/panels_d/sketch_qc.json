@@ -1,0 +1,20 @@
+{
+ "frames": 72,
+ "steady_frames": [
+  1,
+  24
+ ],
+ "strobe_frames": [
+  25,
+  72
+ ],
+ "STEADY_MAD": 1.451,
+ "STROBE_MAD": 2.105,
+ "LOOP_MAD_24": 0.0,
+ "LOOP_MAD_24_max": 0.0,
+ "STEADY_CHANGED_SHARE": 0.0308,
+ "STROBE_CHANGED_SHARE": 0.0496,
+ "thr_8bit": 8,
+ "note": "luma on 8-bit PNGs; 16 samples, denoised, so LOOP_MAD is render noise, not motion",
+ "STROBE_over_STEADY_MAD": 1.451
+}

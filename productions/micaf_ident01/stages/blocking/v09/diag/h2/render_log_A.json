@@ -1,0 +1,235 @@
+{
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   320,
+   180
+  ],
+  "samples": 4,
+  "bounces": [
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "denoise": true,
+  "blur": false,
+  "clay": true,
+  "volume_step": 4.0,
+  "stage": "blocking",
+  "blender": "3.6.23",
+  "overrides": {
+   "dither_intensity": "0: dither put 1/255 on 40 % of the black frames (v01 f1, f360)",
+   "material_override": "None: the light is the subject (emissive cuts, blades); clay renders black",
+   "view_transform": "Standard + Fog Glow 1.02 (brand-exact emission, as the identity check)",
+   "transparent_max_bounces": 32
+  }
+ },
+ "blender": "3.6.23",
+ "machine": "i386",
+ "load_start": [
+  22.794921875,
+  17.69873046875,
+  14.26416015625
+ ],
+ "frames": [
+  {
+   "frame": 104,
+   "seconds": 4.868
+  },
+  {
+   "frame": 105,
+   "seconds": 4.499
+  },
+  {
+   "frame": 106,
+   "seconds": 5.451
+  },
+  {
+   "frame": 107,
+   "seconds": 4.652
+  },
+  {
+   "frame": 108,
+   "seconds": 4.641
+  },
+  {
+   "frame": 109,
+   "seconds": 4.654
+  },
+  {
+   "frame": 110,
+   "seconds": 4.825
+  },
+  {
+   "frame": 111,
+   "seconds": 4.65
+  },
+  {
+   "frame": 112,
+   "seconds": 4.41
+  },
+  {
+   "frame": 113,
+   "seconds": 5.25
+  },
+  {
+   "frame": 114,
+   "seconds": 5.979
+  },
+  {
+   "frame": 115,
+   "seconds": 4.627
+  },
+  {
+   "frame": 116,
+   "seconds": 4.874
+  },
+  {
+   "frame": 117,
+   "seconds": 4.523
+  },
+  {
+   "frame": 118,
+   "seconds": 4.728
+  },
+  {
+   "frame": 119,
+   "seconds": 4.41
+  },
+  {
+   "frame": 120,
+   "seconds": 4.683
+  },
+  {
+   "frame": 121,
+   "seconds": 5.516
+  },
+  {
+   "frame": 122,
+   "seconds": 4.641
+  },
+  {
+   "frame": 123,
+   "seconds": 4.549
+  },
+  {
+   "frame": 124,
+   "seconds": 4.685
+  },
+  {
+   "frame": 125,
+   "seconds": 5.106
+  },
+  {
+   "frame": 126,
+   "seconds": 4.78
+  },
+  {
+   "frame": 127,
+   "seconds": 5.125
+  },
+  {
+   "frame": 128,
+   "seconds": 5.765
+  },
+  {
+   "frame": 129,
+   "seconds": 5.551
+  },
+  {
+   "frame": 130,
+   "seconds": 4.948
+  },
+  {
+   "frame": 131,
+   "seconds": 5.255
+  },
+  {
+   "frame": 132,
+   "seconds": 5.469
+  },
+  {
+   "frame": 133,
+   "seconds": 5.598
+  },
+  {
+   "frame": 134,
+   "seconds": 7.33
+  },
+  {
+   "frame": 135,
+   "seconds": 6.514
+  },
+  {
+   "frame": 136,
+   "seconds": 6.936
+  },
+  {
+   "frame": 137,
+   "seconds": 6.482
+  },
+  {
+   "frame": 138,
+   "seconds": 6.84
+  },
+  {
+   "frame": 139,
+   "seconds": 7.489
+  },
+  {
+   "frame": 140,
+   "seconds": 7.39
+  },
+  {
+   "frame": 141,
+   "seconds": 6.993
+  },
+  {
+   "frame": 142,
+   "seconds": 6.806
+  },
+  {
+   "frame": 143,
+   "seconds": 7.092
+  },
+  {
+   "frame": 144,
+   "seconds": 7.596
+  },
+  {
+   "frame": 145,
+   "seconds": 6.645
+  },
+  {
+   "frame": 146,
+   "seconds": 6.099
+  },
+  {
+   "frame": 147,
+   "seconds": 5.913
+  },
+  {
+   "frame": 148,
+   "seconds": 4.652
+  },
+  {
+   "frame": 149,
+   "seconds": 4.157
+  },
+  {
+   "frame": 150,
+   "seconds": 3.822
+  }
+ ],
+ "stopped": null,
+ "total_seconds": 257.73,
+ "load_end": [
+  24.59423828125,
+  22.75830078125,
+  17.57275390625
+ ],
+ "median_s_per_frame": 5.125,
+ "first_frame_s": 4.868
+}

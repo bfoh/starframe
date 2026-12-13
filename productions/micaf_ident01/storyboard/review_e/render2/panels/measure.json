@@ -1,0 +1,143 @@
+{
+ "E-ID-1": {
+  "m_iou": 0.857,
+  "m_bbox_d11": [
+   354,
+   75,
+   606,
+   242
+  ],
+  "m_bbox_e11": [
+   353,
+   75,
+   606,
+   243
+  ],
+  "type_iou": 0.9651,
+  "type_bbox_d11": [
+   355,
+   266,
+   606,
+   323
+  ],
+  "type_bbox_e11": [
+   355,
+   266,
+   606,
+   324
+  ],
+  "threshold": "max(RGB) > 40",
+  "m_px_d11_only": 0,
+  "m_px_e11_only": 6086,
+  "m_px_both": 36468,
+  "note": "E11-only pixels are the M's two cuts: white-hot in E (as the artwork's white cuts and A9), black in D11. See review_e/id_check_D11_E11.png (red: D11 only, green: E11 only)"
+ },
+ "E-ID-2": {
+  "mean_abs_rgb_E10_vs_D11": 2.85,
+  "mean_abs_rgb_E11_vs_D11": 2.86,
+  "p99_abs_rgb_E11_vs_D11": 120.0,
+  "row": 159,
+  "hue_ends": {
+   "D11": {
+    "left": 358.8,
+    "right": 25.3
+   },
+   "E10": {
+    "left": 358.8,
+    "right": 25.1
+   },
+   "E11": {
+    "left": 358.8,
+    "right": 25.1
+   }
+  },
+  "brand_ramp_ends_deg": [
+   358.8,
+   24.9
+  ]
+ },
+ "E-BLK": {
+  "E10": {
+   "mean": 1.3,
+   "p99": 16.0
+  },
+  "E11": {
+   "mean": 1.87,
+   "p99": 22.0
+  }
+ },
+ "E-BEAM": {
+  "E01": {
+   "drawn": 0,
+   "mean_add_srgb": null
+  },
+  "E02": {
+   "drawn": 5,
+   "mean_add_srgb": 0.0
+  },
+  "E03": {
+   "drawn": 98,
+   "mean_add_srgb": 13.29
+  },
+  "E04": {
+   "drawn": 394,
+   "mean_add_srgb": 23.91
+  },
+  "E05": {
+   "drawn": 0,
+   "mean_add_srgb": null
+  },
+  "E06": {
+   "drawn": 887,
+   "mean_add_srgb": 0.02
+  },
+  "E07": {
+   "drawn": 1184,
+   "mean_add_srgb": 9.23
+  },
+  "E08": {
+   "drawn": 1247,
+   "mean_add_srgb": 9.26
+  },
+  "E09": {
+   "drawn": 1247,
+   "mean_add_srgb": 2.14
+  },
+  "E10": {
+   "drawn": 0,
+   "mean_add_srgb": null
+  },
+  "E11": {
+   "drawn": 0,
+   "mean_add_srgb": null
+  },
+  "E12": {
+   "drawn": 0,
+   "mean_add_srgb": null
+  }
+ },
+ "E-COST": {
+  "res": [
+   960,
+   400
+  ],
+  "samples": 48,
+  "seconds": {
+   "E01": 106.23,
+   "E02": 143.6,
+   "E03": 122.06,
+   "E04": 55.85,
+   "E05": 68.61,
+   "E06": 53.09,
+   "E07": 49.83,
+   "E08": 45.64,
+   "E09": 50.43,
+   "E10": 50.81,
+   "E11": 55.27,
+   "E12": 49.92
+  },
+  "total": 851.3,
+  "aim_worst_miss_mm": 0.159,
+  "mirrors": 1247
+ }
+}

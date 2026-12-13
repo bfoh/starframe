@@ -1,0 +1,6 @@
+MICAF v14 1080p: Mac Cycles CPU (i7-4770HQ) vs Higgsfield L40S Cycles OptiX, Blender 3.6.23 both, same script
+frame  mean|d|   px differing (any)   px with |d|>8   max |d|
+f0073  0.0000       208 (0.010 %)        0 (0.0000 %)   2
+f0188  0.0002       911 (0.044 %)        0 (0.0000 %)   5
+f0212  0.0003      1470 (0.071 %)        1 (0.0000 %)   17
+f0380  0.0001       346 (0.017 %)        6 (0.0003 %)   40

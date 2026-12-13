@@ -1,0 +1,38 @@
+f216, upper half of the fan: mean RGB and HSV hue (deg) of lit px by ray angle (0 = right, 90 = up, 180 = left)
+ ring 20-40 px from V:
+    0- 15:   158 px RGB [164, 90, 38] hue  25.0
+   15- 30:   157 px RGB [158, 87, 36] hue  25.0
+   30- 45:   162 px RGB [157, 86, 36] hue  25.0
+   45- 60:   150 px RGB [161, 86, 36] hue  24.2
+   60- 75:   159 px RGB [171, 85, 36] hue  21.7
+   75- 90:   156 px RGB [156, 77, 36] hue  20.5
+   90-105:   156 px RGB [157, 71, 36] hue  17.1
+  105-120:   159 px RGB [163, 53, 28] hue  11.1
+  120-135:   149 px RGB [152, 35, 23] hue   5.4
+  135-150:    63 px RGB [147, 19, 21] hue 359.0
+  150-165:    31 px RGB [142, 16, 21] hue 357.5
+  165-180:    29 px RGB [140, 15, 21] hue 357.5
+ ring 60-140 px from V:
+    0- 15:  1226 px RGB [159, 87, 36] hue  25.0
+   15- 30:  1202 px RGB [160, 88, 37] hue  25.0
+   30- 45:  1213 px RGB [162, 89, 37] hue  24.9
+   45- 60:  1172 px RGB [159, 85, 35] hue  24.2
+   60- 75:  1147 px RGB [162, 80, 33] hue  21.8
+   75- 90:  1164 px RGB [163, 82, 39] hue  20.6
+   90-105:  1117 px RGB [165, 75, 39] hue  17.2
+  105-120:  1011 px RGB [166, 54, 29] hue  11.2
+  120-135:   873 px RGB [169, 40, 27] hue   5.4
+  135-150:   629 px RGB [164, 22, 25] hue 358.4
+  150-165:   542 px RGB [157, 19, 24] hue 357.5
+  165-180:   565 px RGB [157, 19, 24] hue 357.5
+f186 upright wall: mean RGB and hue of lit px by tenth of the width
+  x   0- 32: RGB [174, 29, 27] hue   1.0
+  x  32- 64: RGB [167, 41, 27] hue   6.2
+  x  64- 96: RGB [169, 52, 29] hue   9.7
+  x  96-128: RGB [167, 58, 29] hue  12.6
+  x 128-160: RGB [168, 65, 30] hue  15.0
+  x 160-192: RGB [171, 103, 59] hue  23.4
+  x 192-224: RGB [159, 71, 30] hue  19.2
+  x 224-256: RGB [156, 75, 31] hue  21.0
+  x 256-288: RGB [163, 84, 35] hue  22.8
+  x 288-320: RGB [168, 91, 38] hue  24.4

@@ -1,0 +1,8 @@
+render 1 f166: 27 strands  OKLCH hue 26.9..52.5, rms off a line 1.63, largest 3.07; span by thirds 3.8 | 7.5 | 12.5 deg; HSV -1.4..24.8
+render 1 f188: 27 strands  OKLCH hue 27.5..51.3, rms off a line 1.43, largest 3.23; span by thirds 3.4 | 6.7 | 12.3 deg; HSV 0.4..24.2
+render 1 f210: 26 strands  OKLCH hue 27.2..51.5, rms off a line 1.48, largest 3.11; span by thirds 3.7 | 7.5 | 11.2 deg; HSV -0.7..24.3
+render 1 f226: 23 strands  OKLCH hue 27.1..51.0, rms off a line 1.50, largest 3.17; span by thirds 3.9 | 6.6 | 11.3 deg; HSV -1.1..24.0
+render 2 f166: 28 strands  OKLCH hue 27.1..52.5, rms off a line 0.16, largest 0.46; span by thirds 7.3 | 8.0 | 7.8 deg; HSV -1.0..24.8
+render 2 f188: 29 strands  OKLCH hue 26.9..51.4, rms off a line 0.17, largest 0.42; span by thirds 7.7 | 7.9 | 7.4 deg; HSV -1.4..24.2
+render 2 f210: 26 strands  OKLCH hue 27.9..52.1, rms off a line 0.15, largest 0.33; span by thirds 6.8 | 8.0 | 7.4 deg; HSV 1.4..24.7
+render 2 f226: 23 strands  OKLCH hue 27.6..51.6, rms off a line 0.15, largest 0.41; span by thirds 7.3 | 7.3 | 7.3 deg; HSV 0.4..24.4

@@ -1,0 +1,61 @@
+{
+ "track": "tracks/pieces.json",
+ "subject": "Bridge",
+ "shots": [
+  {
+   "name": "S1",
+   "camera": "Cam",
+   "start": 1,
+   "end": 52,
+   "track": "tracks/cam_S1.json"
+  },
+  {
+   "name": "S2",
+   "camera": "Cam",
+   "start": 53,
+   "end": 81,
+   "track": "tracks/cam_S2.json",
+   "cut_in": "break"
+  },
+  {
+   "name": "S3",
+   "camera": "Cam",
+   "start": 82,
+   "end": 114,
+   "track": "tracks/cam_S3.json",
+   "cut_in": "break"
+  },
+  {
+   "name": "S4",
+   "camera": "Cam",
+   "start": 115,
+   "end": 141,
+   "track": "tracks/cam_S4.json",
+   "cut_in": "break"
+  },
+  {
+   "name": "S5",
+   "camera": "Cam",
+   "start": 142,
+   "end": 165,
+   "track": "tracks/cam_S5.json",
+   "cut_in": "break"
+  },
+  {
+   "name": "S6",
+   "camera": "Cam",
+   "start": 166,
+   "end": 182,
+   "track": "tracks/cam_S6.json",
+   "cut_in": "break"
+  },
+  {
+   "name": "S7",
+   "camera": "Cam",
+   "start": 183,
+   "end": 360,
+   "track": "tracks/cam_S7.json",
+   "cut_in": "break"
+  }
+ ]
+}

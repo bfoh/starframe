@@ -1,0 +1,148 @@
+== (1) fold and unfold, f186-254: plan V (px), the frame's spread seen from V (deg; 0 = parallel), roll (deg),
+   and MEASURED from pixels: line direction in the upper-left and upper-right windows (deg), their difference
+f186: V       at infinity  spread    0.0  roll  35.01  q 0.0000   UL   90.0  UR   90.0  diff    0.0
+f187: V       at infinity  spread    0.0  roll  35.03  q 0.0000   UL  -90.0  UR   90.0  diff    0.0
+f188: V       at infinity  spread    0.0  roll  35.03  q 0.0000   UL  -90.0  UR   90.0  diff    0.0
+f189: V       at infinity  spread    0.0  roll  35.03  q 0.0000   UL  -90.0  UR   90.0  diff    0.0
+f190: V       at infinity  spread    0.0  roll  35.03  q 0.0000   UL  -90.0  UR   90.0  diff    0.0
+f191: V (  173.7, 103563.2)  spread    0.2  roll  35.03  q 0.0005   UL  -89.9  UR   89.9  diff    0.2
+f192: V (  173.7,  13772.8)  spread    1.3  roll  35.03  q 0.0037   UL  -89.4  UR   89.5  diff    1.1
+f193: V (  173.7,   4389.2)  spread    4.4  roll  35.03  q 0.0117   UL  -88.1  UR   88.4  diff    3.5
+f194: V (  173.8,   2018.7)  spread    9.9  roll  35.03  q 0.0261   UL  -85.8  UR   86.5  diff    7.7
+f195: V (  173.8,   1143.3)  spread   18.9  roll  35.03  q 0.0479   UL  -82.5  UR   83.8  diff   13.7
+f196: V (  173.8,    742.3)  spread   31.7  roll  35.03  q 0.0778   UL  -78.3  UR   80.3  diff   21.4
+f197: V (  173.8,    531.1)  spread   48.9  roll  35.03  q 0.1159   UL  -73.7  UR   76.4  diff   29.9
+f198: V (  173.8,    408.3)  spread   69.9  roll  35.03  q 0.1621   UL  -68.9  UR   72.3  diff   38.9
+f199: V (  173.8,    331.7)  spread   92.8  roll  35.03  q 0.2157   UL  -64.4  UR   68.3  diff   47.3
+f200: V (  173.8,    281.1)  spread  115.2  roll  35.03  q 0.2759   UL  -60.4  UR   64.7  diff   54.9
+f201: V (  173.8,    246.2)  spread  134.8  roll  35.03  q 0.3418   UL  -57.2  UR   61.6  diff   61.2
+f202: V (  173.9,    221.3)  spread  150.9  roll  35.03  q 0.4120   UL  -54.8  UR   59.2  diff   66.0
+f203: V (  173.9,    203.0)  spread  163.5  roll  35.03  q 0.4853   UL  -52.9  UR   56.9  diff   70.2
+f204: V (  173.9,    189.2)  spread  173.3  roll  35.03  q 0.5600   UL  -51.3  UR   55.1  diff   73.6
+f205: V (  173.9,    178.7)  spread  360.0  roll  35.03  q 0.6347   UL  -49.9  UR   53.5  diff   76.6
+f206: V (  173.9,    170.6)  spread  360.0  roll  35.03  q 0.7080   UL  -48.8  UR   52.1  diff   79.1
+f207: V (  173.9,    164.3)  spread  360.0  roll  35.03  q 0.7782   UL  -47.8  UR   51.0  diff   81.3
+f208: V (  173.9,    159.3)  spread  360.0  roll  35.03  q 0.8441   UL  -46.9  UR   50.1  diff   83.0
+f209: V (  173.9,    155.3)  spread  360.0  roll  35.03  q 0.9043   UL  -46.2  UR   49.3  diff   84.5
+f210: V (  173.9,    152.3)  spread  360.0  roll  35.03  q 0.9579   UL  -45.6  UR   48.7  diff   85.8
+f211: V (  173.9,    149.9)  spread  360.0  roll  35.03  q 1.0041   UL  -45.0  UR   48.1  diff   86.8
+f212: V (  173.9,    148.1)  spread  360.0  roll  35.03  q 1.0422   UL  -44.7  UR   47.8  diff   87.6
+f213: V (  174.0,    146.7)  spread  360.0  roll  35.03  q 1.0721   UL  -44.4  UR   47.5  diff   88.1
+f214: V (  174.0,    145.8)  spread  360.0  roll  35.03  q 1.0939   UL  -44.2  UR   47.3  diff   88.5
+f215: V (  174.0,    145.2)  spread  360.0  roll  35.03  q 1.1083   UL  -44.1  UR   47.2  diff   88.7
+f216: V (  174.0,    144.9)  spread  360.0  roll  35.03  q 1.1163   UL  -44.1  UR   47.2  diff   88.8
+f217: V (  174.0,    144.8)  spread  360.0  roll  35.03  q 1.1195   UL  -44.0  UR   47.2  diff   88.8
+f218: V (  174.0,    144.8)  spread  360.0  roll  35.01  q 1.1200   UL  -44.0  UR   47.2  diff   88.8
+f219: V (  173.9,    144.8)  spread  360.0  roll  34.91  q 1.1197   UL  -44.0  UR   47.2  diff   88.7
+f220: V (  173.7,    144.9)  spread  360.0  roll  34.68  q 1.1175   UL  -44.0  UR   47.2  diff   88.7
+f221: V (  173.4,    145.2)  spread  360.0  roll  34.27  q 1.1120   UL  -44.1  UR   47.2  diff   88.7
+f222: V (  172.9,    145.6)  spread  360.0  roll  33.65  q 1.1020   UL  -44.2  UR   47.2  diff   88.6
+f223: V (  172.3,    146.2)  spread  360.0  roll  32.83  q 1.0867   UL  -44.4  UR   47.2  diff   88.4
+f224: V (  171.4,    147.1)  spread  360.0  roll  31.80  q 1.0654   UL  -44.7  UR   47.1  diff   88.2
+f225: V (  170.3,    148.3)  spread  360.0  roll  30.63  q 1.0379   UL  -45.0  UR   47.1  diff   87.9
+f226: V (  169.1,    149.8)  spread  360.0  roll  29.36  q 1.0041   UL  -45.6  UR   47.1  diff   87.4
+f227: V (  167.8,    151.8)  spread  360.0  roll  28.05  q 0.9641   UL  -46.3  UR   47.0  diff   86.7
+f228: V (  166.2,    154.2)  spread  360.0  roll  26.74  q 0.9184   UL  -47.2  UR   47.0  diff   85.8
+f229: V (  164.4,    157.2)  spread  360.0  roll  25.42  q 0.8674   UL  -48.1  UR   47.1  diff   84.8
+f230: V (  162.4,    160.8)  spread  360.0  roll  24.10  q 0.8118   UL  -49.1  UR   47.4  diff   83.5
+f231: V (  160.0,    165.3)  spread  360.0  roll  22.79  q 0.7523   UL  -50.3  UR   47.7  diff   82.0
+f232: V (  157.1,    170.8)  spread  360.0  roll  21.47  q 0.6899   UL  -51.8  UR   48.2  diff   80.0
+f233: V (  153.6,    177.6)  spread  360.0  roll  20.15  q 0.6255   UL  -53.7  UR   48.8  diff   77.5
+f234: V (  149.2,    186.1)  spread  175.6  roll  18.83  q 0.5600   UL  -56.2  UR   49.3  diff   74.5
+f235: V (  143.7,    196.8)  spread  167.9  roll  17.52  q 0.4945   UL  -59.2  UR   49.9  diff   70.9
+f236: V (  136.6,    210.4)  spread  158.0  roll  16.20  q 0.4301   UL  -62.5  UR   50.4  diff   67.1
+f237: V (  127.3,    228.1)  spread  145.3  roll  14.88  q 0.3677   UL  -66.2  UR   51.1  diff   62.7
+f238: V (  114.8,    251.4)  spread  128.9  roll  13.57  q 0.3082   UL  -71.1  UR   51.8  diff   57.1
+f239: V (   97.5,    282.9)  spread  108.6  roll  12.25  q 0.2526   UL  -77.1  UR   52.6  diff   50.3
+f240: V (   72.9,    326.9)  spread   85.7  roll  10.93  q 0.2016   UL  -84.8  UR   53.3  diff   41.9
+f241: V (   36.5,    390.2)  spread   63.3  roll   9.61  q 0.1559   UL   87.0  UR   54.1  diff   33.0
+f242: V (  -19.9,    485.7)  spread   45.7  roll   8.30  q 0.1159   UL   79.4  UR   54.7  diff   24.7
+f243: V ( -112.1,    637.7)  spread   33.4  roll   6.98  q 0.0821   UL   72.5  UR   55.2  diff   17.3
+f244: V ( -274.7,    898.3)  spread   22.6  roll   5.67  q 0.0546   UL   66.7  UR   55.6  diff   11.1
+f245: V ( -590.0,   1391.1)  spread   13.9  roll   4.40  q 0.0333   UL   62.1  UR   55.6  diff    6.5
+f246: V (-1291.5,   2464.1)  spread    7.5  roll   3.23  q 0.0180   UL   58.7  UR   55.4  diff    3.3
+f247: V (-3222.6,   5366.1)  spread    3.3  roll   2.21  q 0.0080   UL   56.4  UR   55.0  diff    1.4
+f248: V (-10978.9,  16852.8)  spread    1.0  roll   1.38  q 0.0025   UL   54.9  UR   54.5  diff    0.4
+f249: V (-86196.1, 126857.7)  spread    0.1  roll   0.76  q 0.0003   UL   54.0  UR   54.1  diff   -0.0
+f250: V       at infinity  spread    0.0  roll   0.36  q 0.0000   UL   53.6  UR   53.7  diff   -0.1
+f251: V       at infinity  spread    0.0  roll   0.13  q 0.0000   UL   53.4  UR   53.5  diff   -0.1
+f252: V       at infinity  spread    0.0  roll   0.03  q 0.0000   UL   53.4  UR   53.5  diff   -0.1
+f253: V       at infinity  spread    0.0  roll   0.00  q 0.0000   UL   53.3  UR   53.4  diff   -0.1
+f254: V       at infinity  spread    0.0  roll   0.00  q 0.0000   UL   53.3  UR   53.4  diff   -0.1
+
+   frames from parallel (pixel diff < 2 deg) to V at the bottom edge (y <= 180), and back:
+   pixel-parallel frames: [186, 187, 188, 189, 190, 191, 192, 247, 248, 249, 250, 251, 252, 253, 254]
+   V on or above the bottom edge: f205-f233
+
+== (2) stillness and the turn back, f208-228: mean |frame change| (luma), whole frame and upper half; roll step (deg/f)
+f208: whole  38.1  upper half  46.1  roll step +0.000  q step +0.06587
+f209: whole  39.1  upper half  42.8  roll step +0.000  q step +0.06026
+f210: whole  38.3  upper half  37.8  roll step +0.000  q step +0.05360
+f211: whole  35.3  upper half  31.8  roll step +0.000  q step +0.04613
+f212: whole  30.6  upper half  25.6  roll step +0.000  q step +0.03812
+f213: whole  24.7  upper half  19.6  roll step +0.000  q step +0.02990
+f214: whole  18.3  upper half  14.0  roll step +0.000  q step +0.02186
+f215: whole  12.0  upper half   9.1  roll step +0.000  q step +0.01440
+f216: whole   6.6  upper half   5.0  roll step +0.000  q step +0.00800
+f217: whole   2.7  upper half   2.1  roll step -0.002  q step +0.00317
+f218: whole   1.7  upper half   1.7  roll step -0.027  q step +0.00048
+f219: whole   5.0  upper half   5.1  roll step -0.100  q step -0.00033
+f220: whole  11.1  upper half  11.4  roll step -0.229  q step -0.00216
+f221: whole  19.3  upper half  19.9  roll step -0.407  q step -0.00549
+f222: whole  27.8  upper half  28.8  roll step -0.615  q step -0.01000
+f223: whole  34.5  upper half  36.6  roll step -0.829  q step -0.01536
+f224: whole  38.3  upper half  42.0  roll step -1.022  q step -0.02128
+f225: whole  39.3  upper half  44.6  roll step -1.172  q step -0.02751
+f226: whole  38.1  upper half  44.8  roll step -1.268  q step -0.03380
+f227: whole  35.8  upper half  43.4  roll step -1.310  q step -0.03994
+f228: whole  33.4  upper half  41.1  roll step -1.317  q step -0.04573
+
+== (3) brightness: mean luma (0-255) and lit share (luma > 40)
+f186: mean  25.0  lit 0.254
+f196: mean  24.6  lit 0.254
+f204: mean  38.0  lit 0.396
+f210: mean  43.1  lit 0.446
+f216: mean  44.0  lit 0.457
+f222: mean  43.7  lit 0.455
+f228: mean  42.0  lit 0.435
+f234: mean  36.6  lit 0.384
+f240: mean  24.4  lit 0.257
+f246: mean  24.2  lit 0.249
+f254: mean  25.8  lit 0.256
+
+== (4) at V, f216: mean luma by distance from V (the dark core), and colour of the lit px on each side
+  r  0- 2 px:   12 px, mean luma    0.1, lit 0.00
+  r  2- 4 px:   40 px, mean luma   18.1, lit 0.00
+  r  4- 6 px:   63 px, mean luma   47.3, lit 0.63
+  r  6-10 px:  201 px, mean luma   74.2, lit 0.80
+  r 10-16 px:  494 px, mean luma   79.5, lit 0.80
+  V at (174.0, 144.9)
+  crop: diag/crop_V_f216_x8.png (61 x 31 px around V, x8)
+
+== (5) the gold strand's screen slant from the plan (deg; 54.97 before the roll), and MEASURED where it is alone
+f115: plan  54.97
+f135: plan  54.97
+f150: plan  54.97
+f157: plan  57.18
+f170: plan  73.80
+f188: plan  90.00
+f216: plan  90.00
+f245: plan  59.37
+f254: plan  54.97
+f274: plan  54.97
+  MEASURED (plan_qc PLAN-CUT-MATCH): f274 54.95, f275 54.83 (shot B's first frame)
+
+== (6) the join: band width across the f274 axis (luma > 100) at stations along it (px from the f274 centre, + = down-left)
+           -100    -80    -60    -40    -20      0     20     40     60
+f281:     4.1    4.4    4.3    4.9    3.8    4.1    4.3    4.0    2.1
+f282:     4.6    5.1    5.2    5.2    4.8    4.8    4.9    4.8    2.9
+f283:     5.4    6.2    6.6    7.1    7.1    7.1    6.8    6.5    2.9
+f284:     7.6    8.8    9.6   10.4   10.8   10.5   10.7    9.3    4.0
+f285:    10.9   12.1   13.7   14.6   15.1   15.1   15.4   14.0    5.1
+f286:    13.5   15.9   17.4   19.6   20.4   20.9   20.4   18.1    5.7
+f287:    15.1   19.1   21.8   24.0   25.7   25.4   25.4   21.8    6.0
+f288:    13.7   21.8   25.1   28.2   30.3   30.1   29.5   25.7    5.4
+f289:     9.0   23.7   27.6   30.9   34.3   34.3   33.9   27.6    4.0
+f290:    22.3   25.4   28.7   32.6   35.9   35.9   35.9   28.7   30.1
+f291:    15.7   40.1   29.8   34.3   37.0   37.0   37.5   52.5   31.8
+f292:    26.0   41.5   28.7   32.6   37.0   36.2   36.0   51.7   37.5

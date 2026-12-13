@@ -1,0 +1,161 @@
+{
+ "title": "Media inspection",
+ "subject": "sound/blocking_v14_sound_A.mp4",
+ "created": "2026-12-03T22:48:11",
+ "passed": false,
+ "checks": [
+  {
+   "id": "MEDIA-DECODE",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "the file must decode cleanly end to end",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-FRAMES",
+   "value": 468,
+   "op": "==",
+   "threshold": 468,
+   "passed": true,
+   "severity": "fail",
+   "why": "every planned frame is in the file",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-FPS",
+   "value": 24.0,
+   "op": "==",
+   "threshold": 24.0,
+   "passed": true,
+   "severity": "fail",
+   "why": "timing authority frame rate",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-SIZE",
+   "value": "320x180",
+   "op": "==",
+   "threshold": "320x180",
+   "passed": true,
+   "severity": "fail",
+   "why": "delivery size",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-EVEN",
+   "value": true,
+   "op": "==",
+   "threshold": true,
+   "passed": true,
+   "severity": "fail",
+   "why": "H.264 4:2:0 needs even dimensions",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-PIXFMT",
+   "value": "yuv420p",
+   "op": "==",
+   "threshold": "yuv420p",
+   "passed": true,
+   "severity": "warn",
+   "why": "plays everywhere, matches review players",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-BLACK",
+   "value": [
+    {
+     "start": 12.416667,
+     "end": 12.625,
+     "dur": 0.208333
+    },
+    {
+     "start": 12.875,
+     "end": 13.083333,
+     "dur": 0.208333
+    },
+    {
+     "start": 18.541667,
+     "end": 19.458333,
+     "dur": 0.916667
+    }
+   ],
+   "op": "empty",
+   "threshold": null,
+   "passed": false,
+   "severity": "fail",
+   "why": "black outside the planned fades = missing or failed frames",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-FREEZE",
+   "value": [
+    {
+     "start": 15.875,
+     "end": 16.416667
+    }
+   ],
+   "op": "empty",
+   "threshold": null,
+   "passed": false,
+   "severity": "fail",
+   "why": "frozen picture outside planned holds = repeated / missing frames",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "AUDIO-PRESENT",
+   "value": true,
+   "op": "==",
+   "threshold": true,
+   "passed": true,
+   "severity": "fail",
+   "why": "the cut must carry its sound",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "AUDIO-LOUDNESS",
+   "value": -23.0,
+   "op": "in",
+   "threshold": [
+    -23.5,
+    -22.5
+   ],
+   "passed": true,
+   "severity": "fail",
+   "why": "EBU R128 integrated loudness target -23.0 LUFS",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "AUDIO-TRUEPEAK",
+   "value": -6.2,
+   "op": "<=",
+   "threshold": -1.0,
+   "passed": true,
+   "severity": "fail",
+   "why": "true-peak ceiling (dBTP)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "AUDIO-SILENCE",
+   "value": [
+    {
+     "start": 0.0,
+     "end": 0.503333
+    }
+   ],
+   "op": "empty",
+   "threshold": null,
+   "passed": false,
+   "severity": "warn",
+   "why": "unplanned silence",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "probe: {\"path\": \"sound/blocking_v14_sound_A.mp4\", \"via\": \"ffmpeg -i (ffprobe missing)\", \"duration_s\": 19.5, \"video_codec\": \"h264\", \"pix_fmt\": \"yuv420p\", \"width\": 320, \"height\": 180, \"fps\": 24.0, \"has_audio\": true, \"audio_codec\": \"aac\", \"sample_rate\": 48000, \"channels\": \"stereo\", \"decoded_frames\": 468}",
+  "loudness: {\"integrated_lufs\": -23.0, \"lra_lu\": 6.4, \"true_peak_dbfs\": -6.2}"
+ ]
+}

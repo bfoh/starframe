@@ -1,0 +1,242 @@
+{
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   480,
+   200
+  ],
+  "samples": 64,
+  "bounces": [
+   8,
+   3,
+   4,
+   4,
+   1
+  ],
+  "denoise": true,
+  "blur": true,
+  "clay": false,
+  "volume_step": 1.0,
+  "stage": "lookdev",
+  "blender": "3.6.23"
+ },
+ "view_transform": "Standard",
+ "panels": [
+  {
+   "id": "A1",
+   "dir": "A",
+   "t": "0.50 s",
+   "f": "f13",
+   "beat": "Void. A spark ignites at the upper slash tip, where the eye must end",
+   "seconds": 4.61
+  },
+  {
+   "id": "A2",
+   "dir": "A",
+   "t": "1.40 s",
+   "f": "f34",
+   "beat": "STRIKE ONE (hit 1 @ f25): the upper cut tears open as light; its spill rims the red mass",
+   "seconds": 3.58
+  },
+  {
+   "id": "A3",
+   "dir": "A",
+   "t": "2.40 s",
+   "f": "f58",
+   "beat": "STRIKE TWO (hit 2 @ f49): the lower slash ignites; the faces begin to fill behind the rims",
+   "seconds": 3.09
+  },
+  {
+   "id": "A4",
+   "dir": "A",
+   "t": "3.60 s",
+   "f": "f87",
+   "beat": "Readable: the whole M lit (faces \u2265 50 % by f72, plan C-3); slow push 9 %/s toward the throat",
+   "seconds": 3.74
+  },
+  {
+   "id": "A5",
+   "dir": "A",
+   "t": "5.20 s",
+   "f": "f125",
+   "beat": "Push accelerates to \u00d73.5 on the throat; the cut's light reaches out toward the lens as blades (C-1)",
+   "seconds": 13.26
+  },
+  {
+   "id": "A6",
+   "dir": "A",
+   "t": "6.40 s",
+   "f": "f154",
+   "beat": "Inside the cut: a corridor of warm light-blades (the stories) at the mark's own angles",
+   "seconds": 5.71
+  },
+  {
+   "id": "A7",
+   "dir": "A",
+   "t": "7.45 s",
+   "f": "f179",
+   "beat": "Hidden join (plan C-5): the BRIDGE crosses the lens, dark brand colour, no flash; cut at f180|181",
+   "seconds": 8.92
+  },
+  {
+   "id": "A7b",
+   "dir": "A",
+   "t": "7.45 s",
+   "f": "f179",
+   "beat": "Alternative join (D-17): one bright blade crosses the lens instead",
+   "seconds": 3.74
+  },
+  {
+   "id": "A8",
+   "dir": "A",
+   "t": "8.80 s",
+   "f": "f211",
+   "beat": "Pull-back pivoting on the slash tip: blades fold back into the faces",
+   "seconds": 8.99
+  },
+  {
+   "id": "A9",
+   "dir": "A",
+   "t": "10.40 s",
+   "f": "f250",
+   "beat": "Lands (RESOLVE @ f250): exact front lock-up; white cuts are light, the gradient exact",
+   "seconds": 3.69
+  },
+  {
+   "id": "A10",
+   "dir": "A",
+   "t": "12.80 s",
+   "f": "f307",
+   "beat": "MICAF from f251, STUDIOS joins at its 3rd letter, complete f283 (C-4); hold 2.42 s with one glint",
+   "seconds": 3.89
+  },
+  {
+   "id": "A11",
+   "dir": "A",
+   "t": "14.60 s",
+   "f": "f350",
+   "beat": "Exit: faces and type go first, the cuts last, to black",
+   "seconds": 2.69
+  },
+  {
+   "id": "S1",
+   "dir": "S",
+   "t": "0.38 s",
+   "f": "f9",
+   "beat": "Black f1\u20132; both cuts strike (hit f3, hit f8) and the M is there: mark-first",
+   "seconds": 2.88
+  },
+  {
+   "id": "S2",
+   "dir": "S",
+   "t": "1.20 s",
+   "f": "f29",
+   "beat": "Readable, slow push (\u2248 9 %/s); the cuts settle to white",
+   "seconds": 2.54
+  },
+  {
+   "id": "S5",
+   "dir": "S",
+   "t": "4.00 s",
+   "f": "f96",
+   "beat": "The light recedes into the cut and ends as the spark it began as; the film begins",
+   "seconds": 2.11
+  },
+  {
+   "id": "B1",
+   "dir": "B",
+   "t": "0.25 s",
+   "f": "f6",
+   "beat": "The flat M arrives piece by piece: red pillar, then the bridge slides in",
+   "seconds": 2.34
+  },
+  {
+   "id": "B2",
+   "dir": "B",
+   "t": "1.00 s",
+   "f": "f24",
+   "beat": "Readable flat mark on black; cuts stay dark",
+   "seconds": 2.41
+  },
+  {
+   "id": "B3",
+   "dir": "B",
+   "t": "2.30 s",
+   "f": "f55",
+   "beat": "Accelerating push into the bridge, where red turns orange",
+   "seconds": 10.87
+  },
+  {
+   "id": "B4",
+   "dir": "B",
+   "t": "2.90 s",
+   "f": "f70",
+   "beat": "The gradient opens into broad translucent sheets at 45\u00b0, its own hues",
+   "seconds": 9.33
+  },
+  {
+   "id": "B5",
+   "dir": "B",
+   "t": "3.80 s",
+   "f": "f91",
+   "beat": "Sheets thin out to black (sting) or pull back to the lock-up (theatrical)",
+   "seconds": 3.46
+  },
+  {
+   "id": "B6",
+   "dir": "B",
+   "t": "end",
+   "f": "hold",
+   "beat": "Lock-up on black: flat M and type; the cuts are simply dark",
+   "seconds": 2.73
+  },
+  {
+   "id": "C1",
+   "dir": "C",
+   "t": "1.50 s",
+   "f": "f36",
+   "beat": "A dark haze world; three monoliths apart, seen low and three-quarter",
+   "seconds": 3.37
+  },
+  {
+   "id": "C2",
+   "dir": "C",
+   "t": "4.00 s",
+   "f": "f96",
+   "beat": "The pillars close in; the Bridge rises out of the floor up its own diagonal, like a keystone",
+   "seconds": 4.62
+  },
+  {
+   "id": "C3",
+   "dir": "C",
+   "t": "6.50 s",
+   "f": "f156",
+   "beat": "Near contact: light blazes through every narrowing gap",
+   "seconds": 5.44
+  },
+  {
+   "id": "C4",
+   "dir": "C",
+   "t": "8.00 s",
+   "f": "f192",
+   "beat": "Seated: seams vanish, only the true cuts keep the light; arc toward frontal",
+   "seconds": 7.05
+  },
+  {
+   "id": "C5",
+   "dir": "C",
+   "t": "10.40 s",
+   "f": "f250",
+   "beat": "Frontal lock-up: the faces rise to the exact gradient, the cuts to white",
+   "seconds": 2.91
+  },
+  {
+   "id": "C6",
+   "dir": "C",
+   "t": "12.80 s",
+   "f": "f307",
+   "beat": "Type lands; hold; exit",
+   "seconds": 2.97
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "probe": {
+  "path": "blocking_v02.mp4",
+  "via": "ffmpeg -i (ffprobe missing)",
+  "duration_s": 15.0,
+  "video_codec": "h264",
+  "pix_fmt": "yuv420p",
+  "width": 320,
+  "height": 180,
+  "fps": 24.0,
+  "has_audio": false,
+  "decoded_frames": 360,
+  "decode_errors": []
+ },
+ "detect": {
+  "black": [
+   {
+    "start": 0.0,
+    "end": 0.666667,
+    "dur": 0.666667
+   },
+   {
+    "start": 14.541667,
+    "end": 14.958333,
+    "dur": 0.416667
+   }
+  ],
+  "freeze": [
+   {
+    "start": 0.0,
+    "end": 0.583333
+   },
+   {
+    "start": 10.125,
+    "end": 10.75
+   },
+   {
+    "start": 11.541667,
+    "end": 14.208333
+   }
+  ]
+ }
+}

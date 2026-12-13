@@ -1,0 +1,58 @@
+{
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   432,
+   180
+  ],
+  "samples": 4,
+  "bounces": [
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "denoise": true,
+  "blur": false,
+  "clay": false,
+  "volume_step": 4.0,
+  "stage": "blocking",
+  "blender": "3.6.23",
+  "note": "clay override removed; Standard view + Fog Glow (sb_build) as the C board"
+ },
+ "blender": "3.6.23",
+ "machine": "i386",
+ "load_start": [
+  7.23095703125,
+  7.40625,
+  10.1171875
+ ],
+ "frames": [
+  {
+   "frame": 73,
+   "seconds": 1.799
+  },
+  {
+   "frame": 81,
+   "seconds": 1.411
+  },
+  {
+   "frame": 82,
+   "seconds": 1.129
+  },
+  {
+   "frame": 85,
+   "seconds": 1.169
+  }
+ ],
+ "stopped": null,
+ "total_seconds": 5.51,
+ "load_end": [
+  9.06884765625,
+  7.80224609375,
+  10.22607421875
+ ],
+ "median_s_per_frame": 1.411,
+ "first_frame_s": 1.799
+}

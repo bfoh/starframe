@@ -1,0 +1,82 @@
+== (1) V40 the mirror: the fold f190-218 against the unfold f218-246, frame for frame about f218
+   t | fold: f, V (px), corner lines' difference (deg, pixels) | unfold: f, V, difference | V x drift
+   0 | f218:   ( 174.0,  144.8)   89.0 | f218:   ( 174.0,  144.8)   89.0 | +0.00
+   2 | f216:   ( 174.0,  144.9)   89.0 | f220:   ( 174.0,  145.0)   89.0 | +0.03
+   4 | f214:   ( 174.0,  145.8)   88.5 | f222:   ( 174.0,  145.9)   88.0 | +0.06
+   6 | f212:   ( 173.9,  148.1)   86.8 | f224:   ( 174.0,  148.2)   87.2 | +0.09
+   8 | f210:   ( 173.9,  152.3)   85.3 | f226:   ( 174.0,  152.5)   86.1 | +0.12
+  10 | f208:   ( 173.9,  159.3)   83.9 | f228:   ( 174.1,  159.5)   83.0 | +0.15
+  12 | f206:   ( 173.9,  170.6)   79.1 | f230:   ( 174.1,  170.9)   78.2 | +0.18
+  14 | f204:   ( 173.9,  189.2)   73.4 | f232:   ( 174.1,  189.6)   73.9 | +0.21
+  16 | f202:   ( 173.9,  221.3)   67.0 | f234:   ( 174.1,  221.7)   67.0 | +0.24
+  18 | f200:   ( 173.8,  281.1)   55.3 | f236:   ( 174.1,  281.6)   55.3 | +0.27
+  20 | f198:   ( 173.8,  408.3)   39.0 | f238:   ( 174.1,  408.9)   39.2 | +0.30
+  22 | f196:   ( 173.8,  742.3)   21.5 | f240:   ( 174.1,  742.9)   21.7 | +0.34
+  24 | f194:   ( 173.8, 2018.7)    7.7 | f242:   ( 174.1, 2019.4)    7.7 | +0.37
+  26 | f192:   ( 173.7,13772.8)    1.1 | f244:   ( 174.1,13773.6)    1.2 | +0.40
+  28 | f190:           infinity    0.0 | f246:           infinity    0.0 | 
+   largest |fold - unfold| difference of the corner lines' difference: 1.30 deg
+   parallel within 2 deg: way in [186, 187, 188, 189, 190, 191, 192], way back [244, 245, 246, 247, 248, 249, 250, 251]
+
+== (2) V41 light: along each upright strand, luma min / median / max (median over strands) and max/min
+  v12 r2 f188                 : 30 strands; min 92, median 105, max 125; max/min 1.26
+  v13 f188                    : 30 strands; min 55, median 71, max 111; max/min 1.96
+  v12 r2 f254 (rolled back)   : 41 strands; min 0, median 0, max 144; max/min 143.69
+  v13 f247 (upright again)    : 30 strands; min 51, median 69, max 111; max/min 2.18
+
+== (3) brightness through the act: mean luma, lit share (> 40), share of lit px at R 255; v12 r2 on v13's clock
+  f140: mean  10.1 lit 0.092 R255 0.0525   | v12 f140: mean  10.1 lit 0.092
+  f150: mean  22.8 lit 0.238 R255 0.0205   | v12 f150: mean  24.8 lit 0.251
+  f160: mean  22.2 lit 0.239 R255 0.0197   | v12 f160: mean  26.2 lit 0.269
+  f170: mean  20.1 lit 0.223 R255 0.0186   | v12 f170: mean  25.4 lit 0.262
+  f188: mean  18.2 lit 0.202 R255 0.0157   | v12 f188: mean  24.9 lit 0.257
+  f196: mean  17.4 lit 0.192 R255 0.0166   | v12 f196: mean  24.6 lit 0.254
+  f204: mean  26.1 lit 0.278 R255 0.0129   | v12 f204: mean  38.0 lit 0.396
+  f208: mean  28.7 lit 0.304 R255 0.0099   | v12 f208: mean  42.2 lit 0.436
+  f210: mean  33.7 lit 0.345 R255 0.0082   | v12 f210: mean  43.1 lit 0.446
+  f212: mean  39.0 lit 0.404 R255 0.0067   | v12 f212: mean  43.6 lit 0.454
+  f214: mean  36.5 lit 0.389 R255 0.0067   | v12 f214: mean  43.9 lit 0.455
+  f216: mean  33.4 lit 0.353 R255 0.0072   | v12 f216: mean  44.0 lit 0.457
+  f218: mean  31.8 lit 0.334 R255 0.0076   | v12 f218: mean  44.0 lit 0.457
+  f222: mean  30.5 lit 0.323 R255 0.0081   | v12 f222: mean  43.7 lit 0.455
+  f230: mean  27.7 lit 0.292 R255 0.0116   | v12 f230: mean  40.8 lit 0.423
+  f238: mean  17.1 lit 0.188 R255 0.0330   | v12 f238: mean  27.6 lit 0.287
+  f246: mean  16.8 lit 0.185 R255 0.0256   | v12 f246: mean  24.2 lit 0.249
+  f252: mean  17.0 lit 0.186 R255 0.0209   | v12 f252: mean  25.1 lit 0.253
+  f262: mean  17.6 lit 0.196 R255 0.0212   | (v12: no such frame)
+  f276: mean  19.5 lit 0.216 R255 0.0216   | (v12: no such frame)
+  f286: mean  24.9 lit 0.251 R255 0.0195   | (v12: no such frame)
+  f296: mean   8.2 lit 0.075 R255 0.0673   | v12 f264: mean   8.2 lit 0.075
+  f306: mean   5.3 lit 0.017 R255 0.5976   | v12 f274: mean   5.3 lit 0.017
+
+== (4) the burst: mean luma by 20-px band of distance from V, above V (10..190 px), f206-230; plan front radius
+  f206: front   0.0 px, strength 0.00 |  54.0  51.2  49.7  40.1  31.0  26.3  22.7  19.4  15.4  12.7
+  f208: front   0.0 px, strength 0.00 |  54.9  51.1  47.9  40.5  32.3  25.9  22.5  17.8  14.8  12.2
+  f210: front  45.6 px, strength 1.00 |  79.1  81.1  63.4  40.1  32.0  27.3  22.2  17.2  14.2  11.6
+  f212: front 123.5 px, strength 0.98 |  63.6  63.6  63.5  54.2  46.6  41.5  29.4  17.1  12.6  10.9
+  f214: front 185.0 px, strength 0.92 |  58.1  56.6  54.3  47.0  38.5  33.4  30.1  24.7  21.3  14.3
+  f216: front 232.1 px, strength 0.85 |  58.3  54.4  50.8  42.3  35.6  30.3  26.2  20.8  17.5  15.0
+  f218: front 266.8 px, strength 0.75 |  55.3  54.0  51.2  40.4  33.5  28.4  25.3  18.8  14.8  12.8
+  f220: front 290.8 px, strength 0.59 |  54.5  52.3  49.4  41.9  32.3  27.2  23.3  18.4  15.1  11.3
+  f222: front 306.3 px, strength 0.41 |  57.0  51.7  48.6  39.5  33.3  27.1  22.8  17.7  14.2  12.7
+  f224: front 315.0 px, strength 0.24 |  54.1  53.6  49.3  39.1  31.8  27.1  23.6  17.0  13.3  11.4
+  f226: front 318.9 px, strength 0.10 |  54.0  51.5  49.1  41.1  31.2  26.4  22.5  17.7  14.2  10.9
+  f228: front 320.0 px, strength 0.01 |  56.6  51.2  48.1  39.0  32.9  26.6  22.1  18.1  14.5  13.7
+  f230: front 320.0 px, strength 0.00 |  54.1  52.6  49.8  38.5  31.5  26.2  23.4  18.8  15.2  13.3
+
+== (5) the gold strand against the wall: luma on the gold strand's centre column vs the median strand column (upright)
+  v12 r2 f188: gold column x 173 mean luma 213; median strand column 105; ratio 2.02
+  v13 f188: gold column x 173 mean luma 228; median strand column 76; ratio 3.02
+  v13 f247: gold column x 174 mean luma 224; median strand column 73; ratio 3.07
+
+== (6) packet speed on screen (plan): m a frame x px a metre at the comb's plane (camera A)
+  f150: 0.030 m/f =   4.4 px/f; wavelength  74.0 px; dim depth pa 0.44
+  f170: 0.033 m/f =   5.3 px/f; wavelength  81.3 px; dim depth pa 0.70
+  f188: 0.050 m/f =   8.4 px/f; wavelength  83.7 px; dim depth pa 0.80
+  f200: 0.100 m/f =  16.9 px/f; wavelength  84.5 px; dim depth pa 0.85
+  f210: 0.091 m/f =  15.5 px/f; wavelength  85.1 px; dim depth pa 0.85
+  f218: 0.080 m/f =  13.7 px/f; wavelength  85.4 px; dim depth pa 0.85
+  f232: 0.060 m/f =  10.3 px/f; wavelength  85.9 px; dim depth pa 0.85
+  f246: 0.045 m/f =   7.8 px/f; wavelength  86.3 px; dim depth pa 0.85
+  f266: 0.038 m/f =   6.6 px/f; wavelength  86.7 px; dim depth pa 0.78
+  f286: 0.035 m/f =   6.1 px/f; wavelength  87.2 px; dim depth pa 0.19

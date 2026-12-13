@@ -1,0 +1,6 @@
+{
+ "STRAND_BURST_EDGE": "{'G': 5.0, 'colour': 'angle', 'hair_edge': True, 'soft': 0.15, 'density': {'sigma': 1.5, 'p': 1.0, 'min_sep': 0.5}, 'level': {'all': 0.5}, 'open': [(1, 0.0), (128, 0.0), (142, 1.0), (360, 1.0)]}",
+ "STRAND_BURST_SWEEP": "(108, 126, None)",
+ "STRAND_EMA_PX": "(1.2, 1.7)",
+ "RIM_A": "[(1, 0.0), (100, 0.0), (106, 1.0), (135, 1.0), (143, 0.0), (180, 0.0)]"
+}

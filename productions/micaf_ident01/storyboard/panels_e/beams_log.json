@@ -1,0 +1,72 @@
+{
+ "E01": {
+  "id": "E01",
+  "beams_drawn": 0,
+  "copied": true
+ },
+ "E02": {
+  "id": "E02",
+  "beams_drawn": 5,
+  "samples": 1413,
+  "peak_add": 0.0,
+  "mean_add_srgb": 0.0
+ },
+ "E03": {
+  "id": "E03",
+  "beams_drawn": 98,
+  "samples": 95658,
+  "peak_add": 0.2094,
+  "mean_add_srgb": 13.29
+ },
+ "E04": {
+  "id": "E04",
+  "beams_drawn": 394,
+  "samples": 325484,
+  "peak_add": 0.3517,
+  "mean_add_srgb": 23.91
+ },
+ "E05": {
+  "id": "E05",
+  "beams_drawn": 0,
+  "copied": true
+ },
+ "E06": {
+  "id": "E06",
+  "beams_drawn": 0,
+  "copied": true
+ },
+ "E07": {
+  "id": "E07",
+  "beams_drawn": 0,
+  "copied": true
+ },
+ "E08": {
+  "id": "E08",
+  "beams_drawn": 1247,
+  "samples": 890996,
+  "peak_add": 0.0964,
+  "mean_add_srgb": 9.26
+ },
+ "E09": {
+  "id": "E09",
+  "beams_drawn": 1247,
+  "samples": 878863,
+  "peak_add": 0.0126,
+  "mean_add_srgb": 2.14
+ },
+ "E10": {
+  "id": "E10",
+  "beams_drawn": 0,
+  "copied": true
+ },
+ "E11": {
+  "id": "E11",
+  "beams_drawn": 0,
+  "copied": true
+ },
+ "E12": {
+  "id": "E12",
+  "beams_drawn": 0,
+  "copied": true
+ }
+}

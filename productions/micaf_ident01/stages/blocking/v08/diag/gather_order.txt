@@ -1,0 +1,7 @@
+v08 gather schedule (scene log, diag/log1): 118 scheduled wall strands (+ the last 8 and the gold strand)
+  d_bar   0- 40 px from the gold line:   1 strands,  0 set by the push's cut; out frames median 189.9, range 189.9-189.9
+  d_bar  40- 70 px from the gold line:   0 strands,  0 set by the push's cut; out frames median nan, range 0.0-0.0
+  d_bar  70-100 px from the gold line:   7 strands,  1 set by the push's cut; out frames median 191.6, range 190.6-194.0
+  d_bar 100-inf px from the gold line:  81 strands,  0 set by the push's cut; out frames median 186.8, range 185.0-190.3
+  no d_bar (behind the camera at f196): 29; out median 185.8
+  Spearman(d_bar, out frame) = -1.00  (-1 = strictly farthest first)

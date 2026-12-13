@@ -1,0 +1,4 @@
+{
+ "STRAND_BURST_EDGE": "{'G': 5.0, 'colour': True, 'open': [(1, 0.0), (128, 0.0), (142, 1.0), (360, 1.0)]}",
+ "STRAND_BURST_SWEEP": "(108, 126, None)"
+}

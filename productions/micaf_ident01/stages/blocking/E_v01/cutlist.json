@@ -1,0 +1,37 @@
+{
+ "track": "tracks/film.json",
+ "subject": "MarkM",
+ "shots": [
+  {
+   "name": "S1a",
+   "camera": "Cam",
+   "start": 1,
+   "end": 96,
+   "track": "tracks/cam_S1a.json"
+  },
+  {
+   "name": "S1b",
+   "camera": "Cam",
+   "start": 97,
+   "end": 168,
+   "track": "tracks/cam_S1b.json",
+   "cut_in": "break"
+  },
+  {
+   "name": "S2",
+   "camera": "Cam",
+   "start": 169,
+   "end": 192,
+   "track": "tracks/cam_S2.json",
+   "cut_in": "break"
+  },
+  {
+   "name": "S3",
+   "camera": "Cam",
+   "start": 193,
+   "end": 432,
+   "track": "tracks/cam_S3.json",
+   "cut_in": "break"
+  }
+ ]
+}

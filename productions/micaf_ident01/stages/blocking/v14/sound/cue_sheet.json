@@ -1,0 +1,121 @@
+[
+ {
+  "frame": 14,
+  "t": 0.542,
+  "event": "first spark: the hairline ignites (f13 dark, f14-17 rises)",
+  "sound": "S1 spark",
+  "check": false
+ },
+ {
+  "frame": 26,
+  "t": 1.042,
+  "event": "the light tears open: upper cut f25-28, lower cut f31-35 (one gesture, 0.25 s)",
+  "sound": "S2 tear (one sound, not two strikes: R-14)",
+  "check": true
+ },
+ {
+  "frame": 49,
+  "t": 2.0,
+  "event": "colour reaches the faces (saturation 0.10 -> 0.39 over f45-49)",
+  "sound": "music: pad enters",
+  "check": false
+ },
+ {
+  "frame": 104,
+  "t": 4.292,
+  "event": "the M starts to shred into strands",
+  "sound": "music: pulse begins (beat 4.29 s)",
+  "check": false
+ },
+ {
+  "frame": 140,
+  "t": 5.792,
+  "event": "packets of light run in the strands",
+  "sound": "music (beat 5.79 s)",
+  "check": false
+ },
+ {
+  "frame": 150,
+  "t": 6.208,
+  "event": "the wall rolls out",
+  "sound": "music (beat 6.29 s)",
+  "check": false
+ },
+ {
+  "frame": 188,
+  "t": 7.792,
+  "event": "upright, parallel",
+  "sound": "music (beat 7.79 s)",
+  "check": false
+ },
+ {
+  "frame": 212,
+  "t": 8.792,
+  "event": "burst: light floods out of V (ring f209-229; frame mean peaks 38.5 at f213)",
+  "sound": "S3 bloom + music climax downbeat",
+  "check": true
+ },
+ {
+  "frame": 246,
+  "t": 10.208,
+  "event": "upright again",
+  "sound": "music (beat 10.29 s)",
+  "check": false
+ },
+ {
+  "frame": 286,
+  "t": 11.875,
+  "event": "the roll back ends; the gather f282-302",
+  "sound": "music thins (beat 11.79 s)",
+  "check": false
+ },
+ {
+  "frame": 299,
+  "t": 12.417,
+  "event": "the gold line alone (f299-306)",
+  "sound": "break before the payoff",
+  "check": false
+ },
+ {
+  "frame": 307,
+  "t": 12.75,
+  "event": "hard cut to shot B; the line draws f307-315, widens f312-325, beams f318-343",
+  "sound": "S4 line ignites + music downbeat (12.79 s grid)",
+  "check": true
+ },
+ {
+  "frame": 356,
+  "t": 14.792,
+  "event": "resolve: the cut lights white (f356-358)",
+  "sound": "S5 shimmer + music resolve chord (downbeat 14.79 s)",
+  "check": true
+ },
+ {
+  "frame": 359,
+  "t": 14.917,
+  "event": "letters MICAF / STUDIOS arrive f359-385",
+  "sound": "music sustains",
+  "check": false
+ },
+ {
+  "frame": 393,
+  "t": 16.333,
+  "event": "glint down the upper cut f393-411, then the lower f415-426",
+  "sound": "S6 glint (and a softer repeat at f415)",
+  "check": true
+ },
+ {
+  "frame": 439,
+  "t": 18.25,
+  "event": "exit: faces go f439-446, cuts last f446-451",
+  "sound": "music fade begins (beat 18.29 s)",
+  "check": false
+ },
+ {
+  "frame": 458,
+  "t": 19.042,
+  "event": "the last spark (f457-459), then black f461-468",
+  "sound": "S1 spark again, quieter",
+  "check": true
+ }
+]

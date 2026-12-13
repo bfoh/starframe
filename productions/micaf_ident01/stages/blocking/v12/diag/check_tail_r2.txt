@@ -1,0 +1,26 @@
+PLAN-JOIN-TAIL's measure on v12 render 2 (frames/) and on the same frames rendered without the strand (diag/no_strand_r2, f280-288 and f290; f274-279 and f291 taken from frames/ because no_strand_r2 has none). Run 3 Dec 2026 with diag/check_tail.py.
+== render 2
+f280: widest 4.8 px
+f281: widest 4.9 px
+f282: widest 5.5 px
+f283: widest 7.3 px
+f284: widest 11.0 px; thin past the wide part: 0 px at the high end, 28 px at the low end  <- counted
+f285: widest 15.7 px; thin past the wide part: 0 px at the high end, 16 px at the low end  <- counted
+f286: widest 20.9 px; thin past the wide part: 0 px at the high end, 12 px at the low end  <- counted
+f287: widest 28.4 px; thin past the wide part: 8 px at the high end, 16 px at the low end  <- counted
+f288: widest 32.9 px; thin past the wide part: 8 px at the high end, 8 px at the low end  <- counted
+f289: widest 34.5 px; thin past the wide part: 8 px at the high end, 12 px at the low end  <- counted
+f290: widest 38.1 px; thin past the wide part: 12 px at the high end, 0 px at the low end  <- counted
+f291: widest 54.7 px; thin past the wide part: 12 px at the high end, 32 px at the low end  <- counted
+== without the strand
+f280: widest 3.8 px
+f281: widest 4.0 px
+f282: widest 5.2 px
+f283: widest 7.3 px
+f284: widest 11.2 px; thin past the wide part: 0 px at the high end, 28 px at the low end  <- counted
+f285: widest 15.4 px; thin past the wide part: 0 px at the high end, 16 px at the low end  <- counted
+f286: widest 20.9 px; thin past the wide part: 0 px at the high end, 12 px at the low end  <- counted
+f287: widest 28.4 px; thin past the wide part: 8 px at the high end, 16 px at the low end  <- counted
+f288: widest 32.9 px; thin past the wide part: 8 px at the high end, 8 px at the low end  <- counted
+f290: widest 38.1 px; thin past the wide part: 12 px at the high end, 0 px at the low end  <- counted
+f291: widest 54.7 px; thin past the wide part: 12 px at the high end, 32 px at the low end  <- counted

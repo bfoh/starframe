@@ -1,0 +1,427 @@
+{
+ "axis_frame": 273,
+ "centre_px": [
+  181.44,
+  89.67
+ ],
+ "angle_deg_up_from_x": 54.96,
+ "thr": 100.0,
+ "frames": {
+  "273": {
+   "mean": 5.22,
+   "lit_px": 812,
+   "peak": 252.7,
+   "s_range": [
+    -110.5,
+    110.1
+   ],
+   "width_max": 4.9,
+   "width_median": 4.4,
+   "width_at_5": [
+    4.4,
+    4.9,
+    4.3,
+    4.4,
+    4.4
+   ],
+   "n_offset_mean": -0.0
+  },
+  "274": {
+   "mean": 5.3,
+   "lit_px": 813,
+   "peak": 252.7,
+   "s_range": [
+    -110.5,
+    110.1
+   ],
+   "width_max": 4.9,
+   "width_median": 4.4,
+   "width_at_5": [
+    4.4,
+    4.6,
+    4.3,
+    4.4,
+    4.4
+   ],
+   "n_offset_mean": -0.01
+  },
+  "275": {
+   "mean": 4.97,
+   "lit_px": 762,
+   "peak": 255.0,
+   "s_range": [
+    -109.9,
+    109.6
+   ],
+   "width_max": 5.4,
+   "width_median": 4.4,
+   "wide_s_end": -56.0,
+   "tail_px": 164.0,
+   "width_at_5": [
+    4.9,
+    4.4,
+    4.3,
+    4.3,
+    3.2
+   ],
+   "n_offset_mean": -0.0
+  },
+  "276": {
+   "mean": 4.76,
+   "lit_px": 752,
+   "peak": 254.2,
+   "s_range": [
+    -109.9,
+    110.1
+   ],
+   "width_max": 5.4,
+   "width_median": 4.3,
+   "wide_s_end": 0.0,
+   "tail_px": 112.0,
+   "width_at_5": [
+    4.3,
+    4.8,
+    5.4,
+    4.4,
+    2.6
+   ],
+   "n_offset_mean": 0.61
+  },
+  "277": {
+   "mean": 4.6,
+   "lit_px": 713,
+   "peak": 255.0,
+   "s_range": [
+    -109.3,
+    94.3
+   ],
+   "width_max": 5.4,
+   "width_median": 4.4,
+   "wide_s_end": 20.0,
+   "tail_px": 76.0,
+   "width_at_5": [
+    4.1,
+    4.8,
+    4.4,
+    4.4,
+    3.2
+   ],
+   "n_offset_mean": 1.22
+  },
+  "278": {
+   "mean": 4.91,
+   "lit_px": 824,
+   "peak": 253.5,
+   "s_range": [
+    -109.3,
+    71.9
+   ],
+   "width_max": 5.8,
+   "width_median": 5.4,
+   "wide_s_end": 44.0,
+   "tail_px": 28.0,
+   "width_at_5": [
+    4.9,
+    5.8,
+    5.4,
+    5.4,
+    4.7
+   ],
+   "n_offset_mean": 1.85
+  },
+  "279": {
+   "mean": 6.64,
+   "lit_px": 1244,
+   "peak": 253.4,
+   "s_range": [
+    -110.5,
+    71.2
+   ],
+   "width_max": 9.0,
+   "width_median": 8.2,
+   "wide_s_end": 55.0,
+   "tail_px": 16.0,
+   "width_at_5": [
+    6.6,
+    8.0,
+    8.7,
+    8.5,
+    3.5
+   ],
+   "n_offset_mean": 2.45
+  },
+  "280": {
+   "mean": 9.29,
+   "lit_px": 1989,
+   "peak": 252.9,
+   "s_range": [
+    -112.2,
+    71.8
+   ],
+   "width_max": 14.0,
+   "width_median": 12.6,
+   "wide_s_end": 61.0,
+   "tail_px": 12.0,
+   "width_at_5": [
+    9.8,
+    12.1,
+    13.5,
+    13.5,
+    4.8
+   ],
+   "n_offset_mean": 3.02
+  },
+  "281": {
+   "mean": 12.88,
+   "lit_px": 2905,
+   "peak": 252.9,
+   "s_range": [
+    -113.9,
+    69.7
+   ],
+   "width_max": 19.8,
+   "width_median": 18.2,
+   "wide_s_end": 64.0,
+   "tail_px": 4.0,
+   "width_at_5": [
+    12.3,
+    17.7,
+    19.3,
+    19.6,
+    5.7
+   ],
+   "n_offset_mean": 3.56
+  },
+  "282": {
+   "mean": 16.57,
+   "lit_px": 3844,
+   "peak": 253.1,
+   "s_range": [
+    -115.6,
+    69.0
+   ],
+   "width_max": 26.5,
+   "width_median": 24.3,
+   "wide_s_end": 66.0,
+   "tail_px": 4.0,
+   "width_at_5": [
+    12.6,
+    23.0,
+    25.9,
+    25.9,
+    7.4
+   ],
+   "n_offset_mean": 4.0
+  },
+  "283": {
+   "mean": 20.27,
+   "lit_px": 4750,
+   "peak": 252.8,
+   "s_range": [
+    -117.9,
+    68.5
+   ],
+   "width_max": 32.9,
+   "width_median": 29.3,
+   "wide_s_end": 64.0,
+   "tail_px": 4.0,
+   "width_at_5": [
+    12.3,
+    27.6,
+    32.3,
+    31.8,
+    7.4
+   ],
+   "n_offset_mean": 4.5
+  },
+  "284": {
+   "mean": 24.0,
+   "lit_px": 5492,
+   "peak": 254.4,
+   "s_range": [
+    -119.1,
+    67.2
+   ],
+   "width_max": 38.1,
+   "width_median": 34.3,
+   "wide_s_end": 62.0,
+   "tail_px": 4.0,
+   "width_at_5": [
+    11.5,
+    31.2,
+    37.9,
+    38.1,
+    10.1
+   ],
+   "n_offset_mean": 4.98
+  },
+  "285": {
+   "mean": 26.94,
+   "lit_px": 5988,
+   "peak": 255.0,
+   "s_range": [
+    -120.2,
+    66.7
+   ],
+   "width_max": 41.7,
+   "width_median": 36.7,
+   "wide_s_end": 65.0,
+   "tail_px": 0.0,
+   "width_at_5": [
+    11.5,
+    33.9,
+    40.9,
+    40.9,
+    10.9
+   ],
+   "n_offset_mean": 5.63
+  },
+  "286": {
+   "mean": 28.72,
+   "lit_px": 6173,
+   "peak": 255.0,
+   "s_range": [
+    -119.1,
+    65.1
+   ],
+   "width_max": 44.3,
+   "width_median": 37.9,
+   "wide_s_end": 62.0,
+   "tail_px": 4.0,
+   "width_at_5": [
+    11.0,
+    35.4,
+    44.3,
+    43.1,
+    13.5
+   ],
+   "n_offset_mean": 6.27
+  },
+  "287": {
+   "mean": 29.27,
+   "lit_px": 5990,
+   "peak": 255.0,
+   "s_range": [
+    -114.7,
+    172.7
+   ],
+   "width_max": 43.1,
+   "width_median": 28.7,
+   "wide_s_end": 155.0,
+   "tail_px": 16.0,
+   "width_at_5": [
+    12.6,
+    41.5,
+    40.6,
+    0.0,
+    1.2
+   ],
+   "n_offset_mean": 7.28
+  },
+  "288": {
+   "mean": 28.17,
+   "lit_px": 5721,
+   "peak": 255.0,
+   "s_range": [
+    -110.7,
+    158.9
+   ],
+   "width_max": 42.6,
+   "width_median": 27.7,
+   "wide_s_end": 151.0,
+   "tail_px": 8.0,
+   "width_at_5": [
+    13.5,
+    39.8,
+    41.5,
+    0.0,
+    20.4
+   ],
+   "n_offset_mean": 8.43
+  },
+  "289": {
+   "mean": 27.01,
+   "lit_px": 5399,
+   "peak": 255.0,
+   "s_range": [
+    -106.0,
+    158.2
+   ],
+   "width_max": 41.7,
+   "width_median": 29.0,
+   "wide_s_end": 148.0,
+   "tail_px": 12.0,
+   "width_at_5": [
+    11.5,
+    38.2,
+    39.8,
+    21.2,
+    0.0
+   ],
+   "n_offset_mean": 9.61
+  },
+  "290": {
+   "mean": 26.88,
+   "lit_px": 5272,
+   "peak": 255.0,
+   "s_range": [
+    -136.9,
+    138.9
+   ],
+   "width_max": 40.3,
+   "width_median": 29.3,
+   "wide_s_end": 137.0,
+   "tail_px": 0.0,
+   "width_at_5": [
+    0.0,
+    31.5,
+    38.7,
+    20.1,
+    31.5
+   ],
+   "n_offset_mean": 9.62
+  },
+  "291": {
+   "mean": 27.04,
+   "lit_px": 5385,
+   "peak": 255.0,
+   "s_range": [
+    -135.2,
+    164.7
+   ],
+   "width_max": 57.0,
+   "width_median": 30.4,
+   "wide_s_end": 138.0,
+   "tail_px": 28.0,
+   "width_at_5": [
+    5.1,
+    31.5,
+    38.1,
+    32.4,
+    1.2
+   ],
+   "n_offset_mean": 9.3
+  },
+  "292": {
+   "mean": 26.6,
+   "lit_px": 5320,
+   "peak": 255.0,
+   "s_range": [
+    -136.3,
+    136.7
+   ],
+   "width_max": 56.5,
+   "width_median": 34.3,
+   "wide_s_end": 129.0,
+   "tail_px": 8.0,
+   "width_at_5": [
+    10.4,
+    41.2,
+    36.7,
+    38.2,
+    13.5
+   ],
+   "n_offset_mean": 9.44
+  }
+ }
+}

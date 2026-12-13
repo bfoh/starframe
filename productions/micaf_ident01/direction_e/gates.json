@@ -1,0 +1,125 @@
+{
+  "title": "MICAF STUDIOS ident 01 - Direction E 'First Light' (own gates: v14's 'Yes, skip to final' does not apply to E)",
+  "created": "2026-12-04T16:05:02",
+  "updated": "2026-12-04T16:08:27",
+  "order": [
+    "blocking",
+    "motion",
+    "lookdev",
+    "final"
+  ],
+  "stages": {
+    "blocking": {
+      "qc": [
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/E_v01/qc/camera_S1a.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-04T16:05:03",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/E_v01/qc/camera_S1b.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-04T16:05:03",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/E_v01/qc/camera_S2.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-04T16:05:03",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/E_v01/qc/camera_S3.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-04T16:05:03",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/E_v01/qc/cut.json",
+          "title": "Connected-cut QC",
+          "passed": false,
+          "recorded": "2026-12-04T16:05:03",
+          "fails": [
+            "SHOT-SUBJ-IN-FRAME:S1a",
+            "SHOT-SUBJ-IN-FRAME:S2"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/E_v01/qc/media.json",
+          "title": "Media inspection",
+          "passed": true,
+          "recorded": "2026-12-04T16:05:03",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/E_v01/qc/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-12-04T16:05:03",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/E_v01/id/sil_alpha_f385.json",
+          "title": "Final-frame silhouette vs authoritative logo",
+          "passed": false,
+          "recorded": "2026-12-04T16:05:03",
+          "fails": [
+            "SIL-IOU"
+          ]
+        }
+      ],
+      "critic": [
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/E_v01/review/critic_1.md",
+          "recorded": "2026-12-04T16:08:27",
+          "note": "critic evidence only; never approval"
+        }
+      ],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    },
+    "motion": {
+      "qc": [],
+      "critic": [],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    },
+    "lookdev": {
+      "qc": [],
+      "critic": [],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    },
+    "final": {
+      "qc": [],
+      "critic": [],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    }
+  }
+}

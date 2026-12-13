@@ -1,0 +1,56 @@
+1. strand spacing at right angles to the strands (px), per frame: peaks along the middle row x sin(angle)
+   and the count of strands crossing each frame edge
+   f149: angle  54.96  strands on row 90 23  horizontal step median 11.00  at right angles median  9.01 (min  9.01 max 18.01)  edge crossings {'top': 20, 'bottom': 18, 'left': 0, 'right': 4}
+   f150: angle  54.96  strands on row 90 22  horizontal step median 11.00  at right angles median  9.01 (min  9.01 max 27.84)  edge crossings {'top': 21, 'bottom': 22, 'left': 0, 'right': 6}
+   f158: angle  58.20  strands on row 90 26  horizontal step median 11.00  at right angles median  9.35 (min  9.35 max 10.20)  edge crossings {'top': 26, 'bottom': 26, 'left': 0, 'right': 10}
+   f166: angle  68.53  strands on row 90 28  horizontal step median 11.00  at right angles median 10.24 (min  9.31 max 20.47)  edge crossings {'top': 28, 'bottom': 28, 'left': 0, 'right': 6}
+   f170: angle  73.80  strands on row 90 28  horizontal step median 11.00  at right angles median 10.56 (min  9.60 max 10.56)  edge crossings {'top': 30, 'bottom': 29, 'left': 0, 'right': 5}
+   f174: angle  79.07  strands on row 90 29  horizontal step median 10.00  at right angles median  9.82 (min  9.82 max 10.80)  edge crossings {'top': 29, 'bottom': 28, 'left': 0, 'right': 3}
+   f180: angle  86.77  strands on row 90 29  horizontal step median 10.00  at right angles median  9.98 (min  9.98 max 10.98)  edge crossings {'top': 29, 'bottom': 29, 'left': 0, 'right': 1}
+   f186: angle  90.00  strands on row 90 29  horizontal step median 10.00  at right angles median 10.00 (min 10.00 max 21.00)  edge crossings {'top': 29, 'bottom': 29, 'left': 0, 'right': 42}
+   f188: angle  90.00  strands on row 90 28  horizontal step median 10.00  at right angles median 10.00 (min 10.00 max 11.00)  edge crossings {'top': 29, 'bottom': 29, 'left': 0, 'right': 45}
+   f194: angle  88.62  strands on row 90 28  horizontal step median 10.00  at right angles median 10.00 (min 10.00 max 20.99)  edge crossings {'top': 28, 'bottom': 30, 'left': 0, 'right': 14}
+   f205: angle  75.12  strands on row 90 29  horizontal step median 11.00  at right angles median 10.63 (min  9.66 max 10.63)  edge crossings {'top': 28, 'bottom': 28, 'left': 0, 'right': 5}
+   f214: angle  63.26  strands on row 90 25  horizontal step median 12.00  at right angles median 10.72 (min  9.82 max 10.72)  edge crossings {'top': 27, 'bottom': 26, 'left': 0, 'right': 8}
+   f223: angle  55.09  strands on row 90 24  horizontal step median 13.00  at right angles median 10.66 (min  9.84 max 11.48)  edge crossings {'top': 24, 'bottom': 24, 'left': 4, 'right': 10}
+   f226: angle  54.96  strands on row 90 24  horizontal step median 13.00  at right angles median 10.64 (min 10.64 max 11.46)  edge crossings {'top': 24, 'bottom': 24, 'left': 5, 'right': 10}
+2. the gold strand f228-248: angle (PCA of gold px) and x where it crosses rows 30 / 90 / 150; peak luma within it
+   f228: gold px  469  angle  54.95  x at rows 30/90/150 [223, 181, 139]  lit px 13816  peak luma 231.3  px > 200 333
+   f229: gold px  471  angle  54.95  x at rows 30/90/150 [223, 181, 139]  lit px 13149  peak luma 232.0  px > 200 340
+   f230: gold px  473  angle  54.95  x at rows 30/90/150 [223, 181, 139]  lit px 11871  peak luma 232.0  px > 200 343
+   f231: gold px  474  angle  54.96  x at rows 30/90/150 [223, 181, 139]  lit px 10556  peak luma 230.5  px > 200 343
+   f232: gold px  475  angle  54.96  x at rows 30/90/150 [223, 181, 139]  lit px  9154  peak luma 231.3  px > 200 342
+   f233: gold px  470  angle  54.95  x at rows 30/90/150 [223, 181, 139]  lit px  7338  peak luma 231.3  px > 200 338
+   f234: gold px  474  angle  54.96  x at rows 30/90/150 [223, 181, 139]  lit px  6080  peak luma 230.5  px > 200 340
+   f235: gold px  476  angle  54.95  x at rows 30/90/150 [223, 181, 139]  lit px  4832  peak luma 231.3  px > 200 339
+   f236: gold px  473  angle  54.96  x at rows 30/90/150 [223, 181, 139]  lit px  3624  peak luma 232.0  px > 200 337
+   f237: gold px  480  angle  54.96  x at rows 30/90/150 [223, 181, 139]  lit px  2489  peak luma 233.5  px > 200 351
+   f238: gold px  507  angle  54.96  x at rows 30/90/150 [223, 181, 139]  lit px  1906  peak luma 242.0  px > 200 385
+   f239: gold px  538  angle  54.95  x at rows 30/90/150 [223, 181, 139]  lit px   896  peak luma 248.9  px > 200 427
+   f240: gold px  575  angle  54.96  x at rows 30/90/150 [223, 181, 139]  lit px   912  peak luma 249.7  px > 200 469
+   f241: gold px  603  angle  54.96  x at rows 30/90/150 [223, 181, 139]  lit px   925  peak luma 250.6  px > 200 511
+   f242: gold px  631  angle  54.94  x at rows 30/90/150 [223, 181, 139]  lit px   953  peak luma 251.4  px > 200 539
+   f243: gold px  656  angle  54.96  x at rows 30/90/150 [223, 181, 139]  lit px   976  peak luma 252.0  px > 200 567
+   f244: gold px  670  angle  54.95  x at rows 30/90/150 [223, 181, 139]  lit px   991  peak luma 252.4  px > 200 578
+   f245: gold px  618  angle  54.95  x at rows 30/90/150 [223, 181, 139]  lit px  1003  peak luma 252.5  px > 200 590
+   f246: gold px  581  angle  54.95  x at rows 30/90/150 [223, 181, 139]  lit px  1004  peak luma 252.7  px > 200 596
+   f247: gold px  524  angle  54.85  x at rows 30/90/150 [224, 181, 139]  lit px   913  peak luma 255.0  px > 200 553
+   f248: gold px 2909  angle  51.94  x at rows 30/90/150 [222, 180, 138]  lit px  3362  peak luma 254.8  px > 200 2930
+3. sub-pixel spacing at right angles to the strands: luma sampled along the frame-centre normal to the strands,
+   peaks refined by a parabola, mean step over all strands; and the planned spacing from camera A's track
+   f150: angle  54.96  strands 26  spacing mean  9.19 px (sd 0.22)  planned  9.19 px
+   f158: angle  58.20  strands 28  spacing mean  9.60 px (sd 0.13)  planned  9.60 px
+   f166: angle  68.53  strands 27  spacing mean  9.96 px (sd 0.23)  planned  9.95 px
+   f174: angle  79.07  strands 28  spacing mean 10.19 px (sd 0.03)  planned 10.21 px
+   f182: angle  88.62  strands 27  spacing mean 10.32 px (sd 0.34)  planned 10.34 px
+   f186: angle  90.00  strands 27  spacing mean 10.38 px (sd 0.38)  planned 10.38 px
+   f188: angle  90.00  strands 27  spacing mean 10.39 px (sd 0.38)  planned 10.40 px
+   f194: angle  88.62  strands 26  spacing mean 10.44 px (sd 0.36)  planned 10.45 px
+   f202: angle  79.07  strands 26  spacing mean 10.51 px (sd 0.30)  planned 10.51 px
+   f210: angle  68.53  strands 26  spacing mean 10.58 px (sd 0.19)  planned 10.58 px
+   f218: angle  58.20  strands 26  spacing mean 10.66 px (sd 0.13)  planned 10.65 px
+   f226: angle  54.96  strands 26  spacing mean 10.71 px (sd 0.13)  planned 10.72 px
+4. the wall's colour at f188 (upright) in OKLCH, strand by strand along row 90 (gold strand left out)
+   f188: 27 strands; OKLCH hue 27.5..51.3 deg, rms off a straight line 1.43 deg; OKLab L 0.474..0.669; by thirds hue 27.5-30.9 | 31.5-38.2 | 39.0-51.3
+    (x, HSV hue, OKLab L, C, OKLCH hue) every 3rd: [(28, np.float64(0.4), np.float64(0.531), 0.198, 27.5), (59, np.float64(3.7), np.float64(0.537), 0.191, 29.0), (90, np.float64(6.1), np.float64(0.586), 0.199, 30.3), (121, np.float64(8.3), np.float64(0.585), 0.191, 31.8), (153, np.float64(11.2), np.float64(0.573), 0.177, 34.2), (194, np.float64(14.2), np.float64(0.551), 0.158, 37.2), (225, np.float64(16.9), np.float64(0.649), 0.174, 40.2), (256, np.float64(19.6), np.float64(0.593), 0.149, 43.9), (288, np.float64(22.3), np.float64(0.654), 0.151, 48.0)]
+   f166: 27 strands; OKLCH hue 26.9..52.5 deg, rms off a straight line 1.63 deg; OKLab L 0.500..0.679; by thirds hue 26.9-30.8 | 31.4-38.9 | 39.9-52.5

@@ -1,0 +1,167 @@
+{
+ "res": [
+  960,
+  400
+ ],
+ "samples": 64,
+ "glare_size": 9,
+ "blender": "3.6.23",
+ "panels": [
+  {
+   "id": "B01",
+   "t": "0.40 s",
+   "f": "f10",
+   "beat": "The flat M arrives piece by piece: the red pillar, then the Bridge slides up beside it",
+   "cam_note": "Camera: locked, frontal, the mark at 38 % of the picture height",
+   "new": false,
+   "was": "B1",
+   "seconds": 8.55,
+   "arrows": [
+    {
+     "piece": "RedPillar",
+     "from": [
+      399.2,
+      200.0
+     ],
+     "to": [
+      399.4,
+      200.0
+     ]
+    },
+    {
+     "piece": "Bridge",
+     "from": [
+      469.0,
+      204.1
+     ],
+     "to": [
+      471.8,
+      200.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B02",
+   "t": "1.00 s",
+   "f": "f24",
+   "beat": "Readable flat M on black; the cuts stay dark",
+   "cam_note": "Camera: locked; the push is about to start",
+   "new": false,
+   "was": "B2",
+   "seconds": 7.57,
+   "arrows": []
+  },
+  {
+   "id": "B03",
+   "t": "1.90 s",
+   "f": "f46",
+   "beat": "The push begins, slow, on the band where red turns orange",
+   "cam_note": "Camera: frontal dolly on the line to that point (focus of expansion), 30 mm",
+   "new": true,
+   "was": null,
+   "seconds": 7.78,
+   "arrows": []
+  },
+  {
+   "id": "B04",
+   "t": "2.80 s",
+   "f": "f67",
+   "beat": "The push accelerates; the M's edges leave the frame",
+   "cam_note": "Camera: exponential push (scale x2.6)",
+   "new": true,
+   "was": null,
+   "seconds": 19.16,
+   "arrows": []
+  },
+  {
+   "id": "B05",
+   "t": "3.40 s",
+   "f": "f82",
+   "beat": "The band fills the frame: red turning orange",
+   "cam_note": "Camera: 6 cm from the face",
+   "new": false,
+   "was": "B3",
+   "seconds": 37.41,
+   "arrows": []
+  },
+  {
+   "id": "B06",
+   "t": "4.10 s",
+   "f": "f98",
+   "beat": "The face dissolves: the gradient opens into translucent sheets at 45\u00b0",
+   "cam_note": "Camera: through the surface",
+   "new": false,
+   "was": "B4",
+   "seconds": 40.62,
+   "arrows": []
+  },
+  {
+   "id": "B07",
+   "t": "5.20 s",
+   "f": "f125",
+   "beat": "Inside the gradient: broad warm sheets drift past; far ahead, a faint square window of the band",
+   "cam_note": "Camera: travelling on, slow",
+   "new": true,
+   "was": null,
+   "seconds": 29.83,
+   "arrows": []
+  },
+  {
+   "id": "B08",
+   "t": "6.10 s",
+   "f": "f146",
+   "beat": "The camera rushes on; the sheets thin and the window swells",
+   "cam_note": "Camera: accelerating into the window",
+   "new": false,
+   "was": "B5",
+   "seconds": 43.43,
+   "arrows": []
+  },
+  {
+   "id": "B09",
+   "t": "6.55 s",
+   "f": "f157",
+   "beat": "The join: the frame is the band again, red turning orange",
+   "cam_note": "Camera: hidden cut; the picture is the same on both sides",
+   "new": true,
+   "was": null,
+   "seconds": 76.36,
+   "arrows": []
+  },
+  {
+   "id": "B10",
+   "t": "7.80 s",
+   "f": "f187",
+   "beat": "Pulling back out of the band: the gradient, then the cut edges, then the M",
+   "cam_note": "Camera: frontal pull-back, distance eased in log; lens 30 to 135 mm",
+   "new": true,
+   "was": null,
+   "seconds": 21.3,
+   "arrows": []
+  },
+  {
+   "id": "B11",
+   "t": "10.40 s",
+   "f": "f250",
+   "beat": "The camera has landed: flat lock-up on black, the cuts simply dark; the name begins",
+   "cam_note": "Camera: locked frontal (brand-exact)",
+   "new": true,
+   "was": null,
+   "seconds": 8.6,
+   "arrows": []
+  },
+  {
+   "id": "B12",
+   "t": "12.80 s",
+   "f": "f307",
+   "beat": "MICAF STUDIOS under the mark; hold, then out to black",
+   "cam_note": "Camera: locked",
+   "new": false,
+   "was": "B6",
+   "seconds": 9.59,
+   "arrows": []
+  }
+ ],
+ "note": "B01: the OrangePillar arrow was removed after render (the piece is unlit at f10); blocking_b.py now skips unlit pieces. B07 caption written from the render (window 0.8 m, visible as a faint square)."
+}

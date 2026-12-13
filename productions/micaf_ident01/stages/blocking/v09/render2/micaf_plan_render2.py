@@ -1,0 +1,650 @@
+"""MICAF ident 01, Direction A theatrical (360 f @ 24): the motion and light PLAN as pure functions of the frame.
+
+No bpy here, so the same numbers are used by the Blender scene (blocking_a.py) and by system-python checks.
+Frame ranges follow PLAN.md section 3 as revised by stages/blocking/v03/V03_DESIGN.md (the Netflix beats in MICAF
+form) and stages/blocking/v04/V04_DESIGN.md (V1-V7, the Director: "Yes, build v04") and stages/blocking/v05/V05_DESIGN.md
+(V8-a, V9-V12, the Director: "Yes, build v05") and stages/blocking/v06/V06_DESIGN.md (V20 first, V21, V14-V17, and
+V22: the Director, "let the strands emanate from the M"); every value that is not in the plan is marked PROPOSAL (blocking
+choice). Earlier plans are kept as stages/blocking/v0N/micaf_plan_v0N.py.
+
+Display levels vs emission. Face and type levels are DISPLAY levels (what the pixel should read, 0..1 of the lock-up
+value); the scene converts them with level ** 2.2 (cinematic-ident display_to_linear), because under the Standard view
+emission 1.0 IS the brand colour. Cut, spark, hairline, glint and blade values are emission strengths (> 1 glares).
+"""
+import math
+import sys
+
+sys.path.insert(0, "/Users/ebenezerbarning/.claude/skills/cinematic-ident/scripts")
+import ident_curves as IC  # noqa: E402
+
+FPS = 24
+F_END = 360
+CUT = 199                     # first frame of shot B (hidden join f198|199). V13 (v05): 18 f later (v04: f181), the
+                              # strand act's time; shot B's assembly is 18 f shorter (RESOLVE unchanged)
+RESOLVE = 247                 # camera lands on the lock-up. V17 (v06): 3 f earlier (v05: f250), so camera B has
+                              # 98 % of its pull-back done when the keystone's sweep starts (v05: 95.5 %)
+D0_PULL = 0.36                # T-CAM-01: pull-back starts at 36 % of the final distance (Summit)
+
+
+def keys(k, f):
+    """Monotone cubic (PCHIP) through (frame, value) keys, clamped at both ends."""
+    return IC.pchip(k, f)
+
+
+def smooth(u):
+    return IC.smoothstep(min(1.0, max(0.0, u)))
+
+
+# ------------------------------------------------------------------ shot A camera
+# forward speed along the push line (m/s): PCHIP keys, Gaussian-smoothed, quintic start (see _speed_table). Tuned so
+# that: +10 % by f103 (plan: 9 %/s, +12 %), x3.86 at f139 (plan: x3.3-4.4), the mark plane is crossed between f147
+# (8.9 cm in front) and f148 (5.0 cm behind the face, still inside the 6 cm deep cut), and the camera still travels at
+# ~2.2 m/s into the join (plan: "keeps its speed into the cut").
+# v03: after the crossing the camera slows (3.3 -> 0.6 m/s) while the bars thin out and one bar is left (the Netflix
+# sting's 3.05-4.0 s), so the last bar barely grows into the cut (v02 kept 2.2 m/s into a swish).
+SPEED_A = [(73, 0.0), (80, 0.30), (88, 0.42), (103, 0.52), (113, 1.0), (124, 2.5), (133, 3.3), (139, 3.4),
+           (148, 3.3), (158, 2.6), (168, 1.6), (180, 0.6)]
+
+
+SMOOTH_SIGMA = 4.0            # frames: Gaussian smoothing of the speed curve (PCHIP alone left jerk kicks at its keys)
+PUSH_START, RAMP = 73, 10     # quintic ramp f73-83: the push leaves rest with zero acceleration (CAM-JERK-KICK at f73)
+
+
+def _speed_table(sub=20):
+    """Forward speed (m/s) on a 1/sub-frame grid, f1..CUT: PCHIP keys -> Gaussian smoothing -> quintic start ramp."""
+    n = (CUT - 1) * sub + 1
+    ts = [1 + i / sub for i in range(n)]
+    raw = [keys(SPEED_A, t) if t > PUSH_START else 0.0 for t in ts]
+    rad = int(3 * SMOOTH_SIGMA * sub)
+    ker = [math.exp(-0.5 * (j / (SMOOTH_SIGMA * sub)) ** 2) for j in range(-rad, rad + 1)]
+    ks = sum(ker)
+    sm = []
+    for i in range(n):
+        acc = 0.0
+        for j, w in enumerate(ker):
+            q = i + j - rad
+            q = -q if q < 0 else (2 * (n - 1) - q if q > n - 1 else q)   # reflect at the ends
+            acc += raw[q] * w
+        sm.append(acc / ks)
+    return ts, [0.0 if t <= PUSH_START else v * _quintic((t - PUSH_START) / RAMP)
+                for t, v in zip(ts, sm)]
+
+
+def _quintic(u):
+    u = min(1.0, max(0.0, u))
+    return u * u * u * (u * (6 * u - 15) + 10)
+
+
+def _integrate_a(d_lock, sub=20):
+    ts, sp = _speed_table(sub)
+    y, yy = {1: -d_lock}, -d_lock
+    for i in range(1, len(ts)):
+        yy += 0.5 * (sp[i] + sp[i - 1]) / FPS / sub
+        if abs(ts[i] - round(ts[i])) < 1e-9:
+            y[int(round(ts[i]))] = yy
+    return y
+
+
+def cam_a_lambda(d_lock):
+    """Per frame f1-180: lambda = signed distance to the mark plane / D (1 at the opening, < 0 past the plane).
+    Position = target + (P0 - target) * lambda, orientation fixed, so the target never leaves its pixel."""
+    y = _integrate_a(d_lock)
+    return {f: -v / d_lock for f, v in y.items()}
+
+
+# ------------------------------------------------------------------ shot B camera
+V0_B = 0.5                    # V5: camera B leaves the cut already moving (start velocity, share of the mean speed)
+
+
+def _quintic_v0(u, v0):
+    """Quintic with p(0)=0, p'(0)=v0, p''(0)=0, p(1)=1, p'(1)=p''(1)=0 (v0 = 0: minimum jerk)."""
+    u = min(1.0, max(0.0, u))
+    return v0 * u + (10 - 6 * v0) * u ** 3 + (-15 + 8 * v0) * u ** 4 + (6 - 3 * v0) * u ** 5
+
+
+def cam_b_g(f):
+    """Fraction of the T1 -> lock-up-camera distance: eased on DISTANCE (T-CAM-01) from 0.36 at f181 to 1 at f250."""
+    if f >= RESOLVE:
+        return 1.0
+    u = (f - CUT) / (RESOLVE - CUT)
+    # v01-v03: minimum jerk (the sine of T-CAM-01 landed with a deceleration still on: CAM-JERK-KICK at f250). v04 (V5):
+    # the same landing, but the pull-back starts with velocity V0_B, so the Bridge does not sit cropped f181-193
+    # (v03: 0.04 of the pull-back done by f193).
+    return D0_PULL + (1 - D0_PULL) * _quintic_v0(u, V0_B)
+
+
+# ------------------------------------------------------------------ light (display levels / strengths)
+# v03 (V03_DESIGN.md): the Netflix push-through. The M shreds into strands of its own colours (the faces dissolve while
+# the strands brighten: v02 dimmed the faces and the light went out at entry), the camera crosses the notch into a
+# wall-to-wall field of slanted bars, the bars go out one by one until one is left, the cut lands on that bar, the bar
+# widens into the Bridge made of light, beams converge to form the pillars, and the Bridge turns to its gradient last.
+# V6: the faces fill by a SWEEP left to right along the brand gradient (FACE_SWEEP_A), at full level behind the front,
+# after the second strike's ignition has settled (v03 faded them in uniformly under the cut's glow: muddy brown).
+# f120-140: the ink dissolves into strands (sparse proof v03: faces still lit at f144 showed the notch's walls as planes)
+# V8-a (v05): no shred; the faces stay whole and lit until the camera crosses the mark's plane, so the bar field is seen
+# only through the cut (v04: the shred looked like the bars and both critics saw no window; VERIFIED by diagnostic)
+# V16 (v06): the faces fade out over f141-146 (v05 lost them in one frame at the crossing: luma -16.6, f145 -> f146),
+# while the strands behind the mark are revealed (STRAND_FILL), so the M dissolves into its own light
+FACE_LEVEL_A = [(1, 0.0), (43, 0.0), (44, 0.8), (141, 0.8), (146, 0.0), (180, 0.0)]
+FACE_CLEAR_A = (137, 146)     # V16/V22: the faces turn transparent over these frames (proof 4: clearing with the fade
+                              # f141-146 still stepped +9.8 at f144)
+FACE_SWEEP_A = (44, 74)       # C-3: the faces are >= half filled by f59 and complete by f74
+FACE_SOFT_A = 0.06            # m
+HITS = (25, 32)               # P7: HIT 2 seven frames after HIT 1 (v02: 24), so the two strikes read as one cut
+# V6: after the ignition the cut settles to 1.5 (white, little glow). v03 held 4-8 until f118: its glow alone put 2100-
+# 3300 of the mark's 3860 px at value >= 40, saturation 0.15, before the faces had any light.
+# V1-a: the cut's interior clears f118-126 (no warm colour, no slow fade: a dim cut reads as a flat plane, v03 VERIFIED);
+# its light moves to the RIM (RIM_A), so the bar field is seen through a lit window.
+CUT_U = [(1, 0.0), (24, 0.0), (25, 2.0), (27, 5.0), (31, 6.0), (37, 3.0), (44, 1.5), (106, 1.5), (107, 0.0), (180, 0.0)]
+CUT_L = [(1, 0.0), (31, 0.0), (32, 2.0), (34, 5.0), (38, 6.0), (44, 2.5), (50, 1.5), (106, 1.5), (107, 0.0), (180, 0.0)]
+
+
+def iris_a(f):
+    """V8-a: share of each cut's interior cleared (ease-out from the centroid)."""
+    a, b = IRIS_A
+    return smooth((f - a) / (b - a))
+# V20 (v06): the rims at 1.0 (v05: 4.0). Their Fog Glow filled the open notch, so the cut never read dark (both v05
+# critics; VERIFIED: compositor off 66-67 % dark, rims 1.0 -> 0.51-0.69 dark, 4.0 -> 0.00). V16: they fade with the faces.
+RIM_A = [(1, 0.0), (100, 0.0), (106, 1.0), (141, 1.0), (146, 0.0), (180, 0.0)]   # V1-a: the light at the cut's edges
+# V8-a: the interior clears as an IRIS from each cut's centroid outward (v04 faded it as a whole: a pale grey wash
+# f122-124); 0 = nothing cleared, 1 = cleared to the rim. The interior strength (CUT_U/CUT_L) holds until it is done.
+IRIS_A = (101, 107)           # V13: the window opens 18 f earlier (V8-a: f119-125), so the strands are
+                              # born inside it (NF_01 beats 1-2)
+RIM_PX = 3.0                  # rim width held constant on screen (px at 320 wide)
+# The cut OPENS from the hairline to its full shape (PLAN beat 2: "ignites x8 wider in 0.12 s"). Value = 1 closed (on
+# the hairline) -> 0 open, ease-out. P9: at the exit it closes back onto the hairline (ease-in).
+TEAR_U = (25, 28)
+TEAR_L = (32, 35)
+EXIT_CLOSE = {"U": (341, 346), "L": (336, 341)}   # V4/V9: the lower cut goes first, then the upper (each >= 4 f)
+
+
+def tear_closed(f, win):
+    a, b = win
+    if f <= a:
+        return 1.0
+    if f >= b:
+        return 0.0
+    u = (f - a) / (b - a)
+    return (1 - u) ** 2
+
+
+def cut_closed(f, which="U"):
+    """Shape-key value of a cut card for the whole film: the tear (TEAR_U / TEAR_L is passed by the caller) is applied
+    separately; this is the exit only: 0 open -> 1 on the hairline over EXIT_CLOSE[which]."""
+    a, b = EXIT_CLOSE[which]
+    return smooth((f - a) / (b - a))
+
+
+CUT_WARM = [(1, 0.0), (180, 0.0)]          # V1-a: no warm turn (v03: f122-136 warmed the cut into an orange plane)
+# P6: shot B's cut starts dark, warms up while the pillars form, and settles to white on the seal (v02: 6.0 at f181)
+# sparse proofs: lit from f196, then f214, the empty notch read as a flat beige plane (dim warm light) -> the cut stays
+# dark while the pieces form and lights WHITE with the keystone's seal (the light returns to the cut)
+# V3: the keystone seals at f247; only then does the cut light: its rim first (RIM_B, glare), the interior f248-251.
+CUT_B = {"U": [(199, 0.0), (248, 0.0), (250, 1.0), (346, 1.0), (347, 0.0), (360, 0.0)],   # sparse proof: f248-251
+         "L": [(199, 0.0), (248, 0.0), (250, 1.0), (336, 1.0), (341, 0.0), (360, 0.0)]}   # showed 2 grey frames
+RIM_B = [(199, 0.0), (247, 0.0), (248, 2.5), (250, 2.5), (253, 0.0), (360, 0.0)]
+
+
+def cut_b_strength(f, which="U"):
+    return keys(CUT_B[which], f)
+CUT_WHITE = [(199, 1.0), (360, 1.0)]                         # shot B's cut is white
+SPARK = [(1, 0.0), (12, 0.0), (13, 8.0), (15, 40.0), (24, 40.0), (30, 8.0), (36, 2.0), (40, 0.0), (348, 0.0), (349, 15.0),
+         (350, 40.0), (352, 40.0), (353, 0.0), (360, 0.0)]   # V9: the last spark flares at T1 like the first (40) and
+                                                             # holds alone f350-352 (v04: 2 px at luma 82, one frame)
+SPARK_EXIT_SCALE = (347, 354, 3.0)  # V14 (v06): the exit spark at 3x radius (2.6 px at f350; v05 0.86 px never glared;
+                                    # one-frame test: 12 px over the glare threshold). The opening spark is unchanged.
+HAIR_U_LEN = [(12, 0.0), (13, 0.02), (24, 1.0)]              # T-LIGHT-11: tear T1 -> top edge in 0.46 s
+HAIR_U_STR = [(12, 0.0), (13, 25.0), (25, 25.0), (29, 0.0), (344, 0.0), (346, 3.0), (349, 3.0), (350, 0.0)]
+HAIR_L_LEN = [(25, 0.0), (26, 0.03), (31, 1.0)]              # lower tear T2 -> bottom edge, 0.25 s (P7: f26-31)
+HAIR_L_STR = [(25, 0.0), (26, 25.0), (32, 25.0), (36, 0.0)]  # V4: the lower cut goes out as it collapses (no hairline)
+HAIR_EXIT_LEN = [(340, 1.0), (346, 1.0), (350, 0.0)]          # V4/V9: the upper hairline runs back into T1 (4 f)
+# beat 5: the shred. Each strand starts at its own frame in SHRED_T0 (the shred spreads), all share the SHRED gain.
+SHRED = [(1, 0.0), (106, 0.0), (118, 0.45), (132, 1.0), (142, 0.9), (147, 0.4), (150, 0.0), (360, 0.0)]
+SHRED_ON = False              # V8-a (v05): the strands are built (PLAN-SHRED-INSIDE still reads them) but never shown
+SHRED_T0 = (106, 128)
+# beats 6-7: the bar field. BAR_GAIN for all bars; each bar goes out on its own frame in BAR_THIN (fade BAR_FADE f).
+BAR_GAIN = [(1, 0.0), (108, 0.0), (122, 0.8), (132, 1.0), (180, 1.0), (181, 0.0), (360, 0.0)]  # V1-a: lit window
+# V2: three tiers of going out. The 12 bars that stay most visible go out one a frame, nearest first (out at f168-179);
+# the next 40 over f160-167; the rest (small, far) over f156-163.
+BAR_THIN = (156, 163)
+BAR_MID = (157, 164)          # V10 (v05): 3 f earlier (v04: f160-167)
+BAR_LAST0 = 165               # V10: the last 12 go out f165.5-176.5, so the gold bar is alone f177-180 (v04: f180 only)
+BAR_N_LAST, BAR_N_MID = 12, 40
+BAR_W = (0.003, 0.02)         # m (v03: up to 0.045, which read as flat boards)
+BAR_FADE = 3.0
+LAST_BAR_D = 3.0              # m ahead of camera A at f180: the one bar left (a scaled copy of shot B's first frame)
+LAST_BAR_T0 = 189             # V13: the gold strand joins the settled wall (v04: f146)
+# beat 8: the Bridge made of light, then the pillars from converging beams, then the keystone turns to object last
+# sparse proof: #FFF0D6 at 1.8 rendered pure white over 11-14 % of the frame f182-196 -> gold, 1.3
+BRIDGE_C = "#FFD08A"          # gold: the far end of the bar field, the last bar, the Bridge made of light
+BRIDGE_LIGHT = [(199, 1.3), (240, 1.3), (246, 1.3), (247, 0.0), (360, 0.0)]
+BRIDGE_THIN = (199, 205)      # V13: 6 f (v04: f181-193)      # the bar widens into the Bridge's shape (ease-out, like the tear)
+BRIDGE_RIM = [(199, 0.0), (201, 0.0), (205, 2.2), (246, 2.2), (247, 0.0), (360, 0.0)]  # V5: the edge that glows
+BRIDGE_RIM_W = 0.010          # m
+THIN_K = 0.045                # the bar's width as a share of the Bridge's. V21 (v06): 0.045 (v05: 0.12, a 4-5 px tapered
+                              # blade at the join), so the Bridge starts inside the 2 px strand that shot B opens on
+LAST_STRAND = True            # V21: the strand left before the cut is a thin edge-to-edge strand (blocking_a.py)
+LAST_STRAND_PX = 2.0          # its width at the join, px at 320 (v05 wall strands after the push: about 1.5-4 px)
+LAST_STRAND_HALF = 1.2        # m: half its length in shot B's space at f199 (past the frame edges)
+LAST_STRAND_NARROW = 0.6      # its width when it appears (f189) as a share of the join's: it widens with the push
+# Each piece's gradient SWEEPS across it along the slot's bisector (u_key) over FILL[piece], just behind the landing
+# beams: the Red pillar from its lower left up (its beams rise), the Orange pillar from its upper right down (its beams
+# descend), then the keystone, the Bridge, from the bottom up, pushing its light out of the top (the seal). Sparse proof:
+# a uniform fade read as a dark translucent rectangle, and the Bridge's cross-fade as a colour change, not an event.
+FILL = {"RedPillar": (215, 233), "OrangePillar": (217, 235), "Bridge": (240, 247)}   # V13: v04 (202, 230), (206, 234)
+SWEEP_DIR = {"RedPillar": +1, "OrangePillar": -1, "Bridge": +1}
+SWEEP_SOFT = {"RedPillar": 0.05, "OrangePillar": 0.05, "Bridge": 0.03}   # m
+BEAMS = {"RedPillar": (70, (213, 231), +1), "OrangePillar": (70, (215, 233), -1)}  # V13: v04 (200, 228), (204, 232)  # n, landing window, travel sign
+BEAM_DUR = (10, 14)           # frames of travel, minimum-jerk (V13: v04 14-20, so no beam starts before the cut)
+BEAM_DIST = (0.6, 1.6)        # m of travel along the beam's own axis
+BEAM_FADE = 6                 # frames from landing to gone
+BEAM_STR = 2.2
+# V4/V6: the exit starts 5 f earlier (hold 2.22 s) and the faces WIPE back the way they came (the keystone first),
+# instead of fading through brown.
+EXIT_SWEEP = {"Bridge": (330, 335), "RedPillar": (332, 339), "OrangePillar": (332, 339)}   # V9: f330 (v04: f337)
+
+
+# ------------------------------------------------------------------ V13 (v05): the strand act (NF_01 study)
+# Director, 1 Dec 2026: "study it carefully frame by frame, especially the strands of colors and how they come about,
+# move and transition ... replicate similar for our project". NF_01 (KNOWLEDGE_BASE/MASTER_IDENT_REFERENCES/
+# NF_01_netflix_ident/4_verified_principles/ANALYSIS.md) measured seven beats. v05 builds beats 1-6 from MICAF's own
+# mark, colours and angle: one bundle of long parallel strands, attached to camera A, turned by a rig (rotating the
+# bundle about the camera = turning the camera; the camera's own path and aim are unchanged).
+STRAND_ON = True
+STRAND_N_WALL, STRAND_N_RING = 150, 200      # sparse proof 2: 230/250 at strength 3 put 54-68 % of the frame near white      # strands that make the wall / that surround the axis (the burst)
+STRAND_SEED = 41
+STRAND_HAIR_T0 = 104          # beat 1: one hairline, alone f104-115 (NF_01: 1.13 s alone; here 0.5 s)
+STRAND_GROUPS = 8             # beat 2: groups split out of the hairline, inner first (NF_01: 1 -> 45 strands in 1.7 s)
+STRAND_OPEN0, STRAND_OPEN_STEP, STRAND_OPEN_DUR = 112, 4, 12   # group g opens f112+4g .. +12 (all open by f152)
+STRAND_FADE_IN = 6.0
+# beat 3: the bundle's direction in camera space, (frame, yaw deg (+ = right), pitch deg (+ = up)); Catmull-Rom.
+# The vanishing point sits above the window (same x as the aim), comes down into frame at the crossing, passes the
+# centre (f155: the burst), arcs to the lower right and leaves through the right edge (NF_01: in frame 1.12 s).
+STRAND_DIR = [(100, None, 32.0), (146, None, 14.0), (155, 0.0, 0.0), (162, 16.0, -8.0), (168, 55.0, -4.0),
+              (173, 90.0, 0.0), (199, 90.0, 0.0)]          # None: the aim's yaw (VP above the window)
+STRAND_ROLL = (171, 195, 2.25)  # beat 4: parallel strands turn to the Bridge's angle; NF_01 fit 90(1-(1-u)^2.25)
+STRAND_PUSH = (184, 196)      # beat 5: the wall pushes in (the rig moves toward the camera: strands widen and spread)
+STRAND_PUSH_K = 0.45          # push distance as a share of the wall strands' median depth
+STRAND_GATHER = (190, 195)    # beat 6: strands go out, farthest from the gold strand's line first
+STRAND_FADE_OUT = 3.0
+STRAND_W = (0.0025, 0.007)    # wall strands' width on screen, share of the frame width (NF_01 wall 0.5-0.85 % W)
+STRAND_STR = 1.0
+STRAND_STR_C = [1.6, 1.25, 1.2, 1.05, 0.95, 0.95, 0.85, 0.75]  # crimson .. pale gold (sparse proof 3: gold at 0.55-0.65 read tan)
+STRAND_HAIR_STR = 10.0
+STRAND_FALLOFF = 8.0         # m: strength x k / (k + distance)
+STRAND_PAL_GAMMA = 1.35      # > 1: more of the deep end of the palette (NF_01's wall is saturated)
+STRAND_ACCENT = 0.05          # share of strands in a colour from the other end of the palette (NF_01's accents)
+STRAND_VIS = (100, 198)
+
+# ------------------------------------------------------------------ V22 (v06): the strands emanate from the M
+# Director, 1 Dec 2026, after "Yes, build v06": "let the strands emanate from the M". In v05 they split out of a hairline
+# seen through the open cut, apart from the mark. v06: every strand leaves the M's face at its own point, in the face's
+# colour there (the brand gradient, red on the left -> orange on the right), and runs toward the camera, so the mark
+# radiates its own light. The bundle runs along camera A's travel, whose vanishing point is the cut's centroid (the push
+# aims there), so the strands stay fixed to the mark while the camera pushes. The first strand leaves T1 (where the
+# opening spark was) in gold, the cut's light; the rest follow in groups, outward from the cut. Beyond the mark's plane
+# the same lines stay hidden until the faces fade (STRAND_FILL); then the whole bundle shows, with the camera inside it.
+STRAND_EMANATE = True
+STRAND_DIR = [(100, None, "AIM"), (146, None, "AIM"), (155, 0.0, 0.0), (162, 16.0, -8.0), (168, 55.0, -4.0),
+              (173, 90.0, 0.0), (199, 90.0, 0.0)]    # v06: the vanishing point sits on the cut's centroid until f146
+STRAND_SPIN = (148, 168, 90.0)   # deg: the bundle turns a quarter about its own axis while the view turns (a bank), so
+                                 # the strands that leave the face BELOW the cut become the wall, sorted by face colour
+STRAND_GROW = 10.0               # f: a strand runs out from the face toward the lens (ease-out)
+STRAND_EMA_T0 = 104              # the first strand, from T1, in gold
+STRAND_OPEN0, STRAND_OPEN_STEP = 108, 4    # groups 1-7 leave the face at f108, 112, ... 132, inner first
+STRAND_FILL = (136, 150)         # the lines beyond the mark's plane are revealed (the depth clip opens) as the faces fade
+                                 # (proof 2, f138-146: mean luma +28 over f144-146)
+STRAND_SPREAD = (146, 166)       # the bundle opens from the mark's size to the wall's (shape keys)
+STRAND_EMA_PX = (1.0, 2.2)       # px at 320: a strand's width on screen at birth. Each is a cone with its apex at the
+                                 # camera, so it keeps that width from the face to the lens (proof 1: constant metres
+                                 # made 5-20 px wedges toward the lens). On the wall it has v05's constant width.
+STRAND_REACH = [(100, 0.55), (124, 0.6), (140, 1.0), (180, 1.0)]   # a ray runs out to (1 - reach) of the face's
+                                 # distance: 2.2x the root's distance from the cut early, to the lens by f140
+STRAND_WALL_FAN = 1.8            # the wall leaves the face over a fan 1.8x wider than the one it fills
+STRAND_EMA_HAIR_STR = 2.0        # the first strand (v05's hairline was 10, seen only through the notch)
+STRAND_WALL_R = (0.36, 0.46)     # m: the wall's strands leave the face on this band below the cut's centroid
+STRAND_EMA_GOLD = "#FFB35C"      # V19: the cut's light, deeper than v05's pale gold (which read grey-tan)
+STRAND_STR_C = [1.45, 1.4, 1.3, 1.2, 1.0, 0.9, 0.8, 0.75]   # the brand gradient in 8 steps, red .. orange (proof 1: orange overlaps read yellow-white)
+STRAND_NEAR = 0.25               # m: strands fade out nearer the lens than this (no giant bars at the crossing)
+STRAND_FALLOFF_E = 4.0           # m: k in k / (k + distance) for the emanating strands (v05: 8; proof 2 burst luma 112)
+STRAND_TUNNEL_T0 = 150           # the wall strands that are off screen on the wall appear in the tunnel from here
+
+
+def catmull(keys_, f, idx):
+    """Catmull-Rom through (frame, v...) keys, component idx; clamps outside."""
+    ks = [(k[0], k[idx]) for k in keys_]
+    if f <= ks[0][0]:
+        return ks[0][1]
+    if f >= ks[-1][0]:
+        return ks[-1][1]
+    i = max(j for j in range(len(ks) - 1) if ks[j][0] <= f)
+    p0, p1, p2, p3 = ks[max(0, i - 1)], ks[i], ks[i + 1], ks[min(len(ks) - 1, i + 2)]
+    t = (f - p1[0]) / (p2[0] - p1[0])
+    dt = p2[0] - p1[0]
+    m1 = (p2[1] - p0[1]) / (p2[0] - p0[0]) * dt if p2[0] != p0[0] else 0.0
+    m2 = (p3[1] - p1[1]) / (p3[0] - p1[0]) * dt if p3[0] != p1[0] else 0.0
+    if i == 0:
+        m1 = 0.0
+    if i + 1 == len(ks) - 1:
+        m2 = 0.0
+    t2, t3 = t * t, t * t * t
+    return (2 * t3 - 3 * t2 + 1) * p1[1] + (t3 - 2 * t2 + t) * m1 + (-2 * t3 + 3 * t2) * p2[1] + (t3 - t2) * m2
+
+
+def strand_roll(f, phi_end):
+    a, b, p = STRAND_ROLL
+    u = min(1.0, max(0.0, (f - a) / (b - a)))
+    return phi_end * (1 - (1 - u) ** p)
+
+
+def strand_push(f):
+    a, b = STRAND_PUSH
+    return smooth((f - a) / (b - a))
+
+
+def sweep(f, piece):
+    """Share of the piece the sweep has passed: linear for the pillars (it trails their landing beams), eased for the
+    keystone; at the exit the front runs back the way it came (V4/V6)."""
+    a, b = FILL[piece]
+    u = min(1.0, max(0.0, (f - a) / (b - a)))
+    s = smooth(u) if piece == "Bridge" else u
+    e0, e1 = EXIT_SWEEP[piece]
+    if f > e0:
+        s *= 1.0 - smooth((f - e0) / (e1 - e0))
+    return s
+
+
+def fill(f, piece):
+    """Share of the piece showing its gradient: what the fill-order and seal checks read."""
+    return sweep(f, piece)
+
+
+def piece_on(f, piece):
+    """Display level of a piece's gradient behind its sweep (1 from the sweep's start to the end of its exit wipe)."""
+    return 1.0 if FILL[piece][0] <= f <= EXIT_SWEEP[piece][1] else 0.0
+
+
+def face_share_a(f):
+    """V6: share of the one-piece M that shot A's face sweep has passed."""
+    a, b = FACE_SWEEP_A
+    return min(1.0, max(0.0, (f - a) / (b - a)))
+
+
+def face_readable(f):
+    """Display level of shot A's faces counted as readable: the level once the sweep has passed (>= 95 %), else 0."""
+    return keys(FACE_LEVEL_A, f) if face_share_a(f) >= 0.95 else 0.0
+
+
+def thin(f):
+    return tear_closed(f, BRIDGE_THIN)
+
+
+# V13 (v05): the bar field is replaced by the strand act; its code stays for v03/v04 (BAR_ON).
+BAR_ON = False
+BAR_N = 600                   # v04 full-render QC: at 420 bars, V2's narrower bars (log-mean width 0.009 m, v03 0.016)
+                              # dropped PLAN-SPECTRUM-COVER from 0.554 to 0.455; more bars of the same width restore it
+GLINT_U = (283, 303)          # one glint down the upper cut ... (V9/V11: retimed into the shorter hold)
+GLINT_L = (306, 318)          # ... then down the lower cut (C-6: emission > 1, shows as glare above white)
+GLINT_PEAK = 6.0              # V15 (v06): set by the glint test (diag/glint_test), see V06_DESIGN.md
+GLINT_STR = [(1, 0.0), (282, 0.0), (287, GLINT_PEAK), (301, GLINT_PEAK), (303, 0.0), (306, 0.0), (309, GLINT_PEAK),
+             (315, GLINT_PEAK), (318, 0.0), (360, 0.0)]      # V11: fades in over 5 f
+GLINT_IN = 0.05               # m: V11, the head starts this far down VL->VA and the lower glint stops this short of B2
+GLINT_LEN, GLINT_W = 0.18, 0.022   # V7 (sparse 2: 0.12 x 0.008 read as a 1 px sliver, 42-69 px changed): a streak along the cut's EDGE, over the face (v03: a 8 mm dot, white on white)
+
+# ------------------------------------------------------------------ type (PLAN beat 9, C-4)
+LETTER_STAGGER = 0.12 * FPS   # 2.88 frames
+# v01-v04: LETTER_DUR = 0.4 s (9.6 frames from black to full)
+LETTER_DUR = 0.25 * FPS       # V9 (v05): 6 frames (v04: 0.4 s), so the lock-up completes 6.5 f sooner
+STUDIOS_WITH = 1              # V9: STUDIOS starts with MICAF's 2nd letter (v04: the 3rd)
+TYPE_START = 251
+TYPE_EXIT = (330, 340)        # V9: the exit starts at f330 (hold 2.20 s >= 2.2; v04 f337)
+
+
+def letter_starts():
+    """MICAF one letter every 0.12 s from f251; STUDIOS starts with MICAF's 3rd letter."""
+    m = [TYPE_START + i * LETTER_STAGGER for i in range(5)]
+    s = [m[STUDIOS_WITH] + i * LETTER_STAGGER for i in range(7)]
+    return m, s
+
+
+def letter_level(f, start):
+    if f >= TYPE_EXIT[0]:
+        return 1.0 - smooth((f - TYPE_EXIT[0]) / (TYPE_EXIT[1] - TYPE_EXIT[0]))
+    return smooth((f - start) / LETTER_DUR)
+
+
+def cam_b_progress(f):
+    """Share of camera B's pull-back already done (0 at f181, 1 at the lock-up)."""
+    return (cam_b_g(f) - D0_PULL) / (1 - D0_PULL)
+
+
+# ------------------------------------------------------------------ v07: V23-V27 of the v06 report
+# The Director, 2 Dec 2026, to "Build v07 with V23 (fix the stop at the pass-through) first?": "Yes, build v07"
+# (stages/blocking/v07/V07_DESIGN.md). Read as the v06 report's section 7, V23 first, then V24-V27.
+# V23 (a): the bundle's turn starts at f143, overlapping the dissolve, instead of being held until f146 (v06: mean |dY|
+# 1.4 at f146; cause MEASURED: camera A travels along the strands' axis without rotating). The vanishing point follows
+# one monotone path through these knots (yaw deg, + right; pitch deg, + up; None / "AIM" = camera A's travel) and
+# passes each at its frame: progress = PCHIP of the arc length along a centripetal Catmull-Rom curve, held exactly
+# before the first knot and after the last (no overshoot, so the roots do not slide before f143 and nothing moves
+# back after f173; v06's Catmull-Rom on each angle overshot yaw to 94.4 deg at about f182).
+STRAND_TURN_PATH = [(143, None, "AIM"), (152, 0.0, 0.0), (162, 16.0, -8.0), (168, 55.0, -4.0), (173, 90.0, 0.0)]
+STRAND_VP_FROM = 146          # QC windows stay v06's: the measured VP is counted from the crossing ...
+STRAND_TURN_END = 173         # ... and the parallel-strand angle from the turn's end
+# V23 (b): a faint brightness pulse along every strand, fixed in the world while the camera travels, so forward motion
+# reads inside the bundle (long lines along the travel do not change on screen). Cosine, wavelength PULSE_LAMBDA m,
+# each strand at its own phase (no rings); multiplier 1 - A + 2 A g, mean 1, so the mean light is unchanged.
+# Displacement per frame / wavelength = camera step / lambda (0.14 / 0.8 at 3.4 m/s), at any depth: no strobing.
+PULSE_LAMBDA = 0.8            # m
+PULSE_A = [(1, 0.0), (130, 0.0), (138, 0.35), (160, 0.35), (168, 0.0), (360, 0.0)]   # PROPOSAL: faint, tunnel only
+PULSE_SEED = 43               # its own random stream: the strands' layout (STRAND_SEED) is unchanged
+# V24: the roll starts at f166 while the turn eases out (v06: f171; the angular speed fell to 0.8 deg/f between the
+# turn's peak, 6.5, and the roll's, 5.2). Both turn the strands the same way (MEASURED on v06: the angle rises through
+# 180 deg). NF_01's shape is kept; the roll is 29 f instead of 24.
+STRAND_ROLL = (166, 195, 2.25)   # proof 1: from f167 its first step only showed at f168 (0.46); from f166
+# V25: the gather ends without a one-frame collapse (v06: 3448 -> 680 lit px, f194 -> f195). The wall goes out over
+# STRAND_GATHER, farthest from the gold strand's line first; then the 8 nearest go out one a frame from STRAND_LAST_T1
+# (dark at f189 ... f196), so the gold strand is alone f196-198.
+STRAND_GATHER = (186, 192)
+STRAND_LAST_N, STRAND_LAST_T1 = 8, 189
+# V25: the lone strand slides into its join position, accelerating (w(u) = 0.4 u + 0.6 u^2), so it is still moving
+# when the cut lands (v06: 0.25 px/f, mean |dY| 0.5-0.6). It comes from LAST_SLIDE px nearer the frame centre: the way
+# the wall's strands spread under the push.
+LAST_SLIDE = (189, 198, 6.0)  # frames, px at 320 (PROPOSAL)
+# V26: the exit hairline is a SEGMENT (a, b) along T1 -> VR (0 = T1) that appears inside what is left of the closing V
+# and runs down into T1, never longer than the frame before (v06: the full T1-VR line lit at f345-346 while the V's
+# thin T1 end had already gone: 31 -> 35 -> 46 px). Keys (frame, a, b), linear.
+HAIR_EXIT_SEG = [(344, 0.35, 0.95), (345, 0.35, 0.92), (346, 0.25, 0.76), (347, 0.12, 0.54), (348, 0.04, 0.30),
+                 (349, 0.0, 0.10), (350, 0.0, 0.0)]   # proof 1: (0.25, 0.85) at f346 measured 34 px after 29 at f345
+# V26: the green-cyan glow at f345-348 is the denoiser (VERIFIED, diag/tint_test3: OpenImageDenoise at 4 samples beside
+# the dark glossy pieces; denoiser off -> 0 green px, specular 0 -> 11 against 921). The pieces' specular goes to 0 once
+# their exit wipe is done.
+PIECE_SPEC_OFF = 340
+# V27: the seal's rim at 1.2 (v06: 2.5), going out as the cut's interior fills (f248-250), so rim + interior never
+# exceed the glare threshold for long (diag/seal_test: rim alone at 1.2 -> 2 px outside the mark; held at 1.2 under the
+# full interior -> 188; v06 877).
+RIM_B = [(199, 0.0), (247, 0.0), (248, 1.2), (250, 0.0), (360, 0.0)]
+
+
+def hair_exit_seg(f):
+    """V26: the exit hairline's segment (a, b) along T1 -> VR at frame f (None before the first key)."""
+    ks = HAIR_EXIT_SEG
+    if f < ks[0][0]:
+        return None
+    if f >= ks[-1][0]:
+        return ks[-1][1], ks[-1][2]
+    for (f0, a0, b0), (f1, a1, b1) in zip(ks, ks[1:]):
+        if f0 <= f <= f1:
+            u = (f - f0) / (f1 - f0)
+            return a0 + (a1 - a0) * u, b0 + (b1 - b0) * u
+
+
+def last_slide(f):
+    """V25: share of LAST_SLIDE still to travel at frame f (1 at the start, 0 at the join)."""
+    a, b, _px = LAST_SLIDE
+    u = min(1.0, max(0.0, (f - a) / (b - a)))
+    return 1.0 - (0.4 * u + 0.6 * u * u)
+
+
+def _cr_centripetal(pts, n=200):
+    """Dense samples of a centripetal Catmull-Rom curve through 2-D points (phantom end points by reflection).
+    Returns the samples and, for each knot, the index of its sample."""
+    P_ = [(2 * pts[0][0] - pts[1][0], 2 * pts[0][1] - pts[1][1])] + list(pts) + \
+         [(2 * pts[-1][0] - pts[-2][0], 2 * pts[-1][1] - pts[-2][1])]
+    out, knot_idx = [], [0]
+
+    def tj(ti, a, b):
+        return ti + max(1e-6, math.hypot(b[0] - a[0], b[1] - a[1])) ** 0.5
+    for i in range(1, len(P_) - 2):
+        p0, p1, p2, p3 = P_[i - 1], P_[i], P_[i + 1], P_[i + 2]
+        t0 = 0.0
+        t1 = tj(t0, p0, p1)
+        t2 = tj(t1, p1, p2)
+        t3 = tj(t2, p2, p3)
+        for k in range(n + 1):
+            if k == 0 and out:
+                continue
+            t = t1 + (t2 - t1) * k / n
+            def lerp(a, b, ta, tb):
+                w = (t - ta) / (tb - ta)
+                return (a[0] + (b[0] - a[0]) * w, a[1] + (b[1] - a[1]) * w)
+            a1, a2, a3 = lerp(p0, p1, t0, t1), lerp(p1, p2, t1, t2), lerp(p2, p3, t2, t3)
+            b1, b2 = lerp(a1, a2, t0, t2), lerp(a2, a3, t1, t3)
+            out.append(lerp(b1, b2, t1, t2))
+        knot_idx.append(len(out) - 1)
+    return out, knot_idx
+
+
+_TURN_CACHE = {}
+
+
+def strand_turn(f, yaw0, p_aim):
+    """V23 (a): the bundle's (yaw, pitch) in degrees at frame f, along STRAND_TURN_PATH."""
+    kn = [(fr, yaw0 if y is None else y, p_aim if p == "AIM" else p) for fr, y, p in STRAND_TURN_PATH]
+    if f <= kn[0][0]:
+        return kn[0][1], kn[0][2]
+    if f >= kn[-1][0]:
+        return kn[-1][1], kn[-1][2]
+    key = (round(yaw0, 6), round(p_aim, 6))
+    if key not in _TURN_CACHE:
+        pts, ki = _cr_centripetal([(y, p) for _f, y, p in kn])
+        cum = [0.0]
+        for a, b in zip(pts, pts[1:]):
+            cum.append(cum[-1] + math.hypot(b[0] - a[0], b[1] - a[1]))
+        ks = [(kn[0][0] - 10, 0.0)] + [(fr, cum[i]) for (fr, _y, _p), i in zip(kn, ki)] + [(kn[-1][0] + 10, cum[-1])]
+        _TURN_CACHE[key] = (pts, cum, ks)
+    pts, cum, ks = _TURN_CACHE[key]
+    s = IC.pchip(ks, f)
+    j = max(0, min(len(cum) - 2, next((i for i, c in enumerate(cum) if c >= s), len(cum) - 1) - 1))
+    w = (s - cum[j]) / max(cum[j + 1] - cum[j], 1e-9)
+    return pts[j][0] + (pts[j + 1][0] - pts[j][0]) * w, pts[j][1] + (pts[j + 1][1] - pts[j][1]) * w
+
+
+# ------------------------------------------------------------------ v08: V28-V31 of the v07 report
+# The Director, 2 Dec 2026, to "Build v08 with V28 (the crossing) first?": "Yes, build v08"
+# (stages/blocking/v08/V08_DESIGN.md). Read as the v07 report's section 7, V28 first, then V29-V31. D-32 (where the
+# end spark sits) and D-33 (what "farthest first" means) are unanswered, so both stay as built.
+# V28 (first): the crossing. The faces clear from f131 and dim from f135, so their solid share falls over ten frames,
+# not two (v07: FACE_CLEAR_A (137, 146) and the level held to f141, so 0.15 -> 0.02 over f140-142). The lines beyond
+# the mark's plane are revealed with them, from f128 (v07: f136-150); without that, the faces' early exit opens the
+# window on an unfilled depth (variant A: ENTRY-STEP 17.1 at f141 -> 142). Chosen from key-frame proofs, f128-156:
+# variant B (stages/blocking/v08/diag/xB, spliced into v07 as cB): FACE-OUT 0.026, ENTRY-STEP 7.86, FLOW 10.6.
+# The meeting point (V28 b) needed no change in the scene: the rise was in the measure (V08_DESIGN.md, VERIFIED).
+FACE_CLEAR_A = (131, 143)
+FACE_LEVEL_A = [(1, 0.0), (43, 0.0), (44, 0.8), (135, 0.8), (144, 0.0), (180, 0.0)]
+STRAND_FILL = (128, 142)
+# V29: every wall strand still lit when the push starts is scheduled (v07 scheduled only those on screen at f196; the
+# rest of the lit wall defaulted to the gather's first frame: -38 % of the light at f186).
+STRAND_GATHER_ALL = True
+# V29 (b): the report's "spread the wall's fade over f182-192" (t1 from f185), front-loaded so the light left falls by
+# a similar share each frame (blocking_a: STRAND_GATHER_SHAPE). The last bulk strands are long, bright diagonals (each
+# about a tenth of what is lit at f190), so the bulk's tail runs on to f194, between the last eight (proofs g1-g8 in
+# stages/blocking/v08/diag; g7 chosen: f185-193 lose 13-27 % a frame; f194 -38 %, inside V25's one-a-frame tail).
+# v07: STRAND_GATHER (186, 192), linear in count. The last eight (f189-196) and the lone gold strand are unchanged.
+STRAND_GATHER = (185, 194)
+STRAND_GATHER_SHAPE = 4.5
+# V30: the last spark flares, then fades (v07: held at 40 for f350-352, then black in one frame; both critics, twice).
+# It still ends by f352, so the 8 black frames at the end (PLAN-EXIT-BLACK) are kept.
+SPARK = [(1, 0.0), (12, 0.0), (13, 8.0), (15, 40.0), (24, 40.0), (30, 8.0), (36, 2.0), (40, 0.0), (348, 0.0), (349, 20.0),
+         (350, 60.0), (351, 24.0), (352, 8.0), (353, 0.0), (360, 0.0)]
+# V31: the letters go out in the reverse of their arrival (v07: all twelve together over f330-340; both critics, twice),
+# the way the pieces do (keystone first, pillars after). Each letter fades over LETTER_OUT_DUR frames; the first to go
+# is the last to arrive, at TYPE_EXIT[0], the first to arrive goes LETTER_OUT_SPREAD frames later, so the type is out by
+# TYPE_EXIT[1] as before (2.88 f between arrivals -> 1.0 f between exits).
+LETTER_OUT_SPREAD = 7.0
+LETTER_OUT_DUR = 3.0
+_letter_level_v07 = letter_level
+
+
+def letter_level(f, start):
+    """V31: as v07 until the exit; then each letter goes out at its own frame, in the reverse of arrival."""
+    if f < TYPE_EXIT[0]:
+        return _letter_level_v07(f, start)
+    m, s_ = letter_starts()
+    a0, a1 = min(m + s_), max(m + s_)
+    e0 = TYPE_EXIT[0] + (a1 - start) / max(a1 - a0, 1e-6) * LETTER_OUT_SPREAD
+    return 1.0 - smooth((f - e0) / LETTER_OUT_DUR)
+
+
+# ------------------------------------------------------------------ v09: V35 the burst (+ V33 the rims)
+# The Director, 2 Dec 2026, with a frame of v08 at 0:05 (f120): "i need you to work on the busting forth of the color
+# bars. streamline it, let it look clean and more professional. this will be the last round of iteration before we add
+# sound to it. take your time and do a good job" (stages/blocking/v09/V09_DESIGN.md). The strands' lines (b, fin), the
+# turn, the wall, the gather and everything after are unchanged; only how the burst shows them changes.
+# In v08 (MEASURED on v08 by the v09 checks): strands lay over 49 % of the face by f127, ran 15-75 % of the way from the
+# M's outline to the frame's edge over f116-127, mixed red and orange at neighbouring angles (hue steps back 15 deg),
+# had their cores clipped (R 255), and the white rims crossed the full fan to f143 (1,310 near-white px).
+# V35 (a) each strand's burst starts where its ray leaves the M's outline (no strand over the face) and runs out to
+# (1 + G) times that distance (beyond the frame's edge) with the 10-frame ease-out; (b) colour by the ray's angle,
+# u = (1 + cos theta) / 2 (red to the left, orange to the right, the gradient's middle straight down; also the wall's
+# order); (c) born by angle: a front sweeps both ways from the gold first strand (its own ray from the outline now,
+# alone f104-108), ease-out, f108-126, both sides finishing together; (d) one weight: 1.2-1.7 px (v08 1.0-2.2);
+# (e) light: strands closer than 0.5 deg to a kept one are left out of the burst and arrive during the crossing
+# (f132-146, interleaved), each strand's light is scaled down where its neighbours crowd (1.5 deg kernel), and the
+# burst's exposure is set so the cores sit at the brand colours (red 0.5, orange up to 0.7 of v08's), handing back to
+# v08's level as the faces clear (f128-142); a soft root over the first 6 % beyond the outline.
+# Chosen from key-frame proofs b1-b5 and lv0.35/lv0.5/s0.5/s0.8 (stages/blocking/v09/diag).
+# Render 2 (2 Dec 2026): render 1's soft root (15 %) left the red rays' roots under luma 40 for 1-2 px beyond the
+# outline, so 30 % of the outside light at f124 did not touch the M (PLAN-EMANATE-ROOT 0.70; v08 1.0; diag/root_gap.py).
+# Proof r1 (soft 6 %) 0.97, r2 (15 % with a 0.4 floor) 0.97; no bright band at the outline in either (diag/r1, r2).
+STRAND_BURST_EDGE = {"G": 5.0, "colour": "angle", "hair_edge": True, "soft": 0.06,
+                     "density": {"sigma": 1.5, "p": 1.0, "min_sep": 0.5, "refill": (132, 146)},
+                     "level": {"all": 0.5, "4": 0.55, "5": 0.6, "6": 0.65, "7": 0.7},
+                     "open": [(1, 0.0), (128, 0.0), (142, 1.0), (360, 1.0)]}
+STRAND_BURST_SWEEP = (108, 126, None)
+STRAND_EMA_PX = (1.2, 1.7)
+# V33 (v08 report): the white rims go out with the faces (v08: held to f141, out f146), so they no longer cross the
+# full fan. Render 1 faded them f135-143 with the faces' LEVEL, but the faces also clear (FACE_CLEAR_A), so they read
+# gone by f138 while the rims were still at half: 470 near-white px at f139 (PLAN-RIM-OUT). Render 2: the rims follow
+# the faces' visible fade, (1 - clear) * level, as emission (^2.2), one frame behind (edges leave last, T-EDIT-04).
+# Proofs r1, r2: PLAN-RIM-OUT 1.
+RIM_A = [(1, 0.0), (100, 0.0), (106, 1.0), (132, 1.0), (134, 0.84), (136, 0.52), (138, 0.16), (140, 0.016), (141, 0.0),
+         (180, 0.0)]
+
+
+def summary():
+    m, s = letter_starts()
+    return {"speed_a": SPEED_A, "cut": CUT, "resolve": RESOLVE, "d0_pull": D0_PULL, "letters_micaf": m,
+            "letters_studios": s, "type_complete": s[-1] + LETTER_DUR, "hits": HITS,
+            "tear": {"upper": TEAR_U, "lower": TEAR_L, "exit": EXIT_CLOSE}, "shred_t0": SHRED_T0,
+            "bar_thin": BAR_THIN, "last_bar_d": LAST_BAR_D, "bridge_thin": BRIDGE_THIN, "fill": FILL,
+            "beams": BEAMS, "beam_dur": BEAM_DUR, "beam_dist": BEAM_DIST,
+            "v04": {"v0_b": V0_B, "face_sweep_a": FACE_SWEEP_A, "rim_px": RIM_PX, "bar_tiers": [BAR_THIN, BAR_MID,
+                    BAR_LAST0, BAR_N_LAST, BAR_N_MID], "bar_w": BAR_W, "exit_sweep": EXIT_SWEEP,
+                    "exit_close": EXIT_CLOSE, "glint": [GLINT_LEN, GLINT_W]},
+            "v05": {"shred_on": SHRED_ON, "face_level_a": FACE_LEVEL_A, "iris_a": IRIS_A, "letter_dur": LETTER_DUR,
+                    "studios_with": STUDIOS_WITH, "type_exit": TYPE_EXIT, "glint_u": GLINT_U, "glint_l": GLINT_L,
+                    "glint_in": GLINT_IN, "bar_mid": BAR_MID, "bar_last0": BAR_LAST0,
+                    "v13": {"cut": CUT, "strand_dir": STRAND_DIR, "roll": STRAND_ROLL, "push": STRAND_PUSH,
+                            "gather": STRAND_GATHER, "hair_t0": STRAND_HAIR_T0, "open": [STRAND_OPEN0, STRAND_OPEN_STEP,
+                            STRAND_OPEN_DUR, STRAND_GROUPS], "last_bar_t0": LAST_BAR_T0, "vis": STRAND_VIS}},
+            "v06": {"resolve": RESOLVE, "face_level_a": FACE_LEVEL_A, "rim_a": RIM_A, "spark_exit_scale": SPARK_EXIT_SCALE,
+                    "glint_peak": GLINT_PEAK, "v22": {"emanate": STRAND_EMANATE, "spin": STRAND_SPIN,
+                    "grow": STRAND_GROW, "t0": STRAND_EMA_T0, "open": [STRAND_OPEN0, STRAND_OPEN_STEP],
+                    "fill": STRAND_FILL, "spread": STRAND_SPREAD, "wall_r": STRAND_WALL_R,
+                    "gold": STRAND_EMA_GOLD, "near": STRAND_NEAR,
+                    "px": STRAND_EMA_PX, "reach": STRAND_REACH, "wall_fan": STRAND_WALL_FAN}},
+            "v07": {"turn_path": STRAND_TURN_PATH, "pulse": [PULSE_LAMBDA, PULSE_A], "roll": STRAND_ROLL,
+                    "gather": STRAND_GATHER, "last_n_t1": [STRAND_LAST_N, STRAND_LAST_T1], "last_slide": LAST_SLIDE,
+                    "hair_exit_seg": HAIR_EXIT_SEG, "piece_spec_off": PIECE_SPEC_OFF, "rim_b": RIM_B},
+            "v09": {"burst_edge": STRAND_BURST_EDGE, "burst_sweep": STRAND_BURST_SWEEP, "ema_px": STRAND_EMA_PX,
+                    "rim_a": RIM_A}}

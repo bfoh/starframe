@@ -1,0 +1,42 @@
+{
+ "src": "blocking_B_v03.mp4",
+ "fps": 24.0,
+ "frames": 360,
+ "title": "MICAF ident 01 - Direction B 'The gradient opens' - blocking motion test v03",
+ "strips": [
+  "review/strips/strip_01.png",
+  "review/strips/strip_02.png",
+  "review/strips/strip_03.png",
+  "review/strips/strip_04.png"
+ ],
+ "onion_frames": [
+  1,
+  41,
+  81,
+  121,
+  161,
+  200,
+  240,
+  280,
+  320,
+  360
+ ],
+ "cuts": [
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110
+ ],
+ "qc": [
+  "qc/media.json",
+  "qc/video_motion.json"
+ ],
+ "compare": "../B_v02/blocking_B_v02.mp4"
+}

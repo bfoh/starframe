@@ -1,0 +1,67 @@
+{
+ "probe": {
+  "path": "sound/blocking_v14_sound_A.mp4",
+  "via": "ffmpeg -i (ffprobe missing)",
+  "duration_s": 19.5,
+  "video_codec": "h264",
+  "pix_fmt": "yuv420p",
+  "width": 320,
+  "height": 180,
+  "fps": 24.0,
+  "has_audio": true,
+  "audio_codec": "aac",
+  "sample_rate": 48000,
+  "channels": "stereo",
+  "decoded_frames": 468,
+  "decode_errors": []
+ },
+ "detect": {
+  "black": [
+   {
+    "start": 0.0,
+    "end": 0.666667,
+    "dur": 0.666667
+   },
+   {
+    "start": 12.416667,
+    "end": 12.625,
+    "dur": 0.208333
+   },
+   {
+    "start": 12.875,
+    "end": 13.083333,
+    "dur": 0.208333
+   },
+   {
+    "start": 18.541667,
+    "end": 19.458333,
+    "dur": 0.916667
+   }
+  ],
+  "freeze": [
+   {
+    "start": 0.0,
+    "end": 0.583333
+   },
+   {
+    "start": 15.875,
+    "end": 16.416667
+   },
+   {
+    "start": 17.708333,
+    "end": 18.291667
+   }
+  ],
+  "silence": [
+   {
+    "start": 0.0,
+    "end": 0.503333
+   }
+  ],
+  "loudness": {
+   "integrated_lufs": -23.0,
+   "lra_lu": 6.4,
+   "true_peak_dbfs": -6.2
+  }
+ }
+}

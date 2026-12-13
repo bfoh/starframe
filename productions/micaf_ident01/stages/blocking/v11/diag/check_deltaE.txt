@@ -1,0 +1,16 @@
+render 1 f166: 27 strands; share of the total colour change reached by each tenth of the width: [0.01, 0.09, 0.21, 0.41, 0.49, 0.54, 0.59, 0.67, 0.86, 1.0]; left half 0.49, right half 0.51
+render 1 f188: 27 strands; share of the total colour change reached by each tenth of the width: [0.01, 0.17, 0.26, 0.36, 0.49, 0.55, 0.65, 0.81, 0.93, 1.0]; left half 0.49, right half 0.51
+    strand RGB at peaks, every 3rd: [(28, [197, 33, 32]), (59, [196, 43, 33]), (90, [217, 57, 39]), (121, [213, 63, 39]), (153, [203, 68, 37]), (194, [187, 71, 35]), (225, [227, 97, 46]), (256, [196, 91, 40]), (288, [216, 111, 49])]
+    OKLab L by strand: [0.531, 0.554, 0.474, 0.537, 0.576, 0.551, 0.586, 0.55, 0.547, 0.585, 0.52, 0.595, 0.573, 0.536, 0.512, 0.551, 0.547, 0.568, 0.649, 0.616, 0.669, 0.593, 0.648, 0.61, 0.654, 0.608, 0.637]
+render 1 f223: 23 strands; share of the total colour change reached by each tenth of the width: [0.09, 0.18, 0.26, 0.39, 0.5, 0.56, 0.63, 0.73, 0.9, 1.0]; left half 0.50, right half 0.50
+render 2 f166: 28 strands; share of the total colour change reached by each tenth of the width: [0.08, 0.16, 0.27, 0.45, 0.53, 0.57, 0.63, 0.69, 0.87, 1.0]; left half 0.53, right half 0.47
+render 2 f188: 29 strands; share of the total colour change reached by each tenth of the width: [0.05, 0.21, 0.3, 0.39, 0.52, 0.58, 0.67, 0.82, 0.94, 1.0]; left half 0.52, right half 0.48
+    strand RGB at peaks, every 3rd: [(7, [194, 27, 31]), (38, [209, 49, 36]), (69, [217, 65, 40]), (101, [202, 69, 37]), (132, [184, 70, 34]), (163, [187, 78, 36]), (204, [186, 85, 37]), (235, [212, 104, 45]), (267, [221, 115, 51]), (298, [195, 105, 45])]
+    OKLab L by strand: [0.522, 0.507, 0.54, 0.565, 0.486, 0.553, 0.594, 0.571, 0.61, 0.573, 0.57, 0.612, 0.544, 0.621, 0.6, 0.56, 0.535, 0.575, 0.569, 0.589, 0.672, 0.637, 0.69, 0.612, 0.667, 0.623, 0.663, 0.614, 0.64]
+render 2 f223: 23 strands; share of the total colour change reached by each tenth of the width: [0.1, 0.2, 0.27, 0.41, 0.52, 0.58, 0.64, 0.74, 0.9, 1.0]; left half 0.52, right half 0.48
+the stops (sRGB hex), OKLab dE between neighbours, and dE per unit of width as placed in render 1 and 2
+   #C31A21 -> #E62226: dE 0.0742 (dL +0.069); per width r1 1.613, r2 2.854
+   #E62226 -> #EE4A2D: dE 0.0538 (dL +0.045); per width r1 0.144, r2 0.265
+   #EE4A2D -> #F25F30: dE 0.0381 (dL +0.031); per width r1 0.189, r2 0.197
+   #F25F30 -> #F77635: dE 0.0475 (dL +0.039); per width r1 0.234, r2 0.178
+   #F77635 -> #FE8F40: dE 0.0561 (dL +0.049); per width r1 0.318, r2 0.181

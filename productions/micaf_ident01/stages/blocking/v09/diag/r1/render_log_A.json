@@ -1,0 +1,171 @@
+{
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   320,
+   180
+  ],
+  "samples": 4,
+  "bounces": [
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "denoise": true,
+  "blur": false,
+  "clay": true,
+  "volume_step": 4.0,
+  "stage": "blocking",
+  "blender": "3.6.23",
+  "overrides": {
+   "dither_intensity": "0: dither put 1/255 on 40 % of the black frames (v01 f1, f360)",
+   "material_override": "None: the light is the subject (emissive cuts, blades); clay renders black",
+   "view_transform": "Standard + Fog Glow 1.02 (brand-exact emission, as the identity check)",
+   "transparent_max_bounces": 32
+  }
+ },
+ "blender": "3.6.23",
+ "machine": "i386",
+ "load_start": [
+  11.50830078125,
+  12.7578125,
+  15.84765625
+ ],
+ "frames": [
+  {
+   "frame": 116,
+   "seconds": 7.535
+  },
+  {
+   "frame": 117,
+   "seconds": 3.465
+  },
+  {
+   "frame": 118,
+   "seconds": 2.542
+  },
+  {
+   "frame": 119,
+   "seconds": 2.653
+  },
+  {
+   "frame": 120,
+   "seconds": 2.577
+  },
+  {
+   "frame": 121,
+   "seconds": 2.758
+  },
+  {
+   "frame": 122,
+   "seconds": 2.626
+  },
+  {
+   "frame": 123,
+   "seconds": 2.717
+  },
+  {
+   "frame": 124,
+   "seconds": 2.98
+  },
+  {
+   "frame": 125,
+   "seconds": 2.565
+  },
+  {
+   "frame": 126,
+   "seconds": 2.929
+  },
+  {
+   "frame": 127,
+   "seconds": 2.736
+  },
+  {
+   "frame": 128,
+   "seconds": 2.772
+  },
+  {
+   "frame": 129,
+   "seconds": 2.748
+  },
+  {
+   "frame": 130,
+   "seconds": 2.813
+  },
+  {
+   "frame": 131,
+   "seconds": 2.774
+  },
+  {
+   "frame": 132,
+   "seconds": 2.825
+  },
+  {
+   "frame": 133,
+   "seconds": 2.957
+  },
+  {
+   "frame": 134,
+   "seconds": 3.011
+  },
+  {
+   "frame": 135,
+   "seconds": 3.096
+  },
+  {
+   "frame": 136,
+   "seconds": 3.48
+  },
+  {
+   "frame": 137,
+   "seconds": 3.317
+  },
+  {
+   "frame": 138,
+   "seconds": 3.411
+  },
+  {
+   "frame": 139,
+   "seconds": 3.739
+  },
+  {
+   "frame": 140,
+   "seconds": 4.03
+  },
+  {
+   "frame": 141,
+   "seconds": 3.922
+  },
+  {
+   "frame": 142,
+   "seconds": 4.077
+  },
+  {
+   "frame": 143,
+   "seconds": 3.783
+  },
+  {
+   "frame": 144,
+   "seconds": 3.66
+  },
+  {
+   "frame": 145,
+   "seconds": 3.569
+  },
+  {
+   "frame": 146,
+   "seconds": 3.361
+  }
+ ],
+ "stopped": null,
+ "total_seconds": 101.57,
+ "load_end": [
+  21.52392578125,
+  17.6689453125,
+  17.5546875
+ ],
+ "median_s_per_frame": 2.98,
+ "first_frame_s": 7.535
+}

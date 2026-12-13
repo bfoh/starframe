@@ -1,0 +1,35 @@
+{
+ "tau_hairline": {
+  "NF_01": 3.07,
+  "v05_frame": 104
+ },
+ "act_s": {
+  "NF_01_beats_1_6": 9.43,
+  "v05": 3.96
+ },
+ "v05_after_crossing": {
+  "luma_max": 76.4,
+  "luma_range": [
+   4.6,
+   76.4
+  ],
+  "lit_range": [
+   0.022,
+   0.659
+  ]
+ },
+ "NF_01_wall_9.7_11.4": {
+  "luma_range": [
+   37.5,
+   85.1
+  ],
+  "lit_range": [
+   0.304,
+   0.753
+  ]
+ },
+ "v05_turn_rate_deg_s": {
+  "peak": 102.0,
+  "last_0.25_s": 2.3
+ }
+}

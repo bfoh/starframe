@@ -1,0 +1,115 @@
+{
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   320,
+   180
+  ],
+  "samples": 4,
+  "bounces": [
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "denoise": true,
+  "blur": false,
+  "clay": true,
+  "volume_step": 4.0,
+  "stage": "blocking",
+  "blender": "3.6.23",
+  "comb_clean": {
+   "frames": [
+    104,
+    306
+   ],
+   "samples": 64,
+   "denoise": false,
+   "other_frames": [
+    4,
+    true
+   ]
+  },
+  "overrides": {
+   "dither_intensity": "0: dither put 1/255 on 40 % of the black frames (v01 f1, f360)",
+   "material_override": "None: the light is the subject (emissive cuts, blades); clay renders black",
+   "view_transform": "Standard + Fog Glow 1.02 (brand-exact emission, as the identity check)",
+   "transparent_max_bounces": 32
+  }
+ },
+ "blender": "3.6.23",
+ "machine": "i386",
+ "load_start": [
+  16.54833984375,
+  19.7431640625,
+  17.85009765625
+ ],
+ "frames": [
+  {
+   "frame": 307,
+   "seconds": 0.463
+  },
+  {
+   "frame": 308,
+   "seconds": 0.407
+  },
+  {
+   "frame": 309,
+   "seconds": 0.401
+  },
+  {
+   "frame": 310,
+   "seconds": 0.413
+  },
+  {
+   "frame": 311,
+   "seconds": 0.411
+  },
+  {
+   "frame": 312,
+   "seconds": 0.413
+  },
+  {
+   "frame": 313,
+   "seconds": 0.421
+  },
+  {
+   "frame": 314,
+   "seconds": 0.431
+  },
+  {
+   "frame": 315,
+   "seconds": 0.438
+  },
+  {
+   "frame": 316,
+   "seconds": 0.441
+  },
+  {
+   "frame": 317,
+   "seconds": 0.447
+  },
+  {
+   "frame": 318,
+   "seconds": 0.42
+  },
+  {
+   "frame": 319,
+   "seconds": 0.425
+  },
+  {
+   "frame": 320,
+   "seconds": 0.424
+  }
+ ],
+ "stopped": null,
+ "total_seconds": 6.01,
+ "load_end": [
+  15.94384765625,
+  19.564453125,
+  17.7978515625
+ ],
+ "median_s_per_frame": 0.424,
+ "first_frame_s": 0.463
+}

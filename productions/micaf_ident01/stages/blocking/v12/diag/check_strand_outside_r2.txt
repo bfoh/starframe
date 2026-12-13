@@ -1,0 +1,11 @@
+v12 render 2 (r2b_join) vs the same frames without the strand (SF_PLAN_SET LAST_STRAND false, no_strand_r2)
+f280: strand adds 843 px; outside the keystone (+2 px): 87 px, largest luma there 34
+f281: strand adds 669 px; outside the keystone (+2 px): 60 px, largest luma there 27
+f282: strand adds 749 px; outside the keystone (+2 px): 124 px, largest luma there 26
+f283: strand adds 181 px; outside the keystone (+2 px): 4 px, largest luma there 25
+f284: strand adds 86 px; outside the keystone (+2 px): 0 px, largest luma there 0
+f285: strand adds 57 px; outside the keystone (+2 px): 0 px, largest luma there 0
+f286: strand adds 30 px; outside the keystone (+2 px): 0 px, largest luma there 0
+f287: strand adds 15 px; outside the keystone (+2 px): 0 px, largest luma there 0
+f288: strand adds 20 px; outside the keystone (+2 px): 0 px, largest luma there 0
+f290: strand adds 9 px; outside the keystone (+2 px): 0 px, largest luma there 0

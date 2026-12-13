@@ -1,0 +1,540 @@
+{
+ "title": "MICAF blocking: plan metrics",
+ "subject": "stages/blocking/v14",
+ "created": "2026-12-03T21:58:03",
+ "passed": false,
+ "checks": [
+  {
+   "id": "PLAN-WHITE-SHARE",
+   "value": 0.029,
+   "op": "<=",
+   "threshold": 0.6,
+   "passed": true,
+   "severity": "fail",
+   "why": "worst frame f323",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-BLACK-FIRST",
+   "value": 0,
+   "op": "==",
+   "threshold": 0,
+   "passed": true,
+   "severity": "fail",
+   "why": "largest code value on f1",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-BLACK-LAST",
+   "value": 0,
+   "op": "==",
+   "threshold": 0,
+   "passed": true,
+   "severity": "fail",
+   "why": "largest code value on f468",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-JOIN-LUMA",
+   "value": 0.33,
+   "op": "<=",
+   "threshold": 15,
+   "passed": true,
+   "severity": "fail",
+   "why": "mean luma f306 5.3 -> f307 5.0",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-READABLE",
+   "value": 72,
+   "op": ">=",
+   "threshold": 31,
+   "passed": true,
+   "severity": "fail",
+   "why": "longest run f73-f144 (3.00 s)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-NEARCLIP",
+   "value": 2.5378,
+   "op": ">",
+   "threshold": 0.005,
+   "passed": true,
+   "severity": "fail",
+   "why": "closest at f306 (clip_start 0.005 m)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-PIVOT-DRIFT-A",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.002,
+   "passed": true,
+   "severity": "fail",
+   "why": "Focus screen drift, frame widths",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-PIVOT-DRIFT-B",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.002,
+   "passed": true,
+   "severity": "fail",
+   "why": "T1 screen drift, frame widths",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-JOIN-FLAT",
+   "value": 0,
+   "op": "<=",
+   "threshold": 2,
+   "passed": true,
+   "severity": "fail",
+   "why": "flat colour-card frames []; near-black flat frames (one bar or black, not counted) []",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-TEAR-MAXSTEP",
+   "value": 0.41,
+   "op": "<=",
+   "threshold": 0.6,
+   "passed": true,
+   "severity": "fail",
+   "why": "largest step at f25->f26; bright px f24-31 [181, 181, 488, 712, 831, 844, 886, 929]",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-ENTRY-STEP",
+   "value": 1.81,
+   "op": "<=",
+   "threshold": 8,
+   "passed": true,
+   "severity": "fail",
+   "why": "largest step f147->f148: 18.4 -> 20.3 (PROPOSAL limit)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-SPECTRUM-COVER",
+   "value": 0.239,
+   "op": ">=",
+   "threshold": 0.5,
+   "passed": false,
+   "severity": "fail",
+   "why": "lit share (luma > 40) f148-158: min 0.20, max 0.25 (PROPOSAL limit)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-JOIN-BAR",
+   "value": 0.017,
+   "op": "<=",
+   "threshold": 0.35,
+   "passed": true,
+   "severity": "fail",
+   "why": "lit share at f306 (must also be > 0: yes) (PROPOSAL limit)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-JOIN-MATCH",
+   "value": 0.876,
+   "op": ">=",
+   "threshold": 0.6,
+   "passed": true,
+   "severity": "fail",
+   "why": "IoU of the lit masks f306/f307 (PROPOSAL limit)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-NOTCH-CENTROID",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.002,
+   "passed": true,
+   "severity": "fail",
+   "why": "screen drift of the notch centroid f1-146, frame widths (centroid x -0.0149, z 1.3452 m)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-FILL-GAP",
+   "value": 12,
+   "op": ">=",
+   "threshold": 8,
+   "passed": true,
+   "severity": "fail",
+   "why": "95 % filled: {'RedPillar': 341, 'OrangePillar': 343, 'Bridge': 355} (keystone last)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-KEY-CAM",
+   "value": 0.98,
+   "op": ">=",
+   "threshold": 0.97,
+   "passed": true,
+   "severity": "fail",
+   "why": "camera B progress at f348, when the keystone's sweep starts",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-SEAL",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "fail",
+   "why": "keystone light f352 1.30 -> seat f355 0.00",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-SAFE-B",
+   "value": 0,
+   "op": "==",
+   "threshold": 0,
+   "passed": true,
+   "severity": "fail",
+   "why": "frames f334-f355 with part of the mark outside the 2.39:1 picture: []",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-STRIKE-GAP",
+   "value": 7,
+   "op": "<=",
+   "threshold": 8,
+   "passed": true,
+   "severity": "fail",
+   "why": "HIT 1 f25, HIT 2 f32 (rule 6..8 f)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-SHRED-INSIDE",
+   "value": 1.0,
+   "op": ">=",
+   "threshold": 0.99,
+   "passed": true,
+   "severity": "fail",
+   "why": "340 strands; corners inside the mark's outline",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-CUT-LEAD",
+   "value": 0,
+   "op": "==",
+   "threshold": 0,
+   "passed": true,
+   "severity": "fail",
+   "why": "frames f100-107 (of 8 with the cut's edge in frame) whose edge band median luma < the 95th percentile outside the cut: [] (v10: window ends at f107; from f108 the rims hand their light to the gold strand, RIM_A, and the M stripes)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-BAR-GREY",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.05,
+   "passed": true,
+   "severity": "fail",
+   "why": "largest dim-grey share of lit px f148-305 (sat < 0.25, luma 40-170) at fNone",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-CUT-ORDER",
+   "value": 2,
+   "op": ">=",
+   "threshold": 0,
+   "passed": true,
+   "severity": "fail",
+   "why": "shot B's cut first lit f357; keystone seated (95 %) f355",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-CUT-GREY-B",
+   "value": 0,
+   "op": "<=",
+   "threshold": 2,
+   "passed": true,
+   "severity": "fail",
+   "why": "frames f344-364 where the cut reads as a grey plane: []",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-EXIT-ONE",
+   "value": 1,
+   "op": "<=",
+   "threshold": 1,
+   "passed": true,
+   "severity": "fail",
+   "why": "lit components (luma > 60) f451-468: [(451, 1), (452, 1), (453, 1), (454, 1), (455, 1), (456, 1), (457, 1), (458, 1), (459, 1), (460, 1)]",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-EXIT-T1",
+   "value": 0.6,
+   "op": "<=",
+   "threshold": 3.0,
+   "passed": true,
+   "severity": "fail",
+   "why": "last lit frame f460: lit centroid (141.4, 87.7) px vs T1 (141.8, 88.1)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-EXIT-BLACK",
+   "value": 8,
+   "op": ">=",
+   "threshold": 8,
+   "passed": true,
+   "severity": "fail",
+   "why": "black frames (max code <= 2) at the end: f461-f468",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-CAMB-START",
+   "value": 0.196,
+   "op": ">=",
+   "threshold": 0.1,
+   "passed": true,
+   "severity": "fail",
+   "why": "camera B progress at f319 (12 f after the cut)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-FACE-SAT",
+   "value": 4,
+   "op": "==",
+   "threshold": 0,
+   "passed": false,
+   "severity": "fail",
+   "why": "frames f44-80 / f438-451 whose block pixels (value >= 40) have median saturation < 0.6: [(44, 0.35), (45, 0.42), (46, 0.59), (446, 0.12)]",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-GLINT-SEEN",
+   "value": 24,
+   "op": ">=",
+   "threshold": 12,
+   "passed": true,
+   "severity": "fail",
+   "why": "frames f391-426 with >= 60 px changed by > 20 levels vs f387: [394, 395, 396, 397, 398, 399]...",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-CUT-GREY-A",
+   "value": 2,
+   "op": "<=",
+   "threshold": 1,
+   "passed": false,
+   "severity": "fail",
+   "why": "frames f98-112 whose cut interior has >= 100 neutral px (sat < 0.25) at median luma 40-200: [(105, 196, 165), (106, 170, 109)]",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-EXIT-EVENTS",
+   "value": 4,
+   "op": ">=",
+   "threshold": 4,
+   "passed": true,
+   "severity": "fail",
+   "why": "shortest exit event: hairline back; all (frames): {'Bridge wipe': 5, 'pillar wipe': 7, 'type out': 10, 'lower cut out': 5, 'upper cut closes': 5, 'hairline back': 4, 'last spark': 4}",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-EXIT-SPARK",
+   "value": 3,
+   "op": ">=",
+   "threshold": 2,
+   "passed": true,
+   "severity": "fail",
+   "why": "frames from f458 (hairline gone) with the last spark >= 6 px at luma >= 200: [(458, 24), (459, 22), (460, 12)]",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-LONE-BAR",
+   "value": 8,
+   "op": ">=",
+   "threshold": 4,
+   "passed": true,
+   "severity": "fail",
+   "why": "frames f296-306 with exactly one bar (components after a 1 px dilation): [299, 300, 301, 302, 303, 304, 305, 306]",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-GLINT-SPILL",
+   "value": 195,
+   "op": "<=",
+   "threshold": 30,
+   "passed": false,
+   "severity": "fail",
+   "why": "largest count of px changed by > 20 outside the block's box, f391-426, at f398; frames over 30: [(395, 76), (396, 117), (397, 163), (398, 195), (399, 182), (400, 107), (401, 47), (422, 37)]",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-BAR-RED-SAT",
+   "value": 0.844,
+   "op": ">=",
+   "threshold": 0.8,
+   "passed": true,
+   "severity": "fail",
+   "why": "median saturation of red-hued lit px (hue < 20 deg), f150-281: [(150, 0.857), (151, 0.859), (152, 0.859), (153, 0.859), (154, 0.857), (155, 0.857), (156, 0.855), (157, 0.854), (158, 0.853), (159, 0.853), (160, 0.852), (161, 0.851), (162, 0.851), (163, 0.85), (164, 0.85), (165, 0.85), (166, 0.85), (167, 0.851), (168, 0.851), (169, 0.851), (170, 0.851), (171, 0.852), (172, 0.852), (173, 0.853), (174, 0.853), (175, 0.853), (176, 0.853), (177, 0.854), (178, 0.855), (179, 0.855), (180, 0.855), (181, 0.855), (182, 0.855), (183, 0.856), (184, 0.857), (185, 0.855), (186, 0.856), (187, 0.856), (188, 0.856), (189, 0.857), (190, 0.857), (191, 0.857), (192, 0.858), (193, 0.858), (194, 0.858), (195, 0.858), (196, 0.859), (197, 0.86), (198, 0.86), (199, 0.862), (200, 0.864), (201, 0.867), (202, 0.873), (203, 0.879), (204, 0.885), (205, 0.891), (206, 0.895), (207, 0.898), (208, 0.899), (209, 0.899), (210, 0.891), (211, 0.887), (212, 0.885), (213, 0.887), (214, 0.89), (215, 0.892), (216, 0.895), (217, 0.898), (218, 0.898), (219, 0.899), (220, 0.9), (221, 0.901), (222, 0.9), (223, 0.901), (224, 0.901), (225, 0.9), (226, 0.9), (227, 0.9), (228, 0.898), (229, 0.897), (230, 0.893), (231, 0.89), (232, 0.885), (233, 0.879), (234, 0.873), (235, 0.867), (236, 0.864), (237, 0.861), (238, 0.861), (239, 0.861), (240, 0.86), (241, 0.86), (242, 0.86), (243, 0.861), (244, 0.862), (245, 0.862), (246, 0.862), (247, 0.862), (248, 0.861), (249, 0.862), (250, 0.861), (251, 0.86), (252, 0.86), (253, 0.861), (254, 0.86), (255, 0.859), (256, 0.858), (257, 0.858), (258, 0.857), (259, 0.857), (260, 0.857), (261, 0.856), (262, 0.856), (263, 0.856), (264, 0.856), (265, 0.855), (266, 0.854), (267, 0.853), (268, 0.853), (269, 0.853), (270, 0.852), (271, 0.852), (272, 0.851), (273, 0.85), (274, 0.85), (275, 0.849), (276, 0.847), (277, 0.847), (278, 0.847), (279, 0.846), (280, 0.845), (281, 0.844)]",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-COMB-ANGLE",
+   "value": 0.035,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "fail",
+   "why": "largest |median strand angle - planned angle| (deg; each strand fitted by its principal axis; the plan 54.97 deg plus the v11 roll), wall frames f142-282, at f184; (frame, median angle, strands, planned): [(142, 54.953, 10, 54.965), (148, 54.956, 16, 54.965), (154, 55.314, 19, 55.323), (160, 60.629, 20, 60.636), (166, 68.526, 18, 68.531), (172, 76.427, 17, 76.434), (178, 84.321, 15, 84.329), (184, 89.608, 15, 89.643), (190, 90.002, 14, 90.0), (250, 89.967, 7, 89.971), (256, 86.767, 7, 86.769), (262, 79.069, 8, 79.068), (268, 71.15, 12, 71.166), (274, 63.261, 14, 63.263), (280, 56.346, 19, 56.346)]; the structure tensor reads (frame, angle, coherence) [(142, 55.74, 0.993), (148, 55.81, 0.996), (154, 56.15, 0.994), (160, 61.68, 0.994), (166, 69.63, 0.995), (172, 77.35, 0.996), (178, 84.77, 0.996), (184, 89.66, 0.996), (190, 89.98, 0.994), (250, 89.98, 0.994), (256, 87.02, 0.995), (262, 79.83, 0.995), (268, 72.24, 0.995), (274, 64.37, 0.995), (280, 57.2, 0.994)], biased by about +1.1 deg at this angle (AMENDED after the v10 run, diag/angle_test.txt; PROPOSAL limit)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-COMB-EVEN",
+   "value": 0.846,
+   "op": "<=",
+   "threshold": 0.08,
+   "passed": false,
+   "severity": "fail",
+   "why": "largest coefficient of variation of the spacing between neighbouring strands (peaks of the luma profile across the strands, 0.25-px bins), f142-282, at f272; measured mean spacing vs plan within 21.8 %; (frame, CV, mean px, plan px): [(142, 0.033, 8.75, np.float64(8.72)), (148, 0.022, 9.11, np.float64(9.07)), (154, 0.018, 9.42, np.float64(9.4)), (160, 0.025, 9.72, np.float64(9.7)), (166, 0.502, 11.03, np.float64(9.95)), (172, 0.334, 10.84, np.float64(10.15)), (178, 0.017, 10.28, np.float64(10.29)), (184, 0.02, 10.37, np.float64(10.36)), (190, 0.047, 10.41, np.float64(10.41)), (250, 0.042, 10.72, np.float64(10.73)), (256, 0.016, 10.74, np.float64(10.74)), (262, 0.018, 10.74, np.float64(10.76)), (268, 0.677, 12.51, np.float64(10.78)), (274, 0.186, 11.21, np.float64(10.8)), (280, 0.019, 10.86, np.float64(10.82))] (PROPOSAL limit)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-COMB-ONLINE",
+   "value": 1.0,
+   "op": ">=",
+   "threshold": 0.97,
+   "passed": true,
+   "severity": "fail",
+   "why": "smallest share of lit px (luma > 40) within half a strand's width + 1.5 px of a planned strand's centre, f142-296 (AMENDED before render 5: from the frame every band has narrowed), at f142: [(142, 1.0), (150, 1.0), (158, 1.0), (166, 1.0), (174, 1.0), (182, 1.0), (190, 1.0), (198, 1.0), (206, 1.0), (214, 1.0), (222, 1.0), (230, 1.0), (238, 1.0), (246, 1.0), (254, 1.0), (262, 1.0), (270, 1.0), (278, 1.0), (286, 1.0), (294, 1.0)] (PROPOSAL limit)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-COMB-SEAM",
+   "value": 0.0353,
+   "op": "<=",
+   "threshold": 0.03,
+   "passed": false,
+   "severity": "fail",
+   "why": "largest share of lit px off every planned strand within 2 px of the M's outline, counting only bands already narrowed into their strand, f116-134, at f116; (frame, share, px): [(116, 0.0353, 85), (118, 0.0, 93), (120, 0.0, 344), (122, 0.0, 692), (124, 0.0, 694), (126, 0.0, 857), (128, 0.0, 1035), (130, 0.0, 1220), (132, 0.0, 1413), (134, 0.0, 1444)] (PROPOSAL limit)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-GOLD-TRACE",
+   "value": 0.984,
+   "op": ">=",
+   "threshold": 0.95,
+   "passed": true,
+   "severity": "fail",
+   "why": "smallest share of gold px (R >= 230, G >= 175, luma > 120, saturation >= 0.3; AMENDED after the v10 run) within 2.5 px of the planned gold strand (k 0), f110-306, at f110; frames with no gold px []; (frame, share, px): [(110, 0.984, 255), (118, 1.0, 379), (126, 1.0, 379), (134, 1.0, 377), (142, 1.0, 378), (150, 1.0, 377), (158, 1.0, 364), (166, 1.0, 333), (174, 1.0, 319), (182, 1.0, 317), (190, 1.0, 358), (198, 1.0, 359), (206, 1.0, 233), (214, 1.0, 181), (222, 1.0, 181), (230, 1.0, 232), (238, 1.0, 358), (246, 1.0, 359), (254, 1.0, 303), (262, 1.0, 318), (270, 1.0, 334), (278, 1.0, 365), (286, 1.0, 376), (294, 1.0, 381), (302, 1.0, 300)] (PROPOSAL limit)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-CUT-MATCH",
+   "value": 0.12,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "fail",
+   "why": "the line across the cut f306/f307: offset 17.36 -> 17.33 px (diff 0.03 px), angle 54.95 -> 54.83 deg (diff 0.12); the larger of the two diffs; also rms width 1.10 -> 1.07 px, core RGB [255, 255, 216] -> [255, 255, 221] (PROPOSAL limit)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-CUT-LOOK",
+   "value": 5.0,
+   "op": "<=",
+   "threshold": 30,
+   "passed": true,
+   "severity": "fail",
+   "why": "largest channel difference of the line's core colour across the cut (width ratio 0.97) (PROPOSAL limit)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-GATHER-ORDER",
+   "value": 0,
+   "op": "<=",
+   "threshold": 0,
+   "passed": true,
+   "severity": "fail",
+   "why": "the outermost lit strand's index on each side may only fall (largest rise 0 at f279) and the two sides, each as a share of its own reach to the frame's edge, differ by <= 1 strand where neither is cut by the frame (largest 0.9 at f294; AMENDED after the v10 render 2 critics; reach not rounded, AMENDED after the v11 full render: with the reach rounded to whole strands as before, 0.83 at f294; by raw index the sides differ by up to 2 at f288); (frame, left, right, frame's left, frame's right; screen sides): [(278, 18, 15, 19, 15), (280, 18, 15, 19, 15), (282, 18, 15, 18, 15), (284, 18, 15, 18, 15), (286, 18, 15, 18, 15), (288, 15, 13, 18, 15), (290, 11, 9, 18, 15), (292, 8, 7, 18, 15), (294, 5, 5, 18, 15), (296, 3, 3, 18, 15), (298, 1, 1, 18, 15), (300, 0, 0, 18, 15), (302, 0, 0, 18, 15), (304, 0, 0, 18, 15), (306, 0, 0, 18, 15)]",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-COMB-CLIP",
+   "value": 0.011,
+   "op": "<=",
+   "threshold": 0.02,
+   "passed": true,
+   "severity": "fail",
+   "why": "largest share of lit px with R >= 254 and G < 100 (red past its brand R 230), f104-306, at f112: [(104, 0.0), (116, 0.0), (128, 0.0), (140, 0.0), (152, 0.0), (164, 0.0), (176, 0.0), (188, 0.0), (200, 0.0), (212, 0.0), (224, 0.0), (236, 0.0), (248, 0.0), (260, 0.0), (272, 0.0), (284, 0.0), (296, 0.0)] (PROPOSAL limit)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-ROLL-COVER",
+   "value": 0.7204,
+   "op": ">=",
+   "threshold": 0.97,
+   "passed": false,
+   "severity": "fail",
+   "why": "smallest lit share (luma > 40) of px within 0.4 px of a planned strand's centre during the roll f153-286 (AMENDED after the v11 full render: from the first frame turned >= 0.1 deg; f150 read 0.9052 before, the unfold, as render 5), at f223: [(153, 0.9876), (159, 0.9738), (165, 0.9808), (171, 0.9793), (177, 0.9725), (183, 0.9792), (189, 0.9653), (195, 0.9525), (201, 0.8804), (207, 0.7383), (213, 0.847), (219, 0.743), (225, 0.7302), (231, 0.7673), (237, 0.9324), (243, 0.9484), (249, 0.941), (255, 0.9514), (261, 0.9743), (267, 0.9785), (273, 0.9923), (279, 1.0), (285, 1.0)] (PROPOSAL limit)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-ROLL-STROBE",
+   "value": 0.367,
+   "op": "<=",
+   "threshold": 0.4,
+   "passed": true,
+   "severity": "fail",
+   "why": "largest shift of the strands across themselves at the frame's corners per frame, in strand spacings (computed from camera A's track and the plan's roll, f150-286), at f161; [(151, np.float64(0.001)), (155, np.float64(0.125)), (159, np.float64(0.339)), (163, np.float64(0.357)), (167, np.float64(0.332)), (171, np.float64(0.305)), (175, np.float64(0.278)), (179, np.float64(0.24)), (183, np.float64(0.106)), (187, np.float64(0.004)), (251, np.float64(0.016)), (255, np.float64(0.141)), (259, np.float64(0.247)), (263, np.float64(0.273)), (267, np.float64(0.296)), (271, np.float64(0.316)), (275, np.float64(0.333)), (279, np.float64(0.269)), (283, np.float64(0.061))] (PROPOSAL limit)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-CAM-FLOW",
+   "value": 0,
+   "op": "==",
+   "threshold": 0,
+   "passed": true,
+   "severity": "fail",
+   "why": "frames after camera A's peak speed (0.720 m/s at f119) where it speeds up again []; speed f103 0.547, f104 0.570, f306 0.017 m/s; largest change of acceleration 0.0037 m/s per f^2 at f104",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-JOIN-WIDEN",
+   "value": 0.139,
+   "op": "<=",
+   "threshold": 0.15,
+   "passed": true,
+   "severity": "fail",
+   "why": "largest one-frame growth of the band's width across the strand (90th percentile of 4-px stations, luma > 100) as a share of its widest (37.6 px), f306-323, at f318; widths [(306, 4.6), (307, 4.8), (308, 4.8), (309, 4.8), (310, 4.5), (311, 4.5), (312, 4.4), (313, 4.5), (314, 5.2), (315, 7.1), (316, 10.8), (317, 15.4), (318, 20.7), (319, 25.4), (320, 30.1), (321, 33.7), (322, 35.9), (323, 37.6)] (PROPOSAL limit; v11 0.29)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-JOIN-TAIL",
+   "value": 8,
+   "op": "==",
+   "threshold": 0,
+   "passed": false,
+   "severity": "fail",
+   "why": "frames with a thin line >= 8 px past the wide part along the axis, f307-323: [(316, np.float64(28.0)), (317, np.float64(16.0)), (318, np.float64(12.0)), (319, np.float64(16.0)), (320, np.float64(8.0)), (321, np.float64(12.0)), (322, np.float64(12.0)), (323, np.float64(32.0))]",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-HOLD",
+   "value": 2.2,
+   "op": ">=",
+   "threshold": 2.2,
+   "passed": true,
+   "severity": "fail",
+   "why": "complete lock-up f385.2 -> exit f438",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "PLAN-BARS-BEHIND not run: v05 (V13) builds no bars. The strands are 300 m long and pass through the mark's depth; a depth clip in their shader hides every strand nearer than the mark's back face until the camera crosses it.",
+  "PLAN-BAR-ONEBYONE not run on v10: the comb's strands go out in pairs, one on each side of the gold strand, by design (V36); PLAN-GATHER-ORDER measures the gather instead.",
+  "PLAN-WINDOW-TEXTURE not run on v10: by f128 the M has become its strands (V36); there is no cut window or face left to compare.",
+  "v12: the tunnel f191-245 (tunnel_q > 0): PLAN-COMB-ANGLE and -EVEN measure parallel walls and skip these frames; plane() models the tunnel's lines for ONLINE, SEAM, GOLD-TRACE, ROLL-COVER.",
+  "v10 checks: the comb's lines from this version's blocking_log: gold line through (-0.0131, 1.0499) at 54.97 deg, spacing 0.0621 m on the plane y -0.0045.",
+  "PLAN-COMB-SWAP not run: no diag/swap_one/frames/f0104.png beside this version's frames.",
+  "PLAN-TUNNEL-MOTION (computed, D-48): median shift of the strands across themselves per frame peaks at 1.468 spacings (99th percentile 4.112) at f234; 18 frames have a median above v11's 0.4 roll limit: [201, 202, 203, 204, 205, 206, 207, 208, 209, 228, 229, 230, 231, 232, 233, 234, 235, 236]; per frame (f, median, p99): [(191, 0.005, 0.023), (193, 0.042, 0.209), (195, 0.112, 0.526), (197, 0.195, 0.966), (199, 0.265, 1.33), (201, 0.805, 3.139), (203, 1.452, 4.101), (205, 0.833, 2.82), (207, 0.592, 1.847), (209, 0.403, 1.165), (211, 0.258, 0.709), (213, 0.147, 0.395), (215, 0.065, 0.173), (217, 0.013, 0.034), (219, 0.004, 0.01), (221, 0.038, 0.101), (223, 0.106, 0.282), (225, 0.201, 0.547), (227, 0.328, 0.922), (229, 0.492, 1.481), (231, 0.706, 2.305), (233, 0.988, 3.365), (235, 1.457, 4.135), (237, 0.216, 2.157), (239, 0.251, 1.06), (241, 0.148, 0.71), (243, 0.072, 0.344), (245, 0.016, 0.077)]",
+  "Not applicable to v10 (V36 builds no strand tunnel: STRAND_ON False), so not run: PLAN-STRAND-VP, -TURN, -ORDER, -CONT, -WHITE (v05 V13: the vanishing point, the turn and the settled wall of the tunnel), PLAN-WINDOW-DARK and PLAN-EMANATE-OUT/-ROOT/-HUE, PLAN-LAST-THIN/-EDGE, PLAN-GOLD-SAT (v06), PLAN-FLOW, PLAN-ROLL-CONT, PLAN-GATHER-STEP, PLAN-LONE-MOVE, PLAN-EXIT-LEN/-HUE, PLAN-SEAL-HALO (v07), PLAN-FACE-OUT, PLAN-VP-MONO, PLAN-GATHER-SPREAD, PLAN-SPARK-FADE, PLAN-LETTER-ORDER (v08), PLAN-BURST-OVERFACE/-CONT/-HUE-ORDER/-RISE, PLAN-RIM-OUT (v09). The v10 checks replace those that measured the strands (COMB-ANGLE/-EVEN/-ONLINE/-SEAM, GOLD-TRACE, GATHER-ORDER, CUT-MATCH, CAM-FLOW).",
+  "PLAN-READABLE counts frames with faces >= 50 % of the lock-up level by the PLAN's display level (FACE_A), not by pixels; the strike glare also lifts the faces on screen.",
+  "PLAN-NEARCLIP is geometric: blades are thin additive cards and may pass nearer than clip_start; that clips a blade, never the mark."
+ ]
+}

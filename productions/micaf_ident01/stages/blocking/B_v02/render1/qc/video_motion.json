@@ -1,0 +1,88 @@
+{
+ "title": "Video motion & continuity (pixel-based)",
+ "subject": "blocking_B_v02.mp4",
+ "created": "2026-12-04T03:20:30",
+ "passed": true,
+ "checks": [
+  {
+   "id": "VID-PAN-SPEED",
+   "value": 102.76,
+   "op": "<=",
+   "threshold": 14.3,
+   "passed": false,
+   "severity": "warn",
+   "why": "RED rule of thumb: <= 1 frame width per 7 s (14.3 %W/s) at 24 fps",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "VID-PAN-KICK",
+   "value": [
+    2
+   ],
+   "op": "empty",
+   "threshold": null,
+   "passed": false,
+   "severity": "warn",
+   "why": "global motion changes speed abruptly (bump / hitch)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "VID-JITTER",
+   "value": 0.0028,
+   "op": "<=",
+   "threshold": 0.05,
+   "passed": true,
+   "severity": "warn",
+   "why": "share of frames where small motion reverses direction (hunting / shake)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "VID-CUT-LUMA",
+   "value": [
+    {
+     "frame": 167,
+     "before": 0.363,
+     "after": 0.186,
+     "jump": -0.177
+    },
+    {
+     "frame": 168,
+     "before": 0.313,
+     "after": 0.122,
+     "jump": -0.19
+    },
+    {
+     "frame": 169,
+     "before": 0.252,
+     "after": 0.067,
+     "jump": -0.184
+    },
+    {
+     "frame": 170,
+     "before": 0.186,
+     "after": 0.028,
+     "jump": -0.158
+    }
+   ],
+   "op": "empty",
+   "threshold": null,
+   "passed": false,
+   "severity": "warn",
+   "why": "brightness jump > 0.15 across a cut reads as a continuity break (unless intended)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "VID-POPS",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "warn",
+   "why": "one-frame change spikes that are not cuts: pops, flicker, missing frames",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "360 frames analysed at 192px; cuts at frames [88, 89, 90, 167, 168, 169, 170]; cut luma: [{\"frame\": 88, \"before\": 0.489, \"after\": 0.476, \"jump\": -0.013}, {\"frame\": 89, \"before\": 0.488, \"after\": 0.468, \"jump\": -0.02}, {\"frame\": 90, \"before\": 0.483, \"after\": 0.463, \"jump\": -0.02}, {\"frame\": 167, \"before\": 0.363, \"after\": 0.186, \"jump\": -0.177}, {\"frame\": 168, \"before\": 0.313, \"after\": 0.122, \"jump\": -0.19}, {\"frame\": 169, \"before\": 0.252, \"after\": 0.067, \"jump\": -0.184}, {\"frame\": 170, \"before\": 0.186, \"after\": 0.028, \"jump\": -0.158}]"
+ ]
+}

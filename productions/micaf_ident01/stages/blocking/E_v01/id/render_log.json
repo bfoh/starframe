@@ -1,0 +1,68 @@
+{
+ "frames": {
+  "385": {
+   "L_face": 1.0,
+   "L_all": 1.0,
+   "g": 1.0,
+   "T_left": 850.0,
+   "T_right": 1500.0,
+   "cuts": {
+    "cut_u": {
+     "T": 2200.0,
+     "lock_median": 10.586
+    },
+    "cut_l": {
+     "T": 2200.0,
+     "lock_median": 10.977
+    }
+   },
+   "beams": 1247,
+   "exposure": -10.0,
+   "beam_gain": 0.96,
+   "reach": 0.985,
+   "fade0": 0.8,
+   "spread": 12.0,
+   "view_cap": 1.2,
+   "fade_in": 0.0,
+   "tail_m": 30.0,
+   "end_m": 1.0,
+   "wscale": 0.25,
+   "near": null,
+   "type_level": 1.0,
+   "shot": "S3",
+   "t": 16.0,
+   "psi_deg": 10.736,
+   "dist": 117.169,
+   "seconds": 50.6
+  }
+ },
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   960,
+   400
+  ],
+  "samples": 24,
+  "bounces": [
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "denoise": true,
+  "blur": false,
+  "clay": false,
+  "volume_step": 4.0,
+  "note": "volumes present: clay override disabled",
+  "stage": "blocking",
+  "blender": "3.6.23"
+ },
+ "res": [
+  960,
+  400
+ ],
+ "samples": 24,
+ "view_transform": "Standard",
+ "wall_s_last_call": 50.7
+}

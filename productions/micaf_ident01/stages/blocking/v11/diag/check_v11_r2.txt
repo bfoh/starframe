@@ -1,0 +1,45 @@
+1. unchanged frames against v10 render 5 (max code value, px > 2)
+   f1-141: max 2 at 38 px>2 there 0
+   f142: lit px v11 8428 r5 8428 xor 0; max channel diff 0
+   f146: lit px v11 12678 r5 12675 xor 9; max channel diff 9
+   f150: lit px v11 19339 r5 19347 xor 38; max channel diff 23
+   f154: lit px v11 20796 r5 20813 xor 4235; max channel diff 150
+   f158: lit px v11 20409 r5 20411 xor 26440; max channel diff 255
+   f160: lit px v11 20227 r5 20209 xor 25734; max channel diff 255
+   shot B g247-408 vs r5 f199-360: max 1 at g249
+2. the wall's hue across the frame's middle row (y 90), strand peaks: (x px, hue deg)
+   f166: 28 strands, hue -1.0..24.8 deg; linear fit 25.3 deg per frame width, rms residual 1.53 deg, largest 4.47; left third -1.0..11.4, middle 12.7..19.4, right 20.2..24.8
+   f188: 29 strands, hue -1.4..24.2 deg; linear fit 25.1 deg per frame width, rms residual 1.52 deg, largest 4.35; left third -1.4..11.6, middle 12.6..19.3, right 19.7..24.2
+    [(7, np.float64(-1.4)), (38, np.float64(4.5)), (69, np.float64(8.5)), (101, np.float64(11.6)), (132, np.float64(14.4)), (163, np.float64(16.7)), (204, np.float64(19.3)), (235, np.float64(21.2)), (267, np.float64(22.6)), (298, np.float64(24.0))]
+   f226: 23 strands, hue 0.4..24.4 deg; linear fit 23.6 deg per frame width, rms residual 1.28 deg, largest 3.61; left third 0.4..11.9, middle 13.0..19.2, right 20.0..24.4
+   render 5 f164 for comparison: hue -1.5..25.0; linear fit rms residual 2.78 deg; left third -1.5..-0.7
+3. the roll: median strand angle (principal axis of each strand, luma > 60, >= 150 px) vs plan
+   (frame, measured, plan, strands): [(146, 54.96, 54.97, 13), (150, 54.97, 54.97, 20), (154, 55.32, 55.32, 24), (158, 58.2, 58.2, 26), (162, 63.26, 63.26, 27), (166, 68.53, 68.53, 28), (170, 73.8, 73.8, 28), (174, 79.06, 79.07, 28), (178, 84.33, 84.33, 28), (182, 88.62, 88.62, 29), (186, 90.0, 89.97, 29), (190, 90.0, 89.97, 30), (194, 88.62, 88.62, 29), (198, 84.33, 84.33, 28), (202, 79.07, 79.07, 28), (206, 73.79, 73.8, 27), (210, 68.53, 68.53, 26), (214, 63.25, 63.26, 27), (218, 58.19, 58.2, 26), (222, 55.32, 55.32, 25), (226, 54.96, 54.97, 26), (230, 54.95, 54.97, 21)]
+   largest |measured - plan|: 0.030000000000001137
+   measured turn rate (deg/s) by frame pair: [(148, 0.0), (152, 0.2), (156, 12.2), (160, 29.3), (164, 31.7), (168, 31.6), (172, 31.6), (176, 31.7), (180, 29.3), (184, 12.6), (188, 0.0), (192, -4.0), (196, -22.2), (200, -31.6), (204, -31.7), (208, -31.6), (212, -31.7), (216, -31.4), (220, -22.3), (224, -4.0), (228, 0.0)]
+4. the gather's last strands (lit px beside the gold strand, each side), f236-246
+   f232: left 4664 px (k max 8), right 4094 px (k min -7)
+   f233: left 3618 px (k max 6), right 3204 px (k min -5)
+   f234: left 2974 px (k max 5), right 3045 px (k min -5)
+   f235: left 2329 px (k max 4), right 2445 px (k min -4)
+   f236: left 1696 px (k max 3), right 1774 px (k min -3)
+   f237: left 1100 px (k max 2), right 1145 px (k min -2)
+   f238: left 544 px (k max 1), right 553 px (k min -1)
+   f239: left 0 px (k max 0), right 0 px (k min 0)
+   f240: left 0 px (k max 0), right 0 px (k min 0)
+   f241: left 0 px (k max 0), right 0 px (k min 0)
+   f242: left 0 px (k max 0), right 0 px (k min 0)
+   f243: left 0 px (k max 0), right 0 px (k min 0)
+   f244: left 0 px (k max 0), right 0 px (k min 0)
+   f245: left 0 px (k max 0), right 0 px (k min 0)
+   f246: left 0 px (k max 0), right 0 px (k min 0)
+5. pace: mean |dY| (luma, whole frame) per frame
+   transformation f104-152: mean 2.43, max 9.15 at f151, min 0.69 at f117
+   the roll f153-226: mean 15.89, max 22.32 at f161, min 1.36 at f226
+   roll out: mean 15.89, max 22.32 at f161, min 1.50 at f188
+   roll back: mean 15.00, max 22.10 at f216, min 1.36 at f226
+   gather f222-246: mean 2.14, max 8.77 at f222, min 0.12 at f246
+   strand act f104-246: mean 9.29, max 22.32 at f161, min 0.12 at f246
+   largest frame-to-frame change of |dY| in f104-246: (222, 3.7)
+6. camera A speed (m/s) from the track
+   [(150, 0.445), (160, 0.329), (170, 0.214), (180, 0.091), (190, 0.05), (200, 0.05), (220, 0.05), (246, 0.05)]

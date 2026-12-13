@@ -1,0 +1,3 @@
+Mac CPU (f1-72, stopped run) vs Higgsfield L40S OptiX, 1920x1080, Blender 3.6.23
+mean |d| over 72 frames: 0.0004; worst frame mean 0.0033
+px differing at all: max 0.690 % of a frame; px with |d|>8: max 21 per frame; max |d| 58

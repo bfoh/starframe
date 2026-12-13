@@ -1,0 +1,208 @@
+{
+ "scene": {
+  "lens_mm": 50.0,
+  "sensor_mm": 36.0,
+  "mark_w_frac": 0.27,
+  "depth_frac": 0.06,
+  "mark_w_m": 0.907979,
+  "frame_w_at_plane_m": 3.362885,
+  "lockup_distance_m": 4.670674,
+  "content_centre_m": [
+   0.000904,
+   0.023303
+  ],
+  "corners_src_px": {
+   "BR": [
+    604.74,
+    348.92
+   ],
+   "TR": [
+    604.72,
+    17.82
+   ],
+   "VR": [
+    490.72,
+    17.81
+   ],
+   "T1": [
+    247.09,
+    253.74
+   ],
+   "VA": [
+    330.25,
+    140.98
+   ],
+   "VL": [
+    207.38,
+    16.82
+   ],
+   "TL": [
+    100.81,
+    16.81
+   ],
+   "BL": [
+    100.95,
+    349.42
+   ],
+   "B1": [
+    308.25,
+    349.42
+   ],
+   "T2": [
+    445.36,
+    220.04
+   ],
+   "B2": [
+    359.33,
+    349.22
+   ],
+   "S1": [
+    176.53,
+    349.42
+   ],
+   "S2": [
+    580.03,
+    17.82
+   ]
+  },
+  "corners_comp_px": {
+   "BR": [
+    1218.4,
+    626.8
+   ],
+   "TR": [
+    1218.4,
+    286.2
+   ],
+   "VR": [
+    1101.2,
+    286.2
+   ],
+   "T1": [
+    850.5,
+    528.9
+   ],
+   "VA": [
+    936.1,
+    412.9
+   ],
+   "VL": [
+    809.7,
+    285.1
+   ],
+   "TL": [
+    700.0,
+    285.1
+   ],
+   "BL": [
+    700.2,
+    627.3
+   ],
+   "B1": [
+    913.4,
+    627.3
+   ],
+   "T2": [
+    1054.5,
+    494.2
+   ],
+   "B2": [
+    966.0,
+    627.1
+   ],
+   "S1": [
+    778.0,
+    627.3
+   ],
+   "S2": [
+    1193.0,
+    286.2
+   ]
+  },
+  "ref_box_comp_px": [
+   596.347,
+   267.835,
+   726.275,
+   570.938
+  ]
+ },
+ "renders": {
+  "lock_onepiece": 2.97,
+  "lock_pieces": 3.16,
+  "mark_pieces": 2.79,
+  "type_only": 2.74,
+  "neg_lens24": 3.41,
+  "lockup_colour_960": 6.76
+ },
+ "settings_masks": {
+  "engine": "CYCLES",
+  "res": [
+   1600,
+   900
+  ],
+  "samples": 16,
+  "bounces": [
+   8,
+   3,
+   4,
+   4,
+   1
+  ],
+  "denoise": true,
+  "blur": true,
+  "clay": false,
+  "volume_step": 1.0,
+  "stage": "lookdev",
+  "blender": "3.6.23"
+ },
+ "settings_colour": {
+  "engine": "CYCLES",
+  "res": [
+   960,
+   540
+  ],
+  "samples": 32,
+  "bounces": [
+   8,
+   3,
+   4,
+   4,
+   1
+  ],
+  "denoise": true,
+  "blur": true,
+  "clay": false,
+  "volume_step": 1.0,
+  "stage": "lookdev",
+  "blender": "3.6.23"
+ },
+ "objects": {
+  "one": [
+   "M_OnePiece"
+  ],
+  "pieces": [
+   "RedPillar",
+   "Bridge",
+   "OrangePillar"
+  ],
+  "type": [
+   "T_MICAF_M",
+   "T_MICAF_I",
+   "T_MICAF_C",
+   "T_MICAF_A",
+   "T_MICAF_F",
+   "T_STUDIOS_S1",
+   "T_STUDIOS_T",
+   "T_STUDIOS_U",
+   "T_STUDIOS_D",
+   "T_STUDIOS_I",
+   "T_STUDIOS_O",
+   "T_STUDIOS_S2"
+  ],
+  "cuts": [
+   "CutUpper",
+   "CutLower"
+  ]
+ },
+ "blender": "3.6.23"
+}

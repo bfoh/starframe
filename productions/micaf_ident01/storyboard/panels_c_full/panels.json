@@ -1,0 +1,381 @@
+{
+ "res": [
+  960,
+  400
+ ],
+ "samples": 64,
+ "glare_size": 9,
+ "blender": "3.6.23",
+ "panels": [
+  {
+   "id": "C01",
+   "t": "0.60 s",
+   "f": "f14",
+   "beat": "From black, the rim light comes first: the cut faces and edges glow, the fronts stay dark; a polished floor",
+   "cam_note": "Camera: low, three-quarter, almost still (slow creep in)",
+   "new": true,
+   "was": null,
+   "seconds": 15.61,
+   "arrows": [
+    {
+     "piece": "RedPillar",
+     "from": [
+      231.6,
+      262.9
+     ],
+     "to": [
+      369.2,
+      267.9
+     ]
+    },
+    {
+     "piece": "OrangePillar",
+     "from": [
+      616.8,
+      276.9
+     ],
+     "to": [
+      509.0,
+      273.0
+     ]
+    },
+    {
+     "piece": "Bridge",
+     "from": [
+      376.6,
+      351.6
+     ],
+     "to": [
+      455.1,
+      271.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C02",
+   "t": "1.50 s",
+   "f": "f36",
+   "beat": "A dark haze world; three monoliths apart, seen low and three-quarter",
+   "cam_note": "Camera: low three-quarter; the key light comes up on the faces",
+   "new": null,
+   "was": "C1",
+   "seconds": 14.44,
+   "arrows": [
+    {
+     "piece": "RedPillar",
+     "from": [
+      247.1,
+      259.0
+     ],
+     "to": [
+      376.1,
+      263.7
+     ]
+    },
+    {
+     "piece": "OrangePillar",
+     "from": [
+      608.2,
+      272.1
+     ],
+     "to": [
+      507.2,
+      268.4
+     ]
+    },
+    {
+     "piece": "Bridge",
+     "from": [
+      383.1,
+      342.1
+     ],
+     "to": [
+      456.7,
+      266.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C03",
+   "t": "2.60 s",
+   "f": "f62",
+   "beat": "Close on the Bridge: it begins to rise out of the floor, its top edge catching the light",
+   "cam_note": "Camera: floor level, 45 mm, the Bridge's top edge leads the frame",
+   "new": true,
+   "was": null,
+   "seconds": 32.71,
+   "arrows": [
+    {
+     "piece": "RedPillar",
+     "from": [
+      53.4,
+      110.0
+     ],
+     "to": [
+      315.5,
+      123.7
+     ]
+    },
+    {
+     "piece": "OrangePillar",
+     "from": [
+      828.7,
+      150.5
+     ],
+     "to": [
+      634.7,
+      140.4
+     ]
+    },
+    {
+     "piece": "Bridge",
+     "from": [
+      377.8,
+      270.0
+     ],
+     "to": [
+      513.3,
+      134.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C04",
+   "t": "4.00 s",
+   "f": "f96",
+   "beat": "The pillars close in; the Bridge rises out of the floor up its own diagonal, like a keystone",
+   "cam_note": "Camera: wide, low; slow arc to the right",
+   "new": null,
+   "was": "C2",
+   "seconds": 20.3,
+   "arrows": [
+    {
+     "piece": "RedPillar",
+     "from": [
+      351.0,
+      226.3
+     ],
+     "to": [
+      401.9,
+      228.1
+     ]
+    },
+    {
+     "piece": "OrangePillar",
+     "from": [
+      541.0,
+      233.0
+     ],
+     "to": [
+      500.9,
+      231.6
+     ]
+    },
+    {
+     "piece": "Bridge",
+     "from": [
+      438.3,
+      258.2
+     ],
+     "to": [
+      463.1,
+      230.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C05",
+   "t": "5.20 s",
+   "f": "f125",
+   "beat": "Counter-angle from the right: the gaps narrow to slots; the light behind them grows",
+   "cam_note": "Camera: cut to the reverse three-quarter, slightly higher, 35 mm",
+   "new": true,
+   "was": null,
+   "seconds": 26.46,
+   "arrows": [
+    {
+     "piece": "RedPillar",
+     "from": [
+      387.4,
+      212.1
+     ],
+     "to": [
+      420.0,
+      212.5
+     ]
+    },
+    {
+     "piece": "OrangePillar",
+     "from": [
+      616.1,
+      215.2
+     ],
+     "to": [
+      576.9,
+      214.6
+     ]
+    },
+    {
+     "piece": "Bridge",
+     "from": [
+      489.9,
+      236.3
+     ],
+     "to": [
+      511.0,
+      213.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C06",
+   "t": "6.50 s",
+   "f": "f156",
+   "beat": "Near contact: light blazes through every narrowing gap",
+   "cam_note": "Camera: back to the left three-quarter, pushing in",
+   "new": null,
+   "was": "C3",
+   "seconds": 24.39,
+   "arrows": [
+    {
+     "piece": "RedPillar",
+     "from": [
+      370.9,
+      217.5
+     ],
+     "to": [
+      382.7,
+      217.7
+     ]
+    },
+    {
+     "piece": "OrangePillar",
+     "from": [
+      543.8,
+      220.4
+     ],
+     "to": [
+      533.7,
+      220.2
+     ]
+    },
+    {
+     "piece": "Bridge",
+     "from": [
+      468.0,
+      227.6
+     ],
+     "to": [
+      475.7,
+      219.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C07",
+   "t": "7.20 s",
+   "f": "f173",
+   "beat": "Macro down the Bridge-Orange seam: the last light is squeezed to a hairline as the Bridge seats",
+   "cam_note": "Camera: 85 mm, looking up the seam's own line, drifting up the diagonal",
+   "new": true,
+   "was": null,
+   "seconds": 48.13,
+   "arrows": [
+    {
+     "piece": "RedPillar",
+     "from": [
+      -600.1,
+      430.0
+     ],
+     "to": [
+      -579.3,
+      430.5
+     ]
+    },
+    {
+     "piece": "OrangePillar",
+     "from": [
+      383.5,
+      454.5
+     ],
+     "to": [
+      365.2,
+      454.1
+     ]
+    },
+    {
+     "piece": "Bridge",
+     "from": [
+      -13.1,
+      457.8
+     ],
+     "to": [
+      1.1,
+      445.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C08",
+   "t": "8.00 s",
+   "f": "f192",
+   "beat": "Seated: the seams vanish, only the true cuts keep the light; the camera arcs toward frontal",
+   "cam_note": "Camera: arc toward frontal begins (50 mm)",
+   "new": null,
+   "was": "C4",
+   "seconds": 29.88,
+   "arrows": []
+  },
+  {
+   "id": "C09",
+   "t": "9.20 s",
+   "f": "f221",
+   "beat": "The arc nears frontal; the world falls away, the faces begin to glow in their own colours",
+   "cam_note": "Camera: arc completes into the lens axis; floor and haze fade",
+   "new": true,
+   "was": null,
+   "seconds": 35.02,
+   "arrows": []
+  },
+  {
+   "id": "C10",
+   "t": "10.40 s",
+   "f": "f250",
+   "beat": "Frontal lock-up: the faces rise to the exact gradient, the cuts to white",
+   "cam_note": "Camera: locked frontal (brand-exact)",
+   "new": null,
+   "was": "C5",
+   "seconds": 9.84,
+   "arrows": []
+  },
+  {
+   "id": "C11",
+   "t": "12.80 s",
+   "f": "f307",
+   "beat": "MICAF STUDIOS lands under the mark; hold",
+   "cam_note": "Camera: locked; one slow glint along the cuts during the hold",
+   "new": null,
+   "was": "C6",
+   "seconds": 11.65,
+   "arrows": []
+  },
+  {
+   "id": "C12",
+   "t": "14.60 s",
+   "f": "f350",
+   "beat": "Exit: the faces and the type go first, the light in the cuts last, to black",
+   "cam_note": "Camera: locked",
+   "new": true,
+   "was": null,
+   "seconds": 8.45,
+   "arrows": []
+  }
+ ]
+}

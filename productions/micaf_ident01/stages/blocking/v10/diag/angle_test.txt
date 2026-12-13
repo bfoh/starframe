@@ -1,0 +1,13 @@
+v10 angle test (3 Dec 2026): the structure tensor (plan_qc._tensor, NF_01's method) against lines of known angle
+synthetic lines 30.0 deg, 1.5 px wide, 8.0 px apart (8x supersampled): tensor 28.71 deg, coherence 0.995
+synthetic lines 45.0 deg, 1.5 px wide, 8.0 px apart (8x supersampled): tensor 45.16 deg, coherence 0.991
+synthetic lines 54.97 deg, 1.5 px wide, 8.0 px apart (8x supersampled): tensor 56.14 deg, coherence 0.994
+synthetic lines 60.0 deg, 1.5 px wide, 8.0 px apart (8x supersampled): tensor 61.48 deg, coherence 0.995
+synthetic lines 30.0 deg, 1.5 px wide, 10.0 px apart (8x supersampled): tensor 28.78 deg, coherence 0.994
+synthetic lines 45.0 deg, 1.5 px wide, 10.0 px apart (8x supersampled): tensor 45.17 deg, coherence 0.991
+synthetic lines 54.97 deg, 1.5 px wide, 10.0 px apart (8x supersampled): tensor 56.09 deg, coherence 0.993
+synthetic lines 60.0 deg, 1.5 px wide, 10.0 px apart (8x supersampled): tensor 61.46 deg, coherence 0.995
+v10 frames, each strand (luma > 60, >= 150 px) fitted by its principal axis:
+f130: 21 strands, median 54.962 deg, p10 54.952, p90 54.977; tensor 55.79
+f150: 21 strands, median 54.964 deg, p10 54.949, p90 54.979; tensor 55.73
+f172: 20 strands, median 54.958 deg, p10 54.942, p90 54.992; tensor 55.72

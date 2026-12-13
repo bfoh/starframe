@@ -1,0 +1,92 @@
+{
+ "title": "Camera path QC",
+ "subject": "tracks/cam_S4.json",
+ "created": "2026-12-04T00:57:07",
+ "passed": true,
+ "checks": [
+  {
+   "id": "CAM-ACCEL-KICK",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "isolated acceleration spike = velocity jump (mismatched keys, uneven path points)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-STEP-JUMP",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "per-frame move changes > 2x between frames while moving: frozen/duplicated frame or teleport",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-JERK-KICK",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "isolated jerk spike = acceleration jump (linear key meets eased key)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-ANG-KICK",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "aim whips: the view direction changes speed abruptly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-ROLL",
+   "value": 3.1426030798878223e-06,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "fail",
+   "why": "unintended roll tilts the horizon",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-CROSSING",
+   "value": 108268.92871435494,
+   "op": ">=",
+   "threshold": 7.0,
+   "passed": true,
+   "severity": "warn",
+   "why": "RED rule of thumb: <= 1 frame width per 7 s at 24 fps/180 deg; rotation-only estimate",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SUBJ-IN-FRAME",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "subject leaves the frame",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SUBJ-IN-SAFE",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "subject centre outside the 90 % safe box",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "CAM-ANG-KICK: view rotation never exceeds 0.0005 deg/s (< 0.05 deg/s, sub-pixel): spike frames [117, 121, 132, 138] are float noise, ignored",
+  "path length 0.202, max speed 0.187/s, max view rotation 0.00 deg/s"
+ ]
+}

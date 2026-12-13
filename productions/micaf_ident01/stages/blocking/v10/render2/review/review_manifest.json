@@ -1,0 +1,39 @@
+{
+ "src": "stages/blocking/v10/frames/f%04d.png",
+ "fps": 24.0,
+ "frames": 360,
+ "title": "MICAF ident 01 - Direction A 'Light in the cut' - blocking v10 (320x180)",
+ "strips": [
+  "stages/blocking/v10/review/strips/strip_01.png",
+  "stages/blocking/v10/review/strips/strip_02.png",
+  "stages/blocking/v10/review/strips/strip_03.png",
+  "stages/blocking/v10/review/strips/strip_04.png"
+ ],
+ "onion_frames": [
+  1,
+  41,
+  81,
+  121,
+  161,
+  200,
+  240,
+  280,
+  320,
+  360
+ ],
+ "cuts": [
+  200,
+  201,
+  202
+ ],
+ "qc": [
+  "stages/blocking/v10/qc/camera_A.json",
+  "stages/blocking/v10/qc/camera_B.json",
+  "stages/blocking/v10/qc/cut.json",
+  "stages/blocking/v10/qc/motion_beams.json",
+  "stages/blocking/v10/qc/video_motion.json",
+  "stages/blocking/v10/qc/media_beatwindows.json",
+  "stages/blocking/v10/qc/plan_qc.json"
+ ],
+ "compare": "stages/blocking/v09/blocking_v09.mp4"
+}

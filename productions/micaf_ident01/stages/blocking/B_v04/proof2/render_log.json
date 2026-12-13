@@ -1,0 +1,139 @@
+{
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   432,
+   180
+  ],
+  "samples": 4,
+  "bounces": [
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "denoise": true,
+  "blur": false,
+  "clay": false,
+  "volume_step": 4.0,
+  "stage": "blocking",
+  "blender": "3.6.23",
+  "note": "clay removed: B is the brand gradient itself; Standard view + Fog Glow (sb_build)",
+  "transparent_max_bounces": 32
+ },
+ "blender": "3.6.23",
+ "machine": "i386",
+ "load_start": [
+  4.6728515625,
+  4.58349609375,
+  4.45263671875
+ ],
+ "frames": [
+  {
+   "frame": 66,
+   "seconds": 1.953
+  },
+  {
+   "frame": 72,
+   "seconds": 1.098
+  },
+  {
+   "frame": 76,
+   "seconds": 1.168
+  },
+  {
+   "frame": 80,
+   "seconds": 1.037
+  },
+  {
+   "frame": 84,
+   "seconds": 1.063
+  },
+  {
+   "frame": 88,
+   "seconds": 0.999
+  },
+  {
+   "frame": 92,
+   "seconds": 1.069
+  },
+  {
+   "frame": 96,
+   "seconds": 1.061
+  },
+  {
+   "frame": 100,
+   "seconds": 1.184
+  },
+  {
+   "frame": 104,
+   "seconds": 1.541
+  },
+  {
+   "frame": 108,
+   "seconds": 1.841
+  },
+  {
+   "frame": 112,
+   "seconds": 1.632
+  },
+  {
+   "frame": 116,
+   "seconds": 1.742
+  },
+  {
+   "frame": 120,
+   "seconds": 1.286
+  },
+  {
+   "frame": 126,
+   "seconds": 1.246
+  },
+  {
+   "frame": 132,
+   "seconds": 1.266
+  },
+  {
+   "frame": 140,
+   "seconds": 1.26
+  },
+  {
+   "frame": 150,
+   "seconds": 1.204
+  },
+  {
+   "frame": 160,
+   "seconds": 1.163
+  },
+  {
+   "frame": 172,
+   "seconds": 1.082
+  },
+  {
+   "frame": 184,
+   "seconds": 0.814
+  },
+  {
+   "frame": 196,
+   "seconds": 0.786
+  },
+  {
+   "frame": 220,
+   "seconds": 0.779
+  },
+  {
+   "frame": 300,
+   "seconds": 0.807
+  }
+ ],
+ "stopped": null,
+ "total_seconds": 29.1,
+ "load_end": [
+  8.7333984375,
+  5.53466796875,
+  4.79833984375
+ ],
+ "median_s_per_frame": 1.168,
+ "first_frame_s": 1.953
+}

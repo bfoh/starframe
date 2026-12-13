@@ -1,0 +1,2041 @@
+{
+  "title": "MICAF STUDIOS ident 01",
+  "created": "2026-11-30T19:19:40",
+  "updated": "2026-12-04T16:04:35",
+  "order": [
+    "blocking",
+    "motion",
+    "lookdev",
+    "final"
+  ],
+  "stages": {
+    "blocking": {
+      "qc": [
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/identity/qc/sil_lock_onepiece.json",
+          "title": "Final-frame silhouette vs authoritative logo",
+          "passed": true,
+          "recorded": "2026-11-30T20:12:26",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/identity/qc/sil_lock_pieces.json",
+          "title": "Final-frame silhouette vs authoritative logo",
+          "passed": true,
+          "recorded": "2026-11-30T20:12:26",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/identity/qc/sil_mark_pieces.json",
+          "title": "Final-frame silhouette vs authoritative logo",
+          "passed": true,
+          "recorded": "2026-11-30T20:12:26",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/identity/qc/sil_type_only.json",
+          "title": "Final-frame silhouette vs authoritative logo",
+          "passed": false,
+          "recorded": "2026-11-30T20:12:26",
+          "fails": [
+            "SIL-BOUNDARY-P95"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/identity/qc/sil_type_zoom3.json",
+          "title": "Final-frame silhouette vs authoritative logo",
+          "passed": true,
+          "recorded": "2026-11-30T20:12:26",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/identity/qc/identity_brand.json",
+          "title": "MICAF identity: seams and brand colour at the lock-up",
+          "passed": true,
+          "recorded": "2026-11-30T20:12:26",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/identity/qc/mesh_integrity_Bridge.json",
+          "title": "Geometry integrity: Bridge",
+          "passed": false,
+          "recorded": "2026-11-30T20:12:26",
+          "fails": [
+            "GEO-BEVEL-HIGHLIGHT"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/identity/qc/mesh_integrity_M_OnePiece.json",
+          "title": "Geometry integrity: M_OnePiece",
+          "passed": false,
+          "recorded": "2026-11-30T20:12:26",
+          "fails": [
+            "GEO-BEVEL-HIGHLIGHT"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/identity/qc/mesh_integrity_OrangePillar.json",
+          "title": "Geometry integrity: OrangePillar",
+          "passed": false,
+          "recorded": "2026-11-30T20:12:26",
+          "fails": [
+            "GEO-BEVEL-HIGHLIGHT"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/identity/qc/mesh_integrity_RedPillar.json",
+          "title": "Geometry integrity: RedPillar",
+          "passed": false,
+          "recorded": "2026-11-30T20:12:26",
+          "fails": [
+            "GEO-BEVEL-HIGHLIGHT"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/identity/qc/mesh_integrity_T_MICAF_A.json",
+          "title": "Geometry integrity: T_MICAF_A",
+          "passed": false,
+          "recorded": "2026-11-30T20:12:26",
+          "fails": [
+            "GEO-BEVEL-HIGHLIGHT"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/identity/qc/mesh_integrity_T_MICAF_C.json",
+          "title": "Geometry integrity: T_MICAF_C",
+          "passed": false,
+          "recorded": "2026-11-30T20:12:26",
+          "fails": [
+            "GEO-BEVEL-HIGHLIGHT"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/identity/qc/mesh_integrity_T_MICAF_F.json",
+          "title": "Geometry integrity: T_MICAF_F",
+          "passed": false,
+          "recorded": "2026-11-30T20:12:26",
+          "fails": [
+            "GEO-BEVEL-HIGHLIGHT"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/identity/qc/mesh_integrity_T_MICAF_I.json",
+          "title": "Geometry integrity: T_MICAF_I",
+          "passed": false,
+          "recorded": "2026-11-30T20:12:26",
+          "fails": [
+            "GEO-BEVEL-HIGHLIGHT"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/identity/qc/mesh_integrity_T_MICAF_M.json",
+          "title": "Geometry integrity: T_MICAF_M",
+          "passed": false,
+          "recorded": "2026-11-30T20:12:26",
+          "fails": [
+            "GEO-BEVEL-HIGHLIGHT"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/identity/qc/mesh_integrity_T_STUDIOS_D.json",
+          "title": "Geometry integrity: T_STUDIOS_D",
+          "passed": false,
+          "recorded": "2026-11-30T20:12:26",
+          "fails": [
+            "GEO-BEVEL-HIGHLIGHT"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/identity/qc/mesh_integrity_T_STUDIOS_I.json",
+          "title": "Geometry integrity: T_STUDIOS_I",
+          "passed": false,
+          "recorded": "2026-11-30T20:12:26",
+          "fails": [
+            "GEO-BEVEL-HIGHLIGHT"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/identity/qc/mesh_integrity_T_STUDIOS_O.json",
+          "title": "Geometry integrity: T_STUDIOS_O",
+          "passed": true,
+          "recorded": "2026-11-30T20:12:26",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/identity/qc/mesh_integrity_T_STUDIOS_S1.json",
+          "title": "Geometry integrity: T_STUDIOS_S1",
+          "passed": true,
+          "recorded": "2026-11-30T20:12:26",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/identity/qc/mesh_integrity_T_STUDIOS_S2.json",
+          "title": "Geometry integrity: T_STUDIOS_S2",
+          "passed": true,
+          "recorded": "2026-11-30T20:12:26",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/identity/qc/mesh_integrity_T_STUDIOS_T.json",
+          "title": "Geometry integrity: T_STUDIOS_T",
+          "passed": false,
+          "recorded": "2026-11-30T20:12:26",
+          "fails": [
+            "GEO-BEVEL-HIGHLIGHT"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/identity/qc/mesh_integrity_T_STUDIOS_U.json",
+          "title": "Geometry integrity: T_STUDIOS_U",
+          "passed": false,
+          "recorded": "2026-11-30T20:12:26",
+          "fails": [
+            "GEO-BEVEL-HIGHLIGHT"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v01/qc/camera_A.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-11-30T20:43:11",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v01/qc/camera_B.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-11-30T20:43:11",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v01/qc/cut.json",
+          "title": "Connected-cut QC",
+          "passed": true,
+          "recorded": "2026-11-30T20:43:11",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v01/qc/motion_B.json",
+          "title": "Object motion QC",
+          "passed": true,
+          "recorded": "2026-11-30T20:43:11",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v01/qc/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-11-30T20:43:11",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v01/qc/media_planwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-11-30T20:43:11",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v01/qc/media_beatwindows.json",
+          "title": "Media inspection",
+          "passed": true,
+          "recorded": "2026-11-30T20:43:11",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v01/qc/plan_qc.json",
+          "title": "MICAF blocking: plan metrics",
+          "passed": true,
+          "recorded": "2026-11-30T20:43:11",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v02/qc/camera_A.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-11-30T21:20:45",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v02/qc/camera_B.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-11-30T21:20:45",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v02/qc/cut.json",
+          "title": "Connected-cut QC",
+          "passed": true,
+          "recorded": "2026-11-30T21:20:45",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v02/qc/motion_B.json",
+          "title": "Object motion QC",
+          "passed": true,
+          "recorded": "2026-11-30T21:20:45",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v02/qc/motion_B_contact.json",
+          "title": "Object motion QC",
+          "passed": true,
+          "recorded": "2026-11-30T21:20:45",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v02/qc/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-11-30T21:20:45",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v02/qc/media_planwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-11-30T21:20:45",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v02/qc/media_beatwindows.json",
+          "title": "Media inspection",
+          "passed": true,
+          "recorded": "2026-11-30T21:20:45",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v02/qc/plan_qc.json",
+          "title": "MICAF blocking: plan metrics",
+          "passed": true,
+          "recorded": "2026-11-30T21:20:45",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v03/qc/camera_A.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-11-30T22:06:59",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v03/qc/camera_B.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-11-30T22:06:59",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v03/qc/cut.json",
+          "title": "Connected-cut QC",
+          "passed": true,
+          "recorded": "2026-11-30T22:06:59",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v03/qc/motion_beams.json",
+          "title": "Object motion QC",
+          "passed": true,
+          "recorded": "2026-11-30T22:06:59",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v03/qc/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-11-30T22:06:59",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v03/qc/media_planwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-11-30T22:06:59",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v03/qc/media_beatwindows.json",
+          "title": "Media inspection",
+          "passed": true,
+          "recorded": "2026-11-30T22:06:59",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v03/qc/plan_qc.json",
+          "title": "MICAF blocking: plan metrics",
+          "passed": false,
+          "recorded": "2026-11-30T22:06:59",
+          "fails": [
+            "PLAN-ENTRY-STEP"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v04/qc/camera_A.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-01T06:10:06",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v04/qc/camera_B.json",
+          "title": "Camera path QC",
+          "passed": false,
+          "recorded": "2026-12-01T06:10:06",
+          "fails": [
+            "CAM-EASE-ENDS-START"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v04/qc/cut.json",
+          "title": "Connected-cut QC",
+          "passed": true,
+          "recorded": "2026-12-01T06:10:06",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v04/qc/motion_beams.json",
+          "title": "Object motion QC",
+          "passed": true,
+          "recorded": "2026-12-01T06:10:06",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v04/qc/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-12-01T06:10:06",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v04/qc/media_planwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-01T06:10:06",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v04/qc/media_beatwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-01T06:10:06",
+          "fails": [
+            "MEDIA-BLACK"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v04/qc/plan_qc.json",
+          "title": "MICAF blocking: plan metrics",
+          "passed": false,
+          "recorded": "2026-12-01T06:10:06",
+          "fails": [
+            "PLAN-ENTRY-STEP",
+            "PLAN-BAR-ONEBYONE",
+            "PLAN-FACE-SAT"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v05/qc/camera_A.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-01T19:57:48",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v05/qc/camera_B.json",
+          "title": "Camera path QC",
+          "passed": false,
+          "recorded": "2026-12-01T19:57:48",
+          "fails": [
+            "CAM-EASE-ENDS-START"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v05/qc/cut.json",
+          "title": "Connected-cut QC",
+          "passed": true,
+          "recorded": "2026-12-01T19:57:48",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v05/qc/motion_beams.json",
+          "title": "Object motion QC",
+          "passed": true,
+          "recorded": "2026-12-01T19:57:48",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v05/qc/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-12-01T19:57:48",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v05/qc/media_beatwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-01T19:57:48",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v05/qc/media_planwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-01T19:57:48",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v05/qc/plan_qc.json",
+          "title": "MICAF blocking: plan metrics",
+          "passed": false,
+          "recorded": "2026-12-01T19:57:48",
+          "fails": [
+            "PLAN-ENTRY-STEP",
+            "PLAN-SPECTRUM-COVER",
+            "PLAN-KEY-CAM",
+            "PLAN-BAR-ONEBYONE",
+            "PLAN-EXIT-ONE",
+            "PLAN-FACE-SAT",
+            "PLAN-WINDOW-TEXTURE",
+            "PLAN-CUT-GREY-A",
+            "PLAN-EXIT-SPARK",
+            "PLAN-GLINT-SPILL"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v06/qc/camera_A.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-01T21:21:34",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v06/qc/camera_B.json",
+          "title": "Camera path QC",
+          "passed": false,
+          "recorded": "2026-12-01T21:21:34",
+          "fails": [
+            "CAM-EASE-ENDS-START"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v06/qc/cut.json",
+          "title": "Connected-cut QC",
+          "passed": true,
+          "recorded": "2026-12-01T21:21:34",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v06/qc/motion_beams.json",
+          "title": "Object motion QC",
+          "passed": true,
+          "recorded": "2026-12-01T21:21:34",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v06/qc/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-12-01T21:21:34",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v06/qc/media_beatwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-01T21:21:34",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v06/qc/media_planwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-01T21:21:34",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v06/qc/plan_qc.json",
+          "title": "MICAF blocking: plan metrics",
+          "passed": false,
+          "recorded": "2026-12-01T21:21:34",
+          "fails": [
+            "PLAN-CUT-LEAD",
+            "PLAN-BAR-ONEBYONE",
+            "PLAN-EXIT-ONE",
+            "PLAN-FACE-SAT",
+            "PLAN-WINDOW-TEXTURE",
+            "PLAN-GLINT-SPILL"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v07/qc/camera_A.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-02T01:40:25",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v07/qc/camera_B.json",
+          "title": "Camera path QC",
+          "passed": false,
+          "recorded": "2026-12-02T01:40:25",
+          "fails": [
+            "CAM-EASE-ENDS-START"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v07/qc/cut.json",
+          "title": "Connected-cut QC",
+          "passed": true,
+          "recorded": "2026-12-02T01:40:25",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v07/qc/motion_beams.json",
+          "title": "Object motion QC",
+          "passed": true,
+          "recorded": "2026-12-02T01:40:25",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v07/qc/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-12-02T01:40:25",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v07/qc/media_planwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-02T01:40:25",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v07/qc/media_beatwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-02T01:40:25",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v07/qc/plan_qc.json",
+          "title": "MICAF blocking: plan metrics",
+          "passed": false,
+          "recorded": "2026-12-02T01:40:25",
+          "fails": [
+            "PLAN-CUT-LEAD",
+            "PLAN-BAR-ONEBYONE",
+            "PLAN-FACE-SAT",
+            "PLAN-WINDOW-TEXTURE",
+            "PLAN-GLINT-SPILL"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v08/qc/camera_A.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-02T02:47:33",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v08/qc/camera_B.json",
+          "title": "Camera path QC",
+          "passed": false,
+          "recorded": "2026-12-02T02:47:33",
+          "fails": [
+            "CAM-EASE-ENDS-START"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v08/qc/cut.json",
+          "title": "Connected-cut QC",
+          "passed": true,
+          "recorded": "2026-12-02T02:47:33",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v08/qc/motion_beams.json",
+          "title": "Object motion QC",
+          "passed": true,
+          "recorded": "2026-12-02T02:47:33",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v08/qc/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-12-02T02:47:33",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v08/qc/media_planwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-02T02:47:33",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v08/qc/media_beatwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-02T02:47:33",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v08/qc/plan_qc.json",
+          "title": "MICAF blocking: plan metrics",
+          "passed": false,
+          "recorded": "2026-12-02T02:47:33",
+          "fails": [
+            "PLAN-CUT-LEAD",
+            "PLAN-BAR-ONEBYONE",
+            "PLAN-FACE-SAT",
+            "PLAN-WINDOW-TEXTURE",
+            "PLAN-GLINT-SPILL",
+            "PLAN-GATHER-SPREAD"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/qc/camera_A.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-02T20:16:19",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/qc/camera_B.json",
+          "title": "Camera path QC",
+          "passed": false,
+          "recorded": "2026-12-02T20:16:19",
+          "fails": [
+            "CAM-EASE-ENDS-START"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/qc/cut.json",
+          "title": "Connected-cut QC",
+          "passed": true,
+          "recorded": "2026-12-02T20:16:19",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/qc/motion_beams.json",
+          "title": "Object motion QC",
+          "passed": true,
+          "recorded": "2026-12-02T20:16:19",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/qc/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-12-02T20:16:19",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/qc/media_planwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-02T20:16:19",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/qc/media_beatwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-02T20:16:19",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/qc/plan_qc.json",
+          "title": "MICAF blocking: plan metrics",
+          "passed": false,
+          "recorded": "2026-12-02T20:16:19",
+          "fails": [
+            "PLAN-CUT-LEAD",
+            "PLAN-BAR-ONEBYONE",
+            "PLAN-FACE-SAT",
+            "PLAN-WINDOW-TEXTURE",
+            "PLAN-GLINT-SPILL",
+            "PLAN-FACE-OUT",
+            "PLAN-VP-MONO",
+            "PLAN-GATHER-SPREAD"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/qc/camera_A.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-02T20:45:37",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/qc/camera_B.json",
+          "title": "Camera path QC",
+          "passed": false,
+          "recorded": "2026-12-02T20:45:37",
+          "fails": [
+            "CAM-EASE-ENDS-START"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/qc/cut.json",
+          "title": "Connected-cut QC",
+          "passed": true,
+          "recorded": "2026-12-02T20:45:37",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/qc/motion_beams.json",
+          "title": "Object motion QC",
+          "passed": true,
+          "recorded": "2026-12-02T20:45:37",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/qc/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-12-02T20:45:37",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/qc/media_planwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-02T20:45:37",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/qc/media_beatwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-02T20:45:37",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/qc/plan_qc.json",
+          "title": "MICAF blocking: plan metrics",
+          "passed": false,
+          "recorded": "2026-12-02T20:45:37",
+          "fails": [
+            "PLAN-CUT-LEAD",
+            "PLAN-BAR-ONEBYONE",
+            "PLAN-FACE-SAT",
+            "PLAN-WINDOW-TEXTURE",
+            "PLAN-GLINT-SPILL",
+            "PLAN-FACE-OUT",
+            "PLAN-VP-MONO",
+            "PLAN-GATHER-SPREAD"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/qc/camera_A.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-02T21:32:59",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/qc/camera_B.json",
+          "title": "Camera path QC",
+          "passed": false,
+          "recorded": "2026-12-02T21:32:59",
+          "fails": [
+            "CAM-EASE-ENDS-START"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/qc/cut.json",
+          "title": "Connected-cut QC",
+          "passed": true,
+          "recorded": "2026-12-02T21:32:59",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/qc/motion_beams.json",
+          "title": "Object motion QC",
+          "passed": true,
+          "recorded": "2026-12-02T21:32:59",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/qc/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-12-02T21:32:59",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/qc/media_planwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-02T21:32:59",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/qc/media_beatwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-02T21:32:59",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/qc/plan_qc.json",
+          "title": "MICAF blocking: plan metrics",
+          "passed": false,
+          "recorded": "2026-12-02T21:32:59",
+          "fails": [
+            "PLAN-CUT-LEAD",
+            "PLAN-BAR-ONEBYONE",
+            "PLAN-FACE-SAT",
+            "PLAN-WINDOW-TEXTURE",
+            "PLAN-GLINT-SPILL",
+            "PLAN-FACE-OUT",
+            "PLAN-VP-MONO",
+            "PLAN-GATHER-SPREAD"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/camera_A.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-03T00:31:36",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/camera_B.json",
+          "title": "Camera path QC",
+          "passed": false,
+          "recorded": "2026-12-03T00:31:36",
+          "fails": [
+            "CAM-EASE-ENDS-START"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/cut.json",
+          "title": "Connected-cut QC",
+          "passed": true,
+          "recorded": "2026-12-03T00:31:36",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/motion_beams.json",
+          "title": "Object motion QC",
+          "passed": true,
+          "recorded": "2026-12-03T00:31:36",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-12-03T00:31:36",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/media_beatwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-03T00:31:36",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/plan_qc.json",
+          "title": "MICAF blocking: plan metrics",
+          "passed": false,
+          "recorded": "2026-12-03T00:31:36",
+          "fails": [
+            "PLAN-SPECTRUM-COVER",
+            "PLAN-FACE-SAT",
+            "PLAN-GLINT-SPILL"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/camera_A.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-03T00:47:50",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/camera_B.json",
+          "title": "Camera path QC",
+          "passed": false,
+          "recorded": "2026-12-03T00:47:50",
+          "fails": [
+            "CAM-EASE-ENDS-START"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/cut.json",
+          "title": "Connected-cut QC",
+          "passed": true,
+          "recorded": "2026-12-03T00:47:50",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/motion_beams.json",
+          "title": "Object motion QC",
+          "passed": true,
+          "recorded": "2026-12-03T00:47:50",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-12-03T00:47:50",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/media_planwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-03T00:47:50",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/media_beatwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-03T00:47:50",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/plan_qc.json",
+          "title": "MICAF blocking: plan metrics",
+          "passed": false,
+          "recorded": "2026-12-03T00:47:50",
+          "fails": [
+            "PLAN-SPECTRUM-COVER",
+            "PLAN-FACE-SAT",
+            "PLAN-GLINT-SPILL"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/render3/qc/camera_A.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-03T01:18:47",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/render3/qc/camera_B.json",
+          "title": "Camera path QC",
+          "passed": false,
+          "recorded": "2026-12-03T01:18:47",
+          "fails": [
+            "CAM-EASE-ENDS-START"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/render3/qc/cut.json",
+          "title": "Connected-cut QC",
+          "passed": true,
+          "recorded": "2026-12-03T01:18:47",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/render3/qc/motion_beams.json",
+          "title": "Object motion QC",
+          "passed": true,
+          "recorded": "2026-12-03T01:18:47",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/render3/qc/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-12-03T01:18:47",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/render3/qc/media_beatwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-03T01:18:47",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/render3/qc/plan_qc.json",
+          "title": "MICAF blocking: plan metrics",
+          "passed": false,
+          "recorded": "2026-12-03T01:18:47",
+          "fails": [
+            "PLAN-SPECTRUM-COVER",
+            "PLAN-FACE-SAT",
+            "PLAN-GLINT-SPILL",
+            "PLAN-GOLD-TRACE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/camera_A.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-03T01:24:55",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/camera_B.json",
+          "title": "Camera path QC",
+          "passed": false,
+          "recorded": "2026-12-03T01:24:55",
+          "fails": [
+            "CAM-EASE-ENDS-START"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/cut.json",
+          "title": "Connected-cut QC",
+          "passed": true,
+          "recorded": "2026-12-03T01:24:55",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/motion_beams.json",
+          "title": "Object motion QC",
+          "passed": true,
+          "recorded": "2026-12-03T01:24:55",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-12-03T01:24:55",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/media_planwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-03T01:24:55",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/media_beatwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-03T01:24:55",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/plan_qc.json",
+          "title": "MICAF blocking: plan metrics",
+          "passed": false,
+          "recorded": "2026-12-03T01:24:55",
+          "fails": [
+            "PLAN-SPECTRUM-COVER",
+            "PLAN-FACE-SAT",
+            "PLAN-GLINT-SPILL"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/camera_A.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-03T02:06:21",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/camera_B.json",
+          "title": "Camera path QC",
+          "passed": false,
+          "recorded": "2026-12-03T02:06:21",
+          "fails": [
+            "CAM-EASE-ENDS-START"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/cut.json",
+          "title": "Connected-cut QC",
+          "passed": true,
+          "recorded": "2026-12-03T02:06:21",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/motion_beams.json",
+          "title": "Object motion QC",
+          "passed": true,
+          "recorded": "2026-12-03T02:06:21",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-12-03T02:06:21",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/media_planwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-03T02:06:21",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/media_beatwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-03T02:06:21",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/qc/plan_qc.json",
+          "title": "MICAF blocking: plan metrics",
+          "passed": false,
+          "recorded": "2026-12-03T02:06:21",
+          "fails": [
+            "PLAN-SPECTRUM-COVER",
+            "PLAN-FACE-SAT",
+            "PLAN-CUT-GREY-A",
+            "PLAN-GLINT-SPILL",
+            "PLAN-COMB-SEAM"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v11/qc/camera_A.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-03T06:13:32",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v11/qc/camera_B.json",
+          "title": "Camera path QC",
+          "passed": false,
+          "recorded": "2026-12-03T06:13:32",
+          "fails": [
+            "CAM-EASE-ENDS-START"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v11/qc/cut.json",
+          "title": "Connected-cut QC",
+          "passed": true,
+          "recorded": "2026-12-03T06:13:32",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v11/qc/motion_beams.json",
+          "title": "Object motion QC",
+          "passed": true,
+          "recorded": "2026-12-03T06:13:32",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v11/qc/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-12-03T06:13:32",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v11/qc/media_planwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-03T06:13:32",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v11/qc/media_beatwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-03T06:13:32",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v11/qc/plan_qc.json",
+          "title": "MICAF blocking: plan metrics",
+          "passed": false,
+          "recorded": "2026-12-03T06:13:32",
+          "fails": [
+            "PLAN-SPECTRUM-COVER",
+            "PLAN-FACE-SAT",
+            "PLAN-CUT-GREY-A",
+            "PLAN-GLINT-SPILL",
+            "PLAN-COMB-SEAM"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v11/qc/camera_A.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-03T06:38:00",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v11/qc/camera_B.json",
+          "title": "Camera path QC",
+          "passed": false,
+          "recorded": "2026-12-03T06:38:00",
+          "fails": [
+            "CAM-EASE-ENDS-START"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v11/qc/cut.json",
+          "title": "Connected-cut QC",
+          "passed": true,
+          "recorded": "2026-12-03T06:38:00",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v11/qc/motion_beams.json",
+          "title": "Object motion QC",
+          "passed": true,
+          "recorded": "2026-12-03T06:38:00",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v11/qc/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-12-03T06:38:00",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v11/qc/media_planwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-03T06:38:00",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v11/qc/media_beatwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-03T06:38:00",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v11/qc/plan_qc.json",
+          "title": "MICAF blocking: plan metrics",
+          "passed": false,
+          "recorded": "2026-12-03T06:38:00",
+          "fails": [
+            "PLAN-SPECTRUM-COVER",
+            "PLAN-FACE-SAT",
+            "PLAN-CUT-GREY-A",
+            "PLAN-GLINT-SPILL",
+            "PLAN-COMB-SEAM"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v12/qc/camera_A.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-03T19:45:20",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v12/qc/camera_B.json",
+          "title": "Camera path QC",
+          "passed": false,
+          "recorded": "2026-12-03T19:45:20",
+          "fails": [
+            "CAM-EASE-ENDS-START"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v12/qc/cut.json",
+          "title": "Connected-cut QC",
+          "passed": true,
+          "recorded": "2026-12-03T19:45:20",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v12/qc/motion_beams.json",
+          "title": "Object motion QC",
+          "passed": true,
+          "recorded": "2026-12-03T19:45:20",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v12/qc/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-12-03T19:45:20",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v12/qc/media_planwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-03T19:45:20",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v12/qc/media_beatwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-03T19:45:20",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v12/qc/plan_qc.json",
+          "title": "MICAF blocking: plan metrics",
+          "passed": false,
+          "recorded": "2026-12-03T19:45:20",
+          "fails": [
+            "PLAN-SPECTRUM-COVER",
+            "PLAN-FACE-SAT",
+            "PLAN-CUT-GREY-A",
+            "PLAN-GLINT-SPILL",
+            "PLAN-COMB-SEAM",
+            "PLAN-ROLL-COVER",
+            "PLAN-JOIN-TAIL"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v12/qc/camera_A.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-03T20:08:53",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v12/qc/camera_B.json",
+          "title": "Camera path QC",
+          "passed": false,
+          "recorded": "2026-12-03T20:08:53",
+          "fails": [
+            "CAM-EASE-ENDS-START"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v12/qc/cut.json",
+          "title": "Connected-cut QC",
+          "passed": true,
+          "recorded": "2026-12-03T20:08:53",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v12/qc/motion_beams.json",
+          "title": "Object motion QC",
+          "passed": true,
+          "recorded": "2026-12-03T20:08:53",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v12/qc/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-12-03T20:08:53",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v12/qc/media_planwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-03T20:08:53",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v12/qc/media_beatwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-03T20:08:53",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v12/qc/plan_qc.json",
+          "title": "MICAF blocking: plan metrics",
+          "passed": false,
+          "recorded": "2026-12-03T20:08:53",
+          "fails": [
+            "PLAN-SPECTRUM-COVER",
+            "PLAN-FACE-SAT",
+            "PLAN-CUT-GREY-A",
+            "PLAN-GLINT-SPILL",
+            "PLAN-COMB-SEAM",
+            "PLAN-ROLL-COVER",
+            "PLAN-JOIN-TAIL"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v13/qc/camera_A.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-03T21:17:19",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v13/qc/camera_B.json",
+          "title": "Camera path QC",
+          "passed": false,
+          "recorded": "2026-12-03T21:17:19",
+          "fails": [
+            "CAM-EASE-ENDS-START"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v13/qc/cut.json",
+          "title": "Connected-cut QC",
+          "passed": true,
+          "recorded": "2026-12-03T21:17:19",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v13/qc/motion_beams.json",
+          "title": "Object motion QC",
+          "passed": true,
+          "recorded": "2026-12-03T21:17:19",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v13/qc/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-12-03T21:17:19",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v13/qc/media_planwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-03T21:17:19",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v13/qc/media_beatwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-03T21:17:19",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v13/qc/plan_qc.json",
+          "title": "MICAF blocking: plan metrics",
+          "passed": false,
+          "recorded": "2026-12-03T21:17:19",
+          "fails": [
+            "PLAN-SPECTRUM-COVER",
+            "PLAN-FACE-SAT",
+            "PLAN-CUT-GREY-A",
+            "PLAN-GLINT-SPILL",
+            "PLAN-COMB-EVEN",
+            "PLAN-COMB-SEAM",
+            "PLAN-ROLL-COVER",
+            "PLAN-JOIN-TAIL"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v14/qc/camera_A.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-03T21:59:06",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v14/qc/camera_B.json",
+          "title": "Camera path QC",
+          "passed": false,
+          "recorded": "2026-12-03T21:59:06",
+          "fails": [
+            "CAM-EASE-ENDS-START"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v14/qc/cut.json",
+          "title": "Connected-cut QC",
+          "passed": true,
+          "recorded": "2026-12-03T21:59:06",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v14/qc/motion_beams.json",
+          "title": "Object motion QC",
+          "passed": true,
+          "recorded": "2026-12-03T21:59:06",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v14/qc/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-12-03T21:59:06",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v14/qc/media_planwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-03T21:59:06",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v14/qc/media_beatwindows.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-03T21:59:06",
+          "fails": [
+            "MEDIA-BLACK",
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v14/qc/plan_qc.json",
+          "title": "MICAF blocking: plan metrics",
+          "passed": false,
+          "recorded": "2026-12-03T21:59:06",
+          "fails": [
+            "PLAN-SPECTRUM-COVER",
+            "PLAN-FACE-SAT",
+            "PLAN-CUT-GREY-A",
+            "PLAN-GLINT-SPILL",
+            "PLAN-COMB-EVEN",
+            "PLAN-COMB-SEAM",
+            "PLAN-ROLL-COVER",
+            "PLAN-JOIN-TAIL"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/E_v01/qc/camera_S1a.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-04T16:04:35",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/E_v01/qc/camera_S1b.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-04T16:04:35",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/E_v01/qc/camera_S2.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-04T16:04:35",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/E_v01/qc/camera_S3.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-12-04T16:04:35",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/E_v01/qc/cut.json",
+          "title": "Connected-cut QC",
+          "passed": false,
+          "recorded": "2026-12-04T16:04:35",
+          "fails": [
+            "SHOT-SUBJ-IN-FRAME:S1a",
+            "SHOT-SUBJ-IN-FRAME:S2"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/E_v01/qc/media.json",
+          "title": "Media inspection",
+          "passed": true,
+          "recorded": "2026-12-04T16:04:35",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/E_v01/qc/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-12-04T16:04:35",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/E_v01/id/sil_alpha_f385.json",
+          "title": "Final-frame silhouette vs authoritative logo",
+          "passed": false,
+          "recorded": "2026-12-04T16:04:35",
+          "fails": [
+            "SIL-IOU"
+          ]
+        }
+      ],
+      "critic": [
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v01/review/critic_1.md",
+          "recorded": "2026-11-30T20:52:17",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v01/review/critic_2.md",
+          "recorded": "2026-11-30T20:52:17",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v02/review/critic_1.md",
+          "recorded": "2026-11-30T21:29:19",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v02/review/critic_2.md",
+          "recorded": "2026-11-30T21:29:19",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v03/review/critic_2.md",
+          "recorded": "2026-11-30T22:14:25",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v03/review/critic_1.md",
+          "recorded": "2026-11-30T22:15:46",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v04/review/critic_1.md",
+          "recorded": "2026-12-01T06:20:50",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v04/review/critic_2.md",
+          "recorded": "2026-12-01T06:20:51",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v05/review/critic_1.md",
+          "recorded": "2026-12-01T20:19:54",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v05/review/critic_2.md",
+          "recorded": "2026-12-01T20:19:55",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v06/review/critic_1.md",
+          "recorded": "2026-12-01T21:34:04",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v06/review/critic_2.md",
+          "recorded": "2026-12-01T21:34:05",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v07/review/critic_1.md",
+          "recorded": "2026-12-02T01:55:01",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v07/review/critic_2.md",
+          "recorded": "2026-12-02T01:55:01",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v08/review/critic_1.md",
+          "recorded": "2026-12-02T03:02:48",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v08/review/critic_2.md",
+          "recorded": "2026-12-02T03:02:49",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/review/critic_1.md",
+          "recorded": "2026-12-02T20:27:06",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/review/critic_2.md",
+          "recorded": "2026-12-02T20:27:06",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/review/critic_1.md",
+          "recorded": "2026-12-02T20:58:52",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/review/critic_2.md",
+          "recorded": "2026-12-02T20:58:52",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/review/critic_1.md",
+          "recorded": "2026-12-02T21:45:22",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v09/review/critic_2.md",
+          "recorded": "2026-12-02T21:45:23",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/render2/review/critic_1.md",
+          "recorded": "2026-12-03T01:08:23",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/render2/review/critic_2.md",
+          "recorded": "2026-12-03T01:08:24",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/review/critic_1.md",
+          "recorded": "2026-12-03T01:34:53",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/review/critic_2.md",
+          "recorded": "2026-12-03T01:34:53",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/review/critic_1.md",
+          "recorded": "2026-12-03T02:15:03",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v10/review/critic_2.md",
+          "recorded": "2026-12-03T02:15:28",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v11/review/critic_1.md",
+          "recorded": "2026-12-03T06:28:41",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v11/review/critic_2.md",
+          "recorded": "2026-12-03T06:28:42",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v11/review/critic_3.md",
+          "recorded": "2026-12-03T06:48:51",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v12/review/critic_1.md",
+          "recorded": "2026-12-03T19:56:05",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v12/review/critic_2.md",
+          "recorded": "2026-12-03T19:56:06",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v12/review/critic_3.md",
+          "recorded": "2026-12-03T20:23:33",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v13/review/critic_1.md",
+          "recorded": "2026-12-03T21:30:27",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v14/review/critic_1.md",
+          "recorded": "2026-12-03T22:11:05",
+          "note": "critic evidence only; never approval"
+        }
+      ],
+      "director_approval": {
+        "approved": true,
+        "quote": "Yes, skip to final",
+        "source": "Director's answer in the Claude Code session, 3 Dec 2026, to the question 'Record your words as approval to go straight to a final 1080p of v14?' (options offered: 'Yes, skip to final' / '720p preview first'); request: 'when you are done, render the second ident  in 1080 p in the cloud', then 'v14_sound_A_x3.mp4 this'. Approves blocking v14 and skips motion and look-dev knowingly (no motion or look-dev work exists); v14's recorded QC fails were in DIRECTOR_REVIEW.md.",
+        "recorded": "2026-12-03T23:09:06",
+        "despite_qc": true
+      },
+      "history": [
+        {
+          "event": "approved",
+          "quote": "Yes, skip to final",
+          "at": "2026-12-03T23:09:06"
+        }
+      ]
+    },
+    "motion": {
+      "qc": [],
+      "critic": [],
+      "director_approval": {
+        "approved": true,
+        "quote": "Yes, skip to final",
+        "source": "Director's answer in the Claude Code session, 3 Dec 2026, to the question 'Record your words as approval to go straight to a final 1080p of v14?' (options offered: 'Yes, skip to final' / '720p preview first'); request: 'when you are done, render the second ident  in 1080 p in the cloud', then 'v14_sound_A_x3.mp4 this'. Approves blocking v14 and skips motion and look-dev knowingly (no motion or look-dev work exists); v14's recorded QC fails were in DIRECTOR_REVIEW.md. (motion stage skipped, no work)",
+        "recorded": "2026-12-03T23:09:06",
+        "despite_qc": false
+      },
+      "history": [
+        {
+          "event": "approved",
+          "quote": "Yes, skip to final",
+          "at": "2026-12-03T23:09:06"
+        }
+      ]
+    },
+    "lookdev": {
+      "qc": [],
+      "critic": [],
+      "director_approval": {
+        "approved": true,
+        "quote": "Yes, skip to final",
+        "source": "Director's answer in the Claude Code session, 3 Dec 2026, to the question 'Record your words as approval to go straight to a final 1080p of v14?' (options offered: 'Yes, skip to final' / '720p preview first'); request: 'when you are done, render the second ident  in 1080 p in the cloud', then 'v14_sound_A_x3.mp4 this'. Approves blocking v14 and skips motion and look-dev knowingly (no motion or look-dev work exists); v14's recorded QC fails were in DIRECTOR_REVIEW.md. (look-dev stage skipped, no work)",
+        "recorded": "2026-12-03T23:09:07",
+        "despite_qc": false
+      },
+      "history": [
+        {
+          "event": "approved",
+          "quote": "Yes, skip to final",
+          "at": "2026-12-03T23:09:07"
+        }
+      ]
+    },
+    "final": {
+      "qc": [
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/final/v14_1080/qc/media_MICAF_ident01_v14_1080p_soundA.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-04T00:07:32",
+          "fails": [
+            "MEDIA-FREEZE"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/final/v14_1080/qc/media_MICAF_ident01_v14_1080p_soundA_ProRes422HQ.json",
+          "title": "Media inspection",
+          "passed": false,
+          "recorded": "2026-12-04T00:07:32",
+          "fails": [
+            "MEDIA-FREEZE"
+          ]
+        }
+      ],
+      "critic": [],
+      "director_approval": {
+        "approved": true,
+        "quote": "Yes, skip to final",
+        "source": "Director's answer in the Claude Code session, 3 Dec 2026, to the question 'Record your words as approval to go straight to a final 1080p of v14?' (options offered: 'Yes, skip to final' / '720p preview first'); request: 'when you are done, render the second ident  in 1080 p in the cloud', then 'v14_sound_A_x3.mp4 this'. Approves blocking v14 and skips motion and look-dev knowingly (no motion or look-dev work exists); v14's recorded QC fails were in DIRECTOR_REVIEW.md. (final: v14 as it looks now, 1920x1080, sound take A)",
+        "recorded": "2026-12-03T23:09:07",
+        "despite_qc": false
+      },
+      "history": [
+        {
+          "event": "approved",
+          "quote": "Yes, skip to final",
+          "at": "2026-12-03T23:09:07"
+        }
+      ]
+    }
+  }
+}

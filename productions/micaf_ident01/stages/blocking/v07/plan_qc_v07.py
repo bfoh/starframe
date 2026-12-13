@@ -1,0 +1,1018 @@
+#!/usr/bin/env python3
+"""Plan metrics for the Direction A blocking that no studio tool measures (system python: numpy, Pillow).
+
+    python3 scripts/plan_qc.py stages/blocking/v01
+
+From PIXELS (frames/f%04d.png):
+  PLAN-WHITE-SHARE    largest share of pixels with luma > 240 in any frame <= 0.60 (HOME MADE f-T1 rule,
+                      cam/continuity-and-transitions.md section 3; PLAN beat 6)
+  PLAN-BLACK-FIRST / -LAST   first and last frames true black (max code value 0; cinematic-ident checklist)
+  PLAN-JOIN-LUMA      mean-luma step across the hidden join f180|181 <= 15 levels (STARBOY sky case study)
+  PLAN-JOIN-COVER     share of f180 and f181 within 30 code values of each frame's median colour (the Bridge
+                      covers the lens) >= 0.95 (PLAN beat 7)
+From the PLAN (track_A.json, track_B.json, micaf_plan.py, the cleaned trace):
+  PLAN-READABLE       shot-A frames with the whole mark inside the centred 2.39:1 picture AND faces >= 50 % of the
+                      lock-up level >= 31 (PLAN, NEW; Archetype B needs >= 1.3 s)
+  PLAN-NEARCLIP       smallest distance from camera A to the mark's surface (front plane or cut walls) > 0.005 m
+  PLAN-PIVOT-DRIFT-A / -B   largest screen drift of the push target (A) and of T1 (B), frame widths, <= 0.002
+  PLAN-HOLD           complete lock-up readable from the last letter's full level to the start of the exit >= 2.2 s
+Added for v02 (BLOCKING_V01_REPORT.md section 7; they also run on v01 for comparison):
+  PLAN-JOIN-FLAT      frames in f166-196 that are >= 95 % one colour (within 30 code values of the median) <= 2
+  PLAN-TEAR-MAXSTEP   largest one-frame step of the bright area (luma > 200) as a share of its whole rise f24-f32
+                      <= 0.6 (the cut opens over several frames instead of switching on; 0.6 is a PROPOSAL). A first
+                      version counted frames to 90 % of the f32 area and passed v01 too (glare keeps growing), so it
+                      was replaced before any result was reported.
+  PLAN-KEYSTONE-GAP   frames between the last pillar seating and the Bridge seating (offset <= 1 mm) >= 8
+  PLAN-KEYSTONE-SCREEN  largest on-screen distance of the Bridge from where it seats, measured with camera B, between
+                      the last pillar seating and its own seating, frame widths >= 0.02 (the landing is visible)
+  PLAN-BLADES-BEHIND  nearest blade vertex behind the mark's back face (m) > 0 (v02 scenes log it; v01 has none)
+Added for v03 (stages/blocking/v03/V03_DESIGN.md; the pixel ones also run on v01/v02 for comparison):
+  PLAN-ENTRY-STEP     largest frame-to-frame mean-luma step f110-160 <= 8 (P1; PROPOSAL limit)
+  PLAN-NOTCH-CENTROID screen drift of the notch's centroid under camera A, f1-146, frame widths <= 0.002 (P2)
+  PLAN-SPECTRUM-COVER mean share of lit pixels (luma > 40) over f148-158 >= 0.5 (wall-to-wall; PROPOSAL)
+  PLAN-JOIN-BAR       lit share at f180 in (0, 0.35] (one bar is left; PROPOSAL)
+  PLAN-JOIN-MATCH     IoU of the lit masks of f180 and f181 >= 0.6 (the cut lands on the bar; PROPOSAL)
+  v03 plan geometry:  PLAN-FILL-GAP (keystone >= 8 f after the last pillar, 95 % fill), PLAN-KEY-CAM (camera B
+                      progress >= 0.97 when the keystone starts), PLAN-SEAL (keystone light on its seat frame <= 50 %
+                      of 3 f before), PLAN-SAFE-B (whole mark inside the 2.39:1 picture from the pillars' half fill to
+                      f250), PLAN-STRIKE-GAP (6..8 f), PLAN-SHRED-INSIDE (>= 99 % of strand corners inside the
+                      outline), PLAN-BARS-BEHIND (> 0 m)
+  PLAN-JOIN-FLAT (changed for v03): counts only flat frames whose median luma > 20 (a held colour card, the defect it
+                      was written for); the designed near-black one-bar frames are listed separately in its detail.
+  PLAN-TEAR-MAXSTEP window: f24 to the frame before HIT 2 (v03 moved HIT 2 to f32; v01/v02 keep f24-32).
+Added for v05 V13 (the strand act, V05_DESIGN.md V13; measured with NF_01's structure-tensor method):
+  PLAN-STRAND-VP      frames from the crossing (f146) whose measured vanishing point is inside the picture >= 10
+                      (NF_01: 1.12 s); the detail gives measured minus planned VP
+  PLAN-STRAND-TURN    rms of the measured strand angle minus the plan's roll, parallel frames up to the gather <= 3 deg
+  PLAN-STRAND-ORDER   min |Spearman| of hue against the across position on the settled wall >= 0.6 (NF_01 0.67-0.84)
+  PLAN-STRAND-CONT    share of lit px in shapes that run border to border, median on the settled wall >= 0.85 (same
+                      metric on NF_01's wall 0.93-0.998). Two earlier definitions were replaced before any result was
+                      reported: peak columns only (1.00 on v05, too lenient) and NF_01's lit share of lit columns after
+                      turning the frame upright (VERIFIED artefact: 0.58 on synthetic continuous 1-2 px lines at 54 deg)
+  PLAN-STRAND-WHITE   largest near-white share of lit px (sat < 0.25, max > 200; NF_01's definition) over the act
+                      <= 0.03 (a first version counted all channels > 220 over the picture; replaced likewise)
+  With STRAND_ON the bar-era windows follow the act: BAR-GREY f148..CUT-2, BAR-ONEBYONE the gather..CUT,
+  LONE-BAR the 11 frames before the cut, BAR-RED-SAT the wall before the push, CUT-GREY-A the iris, CAMB-START 12 f
+  after the cut.
+Added for v06 (stages/blocking/v06/V06_DESIGN.md; pixel checks, so they also run on v05 for comparison):
+  PLAN-WINDOW-DARK    median share of px with luma < 20 inside the upper cut (eroded 2 px), f108 to the frame before
+                      STRAND_FILL opens the bundle behind the plane (f135) >= 0.4 (V20; v05 report 0.00)
+  PLAN-EMANATE-OUT    median share of the frame lit (luma > 40, sat > 0.3) outside the M's silhouette (outline + cut,
+                      dilated 2 px), f118-135 >= 0.005 (V22, the Director: "let the strands emanate from the M"; PROPOSAL)
+  PLAN-EMANATE-ROOT   smallest share of that outside light in 8-connected shapes touching the M >= 0.9 (it leaves the M,
+                      not the air)
+  PLAN-EMANATE-HUE    median hue of the outside light left of the vanishing point minus right of it <= -5 deg (red
+                      left, orange right, like the faces)
+  PLAN-LAST-THIN      widest median width of the last strand f(CUT-4)..(CUT-1) / the wall's median width <= 1.5 (V21;
+                      widths from profiles perpendicular to the structure-tensor angle)
+  PLAN-LAST-EDGE      borders touched by the largest lit shape on those frames >= 2 (it runs edge to edge)
+  PLAN-GOLD-SAT       median saturation of gold-hued lit px (hue 30-55 deg) f150-158 >= 0.6 (V19; PROPOSAL)
+Usage: plan_qc.py DIR [REPORT_NAME] [PLAN_MODULE.py]  (the version's own plan copy, for re-runs of v01/v02)
+"""
+import importlib.util
+import json
+import math
+import pathlib
+import sys
+
+import numpy as np
+from PIL import Image
+
+HERE = pathlib.Path(__file__).resolve().parent
+ROOT = HERE.parents[2]
+sys.path.insert(0, str(ROOT / "lib"))
+sys.path.insert(0, str(HERE))
+import micaf_plan as P  # noqa: E402
+from starframe.report import Report  # noqa: E402
+
+
+def luma(img):
+    a = np.asarray(img.convert("RGB")).astype(float)
+    return a @ [0.2126, 0.7152, 0.0722], a
+
+
+def project(cam_m, lens, sensor, res, pw):
+    """Pinhole, horizontal sensor fit; camera looks along +y with z up (the fixed orientation of both shots)."""
+    W, H = res
+    c = np.array(cam_m)[:3, 3]
+    d = np.asarray(pw) - c
+    f = lens / sensor * W
+    return W / 2 + f * d[0] / d[1], H / 2 - f * d[2] / d[1], d[1]
+
+
+def lit(path, thr=40):
+    return luma(Image.open(path))[0] > thr
+
+
+def _sat_val(a):
+    mx, mn = a.max(axis=2), a.min(axis=2)
+    return np.where(mx > 0, (mx - mn) / np.maximum(mx, 1), 0.0), mx
+
+
+def _largest(mask):
+    from scipy import ndimage
+    lab, n = ndimage.label(mask)
+    if n == 0:
+        return mask
+    sizes = ndimage.sum(mask, lab, range(1, n + 1))
+    return lab == (int(np.argmax(sizes)) + 1)
+
+
+def v04_checks(rep, vdir, tA, tB, cut_poly, res, means):
+    """V1-V7 (V04_DESIGN.md). Pixel checks read frames; plan checks read the version's plan module with v03
+    fallbacks, so the same checks run on v03 for comparison."""
+    from PIL import ImageDraw
+    from scipy import ndimage
+    W, H = res
+    fp = vdir / "frames"
+
+    def frame(f):
+        _y, a = luma(Image.open(fp / f"f{f:04d}.png"))
+        return _y, a
+    # V1 PLAN-CUT-LEAD: the band within 3 px inside the cut's walls (VL-VA, VA-T1, T1-VR; not the open top edge VR-VL,
+    # which is the block's outline) is as bright as the brightest 5 % outside the cut
+    fails, tested = [], 0
+    for i, f in enumerate(tA["frames"]):
+        if not 100 <= f <= 146:
+            continue
+        M = np.array(tA["objects"]["CamA"]["matrix"][i]).reshape(4, 4)
+        lens = tA["objects"]["CamA"]["lens"][i]
+        pp = [project(M, lens, 36.0, res, np.array([x, 0.0, z])) for x, z in cut_poly]
+        if any(d <= 0.02 for _u, _v, d in pp):
+            continue
+        im = Image.new("L", (W, H), 0)
+        ImageDraw.Draw(im).polygon([(u, v) for u, v, _d in pp], fill=1)
+        cm = np.asarray(im).astype(bool)
+        lm = Image.new("L", (W, H), 0)
+        dr = ImageDraw.Draw(lm)
+        for k in range(3):                                   # the walls; edge 3 (VR -> VL) is the open top
+            dr.line([pp[k][:2], pp[k + 1][:2]], fill=1, width=7)
+        bandm = cm & np.asarray(lm).astype(bool)
+        if bandm.sum() < 20 or (~cm).sum() < 200:
+            continue
+        Y, _a = frame(f)
+        tested += 1
+        b_med, o95 = float(np.median(Y[bandm])), float(np.percentile(Y[~cm], 95))
+        if b_med < o95:
+            fails.append((f, round(b_med), round(o95)))
+    rep.check("PLAN-CUT-LEAD", len(fails), "==", 0, f"frames f100-146 (of {tested} with the cut's edge in frame) whose "
+              f"edge band median luma < the 95th percentile outside the cut: {fails[:8]}")
+    # V2 PLAN-BAR-GREY and PLAN-BAR-ONEBYONE
+    worst = (0.0, None)
+    gr = range(148, P.CUT - 1) if getattr(P, "STRAND_ON", False) else range(156, 179)     # V13 (v05): the strand act (v04: f156-178)
+    for f in gr:
+        _Y, a = frame(f)
+        Y = _Y
+        s, _v = _sat_val(a)
+        lit_ = Y > 40
+        if lit_.sum() < 50:
+            continue
+        g = float((lit_ & (s < 0.25) & (Y < 170)).sum() / lit_.sum())
+        if g > worst[0]:
+            worst = (g, f)
+    rep.check("PLAN-BAR-GREY", round(worst[0], 3), "<=", 0.05, f"largest dim-grey share of lit px f{gr[0]}-{gr[-1]} (sat < 0.25, "
+              f"luma 40-170) at f{worst[1]}")
+    l0 = getattr(P, "BAR_LAST0", 168)               # v05: the window follows the last tier (v04: f167-179)
+    l1 = l0 + 12
+    if getattr(P, "STRAND_ON", False):                                         # V13: the gather, up to the cut
+        l0, l1 = P.STRAND_GATHER[0], P.CUT
+    comps = {f: ndimage.label(frame(f)[0] > 40)[1] for f in range(l0 - 2, l1)}
+    drops = {f: comps[f - 1] - comps[f] for f in range(l0 - 1, l1)}
+    fd = max(drops, key=drops.get)
+    rep.check("PLAN-BAR-ONEBYONE", drops[fd], "<=", 1, f"largest one-frame drop of lit components f{l0 - 1}-{l1 - 1} "
+              f"at f{fd - 1}->f{fd}; counts {list(comps.values())}")
+    # V3 PLAN-CUT-ORDER (plan) and PLAN-CUT-GREY-B (pixels)
+    cut_b = getattr(P, "cut_b_strength", None) or (lambda f, which="U": P.keys(P.CUT_B, f))
+    seat = next(f for f in range(P.CUT, P.F_END + 1) if P.fill(f, "Bridge") >= 0.95)
+    first = next(f for f in range(P.CUT, P.F_END + 1) if cut_b(f, "U") > 1e-3)
+    rep.check("PLAN-CUT-ORDER", first - seat, ">=", 0, f"shot B's cut first lit f{first}; keystone seated (95 %) f{seat}")
+    greys = []
+    for f in range(236, 257):
+        Y, a = frame(f)
+        s, _v = _sat_val(a)
+        n_ = (s < 0.15) & (Y > 20)
+        if n_.sum() >= 100 and 40 <= float(np.median(Y[n_])) <= 170:
+            greys.append((f, round(float(np.median(Y[n_])))))
+    rep.check("PLAN-CUT-GREY-B", len(greys), "<=", 2, f"frames f236-256 where the cut reads as a grey plane: {greys}")
+    # V4 PLAN-EXIT-ONE, PLAN-EXIT-T1, PLAN-EXIT-BLACK
+    ec = getattr(P, "EXIT_CLOSE", None)
+    e1 = ec["L"][1] + 2 if isinstance(ec, dict) else 347     # v05: after the lower cut is out (v04: f347)
+    mcomp, lastlit = [], None
+    for f in range(e1, P.F_END + 1):
+        Y, _a = frame(f)
+        n_ = ndimage.label(Y > 60)[1]
+        mcomp.append((f, n_))
+        if n_:
+            lastlit = f
+    rep.check("PLAN-EXIT-ONE", max(n for _f, n in mcomp), "<=", 1, f"lit components (luma > 60) f{e1}-{P.F_END}: "
+              f"{[c for c in mcomp if c[1]]}")
+    if lastlit:
+        Y, _a = frame(lastlit)
+        ys_, xs_ = np.nonzero(Y > 60)
+        wgt = Y[ys_, xs_]
+        cx_, cy_ = float((xs_ * wgt).sum() / wgt.sum()), float((ys_ * wgt).sum() / wgt.sum())
+        i = tB["frames"].index(lastlit)
+        t1 = tB["objects"]["T1"]["screen"][i]                 # Blender camera view: x right, y UP, 0..1
+        tx, ty = t1[0] * W, (1.0 - t1[1]) * H
+        d = math.hypot(cx_ - tx, cy_ - ty)
+        rep.check("PLAN-EXIT-T1", round(d, 1), "<=", 3.0, f"last lit frame f{lastlit}: lit centroid ({cx_:.1f}, "
+                  f"{cy_:.1f}) px vs T1 ({tx:.1f}, {ty:.1f})")
+    else:
+        rep.check("PLAN-EXIT-T1", 99.0, "<=", 3.0, f"no lit frame after f{e1}")
+    blk = 0
+    for f in range(P.F_END, 0, -1):
+        if int(np.asarray(Image.open(fp / f"f{f:04d}.png")).max()) <= 2:
+            blk += 1
+        else:
+            break
+    rep.check("PLAN-EXIT-BLACK", blk, ">=", 8, f"black frames (max code <= 2) at the end: f{P.F_END - blk + 1}-f{P.F_END}")
+    # V5 PLAN-CAMB-START
+    rep.check("PLAN-CAMB-START", round(P.cam_b_progress(P.CUT + 12), 3), ">=", 0.10,
+              f"camera B progress at f{P.CUT + 12} (12 f after the cut)")
+    # V6 PLAN-FACE-SAT: the block's pixels with value >= 40 stay saturated while the faces fill and leave
+    bad = []
+    tx0 = P.TYPE_EXIT[0]                             # v05: the exit window follows the plan (v04: f337-350)
+    for ref, rng in ((80, range(44, 81)), (tx0 - 7, range(tx0, tx0 + 14))):
+        _Y, a = frame(ref)
+        s, v = _sat_val(a)
+        blockm = _largest((s > 0.5) & (v > 60))
+        for f in rng:
+            _Y, a = frame(f)
+            s, v = _sat_val(a)
+            sel = blockm & (v >= 40)
+            if sel.sum() >= 50 and float(np.median(s[sel])) < 0.6:
+                bad.append((f, round(float(np.median(s[sel])), 2)))
+    rep.check("PLAN-FACE-SAT", len(bad), "==", 0, f"frames f44-80 / f{tx0}-{tx0 + 13} whose block pixels (value >= 40) have "
+              f"median saturation < 0.6: {bad[:10]}")
+    # V7 PLAN-GLINT-SEEN
+    # v05: only the glint's own frames count (v04's window f283-342 also took in 5 exit frames: 46 -> 41)
+    g0, g1 = P.GLINT_U[0], P.GLINT_L[1]
+    ref = np.asarray(Image.open(fp / f"f{g0 - 4:04d}.png").convert("RGB")).astype(int)
+    seen = []
+    for f in range(g0, g1 + 1):
+        d = np.abs(np.asarray(Image.open(fp / f"f{f:04d}.png").convert("RGB")).astype(int) - ref).max(axis=2)
+        if int((d > 20).sum()) >= 60:
+            seen.append(f)
+    rep.check("PLAN-GLINT-SEEN", len(seen), ">=", 12, f"frames f{g0}-{g1} with >= 60 px changed by > 20 levels vs "
+              f"f{g0 - 4}: {seen[:6]}{'...' if len(seen) > 6 else ''}")
+
+
+def v05_checks(rep, vdir, tA, wpts, res):
+    """V8-a, V9-V12 (stages/blocking/v05/V05_DESIGN.md). Every one also runs on v04 for comparison."""
+    from PIL import ImageDraw
+    from scipy import ndimage
+    W, H = res
+    fp = vdir / "frames"
+
+    def frame(f):
+        return luma(Image.open(fp / f"f{f:04d}.png"))
+
+    def poly_mask(i, keys):
+        M = np.array(tA["objects"]["CamA"]["matrix"][i]).reshape(4, 4)
+        lens = tA["objects"]["CamA"]["lens"][i]
+        pp = [project(M, lens, 36.0, res, np.array([wpts[k][0], 0.0, wpts[k][1]])) for k in keys]
+        if any(d <= 0.02 for _u, _v, d in pp):
+            return None
+        im = Image.new("L", (W, H), 0)
+        ImageDraw.Draw(im).polygon([(u, v) for u, v, _d in pp], fill=1)
+        return np.asarray(im).astype(bool)
+    # V8-a PLAN-WINDOW-TEXTURE: inside the cut the bar field, on the faces a flat surface
+    ratios = []
+    for i, f in enumerate(tA["frames"]):
+        if not 128 <= f <= 144:
+            continue
+        cu, cl, bl_ = poly_mask(i, ["VL", "VA", "T1", "VR"]), poly_mask(i, ["B1", "T2", "B2"]), \
+            poly_mask(i, ["TL", "TR", "BR", "BL"])
+        if cu is None or bl_ is None:
+            continue
+        inner = ndimage.binary_erosion(cu, iterations=4)
+        faces = ndimage.binary_erosion(bl_ & ~cu & ~(cl if cl is not None else False), iterations=4)
+        if inner.sum() < 30 or faces.sum() < 30:
+            continue
+        Y, _a = frame(f)
+        ratios.append((f, round(float(Y[inner].std() / max(Y[faces].std(), 1.0)), 2)))
+    worst = min(ratios, key=lambda t: t[1])
+    rep.check("PLAN-WINDOW-TEXTURE", worst[1], ">=", 2.0, f"smallest ratio (luma spread inside the cut / on the faces) "
+              f"f128-144 at f{worst[0]}; {ratios}")
+    # V8-a PLAN-CUT-GREY-A: the cut's interior does not pass through a grey plane as it clears
+    greys = []
+    for i, f in enumerate(tA["frames"]):
+        ir = getattr(P, "IRIS_A", (119, 125))         # v04 has no iris: the V8-a design window f116-130
+        if not ir[0] - 3 <= f <= ir[1] + 5:          # v05 V13: follows the iris (V8-a design: f116-130)
+            continue
+        cu = poly_mask(i, ["VL", "VA", "T1", "VR"])
+        if cu is None:
+            continue
+        inner = ndimage.binary_erosion(cu, iterations=4)
+        Y, a = frame(f)
+        s_, _v = _sat_val(a)
+        n_ = inner & (s_ < 0.25)
+        if n_.sum() >= 100 and 40 <= float(np.median(Y[n_])) <= 200:
+            greys.append((f, round(float(np.median(Y[n_]))), int(n_.sum())))
+    rep.check("PLAN-CUT-GREY-A", len(greys), "<=", 1, f"frames f{getattr(P, 'IRIS_A', (119, 125))[0] - 3}-{getattr(P, 'IRIS_A', (119, 125))[1] + 5} whose cut interior has >= 100 neutral px "
+              f"(sat < 0.25) at median luma 40-200: {greys}")
+    # V9 PLAN-EXIT-EVENTS (plan) and PLAN-EXIT-SPARK (pixels)
+    ev = {"Bridge wipe": P.EXIT_SWEEP["Bridge"][1] - P.EXIT_SWEEP["Bridge"][0],
+          "pillar wipe": P.EXIT_SWEEP["RedPillar"][1] - P.EXIT_SWEEP["RedPillar"][0],
+          "type out": P.TYPE_EXIT[1] - P.TYPE_EXIT[0],
+          "lower cut out": P.EXIT_CLOSE["L"][1] - P.EXIT_CLOSE["L"][0],
+          "upper cut closes": P.EXIT_CLOSE["U"][1] - P.EXIT_CLOSE["U"][0],
+          "hairline back": P.HAIR_EXIT_LEN[-1][0] - P.HAIR_EXIT_LEN[-2][0],
+          "last spark": sum(1 for f in range(300, P.F_END + 1) if P.keys(P.SPARK, f) > 1e-3)}
+    k_ = min(ev, key=ev.get)
+    rep.check("PLAN-EXIT-EVENTS", ev[k_], ">=", 4, f"shortest exit event: {k_}; all (frames): {ev}")
+    hair_gone = P.HAIR_EXIT_LEN[-1][0]
+    sp = []
+    for f in range(hair_gone, P.F_END + 1):
+        Y, _a = frame(f)
+        n_ = int((Y >= 200).sum())
+        if n_ >= 6:
+            sp.append((f, n_))
+    rep.check("PLAN-EXIT-SPARK", len(sp), ">=", 2, f"frames from f{hair_gone} (hairline gone) with the last spark >= 6 px "
+              f"at luma >= 200: {sp}")
+    # V10 PLAN-LONE-BAR
+    lone = []
+    lr = range(P.CUT - 11, P.CUT) if getattr(P, "STRAND_ON", False) else range(170, 181)
+    for f in lr:
+        m_ = frame(f)[0] > 40
+        if ndimage.label(ndimage.binary_dilation(m_, iterations=1))[1] == 1:
+            lone.append(f)
+    rep.check("PLAN-LONE-BAR", len(lone), ">=", 4, f"frames f{lr[0]}-{lr[-1]} with exactly one bar (components after a 1 px "
+              f"dilation): {lone}")
+    # V11 PLAN-GLINT-SPILL: no glint light outside the block
+    g0, g1 = P.GLINT_U[0], P.GLINT_L[1]
+    _Y, a0 = frame(g0 - 4)
+    s0, v0 = _sat_val(a0)
+    blockm = _largest((s0 > 0.5) & (v0 > 60))
+    ys_, xs_ = np.nonzero(blockm)
+    box = np.zeros_like(blockm)
+    box[max(0, ys_.min() - 1):ys_.max() + 2, max(0, xs_.min() - 1):xs_.max() + 2] = True
+    ref = a0.astype(int)
+    spill = []
+    for f in range(g0, g1 + 1):
+        _Y, a = frame(f)
+        d = np.abs(a.astype(int) - ref).max(axis=2) > 20
+        spill.append((f, int((d & ~box).sum())))
+    wf = max(spill, key=lambda t: t[1])
+    rep.check("PLAN-GLINT-SPILL", wf[1], "<=", 30, f"largest count of px changed by > 20 outside the block's box, "
+              f"f{g0}-{g1}, at f{wf[0]}; frames over 30: {[t for t in spill if t[1] > 30][:8]}")
+    # V12 PLAN-BAR-RED-SAT
+    meds = []
+    rr = range(P.STRAND_PUSH[0] - 4, P.STRAND_GATHER[0]) if getattr(P, "STRAND_ON", False) else range(146, 151)   # V13: the wall
+    for f in rr:
+        _Y, a = frame(f)
+        mx, mn = a.max(axis=2), a.min(axis=2)
+        r_, g_, b_ = a[..., 0], a[..., 1], a[..., 2]
+        red = (r_ >= g_) & (r_ >= b_) & (mx > 60) & ((g_ - b_) / np.maximum(mx - mn, 1) < 0.33) & (mx - mn > 0)
+        s_ = (mx - mn) / np.maximum(mx, 1)
+        meds.append((f, round(float(np.median(s_[red])), 3) if red.sum() >= 50 else None))
+    vals = [m_ for _f, m_ in meds if m_ is not None]
+    rep.check("PLAN-BAR-RED-SAT", min(vals) if vals else 0.0, ">=", 0.8, f"median saturation of red-hued lit px "
+              f"(hue < 20 deg), f{rr[0]}-{rr[-1]}: {meds}")
+
+
+def _tensor(Y):
+    """Structure-tensor strand orientation and least-squares vanishing point; the same method as NF_01's
+    3_measurements/nf_strands.py, so v05 and the reference are measured alike. Returns (signed angle 0..180, + =
+    rising to the right; coherence; vp (u, v) px or None; eigen ratio)."""
+    from scipy import ndimage
+    Ys = ndimage.gaussian_filter(Y, 1.0)
+    gx, gy = ndimage.sobel(Ys, 1), ndimage.sobel(Ys, 0)
+    m = np.hypot(gx, gy)
+    w = m > max(np.percentile(m, 80), 1e-6)
+    if w.sum() < 50:
+        return None, 0.0, None, 0.0
+    jxx, jyy, jxy = (gx * gx)[w].sum(), (gy * gy)[w].sum(), (gx * gy)[w].sum()
+    th_g = 0.5 * np.degrees(np.arctan2(2 * jxy, jxx - jyy))
+    sgn = float((-(th_g + 90)) % 180)
+    coh = float(np.hypot(jxx - jyy, 2 * jxy) / max(jxx + jyy, 1e-6))
+    ys, xs = np.nonzero(w)
+    n = np.stack([gx[w], gy[w]], 1)
+    n /= np.linalg.norm(n, axis=1, keepdims=True) + 1e-9
+    wt = m[w]
+    A = (n[:, :, None] * n[:, None, :] * wt[:, None, None]).sum(0)
+    b = (n * ((n[:, 0] * xs + n[:, 1] * ys) * wt)[:, None]).sum(0)
+    ev = np.linalg.eigvalsh(A)
+    vp = tuple(np.linalg.solve(A, b)) if ev[0] / ev[1] > 0.02 else None
+    return sgn, coh, vp, float(ev[0] / ev[1])
+
+
+def v13_checks(rep, vdir, res):
+    """V13 (v05 strand act, V05_DESIGN.md V13): measured from pixels with NF_01's own method."""
+    from scipy import ndimage, stats
+    W, H = res
+    fp = vdir / "frames"
+    log = json.load(open(vdir / "blocking_log.json"))["v05"]["v13"]
+    phi_end = log["phi_end"]
+
+    def frame(f):
+        return luma(Image.open(fp / f"f{f:04d}.png"))
+    # PLAN-STRAND-VP: frames whose measured vanishing point is inside the picture (NF_01: 1.12 s)
+    # from the crossing (f146): before it the mark's own faces fill the frame (lit share 0.68-0.78 at f138-145) and
+    # their edges, not the strands, set the measured VP (a first window from f140 counted 6 such frames)
+    inside, plan_in, devs = [], [int(f) for f, v in log["vp_px"].items() if v and 0 <= v[0] <= W and 0 <= v[1] <= H], []
+    v0 = getattr(P, "STRAND_VP_FROM", P.STRAND_DIR[1][0])       # v07: explicit (the crossing, f146)
+    v1 = getattr(P, "STRAND_TURN_END", P.STRAND_DIR[-2][0])     # v07: explicit (the turn's end, f173)
+    for f in range(v0, v1):
+        sgn, coh, vp, cond = _tensor(frame(f)[0])
+        if vp is not None and 0 <= vp[0] <= W and 0 <= vp[1] <= H:
+            inside.append(f)
+            pv = log["vp_px"].get(str(f))
+            if pv:
+                devs.append(math.hypot(vp[0] - pv[0], vp[1] - pv[1]))
+    rep.check("PLAN-STRAND-VP", len(inside), ">=", 10,
+              f"frames f{v0}-{v1 - 1} with the measured VP inside the picture: "
+              f"f{inside[0] if inside else '-'}-{inside[-1] if inside else '-'} ({len(inside) / P.FPS:.2f} s; plan "
+              f"{len(plan_in)} f f{min(plan_in) if plan_in else '-'}-{max(plan_in) if plan_in else '-'}; NF_01 1.12 s). "
+              f"Measured minus planned VP: median {np.median(devs) if devs else float('nan'):.1f} px, "
+              f"max {max(devs) if devs else float('nan'):.1f} px")
+    # PLAN-STRAND-TURN: measured strand angle against the plan's roll once the strands are parallel
+    a0, a1 = v1, P.STRAND_GATHER[0]
+    errs, rows = [], []
+    for f in range(a0, a1):
+        sgn, coh, _vp, _c = _tensor(frame(f)[0])
+        want = P.strand_roll(f, phi_end)
+        e = (sgn - want + 90) % 180 - 90
+        errs.append(e)
+        rows.append(f"f{f} {sgn:.1f}/{want:.1f}")
+    rms = float(np.sqrt(np.mean(np.square(errs))))
+    rep.check("PLAN-STRAND-TURN", round(rms, 2), "<=", 3.0,
+              f"rms of measured minus planned strand angle f{a0}-{a1 - 1} (deg, measured/plan): "
+              f"{', '.join(rows[::4])}")
+    # PLAN-STRAND-ORDER and -CONT on the settled wall, before the push
+    w0, w1 = P.STRAND_ROLL[1] - 15, P.STRAND_PUSH[0] + 4
+    rhos, conts = [], []
+    for f in range(w0, w1 + 1):
+        Y, a = frame(f)
+        sgn, _coh, _vp, _c = _tensor(Y)
+        mx, mn = a.max(axis=2), a.min(axis=2)
+        sat = np.where(mx > 0, (mx - mn) / np.maximum(mx, 1), 0)
+        d = np.maximum(mx - mn, 1e-6)
+        r_, g_, b_ = a[..., 0], a[..., 1], a[..., 2]
+        hue = np.where(mx == r_, ((g_ - b_) / d) % 6, np.where(mx == g_, (b_ - r_) / d + 2, (r_ - g_) / d + 4)) * 60
+        hue = np.where(hue > 300, hue - 360, hue)
+        m = (Y > 40) & (sat > 0.3)
+        if m.sum() < 200:
+            continue
+        th = math.radians(sgn)
+        nx, ny = -math.sin(th), -math.cos(th)            # normal to the strand direction (image y down)
+        vv, uu = np.nonzero(m)
+        across = nx * (uu - W / 2) + ny * (vv - H / 2)
+        rhos.append(abs(float(stats.spearmanr(hue[m], across)[0])))
+        # continuity: share of lit px in 8-connected shapes that touch two different borders of the picture (a strand
+        # that runs edge to edge). Calibrated on synthetic 0.8-2.2 px lines: continuous 1.00, dashed 0.03 (53.7 and 90
+        # deg). Same metric on NF_01's wall 9.7-11.0 s: median 0.985 (0.93-0.998). Merged neighbours count as one shape.
+        lab, nl = ndimage.label(Y > 40, structure=np.ones((3, 3)))
+        if nl:
+            bt = [set(np.unique(lab[0])), set(np.unique(lab[-1])), set(np.unique(lab[:, 0])), set(np.unique(lab[:, -1]))]
+            ok = [i for i in range(1, nl + 1) if sum(i in b_ for b_ in bt) >= 2]
+            conts.append(float(np.isin(lab, ok).sum() / max((lab > 0).sum(), 1)))
+    rep.check("PLAN-STRAND-ORDER", round(min(rhos), 3) if rhos else None, ">=", 0.6,
+              f"|Spearman| of hue against the across position, lit saturated px, f{w0}-{w1}: min "
+              f"{min(rhos):.2f}, median {np.median(rhos):.2f} (NF_01 0.67-0.84)" if rhos else "no wall frames")
+    rep.check("PLAN-STRAND-CONT", round(float(np.median(conts)), 3) if conts else None, ">=", 0.85,
+              f"share of lit px (luma > 40) in shapes running border to border, median over f{w0}-{w1}: "
+              f"range {min(conts):.3f}-{max(conts):.3f} (same metric on NF_01's wall: 0.93-0.998, median 0.985)" if conts else "no wall frames")
+    # PLAN-STRAND-WHITE: the cores stay coloured
+    worst = (0.0, v0)
+    for f in range(v0, P.CUT):
+        Y, a = frame(f)
+        mx, mn = a.max(axis=2), a.min(axis=2)
+        lit_ = Y > 40
+        nw = float(((mx - mn) / np.maximum(mx, 1) < 0.25)[lit_ & (mx > 200)].sum() / max(lit_.sum(), 1))
+        worst = max(worst, (nw, f))
+    rep.check("PLAN-STRAND-WHITE", round(worst[0], 4), "<=", 0.03,
+              f"largest near-white share of lit px (saturation < 0.25 and max channel > 200; NF_01's definition, "
+              f"NF_01 wall <= 0.008), f{v0}-{P.CUT - 1}, at f{worst[1]}")
+
+
+def _strand_widths(Y, sgn, thr=40, n_lines=7):
+    """Widths (px) of the lit runs crossed by lines perpendicular to the strand direction `sgn` (the _tensor angle),
+    sampled every 0.25 px with bilinear interpolation, on n_lines lines spread along the strand direction."""
+    from scipy import ndimage
+    H, W = Y.shape
+    th = math.radians(sgn)
+    dx, dy = math.cos(th), -math.sin(th)                 # strand direction (image y down)
+    nx, ny = -math.sin(th), -math.cos(th)               # its normal
+    L = math.hypot(W, H)
+    t = np.arange(-L / 2, L / 2, 0.25)
+    out = []
+    for s in np.linspace(-0.3, 0.3, n_lines) * W:
+        cu, cv = W / 2 + s * dx, H / 2 + s * dy
+        u, v = cu + t * nx, cv + t * ny
+        ok = (u >= 0) & (u <= W - 1) & (v >= 0) & (v <= H - 1)
+        if ok.sum() < 8:
+            continue
+        val = ndimage.map_coordinates(Y, [v[ok], u[ok]], order=1) > thr
+        run = 0
+        for b in np.append(val, False):
+            if b:
+                run += 1
+            elif run:
+                out.append(run * 0.25)
+                run = 0
+    return [w for w in out if w >= 0.5]
+
+
+def v06_checks(rep, vdir, tA, mark3, cutw, res):
+    """v06 (stages/blocking/v06/V06_DESIGN.md): V20 PLAN-WINDOW-DARK, V22 PLAN-EMANATE-OUT / -ROOT / -HUE, V21
+    PLAN-LAST-THIN / -EDGE, V19 PLAN-GOLD-SAT. All pixel checks; they also run on v05 for comparison."""
+    from PIL import ImageDraw
+    from scipy import ndimage
+    W, H = res
+    fp = vdir / "frames"
+    log13 = json.load(open(vdir / "blocking_log.json"))["v05"]["v13"]
+    idx = {f: i for i, f in enumerate(tA["frames"])}
+
+    def frame(f):
+        return luma(Image.open(fp / f"f{f:04d}.png"))
+
+    def proj_mask(f, pts3):
+        i = idx[f]
+        M = np.array(tA["objects"]["CamA"]["matrix"][i]).reshape(4, 4)
+        lens = tA["objects"]["CamA"]["lens"][i]
+        pp = [project(M, lens, 36.0, res, p) for p in pts3]
+        if any(d <= 0.02 for _u, _v, d in pp):
+            return None
+        im = Image.new("L", (W, H), 0)
+        ImageDraw.Draw(im).polygon([(u, v) for u, v, _d in pp], fill=1)
+        return np.asarray(im).astype(bool)
+
+    def hue_sat(a):
+        a = a.astype(float)
+        mx, mn = a.max(axis=2), a.min(axis=2)
+        d = np.maximum(mx - mn, 1e-6)
+        r_, g_, b_ = a[..., 0], a[..., 1], a[..., 2]
+        hue = np.where(mx == r_, ((g_ - b_) / d) % 6, np.where(mx == g_, (b_ - r_) / d + 2, (r_ - g_) / d + 4)) * 60
+        return np.where(hue > 300, hue - 360, hue), np.where(mx > 0, (mx - mn) / np.maximum(mx, 1), 0)
+    cut3 = [np.array([cutw[k][0], 0.0, cutw[k][1]]) for k in ("VL", "VA", "T1", "VR")]
+    # V20 PLAN-WINDOW-DARK: the open cut reads as a dark window (v05: 0.00 on every frame f104-144)
+    f_end = getattr(P, "STRAND_FILL", (137, 150))[0]    # from STRAND_FILL the bundle beyond the plane shows by design
+    rows = []
+    for f in range(108, f_end):
+        if f not in idx or not (fp / f"f{f:04d}.png").exists():
+            continue
+        cu = proj_mask(f, cut3)
+        if cu is None:
+            continue
+        inner = ndimage.binary_erosion(cu, iterations=2)
+        if inner.sum() < 30:
+            continue
+        Y, _a = frame(f)
+        rows.append((f, round(float((Y[inner] < 20).mean()), 2)))
+    med = float(np.median([r for _f, r in rows])) if rows else 0.0
+    rep.check("PLAN-WINDOW-DARK", round(med, 3), ">=", 0.4,
+              f"median share of px with luma < 20 inside the upper cut (eroded 2 px), f108-{f_end - 1}: "
+              f"{rows[::3]} (v05 report: 0.00 on every frame f104-144)")
+    # V22 the strands emanate from the M (Director, 1 Dec 2026): light OUTSIDE the M's silhouette (outline + cut),
+    # connected to it, redder on the left
+    o0, o1 = P.STRAND_OPEN0 + 10, f_end - 1
+    outs, roots, dh = [], [], []
+    for f in range(o0, o1 + 1):
+        if f not in idx or not (fp / f"f{f:04d}.png").exists():
+            continue
+        mk, cu = proj_mask(f, mark3), proj_mask(f, cut3)
+        if mk is None:
+            continue
+        sil = ndimage.binary_dilation(mk | (cu if cu is not None else False), iterations=2)
+        Y, a = frame(f)
+        hue, sat = hue_sat(a)
+        litm = Y > 40
+        out = litm & (sat > 0.3) & ~sil
+        outs.append((f, round(float(out.mean()), 4)))
+        if out.sum() >= 30:
+            lab, _n = ndimage.label(litm, structure=np.ones((3, 3)))
+            touch = np.setdiff1d(np.unique(lab[litm & sil]), [0])
+            roots.append((f, round(float(np.isin(lab[out], touch).mean()), 3)))
+            vp = log13.get("vp_px", {}).get(str(f))
+            vu = vp[0] if vp else W / 2
+            uu = np.nonzero(out)[1]
+            hl, hr = hue[out][uu < vu], hue[out][uu >= vu]
+            if hl.size >= 15 and hr.size >= 15:
+                dh.append((f, round(float(np.median(hl) - np.median(hr)), 1)))
+    om = float(np.median([s for _f, s in outs])) if outs else 0.0
+    rep.check("PLAN-EMANATE-OUT", round(om, 4), ">=", 0.005,
+              f"median share of the frame lit (luma > 40, sat > 0.3) OUTSIDE the M's silhouette (outline + cut, "
+              f"dilated 2 px), f{o0}-{o1}: {outs[::3]} (PROPOSAL limit)")
+    rm = min(r for _f, r in roots) if roots else 0.0
+    rep.check("PLAN-EMANATE-ROOT", round(rm, 3), ">=", 0.9,
+              f"smallest share of that outside light in shapes that touch the M (8-connected, luma > 40), frames "
+              f"with >= 30 outside px: {roots[::3]}" if roots else "no frame with >= 30 lit px outside the M")
+    dm = float(np.median([d for _f, d in dh])) if dh else 0.0
+    rep.check("PLAN-EMANATE-HUE", round(dm, 1), "<=", -5.0,
+              f"median hue (deg, red 0, orange ~25) of the outside light left of the vanishing point minus right of it: "
+              f"{dh[::3]} (negative = redder on the left, like the faces)" if dh else "too few outside px on a side")
+    # V21 PLAN-LAST-THIN / -EDGE: the last strand is as thin as the wall's and runs edge to edge
+    w0, w1 = P.STRAND_ROLL[1] - 15, P.STRAND_PUSH[0] + 4
+    wall = []
+    for f in range(w0, w1 + 1):
+        Y, _a = frame(f)
+        sgn = _tensor(Y)[0]
+        if sgn is not None:
+            wall += _strand_widths(Y, sgn)
+    last, edges = [], []
+    for f in range(P.CUT - 4, P.CUT):
+        Y, _a = frame(f)
+        sgn = _tensor(Y)[0]
+        if sgn is None:
+            continue
+        ws_ = _strand_widths(Y, sgn)
+        if ws_:
+            last.append((f, round(float(np.median(ws_)), 2)))
+        lab, nl = ndimage.label(Y > 40, structure=np.ones((3, 3)))
+        if nl:
+            big = np.bincount(lab.ravel())[1:].argmax() + 1
+            bt = [lab[0], lab[-1], lab[:, 0], lab[:, -1]]
+            edges.append((f, sum(bool((b_ == big).any()) for b_ in bt)))
+    wm = float(np.median(wall)) if wall else float("nan")
+    lm = max(w for _f, w in last) if last else float("nan")
+    rep.check("PLAN-LAST-THIN", round(lm / wm, 2) if wall and last else None, "<=", 1.5,
+              f"widest median width of the last strand f{P.CUT - 4}-{P.CUT - 1} {last} px over the wall's median "
+              f"{wm:.2f} px (f{w0}-{w1}, {len(wall)} runs; perpendicular profiles, luma > 40)")
+    ne = min(n for _f, n in edges) if edges else 0
+    rep.check("PLAN-LAST-EDGE", ne, ">=", 2, f"picture borders touched by the largest lit shape, f{P.CUT - 4}-"
+              f"{P.CUT - 1}: {edges}")
+    # V19 PLAN-GOLD-SAT: the far (gold) strands near the VP stay saturated (v05's pale gold read grey-tan)
+    gs = []
+    for f in range(150, 159):
+        Y, a = frame(f)
+        hue, sat = hue_sat(a)
+        g_ = (Y > 40) & (hue >= 30) & (hue <= 55) & (a.max(axis=2) > 60)
+        if g_.sum() >= 30:
+            gs.append((f, round(float(np.median(sat[g_])), 3), int(g_.sum())))
+    gm = float(np.median([s for _f, s, _n in gs])) if gs else 0.0
+    rep.check("PLAN-GOLD-SAT", round(gm, 3), ">=", 0.6,
+              f"median saturation of gold-hued lit px (hue 30-55 deg), f150-158 (frame, sat, px): {gs[::2]} "
+              f"(PROPOSAL limit)")
+
+
+def v07_checks(rep, vdir, res):
+    """v07 (stages/blocking/v07/V07_DESIGN.md): V23 PLAN-FLOW, V24 PLAN-ROLL-CONT, V25 PLAN-GATHER-STEP and
+    PLAN-LONE-MOVE, V26 PLAN-EXIT-LEN and PLAN-EXIT-HUE, V27 PLAN-SEAL-HALO. All pixel checks; they also run on v06
+    for comparison. Checks that need consecutive frames are skipped (with a note) when a frame is missing."""
+    from scipy import ndimage
+    W, H = res
+    fp = vdir / "frames"
+
+    def have(fs):
+        return all((fp / f"f{f:04d}.png").exists() for f in fs)
+
+    def frame(f):
+        return luma(Image.open(fp / f"f{f:04d}.png"))
+    # V23 PLAN-FLOW: something moves on every frame of the pass-through (v06: mean |dY| 1.4 at f146)
+    if have(range(137, 166)):
+        diffs, prev = [], frame(137)[0]
+        for f in range(138, 166):
+            Y = frame(f)[0]
+            diffs.append((f, round(float(np.abs(Y - prev).mean()), 1)))
+            prev = Y
+        lo = min(diffs, key=lambda t: t[1])
+        rep.check("PLAN-FLOW", lo[1], ">=", 5.0, f"smallest mean |dY| (luma, whole frame) f138-165 at f{lo[0]}; every "
+                  f"3rd frame: {diffs[::3]} (PROPOSAL limit)")
+    else:
+        rep.note("PLAN-FLOW not run: f137-165 are not all rendered.")
+    # V24 PLAN-ROLL-CONT: the turn hands over to the roll without stopping at horizontal (v06: 0.8 deg/f between peaks
+    # of 6.5 and 5.2). Angular speed = frame-to-frame change of the structure-tensor angle, frames with coherence
+    # >= 0.85 (parallel strands; before that the strands radiate from a VP inside the picture and the angle is moot).
+    r0 = getattr(P, "STRAND_ROLL", (171, 195, 2.25))[0]
+    fr_ = range(158, max(r0, 171) + 9)
+    if have(fr_):
+        ang = {}
+        for f in fr_:
+            s, coh, _vp, _c = _tensor(frame(f)[0])
+            if s is not None and coh >= 0.85:
+                ang[f] = s
+        sp = {f: round(abs((ang[f] - ang[f - 1] + 90) % 180 - 90), 2) for f in ang if f - 1 in ang}
+        pk = [f for f in sp if 160 <= f <= 170]
+        if pk:
+            fpk = max(pk, key=sp.get)
+            after = [f for f in sp if f > fpk]
+            frl = max(after, key=sp.get) if after else fpk
+            seg = [sp[f] for f in sp if fpk <= f <= frl]
+            ratio = min(seg) / max(min(sp[fpk], sp[frl]), 1e-6)
+            rep.check("PLAN-ROLL-CONT", round(ratio, 2), ">=", 0.5,
+                      f"smallest angular speed between the turn's peak (f{fpk}, {sp[fpk]} deg/f) and the next peak "
+                      f"(f{frl}, {sp[frl]} deg/f) over the smaller peak; 1.0 = no dip. Speeds (deg/f): "
+                      f"{', '.join(f'f{f} {v}' for f, v in sorted(sp.items()))}")
+        else:
+            rep.note("PLAN-ROLL-CONT not run: no parallel-strand frame f160-170.")
+    else:
+        rep.note("PLAN-ROLL-CONT not run: f158-179 are not all rendered.")
+    # V25 PLAN-GATHER-STEP: the strands go out without a one-frame collapse (v06: 3448 -> 680 lit px, f194 -> f195)
+    g0 = getattr(P, "STRAND_PUSH", (184, 196))[0]
+    if have(range(g0, P.CUT)):
+        litn = {f: int((frame(f)[0] > 40).sum()) for f in range(g0, P.CUT)}
+        drops = [(f, round(1 - litn[f] / max(litn[f - 1], 1), 2)) for f in range(g0 + 1, P.CUT)]
+        worst = max(drops, key=lambda t: t[1])
+        rep.check("PLAN-GATHER-STEP", worst[1], "<=", 0.5,
+                  f"largest one-frame drop of the lit px (luma > 40) f{g0}-{P.CUT - 1}, at f{worst[0] - 1} -> f{worst[0]}; "
+                  f"lit px: {list(litn.values())} (PROPOSAL limit)")
+    else:
+        rep.note("PLAN-GATHER-STEP not run: the gather frames are not all rendered.")
+    # V25 PLAN-LONE-MOVE: the lone strand still moves into the cut (v06: mean |dY| 0.5-0.6 on f195-198)
+    lf = range(P.CUT - 5, P.CUT)
+    if have(lf):
+        Ys = {f: frame(f)[0] for f in lf}
+        dd = [(f, round(float(np.abs(Ys[f] - Ys[f - 1]).mean()), 2)) for f in range(P.CUT - 4, P.CUT)]
+        offs = []
+        for f in lf:
+            m = Ys[f] > 40
+            sgn = _tensor(Ys[f])[0]
+            if m.sum() < 20 or sgn is None:
+                continue
+            th = math.radians(sgn)
+            nx, ny = -math.sin(th), -math.cos(th)
+            vv, uu = np.nonzero(m)
+            w = Ys[f][m]
+            offs.append((f, round(float(((nx * (uu - W / 2) + ny * (vv - H / 2)) * w).sum() / w.sum()), 2)))
+        mv = [round(b[1] - a[1], 2) for a, b in zip(offs, offs[1:])]
+        lo = min(dd, key=lambda t: t[1])
+        rep.check("PLAN-LONE-MOVE", lo[1], ">=", 1.0,
+                  f"smallest mean |dY| f{P.CUT - 4}-{P.CUT - 1} (at f{lo[0]}): {dd}; the lit line's luma-weighted "
+                  f"offset along its normal (px) {offs}, moves {mv} px/f (PROPOSAL limit)")
+    else:
+        rep.note("PLAN-LONE-MOVE not run: the last frames before the cut are not all rendered.")
+    # V26 PLAN-EXIT-LEN / -HUE: the exit hairline never grows, and its glow is not green (v06: 31 -> 35 -> 46 px,
+    # f344-346; glow RGB (31, 39, 28) at f346, VERIFIED by diag/tint_test*: the denoiser beside the glossy pieces)
+    e0 = getattr(P, "EXIT_CLOSE", {"U": (341, 346)})["U"][0] - 3
+    ef = range(e0, 353)
+    if have(ef):
+        lens, hues = [], []
+        for f in ef:
+            Y, a = frame(f)
+            m = Y > 200
+            if m.sum() >= 3:
+                big = _largest(m)
+                vv, uu = np.nonzero(big)
+                pts = np.stack([uu, vv], 1).astype(float)
+                c = pts.mean(0)
+                if len(pts) > 2:
+                    _ev, evec = np.linalg.eigh(np.cov((pts - c).T))
+                    pr = (pts - c) @ evec[:, -1]
+                    lens.append((f, int(round(pr.max() - pr.min() + 1))))
+                else:
+                    lens.append((f, 1))
+            g = (Y > 20) & (Y <= 100)
+            if f >= e0 + 2 and g.sum() >= 50:
+                hues.append((f, round(float(np.median(a[..., 1][g] - a[..., 0][g])), 1)))
+        grow = [(b[0], b[1] - a[1]) for a, b in zip(lens, lens[1:])]
+        gmax = max(grow, key=lambda t: t[1]) if grow else (None, 0)
+        rep.check("PLAN-EXIT-LEN", gmax[1], "<=", 2,
+                  f"largest one-frame growth (px) of the longest bright shape (luma > 200, principal extent), f{e0}-352, "
+                  f"at f{gmax[0]}; lengths {lens}")
+        hmax = max(hues, key=lambda t: t[1]) if hues else (None, 0.0)
+        rep.check("PLAN-EXIT-HUE", hmax[1], "<=", 2.0,
+                  f"largest per-frame median of G - R over the glow px (luma 20-100, frames with >= 50), f{e0 + 2}-352, "
+                  f"at f{hmax[0]}: {hues} (> 0: greener than red; a neutral white's edges round to +-1; PROPOSAL limit)")
+    else:
+        rep.note("PLAN-EXIT-LEN / -HUE not run: the exit frames are not all rendered.")
+    # V27 PLAN-SEAL-HALO: lit px outside the lock-up when the cut lights again (v06: 877 at f250)
+    ref_f = P.TYPE_EXIT[0] - 5
+    sf = range(P.RESOLVE - 1, P.RESOLVE + 8)
+    if have(list(sf) + [ref_f]):
+        mk = ndimage.binary_dilation(frame(ref_f)[0] > 20, iterations=2)
+        outs = [(f, int(((frame(f)[0] > 20) & ~mk).sum())) for f in sf]
+        worst = max(outs, key=lambda t: t[1])
+        rep.check("PLAN-SEAL-HALO", worst[1], "<=", 100,
+                  f"largest count of px with luma > 20 outside the lock-up (lit at f{ref_f}, dilated 2 px), "
+                  f"f{sf[0]}-{sf[-1]}, at f{worst[0]}: {outs} (PROPOSAL limit)")
+    else:
+        rep.note("PLAN-SEAL-HALO not run: the seal frames are not all rendered.")
+
+
+def main(vdir, report_name="plan_qc", plan_file=None):
+    global P
+    if plan_file:
+        spec = importlib.util.spec_from_file_location("plan_version", plan_file)
+        P = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(P)
+    vdir = pathlib.Path(vdir)
+    rep = Report("MICAF blocking: plan metrics", str(vdir))
+    fr = sorted((vdir / "frames").glob("f*.png"))
+    # ---- pixels ----
+    white, means = [], {}
+    for p in fr:
+        f = int(p.stem[1:])
+        Y, _ = luma(Image.open(p))
+        white.append((f, float((Y > 240).mean())))
+        means[f] = float(Y.mean())
+    fw, ws = max(white, key=lambda t: t[1])
+    rep.check("PLAN-WHITE-SHARE", round(ws, 3), "<=", 0.60, f"worst frame f{fw}")
+    for name, f in (("PLAN-BLACK-FIRST", 1), ("PLAN-BLACK-LAST", P.F_END)):
+        mx = int(np.asarray(Image.open(vdir / "frames" / f"f{f:04d}.png")).max())
+        rep.check(name, mx, "==", 0, f"largest code value on f{f}")
+    step = abs(means[P.CUT] - means[P.CUT - 1])
+    rep.check("PLAN-JOIN-LUMA", round(step, 2), "<=", 15, f"mean luma f{P.CUT - 1} {means[P.CUT - 1]:.1f} -> "
+              f"f{P.CUT} {means[P.CUT]:.1f}")
+    log0 = json.load(open(vdir / "blocking_log.json"))
+    if "v03" not in log0:                         # v03 cuts on one bar instead of covering the lens
+        for f in (P.CUT - 1, P.CUT):
+            _, a = luma(Image.open(vdir / "frames" / f"f{f:04d}.png"))
+            med = np.median(a.reshape(-1, 3), axis=0)
+            cov = float((np.abs(a - med).max(axis=2) <= 30).mean())
+            rep.check(f"PLAN-JOIN-COVER-F{f}", round(cov, 3), ">=", 0.95,
+                      f"median colour {med.round().astype(int).tolist()}")
+    # ---- plan geometry ----
+    tA = json.load(open(vdir / "track_A.json"))
+    tB = json.load(open(vdir / "track_B.json"))
+    log = json.load(open(vdir / "blocking_log.json"))
+    sc = log["scene"]
+    clean = json.load(open(ROOT / "productions/micaf_ident01/brand/clean/micaf_clean.json"))
+    mark = clean["glyphs"][0]["polys"][0]
+    cx, cy = sc["content_centre_m"]
+    zc = 1.0
+    wpts = [np.array([x - cx, 0.0, y - cy + zc]) for x, y in mark]
+    res = tA["resolution"]
+    W, H = res
+    band = (H - W / 2.39) / 2                     # centred 2.39:1 extraction inside 16:9
+    readable = []
+    for i, f in enumerate(tA["frames"]):
+        M = np.array(tA["objects"]["CamA"]["matrix"][i]).reshape(4, 4)
+        lens = tA["objects"]["CamA"]["lens"][i]
+        pts = [project(M, lens, 36.0, res, p) for p in wpts]
+        inside = all(d > 0 and 0 <= u <= W and band <= v <= H - band for u, v, d in pts)
+        lvl_f = P.face_readable(f) if hasattr(P, "face_readable") else P.keys(P.FACE_A, f)   # v04: face sweep (V6)
+        if inside and lvl_f >= 0.5:
+            readable.append(f)
+    runs, cur = [], []
+    for f in readable:
+        if cur and f != cur[-1] + 1:
+            runs.append(cur)
+            cur = []
+        cur.append(f)
+    if cur:
+        runs.append(cur)
+    longest = max(runs, key=len) if runs else []
+    rep.check("PLAN-READABLE", len(longest), ">=", 31,
+              f"longest run f{longest[0]}-f{longest[-1]} ({len(longest) / P.FPS:.2f} s)" if longest else "none")
+    # near clip: front plane while in front of it, cut walls while inside the cut's depth (0..depth)
+    depth = sc["depth_frac"] * clean["height_m"]
+    cut_m = [mark[i] for i in range(len(mark))]   # polygon of the mark; distance to its edges in xz
+    def seg_d(p, a, b):
+        a, b, p = np.array(a), np.array(b), np.array(p)
+        t = np.clip(np.dot(p - a, b - a) / np.dot(b - a, b - a), 0, 1)
+        return float(np.linalg.norm(p - (a + t * (b - a))))
+    nearest = (1e9, None)
+    for i, f in enumerate(tA["frames"]):
+        c = np.array(tA["objects"]["CamA"]["matrix"][i]).reshape(4, 4)[:3, 3]
+        if c[1] < 0:
+            d = -c[1]
+        elif c[1] <= depth:
+            q = (c[0] + cx, c[2] - zc + cy)       # back to trace metres
+            d = min(seg_d(q, cut_m[k], cut_m[(k + 1) % len(cut_m)]) for k in range(len(cut_m)))
+        else:
+            d = c[1] - depth
+        if d < nearest[0]:
+            nearest = (d, f)
+    rep.check("PLAN-NEARCLIP", round(nearest[0], 4), ">", 0.005, f"closest at f{nearest[1]} (clip_start 0.005 m)")
+    for name, tr, obj in (("PLAN-PIVOT-DRIFT-A", tA, "Focus"), ("PLAN-PIVOT-DRIFT-B", tB, "T1")):
+        s = np.array(tr["objects"][obj]["screen"])[:, :2]
+        ref = s[-1] if name.endswith("B") else s[0]
+        d = s - ref
+        dw = np.sqrt(d[:, 0] ** 2 + (d[:, 1] * H / W) ** 2)
+        rep.check(name, round(float(dw.max()), 5), "<=", 0.002, f"{obj} screen drift, frame widths")
+    # ---- v02 checks ----
+    flat, dark_flat = [], []
+    for f in range(166, 197):
+        Yf, a = luma(Image.open(vdir / "frames" / f"f{f:04d}.png"))
+        med = np.median(a.reshape(-1, 3), axis=0)
+        if float((np.abs(a - med).max(axis=2) <= 30).mean()) >= 0.95:
+            (flat if float(np.median(Yf)) > 20 else dark_flat).append(f)
+    rep.check("PLAN-JOIN-FLAT", len(flat), "<=", 2, f"flat colour-card frames {flat}; near-black flat frames (one bar "
+              f"or black, not counted) {dark_flat}")
+    hit2 = log0.get("plan", {}).get("hits", [25, 33])[1]
+    t1 = hit2 - 1 if "hits" in log0.get("plan", {}) else 32
+    area = {f: int((luma(Image.open(vdir / "frames" / f"f{f:04d}.png"))[0] > 200).sum()) for f in range(24, t1 + 1)}
+    rise = max(1, area[t1] - area[24])
+    steps = {f: (area[f] - area[f - 1]) / rise for f in range(25, t1 + 1)}
+    fs = max(steps, key=steps.get)
+    rep.check("PLAN-TEAR-MAXSTEP", round(steps[fs], 3), "<=", 0.6,
+              f"largest step at f{fs - 1}->f{fs}; bright px f24-{t1} {list(area.values())}")
+    if "extra" in tB and "targets" in tB["extra"] and "v03" not in log:
+        seat = {}
+        tg = tB["extra"]["targets"]
+        for n in ("RedPillar", "OrangePillar", "Bridge"):
+            R = np.array(tg[n]).reshape(4, 4)[:3, 3]
+            d = [float(np.linalg.norm(np.array(m).reshape(4, 4)[:3, 3] - R)) for m in tB["objects"][n]["matrix"]]
+            last_far = max([i for i, v in enumerate(d) if v > 0.001] or [-1])
+            seat[n] = tB["frames"][last_far + 1] if last_far + 1 < len(d) else None
+        lastp = max(seat["RedPillar"], seat["OrangePillar"])
+        rep.check("PLAN-KEYSTONE-GAP", seat["Bridge"] - lastp, ">=", 8, f"seated (<= 1 mm): {seat}")
+        resB = tB["resolution"]
+        cen = tB["objects"]["Bridge"]["center"]
+        rest_c = np.array(cen[-1])
+        disp = []
+        for i, f in enumerate(tB["frames"]):
+            if lastp <= f <= seat["Bridge"]:
+                M = np.array(tB["objects"]["CamB"]["matrix"][i]).reshape(4, 4)
+                lens = tB["objects"]["CamB"]["lens"][i]
+                u1, v1, _ = project(M, lens, 36.0, resB, np.array(cen[i]))
+                u0, v0, _ = project(M, lens, 36.0, resB, rest_c)
+                disp.append(math.hypot(u1 - u0, v1 - v0) / resB[0])
+        rep.check("PLAN-KEYSTONE-SCREEN", round(max(disp), 4) if disp else 0.0, ">=", 0.02,
+                  f"f{lastp}-f{seat['Bridge']}, Bridge centre vs its seated position under camera B")
+    v2 = log.get("v02")
+    if v2:
+        rep.check("PLAN-BLADES-BEHIND", round(v2["blade_min_y"] - v2["depth"], 4), ">", 0.0,
+                  f"nearest blade vertex y {v2['blade_min_y']:.4f} m, back face y {v2['depth']:.3f} m, matte y "
+                  f"{v2['matte_y']:.3f} m")
+    # ---- v03 checks: pixels (every version) ----
+    steps_e = {f: means[f] - means[f - 1] for f in range(111, 161) if f in means and f - 1 in means}
+    fe = max(steps_e, key=lambda k: abs(steps_e[k]))
+    rep.check("PLAN-ENTRY-STEP", round(abs(steps_e[fe]), 2), "<=", 8,
+              f"largest step f{fe - 1}->f{fe}: {means[fe - 1]:.1f} -> {means[fe]:.1f} (PROPOSAL limit)")
+    cover = [float(lit(vdir / "frames" / f"f{f:04d}.png").mean()) for f in range(148, 159)]
+    rep.check("PLAN-SPECTRUM-COVER", round(float(np.mean(cover)), 3), ">=", 0.5,
+              f"lit share (luma > 40) f148-158: min {min(cover):.2f}, max {max(cover):.2f} (PROPOSAL limit)")
+    m180, m181 = lit(vdir / "frames" / f"f{P.CUT - 1:04d}.png"), lit(vdir / "frames" / f"f{P.CUT:04d}.png")
+    share = float(m180.mean())
+    rep.check("PLAN-JOIN-BAR", round(share, 3), "<=", 0.35, f"lit share at f{P.CUT - 1} (must also be > 0: "
+              f"{'yes' if share > 0 else 'NO'}) (PROPOSAL limit)")
+    if share == 0:
+        rep.checks[-1]["passed"] = False
+    iou = float((m180 & m181).sum() / max(1, (m180 | m181).sum()))
+    rep.check("PLAN-JOIN-MATCH", round(iou, 3), ">=", 0.6, f"IoU of the lit masks f{P.CUT - 1}/f{P.CUT} (PROPOSAL limit)")
+    # notch centroid from the logged lock-up corners (composition px -> world)
+    cc = sc["corners_comp_px"]
+    Fw = sc["frame_w_at_plane_m"]
+    def comp2w(k):
+        return (cc[k][0] - 960) * Fw / 1920, 1.0 - (cc[k][1] - 540) * Fw / 1920
+    pts_n = [comp2w(k) for k in ("VL", "VA", "T1", "VR")]
+    a2 = cx2 = cz2 = 0.0
+    for (x0, z0), (x1, z1) in zip(pts_n, pts_n[1:] + pts_n[:1]):
+        k_ = x0 * z1 - x1 * z0
+        a2 += k_
+        cx2 += (x0 + x1) * k_
+        cz2 += (z0 + z1) * k_
+    cen = np.array([cx2 / (3 * a2), 0.0, cz2 / (3 * a2)])
+    uv = []
+    for i, f in enumerate(tA["frames"]):
+        if f <= 146:
+            M = np.array(tA["objects"]["CamA"]["matrix"][i]).reshape(4, 4)
+            u_, v_, _ = project(M, tA["objects"]["CamA"]["lens"][i], 36.0, res, cen)
+            uv.append((u_, v_))
+    uv = np.array(uv)
+    dn = np.sqrt(((uv[:, 0] - uv[0, 0]) / W) ** 2 + ((uv[:, 1] - uv[0, 1]) / W) ** 2)
+    rep.check("PLAN-NOTCH-CENTROID", round(float(dn.max()), 5), "<=", 0.002,
+              f"screen drift of the notch centroid f1-146, frame widths (centroid x {cen[0]:.4f}, z {cen[2]:.4f} m)")
+    # ---- v03 checks: plan geometry ----
+    v3 = log.get("v03")
+    if v3:
+        seat95 = {n: next(f for f in range(P.CUT, P.F_END + 1) if P.fill(f, n) >= 0.95) for n in P.FILL}
+        lastp = max(seat95["RedPillar"], seat95["OrangePillar"])
+        rep.check("PLAN-FILL-GAP", seat95["Bridge"] - lastp, ">=", 8, f"95 % filled: {seat95} (keystone last)")
+        k0 = P.FILL["Bridge"][0]
+        rep.check("PLAN-KEY-CAM", round(P.cam_b_progress(k0), 3), ">=", 0.97, f"camera B progress at f{k0}, when the "
+                  "keystone's sweep starts")
+        sb = seat95["Bridge"]
+        l0, l3 = P.keys(P.BRIDGE_LIGHT, sb), P.keys(P.BRIDGE_LIGHT, sb - 3)
+        rep.check("PLAN-SEAL", round(l0 / l3, 3) if l3 > 0 else 0.0, "<=", 0.5,
+                  f"keystone light f{sb - 3} {l3:.2f} -> seat f{sb} {l0:.2f}")
+        half = max(next(f for f in range(P.CUT, P.F_END + 1) if P.fill(f, n) >= 0.5)
+                   for n in ("RedPillar", "OrangePillar"))
+        out_fr = []
+        for i, f in enumerate(tB["frames"]):
+            if half <= f <= P.RESOLVE:
+                M = np.array(tB["objects"]["CamB"]["matrix"][i]).reshape(4, 4)
+                pts = [project(M, tB["objects"]["CamB"]["lens"][i], 36.0, tB["resolution"], p) for p in wpts]
+                if not all(d > 0 and 0 <= u <= W and band <= v <= H - band for u, v, d in pts):
+                    out_fr.append(f)
+        rep.check("PLAN-SAFE-B", len(out_fr), "==", 0, f"frames f{half}-f{P.RESOLVE} with part of the mark outside the "
+                  f"2.39:1 picture: {out_fr[:12]}")
+        g = P.HITS[1] - P.HITS[0]
+        rep.check("PLAN-STRIKE-GAP", g, "<=", 8, f"HIT 1 f{P.HITS[0]}, HIT 2 f{P.HITS[1]} (rule 6..8 f)")
+        if g < 6:
+            rep.checks[-1]["passed"] = False
+        rep.check("PLAN-SHRED-INSIDE", round(v3["shred_inside"], 4), ">=", 0.99,
+                  f"{v3['n_shred']} strands; corners inside the mark's outline")
+        if v3.get("bar_min_y") is None:          # v05 V13: no bars; the strands are clipped by depth in their shader
+            rep.note("PLAN-BARS-BEHIND not run: v05 (V13) builds no bars. The strands are 300 m long and pass through "
+                     "the mark's depth; a depth clip in their shader hides every strand nearer than the mark's back "
+                     "face until the camera crosses it.")
+        else:
+            rep.check("PLAN-BARS-BEHIND", round(v3["bar_min_y"] - v3["depth"], 4), ">", 0.0,
+                      f"nearest bar y {v3['bar_min_y']:.4f} m, back face y {v3['depth']:.3f} m ({v3['n_bars']} bars)")
+    # ---- v04 checks (stages/blocking/v04/V04_DESIGN.md; the pixel ones also run on v03 for comparison) ----
+    v04_checks(rep, vdir, tA, tB, pts_n, res, means)
+    if isinstance(getattr(P, "EXIT_CLOSE", None), dict):     # v04 onward (v05 checks run on v04 for comparison)
+        v05_checks(rep, vdir, tA, {k: comp2w(k) for k in cc}, res)
+    if getattr(P, "STRAND_ON", False):                       # v05 V13: the strand act
+        v13_checks(rep, vdir, res)
+        v06_checks(rep, vdir, tA, wpts, {k: comp2w(k) for k in cc}, res)   # v06; also on v05 for comparison
+        v07_checks(rep, vdir, res)                                         # v07; also on v06 for comparison
+    m, s = P.letter_starts()
+    full = s[-1] + P.LETTER_DUR
+    hold = (P.TYPE_EXIT[0] - full) / P.FPS
+    rep.check("PLAN-HOLD", round(hold, 2), ">=", 2.2, f"complete lock-up f{full:.1f} -> exit f{P.TYPE_EXIT[0]}")
+    rep.note("PLAN-READABLE counts frames with faces >= 50 % of the lock-up level by the PLAN's display level "
+             "(FACE_A), not by pixels; the strike glare also lifts the faces on screen.")
+    rep.note("PLAN-NEARCLIP is geometric: blades are thin additive cards and may pass nearer than clip_start; that "
+             "clips a blade, never the mark.")
+    rep.write(str(vdir / "qc" / report_name))
+    print("PASS" if rep.passed else "FAIL", vdir / "qc" / report_name)
+    for c in rep.checks:
+        print(c["id"], c["value"], "PASS" if c["passed"] else "FAIL", c["why"])
+
+
+if __name__ == "__main__":
+    main(sys.argv[1], *(sys.argv[2:4]))       # optional report name and the version's own plan module (re-runs)

@@ -1,0 +1,17 @@
+frame | mean luma v13 / v14 | lit share (> 40) v13 / v14
+f150 |  22.8 /  22.9 | 0.238 / 0.237
+f170 |  20.1 /  20.2 | 0.223 / 0.223
+f188 |  18.2 /  18.2 | 0.202 / 0.203
+f200 |  18.8 /  18.7 | 0.204 / 0.203
+f212 |  39.0 /  39.1 | 0.404 / 0.404
+f218 |  31.8 /  31.8 | 0.334 / 0.336
+f232 |  26.0 /  25.9 | 0.280 / 0.278
+f247 |  16.8 /  16.7 | 0.186 / 0.184
+f262 |  17.6 /  17.6 | 0.196 / 0.196
+f280 |  20.6 /  20.5 | 0.225 / 0.225
+
+upright: strands, along-strand max/min (median), gold column / median strand column
+  v13 f188: 30 strands; max/min 1.96; gold ratio 3.02
+  v14 f188: 30 strands; max/min 1.94; gold ratio 3.00
+  v13 f247: 30 strands; max/min 2.18; gold ratio 3.07
+  v14 f247: 30 strands; max/min 2.19; gold ratio 3.09

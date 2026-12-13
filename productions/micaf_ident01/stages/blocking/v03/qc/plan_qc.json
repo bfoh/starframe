@@ -1,0 +1,242 @@
+{
+ "title": "MICAF blocking: plan metrics",
+ "subject": "stages/blocking/v03",
+ "created": "2026-11-30T22:06:08",
+ "passed": false,
+ "checks": [
+  {
+   "id": "PLAN-WHITE-SHARE",
+   "value": 0.063,
+   "op": "<=",
+   "threshold": 0.6,
+   "passed": true,
+   "severity": "fail",
+   "why": "worst frame f131",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-BLACK-FIRST",
+   "value": 0,
+   "op": "==",
+   "threshold": 0,
+   "passed": true,
+   "severity": "fail",
+   "why": "largest code value on f1",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-BLACK-LAST",
+   "value": 0,
+   "op": "==",
+   "threshold": 0,
+   "passed": true,
+   "severity": "fail",
+   "why": "largest code value on f360",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-JOIN-LUMA",
+   "value": 0.14,
+   "op": "<=",
+   "threshold": 15,
+   "passed": true,
+   "severity": "fail",
+   "why": "mean luma f180 4.8 -> f181 4.9",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-READABLE",
+   "value": 60,
+   "op": ">=",
+   "threshold": 31,
+   "passed": true,
+   "severity": "fail",
+   "why": "longest run f69-f128 (2.50 s)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-NEARCLIP",
+   "value": 0.0977,
+   "op": ">",
+   "threshold": 0.005,
+   "passed": true,
+   "severity": "fail",
+   "why": "closest at f147 (clip_start 0.005 m)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-PIVOT-DRIFT-A",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.002,
+   "passed": true,
+   "severity": "fail",
+   "why": "Focus screen drift, frame widths",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-PIVOT-DRIFT-B",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.002,
+   "passed": true,
+   "severity": "fail",
+   "why": "T1 screen drift, frame widths",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-JOIN-FLAT",
+   "value": 0,
+   "op": "<=",
+   "threshold": 2,
+   "passed": true,
+   "severity": "fail",
+   "why": "flat colour-card frames []; near-black flat frames (one bar or black, not counted) [174, 175, 176, 177, 178, 179, 180, 181, 182]",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-TEAR-MAXSTEP",
+   "value": 0.418,
+   "op": "<=",
+   "threshold": 0.6,
+   "passed": true,
+   "severity": "fail",
+   "why": "largest step at f25->f26; bright px f24-31 [182, 182, 492, 712, 830, 855, 894, 923]",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-ENTRY-STEP",
+   "value": 9.63,
+   "op": "<=",
+   "threshold": 8,
+   "passed": false,
+   "severity": "fail",
+   "why": "largest step f138->f139: 80.8 -> 90.4 (PROPOSAL limit)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-SPECTRUM-COVER",
+   "value": 0.554,
+   "op": ">=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "fail",
+   "why": "lit share (luma > 40) f148-158: min 0.37, max 0.79 (PROPOSAL limit)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-JOIN-BAR",
+   "value": 0.023,
+   "op": "<=",
+   "threshold": 0.35,
+   "passed": true,
+   "severity": "fail",
+   "why": "lit share at f180 (must also be > 0: yes) (PROPOSAL limit)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-JOIN-MATCH",
+   "value": 0.971,
+   "op": ">=",
+   "threshold": 0.6,
+   "passed": true,
+   "severity": "fail",
+   "why": "IoU of the lit masks f180/f181 (PROPOSAL limit)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-NOTCH-CENTROID",
+   "value": 0.00018,
+   "op": "<=",
+   "threshold": 0.002,
+   "passed": true,
+   "severity": "fail",
+   "why": "screen drift of the notch centroid f1-146, frame widths (centroid x -0.0149, z 1.3452 m)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-FILL-GAP",
+   "value": 14,
+   "op": ">=",
+   "threshold": 8,
+   "passed": true,
+   "severity": "fail",
+   "why": "95 % filled: {'RedPillar': 229, 'OrangePillar': 233, 'Bridge': 247} (keystone last)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-KEY-CAM",
+   "value": 0.976,
+   "op": ">=",
+   "threshold": 0.97,
+   "passed": true,
+   "severity": "fail",
+   "why": "camera B progress at f240, when the keystone's sweep starts",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-SEAL",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "fail",
+   "why": "keystone light f244 1.30 -> seat f247 0.00",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-SAFE-B",
+   "value": 0,
+   "op": "==",
+   "threshold": 0,
+   "passed": true,
+   "severity": "fail",
+   "why": "frames f220-f250 with part of the mark outside the 2.39:1 picture: []",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-STRIKE-GAP",
+   "value": 7,
+   "op": "<=",
+   "threshold": 8,
+   "passed": true,
+   "severity": "fail",
+   "why": "HIT 1 f25, HIT 2 f32 (rule 6..8 f)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-SHRED-INSIDE",
+   "value": 1.0,
+   "op": ">=",
+   "threshold": 0.99,
+   "passed": true,
+   "severity": "fail",
+   "why": "340 strands; corners inside the mark's outline",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-BARS-BEHIND",
+   "value": 0.0149,
+   "op": ">",
+   "threshold": 0.0,
+   "passed": true,
+   "severity": "fail",
+   "why": "nearest bar y 0.0749 m, back face y 0.060 m (420 bars)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PLAN-HOLD",
+   "value": 2.43,
+   "op": ">=",
+   "threshold": 2.2,
+   "passed": true,
+   "severity": "fail",
+   "why": "complete lock-up f283.6 -> exit f342",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "PLAN-READABLE counts frames with faces >= 50 % of the lock-up level by the PLAN's display level (FACE_A), not by pixels; the strike glare also lifts the faces on screen.",
+  "PLAN-NEARCLIP is geometric: blades are thin additive cards and may pass nearer than clip_start; that clips a blade, never the mark."
+ ]
+}

@@ -1,0 +1,102 @@
+== (1) V's path on screen (plan), px; speed px/frame
+f196: V (  173.8,   742.3) outside
+f198: V (  173.8,   408.3) outside  speed 167.0 px/f
+f200: V (  173.8,   281.1) outside  speed 63.6 px/f
+f202: V (  173.9,   221.3) outside  speed 29.9 px/f
+f204: V (  173.9,   189.2) outside  speed 16.0 px/f
+f206: V (  173.9,   170.6) in frame  speed 9.3 px/f
+f208: V (  173.9,   159.3) in frame  speed 5.7 px/f
+f210: V (  173.9,   152.3) in frame  speed 3.5 px/f
+f212: V (  173.9,   148.1) in frame  speed 2.1 px/f
+f214: V (  174.0,   145.8) in frame  speed 1.1 px/f
+f216: V (  174.0,   144.9) in frame  speed 0.4 px/f
+f218: V (  174.0,   144.8) in frame  speed 0.1 px/f
+f220: V (  173.7,   144.9) in frame  speed 0.1 px/f
+f222: V (  172.9,   145.6) in frame  speed 0.5 px/f
+f224: V (  171.4,   147.1) in frame  speed 1.1 px/f
+f226: V (  169.1,   149.8) in frame  speed 1.8 px/f
+f228: V (  166.2,   154.2) in frame  speed 2.6 px/f
+f230: V (  162.4,   160.8) in frame  speed 3.8 px/f
+f232: V (  157.1,   170.8) in frame  speed 5.7 px/f
+f234: V (  149.2,   186.1) outside  speed 8.6 px/f
+f236: V (  136.6,   210.4) outside  speed 13.7 px/f
+f238: V (  114.8,   251.4) outside  speed 23.2 px/f
+f240: V (   72.9,   326.9) outside  speed 43.2 px/f
+f242: V (  -19.9,   485.7) outside  speed 91.9 px/f
+f244: V ( -274.7,   898.3) outside  speed 242.5 px/f
+f246: V (-1291.5,  2464.1) outside  speed 933.5 px/f
+f248: V (-10978.9, 16852.8) outside  speed 8672.9 px/f
+
+== (2) brightness and coverage: mean luma (0-255), bottom quarter, lit share (luma > 40)
+f185: mean  25.0  bottom quarter  24.9  lit 0.257
+f190: mean  24.8  bottom quarter  24.9  lit 0.255
+f196: mean  24.6  bottom quarter  26.8  lit 0.254
+f200: mean  26.7  bottom quarter  37.3  lit 0.276
+f204: mean  38.0  bottom quarter  50.4  lit 0.396
+f208: mean  42.2  bottom quarter  50.6  lit 0.436
+f212: mean  43.6  bottom quarter  50.4  lit 0.454
+f217: mean  44.0  bottom quarter  50.5  lit 0.457
+f222: mean  43.7  bottom quarter  50.5  lit 0.455
+f226: mean  42.8  bottom quarter  51.2  lit 0.447
+f230: mean  40.8  bottom quarter  51.2  lit 0.423
+f234: mean  36.6  bottom quarter  50.0  lit 0.384
+f238: mean  27.6  bottom quarter  40.3  lit 0.287
+f242: mean  24.2  bottom quarter  28.4  lit 0.252
+f246: mean  24.2  bottom quarter  25.5  lit 0.249
+f250: mean  24.5  bottom quarter  24.9  lit 0.250
+f254: mean  25.8  bottom quarter  25.9  lit 0.256
+  f217 ring 0-20 px from V: 1260 px, mean luma  74.1, lit 0.771
+  f217 ring 20-40 px from V: 3646 px, mean luma  76.3, lit 0.802
+  f217 ring 40-80 px from V: 10598 px, mean luma  67.2, lit 0.717
+  f217 ring 80-400 px from V: 42096 px, mean luma  34.5, lit 0.352
+  f185 same ring: mean luma  34.2, lit 0.266
+  f185 same ring: mean luma  28.3, lit 0.282
+  f185 same ring: mean luma  26.2, lit 0.261
+  f185 same ring: mean luma  24.1, lit 0.253
+
+== (3) colour either side of the horizontal through V (f217): mean RGB of lit px, bands 3-15 px above / below
+  left  above: 455 lit px, mean RGB [156, 18, 24]
+  left  below: 447 lit px, mean RGB [155, 18, 24]
+  right above: 971 lit px, mean RGB [161, 88, 37]
+  right below: 984 lit px, mean RGB [163, 89, 37]
+  left  upper frame (40+ px above V): mean RGB [165, 35, 27]
+  right upper frame (40+ px above V): mean RGB [162, 87, 36]
+  f185 left third: mean RGB [170, 43, 28]
+  f185 right third: mean RGB [162, 82, 34]
+
+== (4) the lower-left corner (x < 80, y > 130), f230-244
+f230: lit share 0.220, mean RGB [64, 6, 8]
+f232: lit share 0.230, mean RGB [66, 6, 9]
+f234: lit share 0.243, mean RGB [69, 7, 9]
+f236: lit share 0.267, mean RGB [113, 11, 15]
+f238: lit share 0.360, mean RGB [111, 12, 15]
+f240: lit share 0.353, mean RGB [84, 14, 12]
+f242: lit share 0.285, mean RGB [62, 13, 9]
+f244: lit share 0.249, mean RGB [51, 12, 8]
+
+== (5) stillness: mean |frame change| (luma)
+  upright f183-195: [(183, 10.3), (184, 7.0), (185, 4.1), (186, 2.2), (187, 1.6), (188, 1.5), (189, 1.5), (190, 1.5), (191, 1.6), (192, 4.8), (193, 11.0), (194, 17.8), (195, 23.2)]
+  hold    f210-224: [(210, 38.3), (211, 35.3), (212, 30.6), (213, 24.7), (214, 18.3), (215, 12.0), (216, 6.6), (217, 2.7), (218, 1.7), (219, 5.0), (220, 11.1), (221, 19.3), (222, 27.8), (223, 34.5), (224, 38.3)]
+
+== (6) the join: the lit line's lower end along the f274 axis (px from the f274 centre, + = down-left), width
+f274: lower end  110.2, upper end  -110.4, lit px 813
+f275: lower end  109.7, upper end  -109.8, lit px 762
+f276: lower end  110.2, upper end  -109.8, lit px 753
+f277: lower end  107.4, upper end  -109.2, lit px 728
+f278: lower end   95.2, upper end  -108.7, lit px 672
+f279: lower end   80.6, upper end  -108.1, lit px 618
+f280: lower end   67.3, upper end  -107.5, lit px 576
+f281: lower end   66.5, upper end  -107.5, lit px 564
+f282: lower end   66.2, upper end  -107.5, lit px 686
+f283: lower end   66.6, upper end  -107.5, lit px 967
+f284: lower end   65.3, upper end  -108.7, lit px 1477
+f285: lower end   64.0, upper end  -109.8, lit px 2124
+f286: lower end   63.2, upper end  -111.5, lit px 2817
+f287: lower end  172.8, upper end  -112.7, lit px 3515
+f288: lower end  159.0, upper end  -108.8, lit px 4081
+f289: lower end  158.3, upper end  -105.2, lit px 4474
+f290: lower end  138.9, upper end  -136.8, lit px 4823
+
+== (7) the gather: lit px (luma > 40) left / right of the gold strand (signed distance to the f274 line > 3 px)
+  v12: [(258, 6210, 5334), (259, 5407, 4821), (260, 4663, 4095), (261, 3624, 3208), (262, 2977, 3041), (263, 2328, 2451), (264, 1689, 1775), (265, 1099, 1147), (266, 537, 555), (267, 0, 0), (268, 0, 0)]
+  v11 render 2: [(230, 6194, 5341), (231, 5420, 4823), (232, 4664, 4094), (233, 3618, 3204), (234, 2974, 3045), (235, 2329, 2445), (236, 1696, 1774), (237, 1100, 1145), (238, 544, 553), (239, 0, 0), (240, 0, 0)]

@@ -1,0 +1,12 @@
+S1_spark.wav     2.00 s  peak sample   -9.3 dBFS  RMS peak  -22.0 dB at 0.10 s; -20 dB attack 0.00 s, -10 dB 0.04 s; falls 20 dB by 0.24 s
+     -38   -22   -35   -55   -54   -53   -52   -52   -49   -46   -45   -45   -45   -47   -47   -49   -49   -49   -51   -49
+S2_tear.wav      2.00 s  peak sample   -0.4 dBFS  RMS peak  -12.2 dB at 1.40 s; -20 dB attack 1.26 s, -10 dB 1.26 s; falls 20 dB by 1.43 s
+     -39   -60   -63   -64   -62   -63   -62   -61   -65   -64   -63   -61   -62   -33   -12   -37   -38   -38   -15   -36
+S3_bloom.wav     4.00 s  peak sample   -5.7 dBFS  RMS peak  -10.1 dB at 0.11 s; -20 dB attack 0.00 s, -10 dB 0.03 s; falls 20 dB by 1.27 s
+     -22   -11   -19   -19   -19   -23   -25   -24   -22   -16   -23   -23   -26   -21   -30   -19   -17   -23   -26   -18   -22   -17   -22   -26   -19   -15   -23   -15   -20   -22   -21   -23   -22   -30   -23   -32   -22   -28   -24   -25
+S4_line.wav      3.00 s  peak sample  -22.3 dBFS  RMS peak  -38.0 dB at 0.01 s; -20 dB attack 0.00 s, -10 dB 0.01 s; falls 20 dB by 0.69 s
+     -55   -56   -56   -52   -54   -48   -55   -58   -58   -57   -52   -53   -57   -57   -59   -55   -58   -59   -58   -62   -54   -53   -56   -53   -55   -54   -55   -59   -57   -58
+S5_resolve.wav   3.00 s  peak sample  -30.4 dBFS  RMS peak  -39.0 dB at 0.11 s; -20 dB attack 0.00 s, -10 dB 0.02 s; falls 20 dB by 0.56 s
+     -51   -42   -45   -50   -51   -56   -58   -62   -60   -64   -67   -68   -66   -66   -66   -67   -67   -68   -65   -66   -63   -64   -67   -67   -67   -69   -65   -67   -63   -66
+S6_glint.wav     2.00 s  peak sample  -25.4 dBFS  RMS peak  -29.8 dB at 0.83 s; -20 dB attack 0.00 s, -10 dB 0.09 s; falls 20 dB by 1.31 s
+     -44   -40   -41   -50   -54   -36   -36   -37   -32   -32   -39   -41   -46   -49   -48   -56   -61   -62   -65   -58

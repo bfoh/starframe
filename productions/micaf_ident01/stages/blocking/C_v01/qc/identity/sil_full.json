@@ -1,0 +1,53 @@
+{
+ "title": "Final-frame silhouette vs authoritative logo",
+ "subject": "qc/identity/c_lock_full.png vs ../../../identity/ref/lockup_ref_1600.png",
+ "created": "2026-12-04T00:53:35",
+ "passed": false,
+ "checks": [
+  {
+   "id": "SIL-IOU",
+   "value": 0.97979,
+   "op": ">=",
+   "threshold": 0.98,
+   "passed": false,
+   "severity": "fail",
+   "why": "final frame must reproduce the approved silhouette",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SIL-BOUNDARY-P95",
+   "value": 0.243,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "fail",
+   "why": "95 % of the outline within 0.5 % of logo height (1.00 px)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SIL-PRECISION",
+   "value": 0.98676,
+   "op": ">=",
+   "threshold": 0.98,
+   "passed": true,
+   "severity": "fail",
+   "why": "extra pixels: visible extrusion sides, glow, bloom",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SIL-RECALL",
+   "value": 0.99285,
+   "op": ">=",
+   "threshold": 0.98,
+   "passed": true,
+   "severity": "fail",
+   "why": "missing pixels: bevel rounding, occlusion, wrong pose",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "aspect mismatch: reference 1600x900, render 1600x667",
+  "bbox alignment needed: scale x0.9654 / y1.3079, offset (8, -49) px",
+  "boundary px: mean 0.52, p95 1.00, max (Hausdorff) 7.07; logo height 412 px"
+ ]
+}

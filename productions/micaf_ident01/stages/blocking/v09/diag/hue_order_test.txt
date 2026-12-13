@@ -1,0 +1,4 @@
+display hue of colour bins 0..7 (unclipped): [-1.22, -1.22, -1.22, 6.07, 14.26, 21.03, 24.74, 24.95]
+perfectly sorted burst, jitter +-0.0 deg, 200 trials: Spearman median 0.945, min 0.945, max 0.945
+perfectly sorted burst, jitter +-0.5 deg, 200 trials: Spearman median 0.878, min 0.841, max 0.906
+perfectly sorted burst, jitter +-1.0 deg, 200 trials: Spearman median 0.871, min 0.834, max 0.916

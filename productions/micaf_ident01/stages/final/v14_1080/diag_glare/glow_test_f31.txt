@@ -1,0 +1,6 @@
+f31 (tear peak). 1080 frames downscaled in linear light to 320x180. Blender 3.6.23, Mac CPU for the diag renders.
+v14 320, glow size 7 (as built)  mean luma  15.75  px>10 27.71 %  px>40 10.77 %  vs v14 mean|d|  0.00
+320, glow off                    mean luma   3.67  px>10  1.63 %  px>40  1.51 %  vs v14 mean|d| 11.64
+1080, glow size 7 (delivered)    mean luma   5.93  px>10  5.96 %  px>40  3.70 %  vs v14 mean|d|  9.40
+1080, glow off                   mean luma   3.22  px>10  1.42 %  px>40  1.40 %  vs v14 mean|d| 12.08
+1080, glow size 9                mean luma  12.89  px>10 17.16 %  px>40  8.74 %  vs v14 mean|d|  4.12

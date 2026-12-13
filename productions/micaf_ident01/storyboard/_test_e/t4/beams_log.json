@@ -1,0 +1,35 @@
+{
+ "E01": {
+  "id": "E01",
+  "beams_drawn": 0,
+  "copied": true
+ },
+ "E03": {
+  "id": "E03",
+  "beams_drawn": 116,
+  "samples": 3626,
+  "peak_add": 0.029,
+  "mean_add_srgb": 7.07
+ },
+ "E05": {
+  "id": "E05",
+  "beams_drawn": 752,
+  "samples": 280495,
+  "peak_add": 0.1384,
+  "mean_add_srgb": 38.64
+ },
+ "E07": {
+  "id": "E07",
+  "beams_drawn": 1230,
+  "samples": 128427,
+  "peak_add": 0.1144,
+  "mean_add_srgb": 8.06
+ },
+ "E09": {
+  "id": "E09",
+  "beams_drawn": 1247,
+  "samples": 55139,
+  "peak_add": 0.0058,
+  "mean_add_srgb": 0.93
+ }
+}

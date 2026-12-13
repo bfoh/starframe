@@ -1,0 +1,28 @@
+{
+ "E05": {
+  "id": "E05",
+  "beams_drawn": 0,
+  "copied": true
+ },
+ "E06": {
+  "id": "E06",
+  "beams_drawn": 887,
+  "samples": 50870,
+  "peak_add": 0.0006,
+  "mean_add_srgb": 0.02
+ },
+ "E07": {
+  "id": "E07",
+  "beams_drawn": 1184,
+  "samples": 365315,
+  "peak_add": 0.0934,
+  "mean_add_srgb": 9.35
+ },
+ "E08": {
+  "id": "E08",
+  "beams_drawn": 1247,
+  "samples": 443599,
+  "peak_add": 0.0924,
+  "mean_add_srgb": 9.57
+ }
+}

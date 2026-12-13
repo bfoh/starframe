@@ -1,0 +1,2 @@
+D1_drum_hit.wav  2.00 s  peak sample   -0.4 dBFS  RMS peak   -4.7 dB at 0.05 s; -20 dB attack 0.01 s, -10 dB 0.04 s; falls 20 dB by 0.19 s
+     -46   -16   -21   -13   -19   -22   -19   -19   -22   -20   -24   -31   -27   -27   -29   -28   -27   -25   -25   -30

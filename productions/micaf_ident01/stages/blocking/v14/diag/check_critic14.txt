@@ -1,0 +1,55 @@
+== (1) the slanted wall on the way in vs the way back: along-strand max/min (median over strands), plan dim depth pa
+  v14 f150: pa 0.44; max/min 1.92 (min 57, max 139); roll   0.0 deg
+  v14 f155: pa 0.54; max/min 1.96 (min 61, max 129); roll   0.8 deg
+  v14 f160: pa 0.61; max/min 1.86 (min 62, max 117); roll   5.7 deg
+  v14 f165: pa 0.66; max/min 1.87 (min 62, max 116); roll  12.2 deg
+  v14 f170: pa 0.70; max/min 1.88 (min 62, max 115); roll  18.8 deg
+  v14 f176: pa 0.74; max/min 1.92 (min 59, max 116); roll  26.7 deg
+  v14 f182: pa 0.77; max/min 1.93 (min 58, max 112); roll  33.7 deg
+  v14 f188: pa 0.80; max/min 1.94 (min 57, max 109); roll  35.0 deg
+  v14 f247: pa 0.85; max/min 2.20 (min 50, max 111); roll  35.0 deg
+  v14 f256: pa 0.83; max/min 2.25 (min 50, max 108); roll  31.8 deg
+  v14 f266: pa 0.78; max/min 2.13 (min 55, max 115); roll  18.8 deg
+  v14 f270: pa 0.74; max/min 2.03 (min 58, max 114); roll  13.6 deg
+  v14 f276: pa 0.67; max/min 1.93 (min 64, max 118); roll   5.7 deg
+  v14 f280: pa 0.60; max/min 1.74 (min 71, max 118); roll   1.4 deg
+
+== (2) head and tail: around each local maximum along a strand, the distance to half-way down to the strand's
+   minimum, ahead (up the strand, the direction of travel) and behind (median over all packets, px)
+  v14 f188: 65 packets; ahead of the peak 3 px, behind it 24 px
+  v14 f247: 69 packets; ahead of the peak 3 px, behind it 26 px
+  v14 f276: 56 packets; ahead of the peak 3 px, behind it 18 px
+
+== (3) wagon wheel: the largest packet move in one frame against the packet spacing (plan, camera A)
+  largest: f200, the fastest strand moves 21.1 px a frame = 0.25 of the spacing (a wagon wheel needs more than 0.5)
+
+== (4) frame change (mean |difference| from the frame before, luma) in the holds; packets on vs off
+  v14 f182-189: 2.5-10.7
+  v14 f244-252: 2.1-8.0
+  f234-240: v14 19.6-25.9; same frames, packets off (v13/diag/nopk_kick) 31.4-40.8
+  f277-284: v14 2.5-17.7; same frames, packets off (v13/diag/nopk_kick) 2.4-23.3
+
+== (5) the gather's first frames: lit share (luma > 40) of the top-left and bottom-right corners (80 x 45 px)
+  f284: top-left 0.200, bottom-right 0.263
+  f285: top-left 0.208, bottom-right 0.268
+  f286: top-left 0.212, bottom-right 0.272
+  f287: top-left 0.205, bottom-right 0.270
+  f288: top-left 0.152, bottom-right 0.216
+  f289: top-left 0.081, bottom-right 0.154
+  f290: top-left 0.014, bottom-right 0.069
+  f291: top-left 0.000, bottom-right 0.024
+  f292: top-left 0.000, bottom-right 0.002
+
+wrote sheets/kymograph_v13_v14.png
+
+== (7) is (1)'s slanted contrast the packets? the same measure on frames rendered with the packets off (v13/diag/nopk)
+  f160 packets off: max/min 1.44
+  f160 v14        : max/min 1.86
+  f166 packets off: max/min 1.31
+  f166 v14        : max/min 1.84
+  f172 packets off: max/min 1.25
+  f172 v14        : max/min 1.89
+  f262 packets off: max/min 1.23
+  f262 v14        : max/min 2.17
+  f268 packets off: max/min 1.28
+  f268 v14        : max/min 2.07

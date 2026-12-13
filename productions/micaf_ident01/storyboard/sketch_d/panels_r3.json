@@ -1,0 +1,1072 @@
+{
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   960,
+   400
+  ],
+  "samples": 64,
+  "bounces": [
+   8,
+   3,
+   4,
+   4,
+   1
+  ],
+  "denoise": true,
+  "blur": true,
+  "clay": false,
+  "volume_step": 1.0,
+  "stage": "lookdev",
+  "blender": "3.6.23"
+ },
+ "samples": 64,
+ "res": [
+  960,
+  400
+ ],
+ "view_transform": "Standard",
+ "wheel": {
+  "N_ST": 24,
+  "STEP": 15.0,
+  "R_RING": 3.2,
+  "SC": 0.65,
+  "H_M": 1.0,
+  "HERO": 6,
+  "OPEN_D_logo_m": 0.1
+ },
+ "sculptures": [
+  {
+   "i": 0,
+   "phase": 0.0,
+   "beat": 0.0
+  },
+  {
+   "i": 1,
+   "phase": 0.9583,
+   "beat": 0.0
+  },
+  {
+   "i": 2,
+   "phase": 0.9167,
+   "beat": 0.0
+  },
+  {
+   "i": 3,
+   "phase": 0.875,
+   "beat": 0.0
+  },
+  {
+   "i": 4,
+   "phase": 0.8333,
+   "beat": 0.0
+  },
+  {
+   "i": 5,
+   "phase": 0.7917,
+   "beat": 0.0
+  },
+  {
+   "i": 6,
+   "phase": 0.75,
+   "beat": 0.0
+  },
+  {
+   "i": 7,
+   "phase": 0.7083,
+   "beat": 0.0
+  },
+  {
+   "i": 8,
+   "phase": 0.6667,
+   "beat": 0.0
+  },
+  {
+   "i": 9,
+   "phase": 0.625,
+   "beat": 0.0
+  },
+  {
+   "i": 10,
+   "phase": 0.5833,
+   "beat": 0.028
+  },
+  {
+   "i": 11,
+   "phase": 0.5417,
+   "beat": 0.274
+  },
+  {
+   "i": 12,
+   "phase": 0.5,
+   "beat": 0.49
+  },
+  {
+   "i": 13,
+   "phase": 0.4583,
+   "beat": 0.405
+  },
+  {
+   "i": 14,
+   "phase": 0.4167,
+   "beat": 0.125
+  },
+  {
+   "i": 15,
+   "phase": 0.375,
+   "beat": 0.0
+  },
+  {
+   "i": 16,
+   "phase": 0.3333,
+   "beat": 0.004
+  },
+  {
+   "i": 17,
+   "phase": 0.2917,
+   "beat": 0.187
+  },
+  {
+   "i": 18,
+   "phase": 0.25,
+   "beat": 0.546
+  },
+  {
+   "i": 19,
+   "phase": 0.2083,
+   "beat": 0.88
+  },
+  {
+   "i": 20,
+   "phase": 0.1667,
+   "beat": 0.999
+  },
+  {
+   "i": 21,
+   "phase": 0.125,
+   "beat": 0.837
+  },
+  {
+   "i": 22,
+   "phase": 0.0833,
+   "beat": 0.485
+  },
+  {
+   "i": 23,
+   "phase": 0.0417,
+   "beat": 0.141
+  }
+ ],
+ "panels": [
+  {
+   "id": "D01",
+   "t": 1.0,
+   "beat": "STILLNESS. Macro: one sculpture frozen mid-breath; a rim of light draws its edge.",
+   "seconds": 138.12,
+   "theta": 45.0,
+   "cam": {
+    "loc": [
+     -0.55,
+     -4.3,
+     1.03
+    ],
+    "tgt": [
+     -0.1,
+     -3.22,
+     1.04
+    ],
+    "lens": 100
+   },
+   "lock": null
+  },
+  {
+   "id": "D02",
+   "t": 2.8,
+   "beat": "THE WHEEL. Pull back: 24 frozen sculptures on a black turntable under a ring of light.",
+   "seconds": 84.8,
+   "theta": 0.0,
+   "cam": {
+    "loc": [
+     -3.2,
+     -7.4,
+     1.3
+    ],
+    "tgt": [
+     0.2,
+     -0.5,
+     1.9
+    ],
+    "lens": 24
+   },
+   "lock": null
+  },
+  {
+   "id": "D03",
+   "t": 4.5,
+   "beat": "TWENTY-FOUR MOMENTS. The lens lengthens; the ring flattens into a strip: five Ms in a row, closed to open, like frames of film.",
+   "seconds": 107.86,
+   "theta": 90.0,
+   "cam": {
+    "loc": [
+     0.0,
+     -11.0,
+     1.05
+    ],
+    "tgt": [
+     0.0,
+     -3.0,
+     1.0
+    ],
+    "lens": 85
+   },
+   "lock": null
+  },
+  {
+   "id": "D04",
+   "t": 5.8,
+   "beat": "IT TURNS. The same camera holds. The wheel spins up toward one revolution a second; the row smears.",
+   "seconds": 78.39,
+   "theta": 90.0,
+   "cam": {
+    "loc": [
+     0.0,
+     -11.0,
+     1.05
+    ],
+    "tgt": [
+     0.0,
+     -3.0,
+     1.0
+    ],
+    "lens": 85
+   },
+   "lock": null
+  },
+  {
+   "id": "D05",
+   "t": 6.6,
+   "beat": "THE STROBE LOCKS. Same camera: a hard white flash every frame. The smear snaps sharp, the wheel seems to stop, and every M breathes.",
+   "seconds": 50.29,
+   "theta": 90.0,
+   "cam": {
+    "loc": [
+     0.0,
+     -11.0,
+     1.05
+    ],
+    "tgt": [
+     0.0,
+     -3.0,
+     1.0
+    ],
+    "lens": 85
+   },
+   "lock": null
+  },
+  {
+   "id": "D06",
+   "t": 8.4,
+   "beat": "THE HEARTBEAT CIRCLES. Crane up high above the wheel: the ring of light that makes it live; the beat runs round below.",
+   "seconds": 110.12,
+   "theta": 0.0,
+   "cam": {
+    "loc": [
+     0.0,
+     -9.0,
+     7.0
+    ],
+    "tgt": [
+     0.0,
+     -0.6,
+     0.6
+    ],
+    "lens": 28
+   },
+   "lock": null
+  },
+  {
+   "id": "D07",
+   "t": 9.8,
+   "beat": "THE DESCENT. The camera spirals down toward the front of the wheel, the gate; the beat keeps circling.",
+   "seconds": 73.8,
+   "theta": 0.0,
+   "cam": {
+    "loc": [
+     4.2,
+     -5.6,
+     3.4
+    ],
+    "tgt": [
+     0.0,
+     -2.6,
+     0.9
+    ],
+    "lens": 35
+   },
+   "lock": null
+  },
+  {
+   "id": "D08",
+   "t": 11.0,
+   "beat": "ONE HEART. In the gate, front and centre, the M opens; its heart floods the bronze behind it; it closes.",
+   "seconds": 61.96,
+   "theta": 60.0,
+   "cam": {
+    "loc": [
+     0.0,
+     -5.6,
+     1.06
+    ],
+    "tgt": [
+     0.0,
+     -3.2,
+     1.0
+    ],
+    "lens": 50
+   },
+   "lock": null
+  },
+  {
+   "id": "D09",
+   "t": 12.3,
+   "beat": "THE LIGHT LETS GO. The strobe stops; in steady light the wheel slows, bringing one M home.",
+   "seconds": 79.48,
+   "theta": 273.0,
+   "cam": {
+    "loc": [
+     0.0,
+     -5.4,
+     1.04
+    ],
+    "tgt": [
+     0.0,
+     -3.2,
+     1.0
+    ],
+    "lens": 50
+   },
+   "lock": null
+  },
+  {
+   "id": "D10",
+   "t": 13.2,
+   "beat": "THE ONE FRAME. It stops in the gate. Only it stays lit, already at the size and place of the logo.",
+   "seconds": 48.9,
+   "theta": 270.0,
+   "cam": {
+    "loc": [
+     -0.0005855855997651815,
+     -11.657933235168457,
+     0.9042567610740662
+    ],
+    "tgt": [
+     -0.0005855855997651815,
+     -3.200000047683716,
+     0.9042567610740662
+    ],
+    "lens": 135.0
+   },
+   "lock": null
+  },
+  {
+   "id": "D11",
+   "t": 14.8,
+   "beat": "MICAF STUDIOS. The world goes to black; the M becomes the flat mark in place; the name fades in.",
+   "seconds": 6.64,
+   "theta": 0.0,
+   "cam": null,
+   "lock": {
+    "mark": 1.0,
+    "type": 1.0
+   }
+  },
+  {
+   "id": "D12",
+   "t": 17.4,
+   "beat": "EXIT. The name leaves first, then the M's light; black.",
+   "seconds": 6.02,
+   "theta": 0.0,
+   "cam": null,
+   "lock": {
+    "mark": 0.35,
+    "type": 0.0
+   }
+  }
+ ],
+ "strip": [
+  {
+   "cell": 0,
+   "strobe_frame": 0,
+   "front_sculpture": 0,
+   "phase": 0.0,
+   "beat": 0.0,
+   "seconds": 5.17
+  },
+  {
+   "cell": 1,
+   "strobe_frame": 2,
+   "front_sculpture": 22,
+   "phase": 0.0833,
+   "beat": 0.485,
+   "seconds": 5.25
+  },
+  {
+   "cell": 2,
+   "strobe_frame": 4,
+   "front_sculpture": 20,
+   "phase": 0.1667,
+   "beat": 0.999,
+   "seconds": 5.55
+  },
+  {
+   "cell": 3,
+   "strobe_frame": 6,
+   "front_sculpture": 18,
+   "phase": 0.25,
+   "beat": 0.546,
+   "seconds": 5.42
+  },
+  {
+   "cell": 4,
+   "strobe_frame": 8,
+   "front_sculpture": 16,
+   "phase": 0.3333,
+   "beat": 0.004,
+   "seconds": 5.49
+  },
+  {
+   "cell": 5,
+   "strobe_frame": 10,
+   "front_sculpture": 14,
+   "phase": 0.4167,
+   "beat": 0.125,
+   "seconds": 5.33
+  },
+  {
+   "cell": 6,
+   "strobe_frame": 12,
+   "front_sculpture": 12,
+   "phase": 0.5,
+   "beat": 0.49,
+   "seconds": 5.2
+  },
+  {
+   "cell": 7,
+   "strobe_frame": 14,
+   "front_sculpture": 10,
+   "phase": 0.5833,
+   "beat": 0.028,
+   "seconds": 5.65
+  },
+  {
+   "cell": 8,
+   "strobe_frame": 16,
+   "front_sculpture": 8,
+   "phase": 0.6667,
+   "beat": 0.0,
+   "seconds": 5.37
+  },
+  {
+   "cell": 9,
+   "strobe_frame": 18,
+   "front_sculpture": 6,
+   "phase": 0.75,
+   "beat": 0.0,
+   "seconds": 5.35
+  },
+  {
+   "cell": 10,
+   "strobe_frame": 20,
+   "front_sculpture": 4,
+   "phase": 0.8333,
+   "beat": 0.0,
+   "seconds": 5.31
+  },
+  {
+   "cell": 11,
+   "strobe_frame": 22,
+   "front_sculpture": 2,
+   "phase": 0.9167,
+   "beat": 0.0,
+   "seconds": 5.44
+  }
+ ],
+ "sketch": [
+  {
+   "frame": 1,
+   "strobe": false,
+   "theta": 0.0,
+   "front_sculpture": 0,
+   "front_beat": 0.0,
+   "seconds": 6.01
+  },
+  {
+   "frame": 2,
+   "strobe": false,
+   "theta": 15.0,
+   "front_sculpture": 23,
+   "front_beat": 0.141,
+   "seconds": 5.93
+  },
+  {
+   "frame": 3,
+   "strobe": false,
+   "theta": 30.0,
+   "front_sculpture": 22,
+   "front_beat": 0.485,
+   "seconds": 5.94
+  },
+  {
+   "frame": 4,
+   "strobe": false,
+   "theta": 45.0,
+   "front_sculpture": 21,
+   "front_beat": 0.837,
+   "seconds": 6.03
+  },
+  {
+   "frame": 5,
+   "strobe": false,
+   "theta": 60.0,
+   "front_sculpture": 20,
+   "front_beat": 0.999,
+   "seconds": 5.95
+  },
+  {
+   "frame": 6,
+   "strobe": false,
+   "theta": 75.0,
+   "front_sculpture": 19,
+   "front_beat": 0.88,
+   "seconds": 6.37
+  },
+  {
+   "frame": 7,
+   "strobe": false,
+   "theta": 90.0,
+   "front_sculpture": 18,
+   "front_beat": 0.546,
+   "seconds": 5.88
+  },
+  {
+   "frame": 8,
+   "strobe": false,
+   "theta": 105.0,
+   "front_sculpture": 17,
+   "front_beat": 0.187,
+   "seconds": 5.91
+  },
+  {
+   "frame": 9,
+   "strobe": false,
+   "theta": 120.0,
+   "front_sculpture": 16,
+   "front_beat": 0.004,
+   "seconds": 6.07
+  },
+  {
+   "frame": 10,
+   "strobe": false,
+   "theta": 135.0,
+   "front_sculpture": 15,
+   "front_beat": 0.0,
+   "seconds": 5.95
+  },
+  {
+   "frame": 11,
+   "strobe": false,
+   "theta": 150.0,
+   "front_sculpture": 14,
+   "front_beat": 0.125,
+   "seconds": 5.91
+  },
+  {
+   "frame": 12,
+   "strobe": false,
+   "theta": 165.0,
+   "front_sculpture": 13,
+   "front_beat": 0.405,
+   "seconds": 5.9
+  },
+  {
+   "frame": 13,
+   "strobe": false,
+   "theta": 180.0,
+   "front_sculpture": 12,
+   "front_beat": 0.49,
+   "seconds": 5.83
+  },
+  {
+   "frame": 14,
+   "strobe": false,
+   "theta": 195.0,
+   "front_sculpture": 11,
+   "front_beat": 0.274,
+   "seconds": 6.11
+  },
+  {
+   "frame": 15,
+   "strobe": false,
+   "theta": 210.0,
+   "front_sculpture": 10,
+   "front_beat": 0.028,
+   "seconds": 6.14
+  },
+  {
+   "frame": 16,
+   "strobe": false,
+   "theta": 225.0,
+   "front_sculpture": 9,
+   "front_beat": 0.0,
+   "seconds": 6.26
+  },
+  {
+   "frame": 17,
+   "strobe": false,
+   "theta": 240.0,
+   "front_sculpture": 8,
+   "front_beat": 0.0,
+   "seconds": 6.13
+  },
+  {
+   "frame": 18,
+   "strobe": false,
+   "theta": 255.0,
+   "front_sculpture": 7,
+   "front_beat": 0.0,
+   "seconds": 5.93
+  },
+  {
+   "frame": 19,
+   "strobe": false,
+   "theta": 270.0,
+   "front_sculpture": 6,
+   "front_beat": 0.0,
+   "seconds": 5.99
+  },
+  {
+   "frame": 20,
+   "strobe": false,
+   "theta": 285.0,
+   "front_sculpture": 5,
+   "front_beat": 0.0,
+   "seconds": 6.05
+  },
+  {
+   "frame": 21,
+   "strobe": false,
+   "theta": 300.0,
+   "front_sculpture": 4,
+   "front_beat": 0.0,
+   "seconds": 5.99
+  },
+  {
+   "frame": 22,
+   "strobe": false,
+   "theta": 315.0,
+   "front_sculpture": 3,
+   "front_beat": 0.0,
+   "seconds": 6.01
+  },
+  {
+   "frame": 23,
+   "strobe": false,
+   "theta": 330.0,
+   "front_sculpture": 2,
+   "front_beat": 0.0,
+   "seconds": 6.07
+  },
+  {
+   "frame": 24,
+   "strobe": false,
+   "theta": 345.0,
+   "front_sculpture": 1,
+   "front_beat": 0.0,
+   "seconds": 6.08
+  },
+  {
+   "frame": 25,
+   "strobe": true,
+   "theta": 0.0,
+   "front_sculpture": 0,
+   "front_beat": 0.0,
+   "seconds": 5.37
+  },
+  {
+   "frame": 26,
+   "strobe": true,
+   "theta": 15.0,
+   "front_sculpture": 23,
+   "front_beat": 0.141,
+   "seconds": 5.73
+  },
+  {
+   "frame": 27,
+   "strobe": true,
+   "theta": 30.0,
+   "front_sculpture": 22,
+   "front_beat": 0.485,
+   "seconds": 5.46
+  },
+  {
+   "frame": 28,
+   "strobe": true,
+   "theta": 45.0,
+   "front_sculpture": 21,
+   "front_beat": 0.837,
+   "seconds": 5.48
+  },
+  {
+   "frame": 29,
+   "strobe": true,
+   "theta": 60.0,
+   "front_sculpture": 20,
+   "front_beat": 0.999,
+   "seconds": 5.46
+  },
+  {
+   "frame": 30,
+   "strobe": true,
+   "theta": 75.0,
+   "front_sculpture": 19,
+   "front_beat": 0.88,
+   "seconds": 5.57
+  },
+  {
+   "frame": 31,
+   "strobe": true,
+   "theta": 90.0,
+   "front_sculpture": 18,
+   "front_beat": 0.546,
+   "seconds": 5.28
+  },
+  {
+   "frame": 32,
+   "strobe": true,
+   "theta": 105.0,
+   "front_sculpture": 17,
+   "front_beat": 0.187,
+   "seconds": 5.52
+  },
+  {
+   "frame": 33,
+   "strobe": true,
+   "theta": 120.0,
+   "front_sculpture": 16,
+   "front_beat": 0.004,
+   "seconds": 5.45
+  },
+  {
+   "frame": 34,
+   "strobe": true,
+   "theta": 135.0,
+   "front_sculpture": 15,
+   "front_beat": 0.0,
+   "seconds": 5.47
+  },
+  {
+   "frame": 35,
+   "strobe": true,
+   "theta": 150.0,
+   "front_sculpture": 14,
+   "front_beat": 0.125,
+   "seconds": 5.58
+  },
+  {
+   "frame": 36,
+   "strobe": true,
+   "theta": 165.0,
+   "front_sculpture": 13,
+   "front_beat": 0.405,
+   "seconds": 5.46
+  },
+  {
+   "frame": 37,
+   "strobe": true,
+   "theta": 180.0,
+   "front_sculpture": 12,
+   "front_beat": 0.49,
+   "seconds": 5.54
+  },
+  {
+   "frame": 38,
+   "strobe": true,
+   "theta": 195.0,
+   "front_sculpture": 11,
+   "front_beat": 0.274,
+   "seconds": 5.64
+  },
+  {
+   "frame": 39,
+   "strobe": true,
+   "theta": 210.0,
+   "front_sculpture": 10,
+   "front_beat": 0.028,
+   "seconds": 5.31
+  },
+  {
+   "frame": 40,
+   "strobe": true,
+   "theta": 225.0,
+   "front_sculpture": 9,
+   "front_beat": 0.0,
+   "seconds": 5.61
+  },
+  {
+   "frame": 41,
+   "strobe": true,
+   "theta": 240.0,
+   "front_sculpture": 8,
+   "front_beat": 0.0,
+   "seconds": 5.48
+  },
+  {
+   "frame": 42,
+   "strobe": true,
+   "theta": 255.0,
+   "front_sculpture": 7,
+   "front_beat": 0.0,
+   "seconds": 5.43
+  },
+  {
+   "frame": 43,
+   "strobe": true,
+   "theta": 270.0,
+   "front_sculpture": 6,
+   "front_beat": 0.0,
+   "seconds": 5.3
+  },
+  {
+   "frame": 44,
+   "strobe": true,
+   "theta": 285.0,
+   "front_sculpture": 5,
+   "front_beat": 0.0,
+   "seconds": 5.58
+  },
+  {
+   "frame": 45,
+   "strobe": true,
+   "theta": 300.0,
+   "front_sculpture": 4,
+   "front_beat": 0.0,
+   "seconds": 5.37
+  },
+  {
+   "frame": 46,
+   "strobe": true,
+   "theta": 315.0,
+   "front_sculpture": 3,
+   "front_beat": 0.0,
+   "seconds": 5.41
+  },
+  {
+   "frame": 47,
+   "strobe": true,
+   "theta": 330.0,
+   "front_sculpture": 2,
+   "front_beat": 0.0,
+   "seconds": 5.51
+  },
+  {
+   "frame": 48,
+   "strobe": true,
+   "theta": 345.0,
+   "front_sculpture": 1,
+   "front_beat": 0.0,
+   "seconds": 5.75
+  },
+  {
+   "frame": 49,
+   "strobe": true,
+   "theta": 0.0,
+   "front_sculpture": 0,
+   "front_beat": 0.0,
+   "seconds": 5.43
+  },
+  {
+   "frame": 50,
+   "strobe": true,
+   "theta": 15.0,
+   "front_sculpture": 23,
+   "front_beat": 0.141,
+   "seconds": 5.62
+  },
+  {
+   "frame": 51,
+   "strobe": true,
+   "theta": 30.0,
+   "front_sculpture": 22,
+   "front_beat": 0.485,
+   "seconds": 5.47
+  },
+  {
+   "frame": 52,
+   "strobe": true,
+   "theta": 45.0,
+   "front_sculpture": 21,
+   "front_beat": 0.837,
+   "seconds": 5.65
+  },
+  {
+   "frame": 53,
+   "strobe": true,
+   "theta": 60.0,
+   "front_sculpture": 20,
+   "front_beat": 0.999,
+   "seconds": 5.27
+  },
+  {
+   "frame": 54,
+   "strobe": true,
+   "theta": 75.0,
+   "front_sculpture": 19,
+   "front_beat": 0.88,
+   "seconds": 5.38
+  },
+  {
+   "frame": 55,
+   "strobe": true,
+   "theta": 90.0,
+   "front_sculpture": 18,
+   "front_beat": 0.546,
+   "seconds": 5.45
+  },
+  {
+   "frame": 56,
+   "strobe": true,
+   "theta": 105.0,
+   "front_sculpture": 17,
+   "front_beat": 0.187,
+   "seconds": 5.56
+  },
+  {
+   "frame": 57,
+   "strobe": true,
+   "theta": 120.0,
+   "front_sculpture": 16,
+   "front_beat": 0.004,
+   "seconds": 5.37
+  },
+  {
+   "frame": 58,
+   "strobe": true,
+   "theta": 135.0,
+   "front_sculpture": 15,
+   "front_beat": 0.0,
+   "seconds": 5.53
+  },
+  {
+   "frame": 59,
+   "strobe": true,
+   "theta": 150.0,
+   "front_sculpture": 14,
+   "front_beat": 0.125,
+   "seconds": 5.63
+  },
+  {
+   "frame": 60,
+   "strobe": true,
+   "theta": 165.0,
+   "front_sculpture": 13,
+   "front_beat": 0.405,
+   "seconds": 5.45
+  },
+  {
+   "frame": 61,
+   "strobe": true,
+   "theta": 180.0,
+   "front_sculpture": 12,
+   "front_beat": 0.49,
+   "seconds": 5.41
+  },
+  {
+   "frame": 62,
+   "strobe": true,
+   "theta": 195.0,
+   "front_sculpture": 11,
+   "front_beat": 0.274,
+   "seconds": 5.52
+  },
+  {
+   "frame": 63,
+   "strobe": true,
+   "theta": 210.0,
+   "front_sculpture": 10,
+   "front_beat": 0.028,
+   "seconds": 5.77
+  },
+  {
+   "frame": 64,
+   "strobe": true,
+   "theta": 225.0,
+   "front_sculpture": 9,
+   "front_beat": 0.0,
+   "seconds": 5.66
+  },
+  {
+   "frame": 65,
+   "strobe": true,
+   "theta": 240.0,
+   "front_sculpture": 8,
+   "front_beat": 0.0,
+   "seconds": 5.49
+  },
+  {
+   "frame": 66,
+   "strobe": true,
+   "theta": 255.0,
+   "front_sculpture": 7,
+   "front_beat": 0.0,
+   "seconds": 5.65
+  },
+  {
+   "frame": 67,
+   "strobe": true,
+   "theta": 270.0,
+   "front_sculpture": 6,
+   "front_beat": 0.0,
+   "seconds": 5.42
+  },
+  {
+   "frame": 68,
+   "strobe": true,
+   "theta": 285.0,
+   "front_sculpture": 5,
+   "front_beat": 0.0,
+   "seconds": 5.69
+  },
+  {
+   "frame": 69,
+   "strobe": true,
+   "theta": 300.0,
+   "front_sculpture": 4,
+   "front_beat": 0.0,
+   "seconds": 5.47
+  },
+  {
+   "frame": 70,
+   "strobe": true,
+   "theta": 315.0,
+   "front_sculpture": 3,
+   "front_beat": 0.0,
+   "seconds": 5.53
+  },
+  {
+   "frame": 71,
+   "strobe": true,
+   "theta": 330.0,
+   "front_sculpture": 2,
+   "front_beat": 0.0,
+   "seconds": 5.34
+  },
+  {
+   "frame": 72,
+   "strobe": true,
+   "theta": 345.0,
+   "front_sculpture": 1,
+   "front_beat": 0.0,
+   "seconds": 5.58
+  }
+ ]
+}

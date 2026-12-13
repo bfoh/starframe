@@ -1,0 +1,8 @@
+v10 gold-trace test (3 Dec 2026). PLAN-GOLD-TRACE as first written counted px with R >= 230, G >= 175, luma > 120 as
+gold. On the v10 render it read 0.65 at f110. The px it counted off the gold strand (k 0, within 2.5 px):
+  f108: 718 gold px, 477 off the strand, their median saturation 0.11 (on the strand 0.49)
+  f110: 574 gold px, 201 off the strand, median saturation 0.16 (on the strand 0.43)
+  f112: 380 gold px, 2 off the strand
+  f114: 380 gold px, 0 off the strand
+The off-strand px are near-white: the cut's white rims, which fade out over f108-114 (RIM_A). Amended after the v10
+run: a gold px also needs saturation >= 0.3 (gold #FFD08A is 0.46). Re-run on v09 and v10.

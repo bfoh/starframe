@@ -1,0 +1,3 @@
+base /Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v07/frames
+proof /Users/ebenezerbarning/Desktop/STARFRAME/productions/micaf_ident01/stages/blocking/v08/diag/e1/frames
+proof frames ['f0325.png', 'f0326.png', 'f0327.png', 'f0328.png', 'f0329.png', 'f0330.png', 'f0331.png', 'f0332.png', 'f0333.png', 'f0334.png', 'f0335.png', 'f0336.png', 'f0337.png', 'f0338.png', 'f0339.png', 'f0340.png', 'f0341.png', 'f0342.png', 'f0343.png', 'f0344.png', 'f0345.png', 'f0346.png', 'f0347.png', 'f0348.png', 'f0349.png', 'f0350.png', 'f0351.png', 'f0352.png', 'f0353.png', 'f0354.png', 'f0355.png', 'f0356.png', 'f0357.png', 'f0358.png', 'f0359.png', 'f0360.png']

@@ -1,0 +1,82 @@
+{
+ "title": "Video motion & continuity (pixel-based)",
+ "subject": "blocking_E_v01.mp4",
+ "created": "2026-12-04T15:59:15",
+ "passed": true,
+ "checks": [
+  {
+   "id": "VID-PAN-SPEED",
+   "value": 75.9,
+   "op": "<=",
+   "threshold": 14.3,
+   "passed": false,
+   "severity": "warn",
+   "why": "RED rule of thumb: <= 1 frame width per 7 s (14.3 %W/s) at 24 fps",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "VID-PAN-KICK",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "warn",
+   "why": "global motion changes speed abruptly (bump / hitch)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "VID-JITTER",
+   "value": 0.0023,
+   "op": "<=",
+   "threshold": 0.05,
+   "passed": true,
+   "severity": "warn",
+   "why": "share of frames where small motion reverses direction (hunting / shake)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "VID-CUT-LUMA",
+   "value": [
+    {
+     "frame": 97,
+     "before": 0.33,
+     "after": 0.909,
+     "jump": 0.579
+    },
+    {
+     "frame": 169,
+     "before": 0.147,
+     "after": 0.303,
+     "jump": 0.156
+    },
+    {
+     "frame": 193,
+     "before": 0.366,
+     "after": 0.176,
+     "jump": -0.189
+    }
+   ],
+   "op": "empty",
+   "threshold": null,
+   "passed": false,
+   "severity": "warn",
+   "why": "brightness jump > 0.15 across a cut reads as a continuity break (unless intended)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "VID-POPS",
+   "value": [
+    96
+   ],
+   "op": "empty",
+   "threshold": null,
+   "passed": false,
+   "severity": "warn",
+   "why": "one-frame change spikes that are not cuts: pops, flicker, missing frames",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "432 frames analysed at 192px; cuts at frames [97, 169, 193]; cut luma: [{\"frame\": 97, \"before\": 0.33, \"after\": 0.909, \"jump\": 0.579}, {\"frame\": 169, \"before\": 0.147, \"after\": 0.303, \"jump\": 0.156}, {\"frame\": 193, \"before\": 0.366, \"after\": 0.176, \"jump\": -0.189}]"
+ ]
+}

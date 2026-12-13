@@ -1,0 +1,47 @@
+[gather] lone strand at f196: direction -125.1 deg, through (180,88)
+  f182: lit 28425 px; |offset from the lone line| median  83.0, p90 136.4, p99 177.7 px; offset range -161.1.. 197.6
+  f183: lit 28567 px; |offset from the lone line| median  83.2, p90 135.9, p99 177.1 px; offset range -159.7.. 197.6
+  f184: lit 28264 px; |offset from the lone line| median  83.4, p90 135.2, p99 176.4 px; offset range -166.3.. 196.5
+  f185: lit 24579 px; |offset from the lone line| median  83.1, p90 133.1, p99 173.7 px; offset range -158.3.. 195.9
+  f186: lit 19064 px; |offset from the lone line| median  84.7, p90 126.8, p99 150.9 px; offset range -152.6.. 186.8
+  f187: lit 15638 px; |offset from the lone line| median  76.1, p90 111.2, p99 131.4 px; offset range -141.0.. 133.7
+  f188: lit 12332 px; |offset from the lone line| median  60.1, p90  98.2, p99 112.9 px; offset range -115.5.. 118.1
+  f189: lit  9018 px; |offset from the lone line| median  54.0, p90  90.2, p99 100.1 px; offset range -102.7.. 100.0
+  f190: lit  7071 px; |offset from the lone line| median  47.8, p90  83.0, p99  89.1 px; offset range  -90.4..  82.3
+  f191: lit  5169 px; |offset from the lone line| median  23.2, p90  72.7, p99  75.6 px; offset range  -76.1..  81.8
+  f192: lit  4208 px; |offset from the lone line| median  11.3, p90  74.7, p99  76.7 px; offset range  -77.3..  24.6
+  f193: lit  3061 px; |offset from the lone line| median   9.3, p90  69.8, p99  71.2 px; offset range  -71.6..  11.1
+  f194: lit  1913 px; |offset from the lone line| median   6.0, p90   9.5, p99  10.3 px; offset range    0.2..  10.5
+  f195: lit  1026 px; |offset from the lone line| median   1.9, p90   5.8, p99   6.3 px; offset range   -0.9..   6.4
+  f196: lit   688 px; |offset from the lone line| median   0.8, p90   1.4, p99   1.8 px; offset range   -1.9..   1.9
+  f197: lit   719 px; |offset from the lone line| median   1.2, p90   2.5, p99   2.8 px; offset range   -2.9..   1.0
+  f198: lit   732 px; |offset from the lone line| median   2.4, p90   3.8, p99   4.2 px; offset range   -4.5..  -0.3
+[crossing] near-white px count; their own LS intersection (the rims' V); strands' point (amended)
+  f138: white px  1234; rims' V point (163, 122); strands (162, np.float64(72.2)); mean luma 92.0; mean |dY| 13.4
+  f139: white px  1254; rims' V point (161, 124); strands (159, np.float64(71.7)); mean luma 91.8; mean |dY| 13.7
+  f140: white px  1258; rims' V point (156, 128); strands (159, np.float64(71.8)); mean luma 92.2; mean |dY| 13.4
+  f141: white px  1334; rims' V point (156, 137); strands (159, np.float64(71.8)); mean luma 94.0; mean |dY| 12.6
+  f142: white px  1396; rims' V point (154, 149); strands (159, np.float64(72.0)); mean luma 95.7; mean |dY| 11.7
+  f143: white px  1134; rims' V point (155, 164); strands (159, np.float64(72.3)); mean luma 95.7; mean |dY| 10.6
+  f144: white px   248; rims' V point (157, 123); strands (157, np.float64(73.5)); mean luma 94.6; mean |dY| 11.8
+  f145: white px    51; rims' V point None; strands (160, np.float64(74.1)); mean luma 93.3; mean |dY| 18.6
+  f146: white px    44; rims' V point None; strands (159, np.float64(74.5)); mean luma 91.8; mean |dY| 25.2
+  f147: white px    33; rims' V point None; strands (158, np.float64(75.6)); mean luma 91.4; mean |dY| 33.0
+  f148: white px    70; rims' V point (123, 140); strands (159, np.float64(77.9)); mean luma 95.7; mean |dY| 44.9
+  f149: white px    34; rims' V point None; strands (159, np.float64(80.4)); mean luma 94.0; mean |dY| 49.2
+  f150: white px    19; rims' V point None; strands (159, np.float64(83.1)); mean luma 87.5; mean |dY| 53.3
+[burst] mean luma f143-163: [95.7, 93.3, 91.4, 94.0, 84.3, 72.2, 59.1, 48.7, 42.5, 39.9, 45.4]
+[hairline] f17: 397 px, mean RGB (113, 108, 102), hue 35 deg, sat 0.09
+[hairline] f18: 464 px, mean RGB (115, 111, 110), hue 14 deg, sat 0.04
+[hairline] f19: 977 px, mean RGB (120, 107, 106), hue 4 deg, sat 0.12
+[hairline] f20: 1118 px, mean RGB (118, 109, 104), hue 22 deg, sat 0.12
+[hairline] f21: 1297 px, mean RGB (119, 111, 103), hue 29 deg, sat 0.13
+[faces] solid share left | right (7x7 var < 30, sat > 0.4, luma > 60)
+  f126: 0.010 | 0.039
+  f128: 0.019 | 0.028
+  f130: 0.023 | 0.030
+  f132: 0.032 | 0.038
+  f134: 0.044 | 0.056
+  f136: 0.042 | 0.047
+  f138: 0.008 | 0.012
+  f140: 0.011 | 0.005

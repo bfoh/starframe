@@ -1,0 +1,41 @@
+{
+ "title": "Outline clean-up (straight edges straightened, curves smoothed)",
+ "subject": "brand/trace/micaf_full.json",
+ "created": "2026-11-30T20:01:04",
+ "passed": true,
+ "checks": [
+  {
+   "id": "TRACE-IOU",
+   "value": 0.99674,
+   "op": ">=",
+   "threshold": 0.99,
+   "passed": true,
+   "severity": "fail",
+   "why": "the cleaned outline must still reproduce the source mask",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "TRACE-BOUNDARY-P95-PX",
+   "value": 0.5,
+   "op": "<=",
+   "threshold": 1.0,
+   "passed": true,
+   "severity": "fail",
+   "why": "95 % within 1 source pixel",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CLEAN-MAX-MOVE-PX",
+   "value": 0.931,
+   "op": "<=",
+   "threshold": 1.5,
+   "passed": true,
+   "severity": "fail",
+   "why": "largest move from the original trace, source px (noise removal, not redesign)",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "73 straight runs, 19 curved runs, 90 corners; vertices 1409 -> 811"
+ ]
+}

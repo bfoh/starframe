@@ -1,0 +1,102 @@
+{
+ "title": "Media inspection",
+ "subject": "blocking_B_v01.mp4",
+ "created": "2026-12-04T01:46:31",
+ "passed": false,
+ "checks": [
+  {
+   "id": "MEDIA-DECODE",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "the file must decode cleanly end to end",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-FRAMES",
+   "value": 360,
+   "op": "==",
+   "threshold": 360,
+   "passed": true,
+   "severity": "fail",
+   "why": "every planned frame is in the file",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-FPS",
+   "value": 24.0,
+   "op": "==",
+   "threshold": 24.0,
+   "passed": true,
+   "severity": "fail",
+   "why": "timing authority frame rate",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-SIZE",
+   "value": "432x180",
+   "op": "==",
+   "threshold": "432x180",
+   "passed": true,
+   "severity": "fail",
+   "why": "delivery size",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-EVEN",
+   "value": true,
+   "op": "==",
+   "threshold": true,
+   "passed": true,
+   "severity": "fail",
+   "why": "H.264 4:2:0 needs even dimensions",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-PIXFMT",
+   "value": "yuv420p",
+   "op": "==",
+   "threshold": "yuv420p",
+   "passed": true,
+   "severity": "warn",
+   "why": "plays everywhere, matches review players",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-BLACK",
+   "value": [
+    {
+     "start": 14.583333,
+     "end": 14.958333,
+     "dur": 0.375
+    }
+   ],
+   "op": "empty",
+   "threshold": null,
+   "passed": false,
+   "severity": "fail",
+   "why": "black outside the planned fades = missing or failed frames",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MEDIA-FREEZE",
+   "value": [
+    {
+     "start": 11.25,
+     "end": 14.208333
+    }
+   ],
+   "op": "empty",
+   "threshold": null,
+   "passed": false,
+   "severity": "fail",
+   "why": "frozen picture outside planned holds = repeated / missing frames",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "probe: {\"path\": \"blocking_B_v01.mp4\", \"via\": \"ffmpeg -i (ffprobe missing)\", \"duration_s\": 15.0, \"video_codec\": \"h264\", \"pix_fmt\": \"yuv420p\", \"width\": 432, \"height\": 180, \"fps\": 24.0, \"has_audio\": false, \"decoded_frames\": 360}"
+ ]
+}
