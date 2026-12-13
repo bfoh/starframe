@@ -1,0 +1,28 @@
+{
+ "src": "wb/f%04d.png",
+ "fps": 24.0,
+ "frames": 168,
+ "title": "H04 M1 motion proof: H03 route A-B-C (Workbench blocking, value-coded, 28 mm, 7 s)",
+ "strips": [
+  "review/strips/strip_01.png",
+  "review/strips/strip_02.png"
+ ],
+ "onion_frames": [
+  1,
+  20,
+  38,
+  57,
+  75,
+  94,
+  112,
+  131,
+  149,
+  168
+ ],
+ "cuts": [],
+ "qc": [
+  "qc/camera_qc.json",
+  "qc/legibility.json"
+ ],
+ "compare": null
+}

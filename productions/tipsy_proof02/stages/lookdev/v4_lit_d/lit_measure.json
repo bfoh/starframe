@@ -1,0 +1,107 @@
+{
+ "150": {
+  "front_px": 21476,
+  "front_Lstar_median": 23.7,
+  "front_Lstar_p10": 3.8,
+  "front_Lstar_p90": 24.6,
+  "front_clipped_share": 0.0002,
+  "front_Lstar_by_letter": {
+   "P": 20.4,
+   "S": 23.7
+  },
+  "sky_Lstar_mean": null,
+  "floor_Lstar_mean": null
+ },
+ "190": {
+  "front_px": 9427,
+  "front_Lstar_median": 23.6,
+  "front_Lstar_p10": 4.6,
+  "front_Lstar_p90": 29.3,
+  "front_clipped_share": 0.007,
+  "front_Lstar_by_letter": {
+   "P": 23.6
+  },
+  "sky_Lstar_mean": null,
+  "floor_Lstar_mean": 34.2,
+  "front_minus_surround_Lstar": -10.6
+ },
+ "222": {
+  "front_px": 30119,
+  "front_Lstar_median": 23.3,
+  "front_Lstar_p10": 7.2,
+  "front_Lstar_p90": 24.2,
+  "front_clipped_share": 0.0064,
+  "front_Lstar_by_letter": {
+   "P": 23.3
+  },
+  "sky_Lstar_mean": null,
+  "floor_Lstar_mean": null
+ },
+ "250": {
+  "front_px": 24191,
+  "front_Lstar_median": 24.6,
+  "front_Lstar_p10": 9.3,
+  "front_Lstar_p90": 32.2,
+  "front_clipped_share": 0.0208,
+  "front_Lstar_by_letter": {
+   "I": 23.7,
+   "P": 23.8,
+   "S": 26.8,
+   "Y": 9.3
+  },
+  "sky_Lstar_mean": 4.5,
+  "floor_Lstar_mean": null,
+  "front_minus_surround_Lstar": 20.1
+ },
+ "262": {
+  "front_px": 14560,
+  "front_Lstar_median": 82.0,
+  "front_Lstar_p10": 44.6,
+  "front_Lstar_p90": 96.5,
+  "front_clipped_share": 0.0289,
+  "front_Lstar_by_letter": {
+   "T": 69.7,
+   "I": 81.0,
+   "P": 91.5,
+   "S": 86.5,
+   "Y": 73.0
+  },
+  "sky_Lstar_mean": 4.5,
+  "floor_Lstar_mean": 5.4,
+  "front_minus_surround_Lstar": 76.6
+ },
+ "272": {
+  "front_px": 10588,
+  "front_Lstar_median": 93.3,
+  "front_Lstar_p10": 59.1,
+  "front_Lstar_p90": 99.6,
+  "front_clipped_share": 0.2392,
+  "front_Lstar_by_letter": {
+   "T": 87.9,
+   "I": 94.1,
+   "P": 97.6,
+   "S": 96.0,
+   "Y": 89.5
+  },
+  "sky_Lstar_mean": 4.5,
+  "floor_Lstar_mean": 9.1,
+  "front_minus_surround_Lstar": 84.2
+ },
+ "310": {
+  "front_px": 6522,
+  "front_Lstar_median": 94.4,
+  "front_Lstar_p10": 71.8,
+  "front_Lstar_p90": 99.3,
+  "front_clipped_share": 0.2433,
+  "front_Lstar_by_letter": {
+   "T": 91.3,
+   "I": 94.8,
+   "P": 97.6,
+   "S": 96.5,
+   "Y": 91.7
+  },
+  "sky_Lstar_mean": 4.5,
+  "floor_Lstar_mean": 10.3,
+  "front_minus_surround_Lstar": 84.1
+ }
+}

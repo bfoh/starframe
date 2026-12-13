@@ -1,0 +1,123 @@
+{
+ "G00": {
+  "passed": false,
+  "failed": [
+   "GEO-BEVEL-HIGHLIGHT"
+  ]
+ },
+ "G01": {
+  "passed": true,
+  "failed": []
+ },
+ "G02": {
+  "passed": true,
+  "failed": []
+ },
+ "G03": {
+  "passed": true,
+  "failed": []
+ },
+ "G04": {
+  "passed": true,
+  "failed": []
+ },
+ "G05": {
+  "passed": true,
+  "failed": []
+ },
+ "G06": {
+  "passed": true,
+  "failed": []
+ },
+ "G07": {
+  "passed": true,
+  "failed": []
+ },
+ "G08": {
+  "passed": true,
+  "failed": []
+ },
+ "G09": {
+  "passed": false,
+  "failed": [
+   "GEO-SELF-INTERSECT"
+  ]
+ },
+ "G10": {
+  "passed": false,
+  "failed": [
+   "GEO-SELF-INTERSECT",
+   "GEO-BEVEL-HIGHLIGHT"
+  ]
+ },
+ "G11": {
+  "passed": true,
+  "failed": []
+ },
+ "G12": {
+  "passed": true,
+  "failed": []
+ },
+ "G13": {
+  "passed": true,
+  "failed": []
+ },
+ "G14": {
+  "passed": true,
+  "failed": []
+ },
+ "G15": {
+  "passed": true,
+  "failed": []
+ },
+ "G16": {
+  "passed": true,
+  "failed": []
+ },
+ "G17": {
+  "passed": true,
+  "failed": []
+ },
+ "G18": {
+  "passed": true,
+  "failed": []
+ },
+ "G19": {
+  "passed": false,
+  "failed": [
+   "GEO-SELF-INTERSECT"
+  ]
+ },
+ "G20": {
+  "passed": false,
+  "failed": [
+   "GEO-SELF-INTERSECT",
+   "GEO-BEVEL-HIGHLIGHT"
+  ]
+ },
+ "G21": {
+  "passed": false,
+  "failed": [
+   "GEO-SELF-INTERSECT"
+  ]
+ },
+ "G22": {
+  "passed": true,
+  "failed": []
+ },
+ "G23": {
+  "passed": false,
+  "failed": [
+   "GEO-SELF-INTERSECT",
+   "GEO-BEVEL-HIGHLIGHT"
+  ]
+ },
+ "G24": {
+  "passed": true,
+  "failed": []
+ },
+ "G25": {
+  "passed": true,
+  "failed": []
+ }
+}

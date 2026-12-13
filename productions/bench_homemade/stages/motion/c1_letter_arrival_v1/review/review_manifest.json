@@ -1,0 +1,29 @@
+{
+ "src": "productions/bench_homemade/stages/motion/c1_letter_arrival_v1/frames/f%04d.png",
+ "fps": 24.0,
+ "frames": 150,
+ "title": "C1 HOME MADE letter arrival v1 (motion proof 480x270)",
+ "strips": [
+  "productions/bench_homemade/stages/motion/c1_letter_arrival_v1/review/strips/strip_01.png",
+  "productions/bench_homemade/stages/motion/c1_letter_arrival_v1/review/strips/strip_02.png"
+ ],
+ "onion_frames": [
+  1,
+  18,
+  34,
+  51,
+  67,
+  84,
+  100,
+  117,
+  133,
+  150
+ ],
+ "cuts": [],
+ "qc": [
+  "productions/bench_homemade/stages/motion/c1_letter_arrival_v1/qc_letters.json",
+  "productions/bench_homemade/stages/motion/c1_letter_arrival_v1/qc_camera.json",
+  "productions/bench_homemade/stages/motion/c1_letter_arrival_v1/qc_silhouette.json"
+ ],
+ "compare": null
+}

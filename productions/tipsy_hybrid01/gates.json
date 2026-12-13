@@ -1,0 +1,270 @@
+{
+  "title": "OFFICIAL TIPSY TV Hybrid Pilot 01: Blender to Seedance pipeline test (5 s sculptural shot)",
+  "created": "2026-11-22T11:20:20",
+  "updated": "2026-11-22T19:25:07",
+  "order": [
+    "blocking",
+    "motion",
+    "lookdev",
+    "final"
+  ],
+  "stages": {
+    "blocking": {
+      "qc": [
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/hero/motion/H04_M1/qc/camera_qc.json",
+          "title": "Camera path QC",
+          "passed": false,
+          "recorded": "2026-11-22T19:10:31",
+          "fails": [
+            "CAM-ANG-KICK"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/hero/motion/H04_M1/qc/legibility.json",
+          "title": "Word legibility proxy (fixed 3D letters, moving camera)",
+          "passed": false,
+          "recorded": "2026-11-22T19:10:31",
+          "fails": [
+            "LEG-EARLY-WORD",
+            "LEG-FIRST"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/hero/motion/H04_M2b/qc/camera_qc.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-11-22T19:16:19",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/hero/motion/H04_M2b/qc/legibility.json",
+          "title": "Word legibility proxy (fixed 3D letters, moving camera)",
+          "passed": false,
+          "recorded": "2026-11-22T19:16:19",
+          "fails": [
+            "LEG-FIRST"
+          ]
+        }
+      ],
+      "critic": [
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/hero/motion/H04_M1/review/AI_VIEWER_M1.md",
+          "recorded": "2026-11-22T19:10:32",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/hero/motion/H04_M1/review/STOP_REPORT_M1.md",
+          "recorded": "2026-11-22T19:10:33",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/hero/motion/H04_M2b/review/AI_VIEWER_M2b.md",
+          "recorded": "2026-11-22T19:25:07",
+          "note": "critic evidence only; never approval"
+        }
+      ],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    },
+    "motion": {
+      "qc": [
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/qc/camera_qc_v1.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-11-22T12:33:36",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/qc/video_motion_v1.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-11-22T12:33:36",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/qc/sil_target_35mm_d0.6.json",
+          "title": "Final-frame silhouette vs authoritative logo",
+          "passed": false,
+          "recorded": "2026-11-22T12:33:36",
+          "fails": [
+            "SIL-BOUNDARY-P95"
+          ]
+        }
+      ],
+      "critic": [
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/review/testA_v1/CRITIC_NOTES.md",
+          "recorded": "2026-11-22T12:35:37",
+          "note": "critic evidence only; never approval"
+        }
+      ],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    },
+    "lookdev": {
+      "qc": [
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/hero/qc/light_qc_A_v2.json",
+          "title": "Lighting QC (measured)",
+          "passed": false,
+          "recorded": "2026-11-22T13:43:48",
+          "fails": [
+            "LIGHT-CLIP"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/hero/qc/light_qc_A_bevel_gold.json",
+          "title": "Lighting QC (measured)",
+          "passed": false,
+          "recorded": "2026-11-22T13:43:48",
+          "fails": [
+            "LIGHT-CLIP",
+            "LIGHT-SEPARATION"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/hero/qc/light_qc_B_v1.json",
+          "title": "Lighting QC (measured)",
+          "passed": false,
+          "recorded": "2026-11-22T13:43:48",
+          "fails": [
+            "LIGHT-SEPARATION"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/hero/qc/light_qc_B_bevel_gold.json",
+          "title": "Lighting QC (measured)",
+          "passed": false,
+          "recorded": "2026-11-22T13:43:48",
+          "fails": [
+            "LIGHT-SEPARATION"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/hero/qc/light_qc_C_v3.json",
+          "title": "Lighting QC (measured)",
+          "passed": false,
+          "recorded": "2026-11-22T13:43:48",
+          "fails": [
+            "LIGHT-HIGHLIGHTS"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/hero/qc/light_qc_C_bevel_gold.json",
+          "title": "Lighting QC (measured)",
+          "passed": false,
+          "recorded": "2026-11-22T13:43:48",
+          "fails": [
+            "LIGHT-CLIP"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/hero/qc/sil_C_d0.6.json",
+          "title": "Final-frame silhouette vs authoritative logo",
+          "passed": true,
+          "recorded": "2026-11-22T13:43:48",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/hero/qc/light_qc_H03_A.json",
+          "title": "Lighting QC (measured)",
+          "passed": true,
+          "recorded": "2026-11-22T17:42:56",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/hero/qc/light_qc_H03_A_bevel_gold.json",
+          "title": "Lighting QC (measured)",
+          "passed": true,
+          "recorded": "2026-11-22T17:42:56",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/hero/qc/light_qc_H03_B.json",
+          "title": "Lighting QC (measured)",
+          "passed": false,
+          "recorded": "2026-11-22T17:42:56",
+          "fails": [
+            "LIGHT-SEPARATION"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/hero/qc/light_qc_H03_B_bevel_gold.json",
+          "title": "Lighting QC (measured)",
+          "passed": false,
+          "recorded": "2026-11-22T17:42:56",
+          "fails": [
+            "LIGHT-SEPARATION"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/hero/qc/light_qc_H03_C.json",
+          "title": "Lighting QC (measured)",
+          "passed": false,
+          "recorded": "2026-11-22T17:42:56",
+          "fails": [
+            "LIGHT-HIGHLIGHTS"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/hero/qc/light_qc_H03_C_bevel_gold.json",
+          "title": "Lighting QC (measured)",
+          "passed": false,
+          "recorded": "2026-11-22T17:42:56",
+          "fails": [
+            "LIGHT-SEPARATION"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/hero/qc/sil_H03_C_d0.6.json",
+          "title": "Final-frame silhouette vs authoritative logo",
+          "passed": true,
+          "recorded": "2026-11-22T17:42:56",
+          "fails": []
+        }
+      ],
+      "critic": [
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/hero/review/CRITIC_NOTES_H02.md",
+          "recorded": "2026-11-22T13:49:28",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/hero/review/CRITIC_NOTES_H03.md",
+          "recorded": "2026-11-22T17:52:02",
+          "note": "critic evidence only; never approval"
+        }
+      ],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    },
+    "final": {
+      "qc": [],
+      "critic": [],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+ "source_trace": "hm_logo.json",
+ "source_sha256": "9d04b38ccdd74811124c462f4d1367061dfda22988baba40a0f6c176e90b2b0f",
+ "note": "Roles assigned by y-band from the trace and checked by eye against hm_logo_overlay.png (20 Nov 2026). Colours from the approved reference: HOME MADE white, PRODUCTIONS / rules / emblem gold.",
+ "words": {
+  "HOME_MADE": {
+   "glyphs": [
+    0,
+    2,
+    6,
+    11,
+    16,
+    20,
+    22,
+    25
+   ],
+   "letters": "HOMEMADE",
+   "colour": "white"
+  },
+  "PRODUCTIONS": {
+   "glyphs": [
+    3,
+    5,
+    7,
+    10,
+    12,
+    15,
+    17,
+    18,
+    19,
+    21,
+    23
+   ],
+   "letters": "PRODUCTIONS",
+   "colour": "gold"
+  }
+ },
+ "rules": {
+  "glyphs": [
+   1,
+   24
+  ],
+  "colour": "gold"
+ },
+ "emblem": {
+  "glyphs": {
+   "roof": 4,
+   "chimney": 13,
+   "side_arc": 8,
+   "reel": 9,
+   "play": 14
+  },
+  "colour": "gold"
+ }
+}

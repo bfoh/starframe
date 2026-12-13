@@ -1,0 +1,17 @@
+{
+ "P3_sequence_K": {
+  "candidate": "B",
+  "path": "camera/B4",
+  "local_frame_1_is_global": 144
+ },
+ "P3_sequence_L": {
+  "candidate": "C",
+  "path": "camera/C4",
+  "local_frame_1_is_global": 144
+ },
+ "P3_sequence_M": {
+  "candidate": "A",
+  "path": "camera/A4",
+  "local_frame_1_is_global": 144
+ }
+}

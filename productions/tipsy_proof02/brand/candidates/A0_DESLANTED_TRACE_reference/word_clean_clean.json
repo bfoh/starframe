@@ -1,0 +1,41 @@
+{
+ "title": "Outline clean-up (straight edges straightened, curves smoothed)",
+ "subject": "brand/candidates/A0_DESLANTED_TRACE_reference/word.json",
+ "created": "2026-11-21T22:57:38",
+ "passed": true,
+ "checks": [
+  {
+   "id": "TRACE-IOU",
+   "value": 0.99824,
+   "op": ">=",
+   "threshold": 0.99,
+   "passed": true,
+   "severity": "fail",
+   "why": "the cleaned outline must still reproduce the source mask",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "TRACE-BOUNDARY-P95-PX",
+   "value": 1.0,
+   "op": "<=",
+   "threshold": 1.0,
+   "passed": true,
+   "severity": "fail",
+   "why": "95 % within 1 source pixel",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CLEAN-MAX-MOVE-PX",
+   "value": 0.738,
+   "op": "<=",
+   "threshold": 1.5,
+   "passed": true,
+   "severity": "fail",
+   "why": "largest move from the original trace, source px (noise removal, not redesign)",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "27 straight runs, 4 curved runs, 31 corners; vertices 376 -> 389"
+ ]
+}

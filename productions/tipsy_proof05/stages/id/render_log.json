@@ -1,0 +1,48 @@
+{
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   960,
+   540
+  ],
+  "samples": 96,
+  "bounces": [
+   8,
+   3,
+   4,
+   4,
+   1
+  ],
+  "denoise": true,
+  "blur": true,
+  "clay": false,
+  "volume_step": 1.0,
+  "stage": "lookdev",
+  "blender": "3.6.23"
+ },
+ "look": "id",
+ "opts": {},
+ "layout": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof05/layouts/W6c/layout.json",
+ "shots": {
+  "HID": {
+   "seconds": 0.3,
+   "beat": "silhouette check (Proof 04 hero camera, 40 mm)",
+   "loc": [
+    0.0,
+    -152.0,
+    -12.0
+   ],
+   "target": [
+    0,
+    0,
+    0
+   ],
+   "rot_deg": [
+    0.0,
+    0.0
+   ],
+   "lens": 40,
+   "shift_y": 0.16082
+  }
+ }
+}

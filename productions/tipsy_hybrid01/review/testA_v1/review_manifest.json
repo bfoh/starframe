@@ -1,0 +1,28 @@
+{
+ "src": "stages/testA_beauty_v1/f%04d.png",
+ "fps": 24.0,
+ "frames": 120,
+ "title": "TIPSY Hybrid Pilot H01, Test A v1 (Blender only)",
+ "strips": [
+  "review/testA_v1/strips/strip_01.png",
+  "review/testA_v1/strips/strip_02.png"
+ ],
+ "onion_frames": [
+  1,
+  14,
+  27,
+  41,
+  54,
+  67,
+  80,
+  94,
+  107,
+  120
+ ],
+ "cuts": [],
+ "qc": [
+  "qc/camera_qc_v1.json",
+  "qc/video_motion_v1.json"
+ ],
+ "compare": null
+}

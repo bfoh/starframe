@@ -1,0 +1,54 @@
+{
+ "title": "Lighting QC (measured)",
+ "subject": "renders/A_v1/A_0001.png",
+ "created": "2026-11-22T13:35:21",
+ "passed": false,
+ "checks": [
+  {
+   "id": "LIGHT-CLIP",
+   "value": 0.0307,
+   "op": "<=",
+   "threshold": 0.02,
+   "passed": false,
+   "severity": "fail",
+   "why": "clipped highlights lose the subject's colour",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LIGHT-HIGHLIGHTS",
+   "value": 0.3649,
+   "op": "in",
+   "threshold": [
+    0.03,
+    0.4
+   ],
+   "passed": true,
+   "severity": "fail",
+   "why": "metal needs some highlights to read as metal, not so many it reads blown",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LIGHT-FORM-RANGE",
+   "value": 0.9591,
+   "op": ">=",
+   "threshold": 0.35,
+   "passed": true,
+   "severity": "fail",
+   "why": "tonal range across the subject models its form",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LIGHT-SEPARATION",
+   "value": 0.4031,
+   "op": ">=",
+   "threshold": 0.12,
+   "passed": true,
+   "severity": "fail",
+   "why": "subject separates from its surround",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "raw: subject_px=802494, clip_frac=0.03069, highlight_frac=0.3649, form_range=0.9591, subject_luma=0.4116, surround_luma=0.008558, separation=0.4031, gold_hue_median=40, gold_sat_median=0.01266"
+ ]
+}

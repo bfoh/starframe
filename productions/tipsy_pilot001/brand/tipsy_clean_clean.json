@@ -1,0 +1,41 @@
+{
+ "title": "Outline clean-up (straight edges straightened, curves smoothed)",
+ "subject": "productions/tipsy_pilot001/brand/tipsy.json",
+ "created": "2026-11-21T20:07:52",
+ "passed": true,
+ "checks": [
+  {
+   "id": "TRACE-IOU",
+   "value": 0.99583,
+   "op": ">=",
+   "threshold": 0.99,
+   "passed": true,
+   "severity": "fail",
+   "why": "the cleaned outline must still reproduce the source mask",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "TRACE-BOUNDARY-P95-PX",
+   "value": 0.25,
+   "op": "<=",
+   "threshold": 1.0,
+   "passed": true,
+   "severity": "fail",
+   "why": "95 % within 1 source pixel",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CLEAN-MAX-MOVE-PX",
+   "value": 0.436,
+   "op": "<=",
+   "threshold": 1.5,
+   "passed": true,
+   "severity": "fail",
+   "why": "largest move from the original trace, source px (noise removal, not redesign)",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "27 straight runs, 4 curved runs, 31 corners; vertices 935 -> 314"
+ ]
+}

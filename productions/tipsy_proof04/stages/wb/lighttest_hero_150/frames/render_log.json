@@ -1,0 +1,39 @@
+{
+ "settings": {
+  "engine": "BLENDER_WORKBENCH",
+  "res": [
+   640,
+   360
+  ],
+  "samples": 8,
+  "bounces": null,
+  "denoise": false,
+  "blur": false,
+  "clay": true,
+  "volume_step": null,
+  "stage": "blocking_wb",
+  "blender": "3.6.23"
+ },
+ "blender": "3.6.23",
+ "machine": "i386",
+ "load_start": [
+  2.4423828125,
+  2.91650390625,
+  3.224609375
+ ],
+ "frames": [
+  {
+   "frame": 1,
+   "seconds": 1.352
+  }
+ ],
+ "stopped": null,
+ "total_seconds": 1.36,
+ "load_end": [
+  2.4423828125,
+  2.91650390625,
+  3.224609375
+ ],
+ "median_s_per_frame": 1.352,
+ "first_frame_s": 1.352
+}

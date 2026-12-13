@@ -1,0 +1,49 @@
+{
+ "example": "emblem_reveal",
+ "stage": "motion",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   480,
+   270
+  ],
+  "samples": 12,
+  "bounces": [
+   4,
+   2,
+   2,
+   2,
+   0
+  ],
+  "denoise": true,
+  "blur": true,
+  "clay": false,
+  "volume_step": 2.0,
+  "stage": "motion",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  180
+ ],
+ "build_seconds": 2.99,
+ "blender": "3.6.23",
+ "qc": [],
+ "render": {
+  "total_seconds": 1579.83,
+  "median_s_per_frame": 8.75,
+  "first_frame_s": 17.155,
+  "stopped": null,
+  "load_start": [
+   157.703125,
+   155.67724609375,
+   170.154296875
+  ],
+  "load_end": [
+   146.78076171875,
+   169.60009765625,
+   165.359375
+  ],
+  "frames_rendered": 180
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "example": "tipsy_proof04_W2_stair",
+ "stage": "blocking_wb",
+ "settings": {
+  "engine": "BLENDER_WORKBENCH",
+  "res": [
+   640,
+   360
+  ],
+  "samples": 8,
+  "bounces": null,
+  "denoise": false,
+  "blur": false,
+  "clay": true,
+  "volume_step": null,
+  "stage": "blocking_wb",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  6
+ ],
+ "build_seconds": 0.23,
+ "blender": "3.6.23",
+ "qc": [],
+ "render": {
+  "total_seconds": 2.06,
+  "median_s_per_frame": 0.121,
+  "first_frame_s": 1.466,
+  "stopped": null,
+  "load_start": [
+   3.4873046875,
+   3.69873046875,
+   3.45947265625
+  ],
+  "load_end": [
+   3.5283203125,
+   3.70361328125,
+   3.46240234375
+  ],
+  "frames_rendered": 6
+ }
+}

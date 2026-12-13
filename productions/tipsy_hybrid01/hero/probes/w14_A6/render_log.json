@@ -1,0 +1,25 @@
+{
+ "settings": null,
+ "blender": "3.6.23",
+ "machine": "i386",
+ "load_start": [
+  63.4521484375,
+  40.80517578125,
+  32.185546875
+ ],
+ "frames": [
+  {
+   "frame": 1,
+   "seconds": 10.158
+  }
+ ],
+ "stopped": null,
+ "total_seconds": 10.16,
+ "load_end": [
+  56.361328125,
+  40.02294921875,
+  32.0078125
+ ],
+ "median_s_per_frame": 10.158,
+ "first_frame_s": 10.158
+}

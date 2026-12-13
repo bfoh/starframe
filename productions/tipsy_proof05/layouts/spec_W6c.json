@@ -1,0 +1,103 @@
+{
+ "H": 20.0,
+ "ref": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof02/stages/v6c/id/letters_world.json",
+ "hero": {
+  "x_H": 0.0,
+  "dist_H": 7.6,
+  "height_H": -0.6,
+  "lens": 40.0,
+  "shift_y": 0.16082
+ },
+ "bevel_H": 0.008,
+ "k": {
+  "T": 1.0,
+  "I": 2.1,
+  "P": 1.35,
+  "S": 2.5,
+  "Y": 1.7
+ },
+ "extrusion": "cone",
+ "depth_gain": 0.6,
+ "pier": null,
+ "name": "W6c_lookdev",
+ "env": {
+  "floor_z": -60.0,
+  "plaza": {
+   "x": [
+    -1100.0,
+    1100.0
+   ],
+   "y_edge": -3.0,
+   "y_far": 900.0
+  },
+  "forecourt": {
+   "r0": 5.0,
+   "below_m": 0.541,
+   "r_end": 112.0,
+   "half_w": 42.0,
+   "back": {
+    "n": 200,
+    "riser": 0.17,
+    "tread": 0.42,
+    "half_w": 24.0,
+    "flare": 0.06
+   }
+  },
+  "ascent": {
+   "n": 72,
+   "half_w": 38.0,
+   "half_w_far": 38.0
+  },
+  "walls": {
+   "x_in": 38.0,
+   "y0": -300.0,
+   "module_m": 4.3,
+   "tiers": [
+    {
+     "width": 12.9,
+     "z_top": 4.0,
+     "tan_clear": 0.33
+    },
+    {
+     "width": 17.2,
+     "z_top": 28.0,
+     "tan_clear": 0.37
+    },
+    {
+     "width": 21.5,
+     "z_top": 60.0,
+     "tan_clear": 0.41
+    }
+   ],
+   "fins": null
+  },
+  "flanks": {
+   "module_m": 4.3,
+   "module_mult": 4,
+   "fins": null,
+   "tiers": [
+    {
+     "y0": 300.0,
+     "y1": 380.0,
+     "tan_in": 0.34,
+     "width": 160.0,
+     "tan_top": 0.24
+    },
+    {
+     "y0": 430.0,
+     "y1": 530.0,
+     "tan_in": 0.38,
+     "width": 240.0,
+     "tan_top": 0.31
+    },
+    {
+     "y0": 620.0,
+     "y1": 780.0,
+     "tan_in": 0.42,
+     "width": 360.0,
+     "tan_top": 0.38
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "master": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof02/brand/candidates/C2_PRESTIGE_WIDE_REFINED/word_3d.json",
+ "master_sha256": "22f36e18563f36e362ecf9896402940e36c62c6894d49291ea9b5e422c4e482b",
+ "tol_h": 0.0003,
+ "step_h": 0.005,
+ "keep_corners_h": 0.05,
+ "cap_units": 0.602567581621392,
+ "glyphs": {
+  "P": {
+   "outlines": [
+    {
+     "poly": 0,
+     "points_master": 343,
+     "points_smooth": 638,
+     "deviation": {
+      "p50_h": 9.94269782684133e-05,
+      "p95_h": 0.00048036339182369034,
+      "max_h": 0.0009435796339781492
+     },
+     "bevel_inset_crossings": [
+      0,
+      0
+     ],
+     "deviation_m_at_H20": {
+      "p50_m": 0.001988539565368266,
+      "p95_m": 0.009607267836473806,
+      "max_m": 0.018871592679562985
+     },
+     "hf_curvature_noise_deg_rms": [
+      2.368769495597208,
+      1.5724378445274925
+     ],
+     "hf_curvature_noise_deg_p95": [
+      5.538821161359096,
+      2.7094688254978196
+     ]
+    },
+    {
+     "poly": 1,
+     "points_master": 126,
+     "points_smooth": 231,
+     "deviation": {
+      "p50_h": 0.00011034519336619778,
+      "p95_h": 0.00041614015192922404,
+      "max_h": 0.0006989471044424082
+     },
+     "bevel_inset_crossings": [
+      0,
+      0
+     ],
+     "deviation_m_at_H20": {
+      "p50_m": 0.002206903867323956,
+      "p95_m": 0.008322803038584481,
+      "max_m": 0.013978942088848163
+     },
+     "hf_curvature_noise_deg_rms": [
+      2.984056301805916,
+      2.1542655885472706
+     ],
+     "hf_curvature_noise_deg_p95": [
+      5.968593184840499,
+      4.595876119278279
+     ]
+    }
+   ],
+   "filled_iou_4000px_per_H": 0.9985480230464209,
+   "area_change_pct": 0.004982665349121543
+  },
+  "S": {
+   "outlines": [
+    {
+     "poly": 0,
+     "points_master": 532,
+     "points_smooth": 1004,
+     "deviation": {
+      "p50_h": 0.00016529574967852134,
+      "p95_h": 0.00048799129636625615,
+      "max_h": 0.0007281099125681984
+     },
+     "bevel_inset_crossings": [
+      0,
+      0
+     ],
+     "deviation_m_at_H20": {
+      "p50_m": 0.0033059149935704265,
+      "p95_m": 0.009759825927325123,
+      "max_m": 0.014562198251363968
+     },
+     "hf_curvature_noise_deg_rms": [
+      2.6903327710681366,
+      0.9415371340751267
+     ],
+     "hf_curvature_noise_deg_p95": [
+      5.396449672392624,
+      0.8540656484717642
+     ]
+    }
+   ],
+   "filled_iou_4000px_per_H": 0.9976982341547308,
+   "area_change_pct": 0.0030781258713304736
+  }
+ }
+}

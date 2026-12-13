@@ -1,0 +1,91 @@
+{
+  "project": "OFFICIAL_TIPSY_TV_STARFRAME_PILOT_001",
+  "version": "V2",
+  "files": [
+    {
+      "path": "00_START_HERE/README_FIRST.md",
+      "sha256": "3ab4cfb3040944b5536dd918617157236431e0d1ace83061e30c38fccc5cc7f2",
+      "bytes": 2963
+    },
+    {
+      "path": "01_APPROVED_BRAND_REFERENCE/OFFICIAL_TIPSY_TV_SELECTED_CONCEPT_REFERENCE.png",
+      "sha256": "118c3ec9749909b9dd1b984e173cf56638a3e7cac5c44305d96939f0d4b1bbdf",
+      "bytes": 1558032
+    },
+    {
+      "path": "02_CREATIVE_DIRECTION/BRAND_BIBLE.md",
+      "sha256": "b4f60473b07b2b253283934fe7c0b70204e40b1dd22940f6970b8d48d5384035",
+      "bytes": 3045
+    },
+    {
+      "path": "02_CREATIVE_DIRECTION/DIRECTORS_TREATMENT.md",
+      "sha256": "95859777723b41d6871f653e4a84d028278b42fc9fbb6b6e7580a975ce5fc92f",
+      "bytes": 3533
+    },
+    {
+      "path": "02_CREATIVE_DIRECTION/PERSPECTIVE_REVEAL_BIBLE.md",
+      "sha256": "1fac95604ce2c4deacb3671787bd4f6f6ec9fe55af18ef1ddc950d029b1b1746",
+      "bytes": 3635
+    },
+    {
+      "path": "03_SHOT_PLAN/EDITING_AND_CONTINUITY.md",
+      "sha256": "b3db0c9b9b56e00bf7ed7c236b788d94a83d2ea6703c2921a2f4eada7c40d8aa",
+      "bytes": 1262
+    },
+    {
+      "path": "03_SHOT_PLAN/SCHEMATIC_STORYBOARD.svg",
+      "sha256": "8dc6640f1d74886ad31b72066e323149e44367b13b9fc96c4fe3a99ec35c054a",
+      "bytes": 4339
+    },
+    {
+      "path": "03_SHOT_PLAN/SHOT_TIMELINE.csv",
+      "sha256": "b31a375e9567b3e45d3212ee51c5a36b031394640698f7546db56f57b585e67e",
+      "bytes": 1866
+    },
+    {
+      "path": "03_SHOT_PLAN/STORYBOARD_READING_NOTES.md",
+      "sha256": "0822f97569b135bec2316d8388f50a027cd39b358fcb836479336ce230bbbeb0",
+      "bytes": 976
+    },
+    {
+      "path": "03_SHOT_PLAN/STORYBOARD_V2_IMPOSSIBLE_PERSPECTIVE.png",
+      "sha256": "0e0cdda3bd8a5f062e3a74223cff2d54aba599ef7c1bc73b9c2207ec5412663f",
+      "bytes": 1962604
+    },
+    {
+      "path": "04_CAMERA_BENCHMARK/PROOF_01_SPEC.md",
+      "sha256": "fd71bd7003dfd79797adc55a69826fad3cb5559db4e758b6e1956907e6669b47",
+      "bytes": 2908
+    },
+    {
+      "path": "05_STARFRAME_EXECUTION/CLAUDE_CODE_MASTER_HANDOFF.md",
+      "sha256": "8a723914295a95460f110fab2ca410343873b31f3770b5f465153d0f82335bdf",
+      "bytes": 4485
+    },
+    {
+      "path": "05_STARFRAME_EXECUTION/PILOT_PROJECT_CONFIG.json",
+      "sha256": "05d945ddf54be001448058b9b13100fa19dd90bb7ffec6ac3a0e4853da1afdf5",
+      "bytes": 1372
+    },
+    {
+      "path": "06_QUALITY_CONTROL/QC_RUBRIC.md",
+      "sha256": "5bf10e90a5c6543b5f7a5fcaa7602467ebe1c7992ead1da0d46aecc0001b9572",
+      "bytes": 2679
+    },
+    {
+      "path": "07_HISTORICAL_REFERENCE/ORIGINAL_TIPSY_SCREEN_RECORDING_reference_only.mp4",
+      "sha256": "85c8ebbe52f6ae14207169825a5a09f32f8fae69c7313fab9750cc1d77bd1a02",
+      "bytes": 13481002
+    },
+    {
+      "path": "08_DELIVERY_TEMPLATES/DIRECTOR_REVIEW_FORM.md",
+      "sha256": "a0ca3cec63e1014bfe43fadc2a6897998a4fcc589a558a10d2b42b0a3eb07862",
+      "bytes": 1043
+    },
+    {
+      "path": "08_DELIVERY_TEMPLATES/PROOF_OUTPUT_MANIFEST.json",
+      "sha256": "0604d882c702faa7d134e29534c85a7ba7e4672b6597df5dc52718ee5b20bf31",
+      "bytes": 654
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+frame_global,frame_local,time_global_s,x,y,z,rot_x_deg,rot_y_deg,rot_z_deg,pitch_deg,heading_deg,lens_mm,hfov_deg,vfov_deg,focus_m,nearest_letter,clearance_m,inside_solid,height_m,speed_mps,accel_mps2,turn_rate_dps
+1,-143,0.0417,24.0000,-5.0000,1.0000,110.4104,0.0000,60.2551,20.4104,-60.2551,35.0000,54.4322,32.2688,17.2047,S,6.5637,False,1.0000,0.0000,0.0000,0.0000
+2,-142,0.0833,24.0000,-5.0000,1.0000,110.4104,0.0000,60.2551,20.4104,-60.2551,35.0000,54.4322,32.2688,17.2047,S,6.5637,False,1.0000,0.0000,0.0000,0.0000

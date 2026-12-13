@@ -1,0 +1,14 @@
+{"views": [
+ {"name": "A1_far_toward_TI", "loc_H": [-0.45, -1.0, 0.08], "target_H": [-1.30, 0.5, 0.30], "lens": 35},
+ {"name": "A2_mid_toward_TI", "loc_H": [-0.70, -0.70, 0.09], "target_H": [-1.30, 0.5, 0.32], "lens": 35},
+ {"name": "A3_near_toward_TI", "loc_H": [-0.90, -0.45, 0.10], "target_H": [-1.30, 0.5, 0.36], "lens": 35},
+ {"name": "A4_mouth_TI", "loc_H": [-1.05, -0.25, 0.12], "target_H": [-1.30, 0.5, 0.42], "lens": 35},
+ {"name": "B1_Pcounter_far", "loc_H": [-0.15, -0.60, 0.07], "target_H": [-0.15, 0.6, 0.22], "lens": 35},
+ {"name": "B2_Pcounter_near", "loc_H": [-0.20, -0.25, 0.08], "target_H": [-0.10, 0.6, 0.25], "lens": 35},
+ {"name": "C1_rake_opening", "loc_H": [-0.20, -0.45, 0.08], "target_H": [-1.30, 0.4, 0.32], "lens": 35},
+ {"name": "C2_rake_opening_mid", "loc_H": [-0.50, -0.55, 0.09], "target_H": [-1.30, 0.45, 0.32], "lens": 35},
+ {"name": "C3_rake_far", "loc_H": [-0.30, -0.80, 0.08], "target_H": [-1.30, 0.5, 0.30], "lens": 35},
+ {"name": "D1_v5_f172", "loc_H": [-0.08, -0.33, 0.075], "target_H": [-1.0, 0.5, 0.45], "lens": 35},
+ {"name": "D2_I_side_close", "loc_H": [-0.62, -0.22, 0.08], "target_H": [-1.10, 0.5, 0.35], "lens": 35},
+ {"name": "D3_IP_gap_look", "loc_H": [-0.55, -0.40, 0.08], "target_H": [-0.80, 0.6, 0.30], "lens": 35}
+]}

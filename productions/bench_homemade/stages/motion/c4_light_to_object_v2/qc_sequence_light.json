@@ -1,0 +1,32 @@
+{
+ "title": "Sequence light QC",
+ "subject": "productions/bench_homemade/stages/motion/c4_light_to_object_v2/frames",
+ "created": "2026-11-20T23:51:26",
+ "passed": true,
+ "checks": [
+  {
+   "id": "SEQ-MASK-AREA",
+   "value": 0.01333,
+   "op": ">=",
+   "threshold": 0.001,
+   "passed": true,
+   "severity": "fail",
+   "why": "1727 px of 129600 (alpha channel when it carries information)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SEQ-CLIP",
+   "value": 0.000363,
+   "op": "<=",
+   "threshold": 0.001,
+   "passed": true,
+   "severity": "fail",
+   "why": "worst frame f84 (0.04 % of pixels)",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "subject mean luma 0.003-0.823; halo peak 0.220 at f130",
+  "188 frames f1-f188; p99.9 luma range 0.005-0.954"
+ ]
+}

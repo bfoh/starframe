@@ -1,0 +1,81 @@
+{
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   480,
+   270
+  ],
+  "samples": 12,
+  "bounces": [
+   4,
+   2,
+   2,
+   2,
+   0
+  ],
+  "denoise": true,
+  "blur": true,
+  "clay": false,
+  "volume_step": 2.0,
+  "stage": "motion",
+  "blender": "3.6.23"
+ },
+ "blender": "3.6.23",
+ "machine": "i386",
+ "load_start": [
+  115.462890625,
+  123.5498046875,
+  135.92333984375
+ ],
+ "frames": [
+  {
+   "frame": 1,
+   "seconds": 23.036
+  },
+  {
+   "frame": 20,
+   "seconds": 14.884
+  },
+  {
+   "frame": 40,
+   "seconds": 14.195
+  },
+  {
+   "frame": 60,
+   "seconds": 13.375
+  },
+  {
+   "frame": 79,
+   "seconds": 14.478
+  },
+  {
+   "frame": 87,
+   "seconds": 15.477
+  },
+  {
+   "frame": 100,
+   "seconds": 15.618
+  },
+  {
+   "frame": 120,
+   "seconds": 16.548
+  },
+  {
+   "frame": 144,
+   "seconds": 17.859
+  },
+  {
+   "frame": 180,
+   "seconds": 22.3
+  }
+ ],
+ "stopped": null,
+ "total_seconds": 167.79,
+ "load_end": [
+  241.8544921875,
+  164.7509765625,
+  150.009765625
+ ],
+ "median_s_per_frame": 15.618,
+ "first_frame_s": 23.036
+}

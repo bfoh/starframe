@@ -1,0 +1,31 @@
+{
+ "title": "Sequence light QC",
+ "subject": "productions/bench_homemade/stages/motion/c1_letter_arrival_v6/frames",
+ "created": "2026-11-21T00:01:09",
+ "passed": true,
+ "checks": [
+  {
+   "id": "SEQ-CLIP",
+   "value": 1.5e-05,
+   "op": "<=",
+   "threshold": 0.001,
+   "passed": true,
+   "severity": "fail",
+   "why": "worst frame f12 (0.00 % of pixels)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SEQ-SETTLE",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.002,
+   "passed": true,
+   "severity": "fail",
+   "why": "largest mean-luma step from f113",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "150 frames f1-f150; p99.9 luma range 0.567-0.961"
+ ]
+}

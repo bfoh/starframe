@@ -1,0 +1,128 @@
+{
+  "title": "OFFICIAL TIPSY TV Pilot 001 V2 - Proof 01, 7 s Impossible Perspective",
+  "created": "2026-11-21T20:05:01",
+  "updated": "2026-11-21T21:49:55",
+  "order": [
+    "blocking",
+    "motion",
+    "lookdev",
+    "final"
+  ],
+  "stages": {
+    "blocking": {
+      "qc": [
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_pilot001/stages/blocking/v8_id_all/qc_camera.json",
+          "title": "Camera path QC",
+          "passed": false,
+          "recorded": "2026-11-21T21:49:53",
+          "fails": [
+            "CAM-EASE-ENDS-START"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_pilot001/stages/blocking/v8_id_all/qc_legibility.json",
+          "title": "Word legibility proxy (fixed 3D letters, moving camera)",
+          "passed": true,
+          "recorded": "2026-11-21T21:49:53",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_pilot001/stages/motion/v8_clay_960/qc_media.json",
+          "title": "Media inspection",
+          "passed": true,
+          "recorded": "2026-11-21T21:49:53",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_pilot001/stages/motion/v8_lit_960/qc_media.json",
+          "title": "Media inspection",
+          "passed": true,
+          "recorded": "2026-11-21T21:49:53",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_pilot001/stages/lookdev/geometry_inspection/qc_mesh_integrity.json",
+          "title": "Mesh integrity, 5 TIPSY letters (from mesh_integrity.json)",
+          "passed": true,
+          "recorded": "2026-11-21T21:49:53",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_pilot001/stages/lookdev/geometry_inspection/silhouette_vs_reference.json",
+          "title": "Final-frame silhouette vs authoritative logo",
+          "passed": true,
+          "recorded": "2026-11-21T21:49:53",
+          "fails": []
+        }
+      ],
+      "critic": [
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_pilot001/review/CRITIC_BLIND_A.md",
+          "recorded": "2026-11-21T21:49:54",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_pilot001/review/CRITIC_BLIND_B.md",
+          "recorded": "2026-11-21T21:49:54",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_pilot001/review/CRITIC_SPECIALIST_CINEMATOGRAPHY_STORY.md",
+          "recorded": "2026-11-21T21:49:54",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_pilot001/review/CRITIC_SPECIALIST_MODELLING_BRAND.md",
+          "recorded": "2026-11-21T21:49:55",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_pilot001/review/CRITIC_SPECIALIST_ANIMATION_LIGHTING.md",
+          "recorded": "2026-11-21T21:49:55",
+          "note": "critic evidence only; never approval"
+        }
+      ],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    },
+    "motion": {
+      "qc": [],
+      "critic": [],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    },
+    "lookdev": {
+      "qc": [],
+      "critic": [],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    },
+    "final": {
+      "qc": [],
+      "critic": [],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    }
+  }
+}

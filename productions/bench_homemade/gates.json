@@ -1,0 +1,214 @@
+{
+  "title": "HOME MADE skill benchmarks (Supplement C1, C2, C4, C5) - low-res proofs only",
+  "created": "2026-11-20T17:13:34",
+  "updated": "2026-11-21T00:10:06",
+  "order": [
+    "blocking",
+    "motion",
+    "lookdev",
+    "final"
+  ],
+  "stages": {
+    "blocking": {
+      "qc": [],
+      "critic": [],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    },
+    "motion": {
+      "qc": [
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/bench_homemade/stages/motion/c4_light_to_object_v4/qc_transform.json",
+          "title": "Light-to-object transformation QC",
+          "passed": true,
+          "recorded": "2026-11-21T00:02:35",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/bench_homemade/stages/motion/c4_light_to_object_v4/qc_camera.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-11-21T00:02:35",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/bench_homemade/stages/motion/c4_light_to_object_v4/qc_silhouette.json",
+          "title": "Final-frame silhouette vs authoritative logo",
+          "passed": false,
+          "recorded": "2026-11-21T00:02:35",
+          "fails": [
+            "SIL-BOUNDARY-P95"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/bench_homemade/stages/motion/c4_light_to_object_v4/qc_light_final.json",
+          "title": "Lighting QC (measured)",
+          "passed": true,
+          "recorded": "2026-11-21T00:02:35",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/bench_homemade/stages/motion/c4_light_to_object_v4/qc_sequence_light.json",
+          "title": "Sequence light QC",
+          "passed": true,
+          "recorded": "2026-11-21T00:02:35",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/bench_homemade/stages/motion/c2_emblem_reveal_v6/qc_views.json",
+          "title": "Emblem geometry views (orthographic face classes)",
+          "passed": true,
+          "recorded": "2026-11-21T00:02:35",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/bench_homemade/stages/motion/c2_emblem_reveal_v6/qc_camera.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-11-21T00:02:35",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/bench_homemade/stages/motion/c2_emblem_reveal_v6/qc_motion.json",
+          "title": "Object motion QC",
+          "passed": true,
+          "recorded": "2026-11-21T00:02:35",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/bench_homemade/stages/motion/c2_emblem_reveal_v6/qc_silhouette.json",
+          "title": "Final-frame silhouette vs authoritative logo",
+          "passed": true,
+          "recorded": "2026-11-21T00:02:35",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/bench_homemade/stages/motion/c2_emblem_reveal_v6/qc_light_final.json",
+          "title": "Lighting QC (measured)",
+          "passed": true,
+          "recorded": "2026-11-21T00:02:35",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/bench_homemade/stages/motion/c2_emblem_reveal_v6/qc_sequence_light.json",
+          "title": "Sequence light QC",
+          "passed": true,
+          "recorded": "2026-11-21T00:02:35",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/bench_homemade/stages/motion/c1_letter_arrival_v6/qc_letters.json",
+          "title": "Letter arrival QC",
+          "passed": true,
+          "recorded": "2026-11-21T00:02:36",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/bench_homemade/stages/motion/c1_letter_arrival_v6/qc_emergence_px.json",
+          "title": "Letter emergence on screen (pixels)",
+          "passed": false,
+          "recorded": "2026-11-21T00:02:36",
+          "fails": [
+            "LA-EMERGE-PX",
+            "LA-VISIBLE-GROWTH-PX",
+            "LA-ARRIVAL-FLASH"
+          ]
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/bench_homemade/stages/motion/c1_letter_arrival_v6/qc_camera.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-11-21T00:02:36",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/bench_homemade/stages/motion/c1_letter_arrival_v6/qc_motion.json",
+          "title": "Object motion QC",
+          "passed": true,
+          "recorded": "2026-11-21T00:02:36",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/bench_homemade/stages/motion/c1_letter_arrival_v6/qc_silhouette.json",
+          "title": "Final-frame silhouette vs authoritative logo",
+          "passed": true,
+          "recorded": "2026-11-21T00:02:36",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/bench_homemade/stages/motion/c1_letter_arrival_v6/qc_sequence_light.json",
+          "title": "Sequence light QC",
+          "passed": true,
+          "recorded": "2026-11-21T00:02:36",
+          "fails": []
+        }
+      ],
+      "critic": [
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/bench_homemade/stages/motion/c1_letter_arrival_v5/review/CRITIC_A.md",
+          "recorded": "2026-11-21T00:02:36",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/bench_homemade/stages/motion/c2_emblem_reveal_v5/review/CRITIC_A.md",
+          "recorded": "2026-11-21T00:02:36",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/bench_homemade/stages/motion/c4_light_to_object_v3/review/CRITIC_A.md",
+          "recorded": "2026-11-21T00:02:37",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/bench_homemade/stages/motion/c4_light_to_object_v4/review/CRITIC_A.md",
+          "recorded": "2026-11-21T00:02:37",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/bench_homemade/stages/motion/c1_letter_arrival_v6/review/CRITIC_A.md",
+          "recorded": "2026-11-21T00:10:06",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/bench_homemade/stages/motion/c2_emblem_reveal_v6/review/CRITIC_A.md",
+          "recorded": "2026-11-21T00:10:06",
+          "note": "critic evidence only; never approval"
+        }
+      ],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    },
+    "lookdev": {
+      "qc": [],
+      "critic": [],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    },
+    "final": {
+      "qc": [],
+      "critic": [],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    }
+  }
+}

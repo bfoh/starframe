@@ -1,0 +1,24 @@
+{
+ "roof.001": {
+  "passed": true,
+  "failed": []
+ },
+ "chimney.001": {
+  "passed": true,
+  "failed": []
+ },
+ "side_arc.001": {
+  "passed": true,
+  "failed": []
+ },
+ "reel.001": {
+  "passed": false,
+  "failed": [
+   "GEO-SELF-INTERSECT"
+  ]
+ },
+ "play.001": {
+  "passed": true,
+  "failed": []
+ }
+}

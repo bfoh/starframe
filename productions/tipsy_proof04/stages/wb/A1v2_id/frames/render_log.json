@@ -1,0 +1,707 @@
+{
+ "settings": {
+  "engine": "BLENDER_WORKBENCH",
+  "res": [
+   320,
+   180
+  ],
+  "samples": 8,
+  "bounces": null,
+  "denoise": false,
+  "blur": false,
+  "clay": true,
+  "volume_step": null,
+  "stage": "blocking_wb",
+  "blender": "3.6.23"
+ },
+ "blender": "3.6.23",
+ "machine": "i386",
+ "load_start": [
+  3.560546875,
+  5.1171875,
+  5.05322265625
+ ],
+ "frames": [
+  {
+   "frame": 144,
+   "seconds": 1.155
+  },
+  {
+   "frame": 145,
+   "seconds": 0.047
+  },
+  {
+   "frame": 146,
+   "seconds": 0.046
+  },
+  {
+   "frame": 147,
+   "seconds": 0.054
+  },
+  {
+   "frame": 148,
+   "seconds": 0.046
+  },
+  {
+   "frame": 149,
+   "seconds": 0.048
+  },
+  {
+   "frame": 150,
+   "seconds": 0.048
+  },
+  {
+   "frame": 151,
+   "seconds": 0.045
+  },
+  {
+   "frame": 152,
+   "seconds": 0.054
+  },
+  {
+   "frame": 153,
+   "seconds": 0.045
+  },
+  {
+   "frame": 154,
+   "seconds": 0.054
+  },
+  {
+   "frame": 155,
+   "seconds": 0.044
+  },
+  {
+   "frame": 156,
+   "seconds": 0.045
+  },
+  {
+   "frame": 157,
+   "seconds": 0.046
+  },
+  {
+   "frame": 158,
+   "seconds": 0.044
+  },
+  {
+   "frame": 159,
+   "seconds": 0.053
+  },
+  {
+   "frame": 160,
+   "seconds": 0.046
+  },
+  {
+   "frame": 161,
+   "seconds": 0.047
+  },
+  {
+   "frame": 162,
+   "seconds": 0.045
+  },
+  {
+   "frame": 163,
+   "seconds": 0.046
+  },
+  {
+   "frame": 164,
+   "seconds": 0.051
+  },
+  {
+   "frame": 165,
+   "seconds": 0.046
+  },
+  {
+   "frame": 166,
+   "seconds": 0.051
+  },
+  {
+   "frame": 167,
+   "seconds": 0.046
+  },
+  {
+   "frame": 168,
+   "seconds": 0.047
+  },
+  {
+   "frame": 169,
+   "seconds": 0.061
+  },
+  {
+   "frame": 170,
+   "seconds": 0.045
+  },
+  {
+   "frame": 171,
+   "seconds": 0.047
+  },
+  {
+   "frame": 172,
+   "seconds": 0.045
+  },
+  {
+   "frame": 173,
+   "seconds": 0.047
+  },
+  {
+   "frame": 174,
+   "seconds": 0.044
+  },
+  {
+   "frame": 175,
+   "seconds": 0.047
+  },
+  {
+   "frame": 176,
+   "seconds": 0.044
+  },
+  {
+   "frame": 177,
+   "seconds": 0.044
+  },
+  {
+   "frame": 178,
+   "seconds": 0.047
+  },
+  {
+   "frame": 179,
+   "seconds": 0.046
+  },
+  {
+   "frame": 180,
+   "seconds": 0.045
+  },
+  {
+   "frame": 181,
+   "seconds": 0.045
+  },
+  {
+   "frame": 182,
+   "seconds": 0.046
+  },
+  {
+   "frame": 183,
+   "seconds": 0.048
+  },
+  {
+   "frame": 184,
+   "seconds": 0.045
+  },
+  {
+   "frame": 185,
+   "seconds": 0.046
+  },
+  {
+   "frame": 186,
+   "seconds": 0.046
+  },
+  {
+   "frame": 187,
+   "seconds": 0.046
+  },
+  {
+   "frame": 188,
+   "seconds": 0.049
+  },
+  {
+   "frame": 189,
+   "seconds": 0.046
+  },
+  {
+   "frame": 190,
+   "seconds": 0.056
+  },
+  {
+   "frame": 191,
+   "seconds": 0.047
+  },
+  {
+   "frame": 192,
+   "seconds": 0.052
+  },
+  {
+   "frame": 193,
+   "seconds": 0.045
+  },
+  {
+   "frame": 194,
+   "seconds": 0.048
+  },
+  {
+   "frame": 195,
+   "seconds": 0.047
+  },
+  {
+   "frame": 196,
+   "seconds": 0.049
+  },
+  {
+   "frame": 197,
+   "seconds": 0.047
+  },
+  {
+   "frame": 198,
+   "seconds": 0.045
+  },
+  {
+   "frame": 199,
+   "seconds": 0.049
+  },
+  {
+   "frame": 200,
+   "seconds": 0.046
+  },
+  {
+   "frame": 201,
+   "seconds": 0.046
+  },
+  {
+   "frame": 202,
+   "seconds": 0.045
+  },
+  {
+   "frame": 203,
+   "seconds": 0.045
+  },
+  {
+   "frame": 204,
+   "seconds": 0.048
+  },
+  {
+   "frame": 205,
+   "seconds": 0.045
+  },
+  {
+   "frame": 206,
+   "seconds": 0.046
+  },
+  {
+   "frame": 207,
+   "seconds": 0.045
+  },
+  {
+   "frame": 208,
+   "seconds": 0.045
+  },
+  {
+   "frame": 209,
+   "seconds": 0.047
+  },
+  {
+   "frame": 210,
+   "seconds": 0.046
+  },
+  {
+   "frame": 211,
+   "seconds": 0.058
+  },
+  {
+   "frame": 212,
+   "seconds": 0.047
+  },
+  {
+   "frame": 213,
+   "seconds": 0.047
+  },
+  {
+   "frame": 214,
+   "seconds": 0.045
+  },
+  {
+   "frame": 215,
+   "seconds": 0.048
+  },
+  {
+   "frame": 216,
+   "seconds": 0.047
+  },
+  {
+   "frame": 217,
+   "seconds": 0.046
+  },
+  {
+   "frame": 218,
+   "seconds": 0.047
+  },
+  {
+   "frame": 219,
+   "seconds": 0.046
+  },
+  {
+   "frame": 220,
+   "seconds": 0.047
+  },
+  {
+   "frame": 221,
+   "seconds": 0.045
+  },
+  {
+   "frame": 222,
+   "seconds": 0.045
+  },
+  {
+   "frame": 223,
+   "seconds": 0.046
+  },
+  {
+   "frame": 224,
+   "seconds": 0.045
+  },
+  {
+   "frame": 225,
+   "seconds": 0.047
+  },
+  {
+   "frame": 226,
+   "seconds": 0.046
+  },
+  {
+   "frame": 227,
+   "seconds": 0.045
+  },
+  {
+   "frame": 228,
+   "seconds": 0.046
+  },
+  {
+   "frame": 229,
+   "seconds": 0.045
+  },
+  {
+   "frame": 230,
+   "seconds": 0.048
+  },
+  {
+   "frame": 231,
+   "seconds": 0.046
+  },
+  {
+   "frame": 232,
+   "seconds": 0.048
+  },
+  {
+   "frame": 233,
+   "seconds": 0.046
+  },
+  {
+   "frame": 234,
+   "seconds": 0.047
+  },
+  {
+   "frame": 235,
+   "seconds": 0.049
+  },
+  {
+   "frame": 236,
+   "seconds": 0.045
+  },
+  {
+   "frame": 237,
+   "seconds": 0.047
+  },
+  {
+   "frame": 238,
+   "seconds": 0.046
+  },
+  {
+   "frame": 239,
+   "seconds": 0.046
+  },
+  {
+   "frame": 240,
+   "seconds": 0.048
+  },
+  {
+   "frame": 241,
+   "seconds": 0.048
+  },
+  {
+   "frame": 242,
+   "seconds": 0.05
+  },
+  {
+   "frame": 243,
+   "seconds": 0.045
+  },
+  {
+   "frame": 244,
+   "seconds": 0.046
+  },
+  {
+   "frame": 245,
+   "seconds": 0.045
+  },
+  {
+   "frame": 246,
+   "seconds": 0.046
+  },
+  {
+   "frame": 247,
+   "seconds": 0.05
+  },
+  {
+   "frame": 248,
+   "seconds": 0.047
+  },
+  {
+   "frame": 249,
+   "seconds": 0.049
+  },
+  {
+   "frame": 250,
+   "seconds": 0.048
+  },
+  {
+   "frame": 251,
+   "seconds": 0.051
+  },
+  {
+   "frame": 252,
+   "seconds": 0.05
+  },
+  {
+   "frame": 253,
+   "seconds": 0.054
+  },
+  {
+   "frame": 254,
+   "seconds": 0.053
+  },
+  {
+   "frame": 255,
+   "seconds": 0.052
+  },
+  {
+   "frame": 256,
+   "seconds": 0.053
+  },
+  {
+   "frame": 257,
+   "seconds": 0.053
+  },
+  {
+   "frame": 258,
+   "seconds": 0.057
+  },
+  {
+   "frame": 259,
+   "seconds": 0.052
+  },
+  {
+   "frame": 260,
+   "seconds": 0.054
+  },
+  {
+   "frame": 261,
+   "seconds": 0.053
+  },
+  {
+   "frame": 262,
+   "seconds": 0.054
+  },
+  {
+   "frame": 263,
+   "seconds": 0.051
+  },
+  {
+   "frame": 264,
+   "seconds": 0.053
+  },
+  {
+   "frame": 265,
+   "seconds": 0.051
+  },
+  {
+   "frame": 266,
+   "seconds": 0.055
+  },
+  {
+   "frame": 267,
+   "seconds": 0.096
+  },
+  {
+   "frame": 268,
+   "seconds": 0.07
+  },
+  {
+   "frame": 269,
+   "seconds": 0.06
+  },
+  {
+   "frame": 270,
+   "seconds": 0.053
+  },
+  {
+   "frame": 271,
+   "seconds": 0.053
+  },
+  {
+   "frame": 272,
+   "seconds": 0.053
+  },
+  {
+   "frame": 273,
+   "seconds": 0.052
+  },
+  {
+   "frame": 274,
+   "seconds": 0.052
+  },
+  {
+   "frame": 275,
+   "seconds": 0.051
+  },
+  {
+   "frame": 276,
+   "seconds": 0.053
+  },
+  {
+   "frame": 277,
+   "seconds": 0.053
+  },
+  {
+   "frame": 278,
+   "seconds": 0.051
+  },
+  {
+   "frame": 279,
+   "seconds": 0.051
+  },
+  {
+   "frame": 280,
+   "seconds": 0.063
+  },
+  {
+   "frame": 281,
+   "seconds": 0.052
+  },
+  {
+   "frame": 282,
+   "seconds": 0.053
+  },
+  {
+   "frame": 283,
+   "seconds": 0.052
+  },
+  {
+   "frame": 284,
+   "seconds": 0.053
+  },
+  {
+   "frame": 285,
+   "seconds": 0.052
+  },
+  {
+   "frame": 286,
+   "seconds": 0.057
+  },
+  {
+   "frame": 287,
+   "seconds": 0.054
+  },
+  {
+   "frame": 288,
+   "seconds": 0.055
+  },
+  {
+   "frame": 289,
+   "seconds": 0.055
+  },
+  {
+   "frame": 290,
+   "seconds": 0.059
+  },
+  {
+   "frame": 291,
+   "seconds": 0.057
+  },
+  {
+   "frame": 292,
+   "seconds": 0.059
+  },
+  {
+   "frame": 293,
+   "seconds": 0.053
+  },
+  {
+   "frame": 294,
+   "seconds": 0.068
+  },
+  {
+   "frame": 295,
+   "seconds": 0.059
+  },
+  {
+   "frame": 296,
+   "seconds": 0.055
+  },
+  {
+   "frame": 297,
+   "seconds": 0.051
+  },
+  {
+   "frame": 298,
+   "seconds": 0.052
+  },
+  {
+   "frame": 299,
+   "seconds": 0.053
+  },
+  {
+   "frame": 300,
+   "seconds": 0.051
+  },
+  {
+   "frame": 301,
+   "seconds": 0.051
+  },
+  {
+   "frame": 302,
+   "seconds": 0.054
+  },
+  {
+   "frame": 303,
+   "seconds": 0.05
+  },
+  {
+   "frame": 304,
+   "seconds": 0.053
+  },
+  {
+   "frame": 305,
+   "seconds": 0.051
+  },
+  {
+   "frame": 306,
+   "seconds": 0.053
+  },
+  {
+   "frame": 307,
+   "seconds": 0.052
+  },
+  {
+   "frame": 308,
+   "seconds": 0.057
+  },
+  {
+   "frame": 309,
+   "seconds": 0.054
+  },
+  {
+   "frame": 310,
+   "seconds": 0.061
+  },
+  {
+   "frame": 311,
+   "seconds": 0.051
+  }
+ ],
+ "stopped": null,
+ "total_seconds": 9.55,
+ "load_end": [
+  3.8359375,
+  5.12841796875,
+  5.05810546875
+ ],
+ "median_s_per_frame": 0.048,
+ "first_frame_s": 1.155
+}

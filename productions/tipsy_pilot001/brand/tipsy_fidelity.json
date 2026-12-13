@@ -1,0 +1,31 @@
+{
+ "title": "Logo trace fidelity (trace rasterised back vs source mask)",
+ "subject": "productions/tipsy_pilot001/brand/tipsy_crop.png",
+ "created": "2026-11-21T20:05:22",
+ "passed": true,
+ "checks": [
+  {
+   "id": "TRACE-IOU",
+   "value": 0.99809,
+   "op": ">=",
+   "threshold": 0.99,
+   "passed": true,
+   "severity": "fail",
+   "why": "the trace must reproduce its own source",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "TRACE-BOUNDARY-P95-PX",
+   "value": 0.25,
+   "op": "<=",
+   "threshold": 1.0,
+   "passed": true,
+   "severity": "fail",
+   "why": "95 % of the outline within 1 source pixel",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "5 glyph groups, 1 holes, 935 vertices; image 2448x680 (upscale 4)"
+ ]
+}

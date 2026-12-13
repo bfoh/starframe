@@ -1,0 +1,51 @@
+{
+ "title": "Final-frame silhouette vs authoritative logo",
+ "subject": "productions/bench_homemade/stages/motion/c2_emblem_reveal_v1/final_mask.png vs productions/bench_homemade/brand/ref_emblem_960x540_trace.png",
+ "created": "2026-11-20T18:58:06",
+ "passed": false,
+ "checks": [
+  {
+   "id": "SIL-IOU",
+   "value": 0.98097,
+   "op": ">=",
+   "threshold": 0.98,
+   "passed": true,
+   "severity": "fail",
+   "why": "final frame must reproduce the approved silhouette",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SIL-BOUNDARY-P95",
+   "value": 0.549,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": false,
+   "severity": "fail",
+   "why": "95 % of the outline within 0.5 % of logo height (1.00 px)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SIL-PRECISION",
+   "value": 0.99796,
+   "op": ">=",
+   "threshold": 0.98,
+   "passed": true,
+   "severity": "fail",
+   "why": "extra pixels: visible extrusion sides, glow, bloom",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SIL-RECALL",
+   "value": 0.98294,
+   "op": ">=",
+   "threshold": 0.98,
+   "passed": true,
+   "severity": "fail",
+   "why": "missing pixels: bevel rounding, occlusion, wrong pose",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "boundary px: mean 0.13, p95 1.00, max (Hausdorff) 1.41; logo height 182 px"
+ ]
+}

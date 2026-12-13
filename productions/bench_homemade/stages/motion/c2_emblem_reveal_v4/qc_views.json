@@ -1,0 +1,74 @@
+{
+ "title": "Emblem geometry views (orthographic face classes)",
+ "subject": "productions/bench_homemade/stages/motion/c2_emblem_reveal_v4/views",
+ "created": "2026-11-20T21:36:32",
+ "passed": true,
+ "checks": [
+  {
+   "id": "VIEW-COVERAGE",
+   "value": {},
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "every view shows the subject (0.1-95 % of the frame); an empty or blank view makes the other checks meaningless",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "VIEW-FRONT-WALLS",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.005,
+   "passed": true,
+   "severity": "fail",
+   "why": "front faces coplanar, nothing leaks round the edge",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "VIEW-REAR-MIRROR",
+   "value": 0.99292,
+   "op": ">=",
+   "threshold": 0.99,
+   "passed": true,
+   "severity": "fail",
+   "why": "the rear is the mirror of the front: nothing missing or hanging off",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "VIEW-REAR-FINISH",
+   "value": 1.0,
+   "op": ">=",
+   "threshold": 0.9,
+   "passed": true,
+   "severity": "fail",
+   "why": "a designed, bevelled back",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "VIEW-3Q-THICKNESS",
+   "value": 0.3959,
+   "op": "in",
+   "threshold": [
+    0.05,
+    0.4
+   ],
+   "passed": true,
+   "severity": "warn",
+   "why": "thickness reads at three-quarter without becoming a slab (design range)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "VIEW-SIDE-PROFILE",
+   "value": 0.137,
+   "op": ">=",
+   "threshold": 0.08,
+   "passed": true,
+   "severity": "warn",
+   "why": "not a paper-thin cut-out",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "class shares front/wall/back: front view [1.0, 0.0, 0.0], three-quarter [0.604, 0.396, 0.0], rear [0.0, 0.0, 1.0]"
+ ]
+}

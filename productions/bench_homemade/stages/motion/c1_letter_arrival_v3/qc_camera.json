@@ -1,0 +1,91 @@
+{
+ "title": "Camera path QC",
+ "subject": "productions/bench_homemade/stages/motion/c1_letter_arrival_v3/track.json",
+ "created": "2026-11-20T21:18:46",
+ "passed": true,
+ "checks": [
+  {
+   "id": "CAM-ACCEL-KICK",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "isolated acceleration spike = velocity jump (mismatched keys, uneven path points)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-STEP-JUMP",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "per-frame move changes > 2x between frames while moving: frozen/duplicated frame or teleport",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-JERK-KICK",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "isolated jerk spike = acceleration jump (linear key meets eased key)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-ANG-KICK",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "aim whips: the view direction changes speed abruptly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-ROLL",
+   "value": 1.2016648814536688e-06,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "fail",
+   "why": "unintended roll tilts the horizon",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-EASE-ENDS-START",
+   "value": 0.00043875359127536385,
+   "op": "<=",
+   "threshold": 0.02,
+   "passed": true,
+   "severity": "fail",
+   "why": "move should start from rest",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-EASE-ENDS-END",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.02,
+   "passed": true,
+   "severity": "fail",
+   "why": "move should land at rest",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-CROSSING",
+   "value": 7.747745198766863,
+   "op": ">=",
+   "threshold": 7.0,
+   "passed": true,
+   "severity": "warn",
+   "why": "RED rule of thumb: <= 1 frame width per 7 s at 24 fps/180 deg; rotation-only estimate",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "path length 1.174, max speed 0.476/s, max view rotation 3.09 deg/s"
+ ]
+}

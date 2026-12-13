@@ -1,0 +1,41 @@
+{
+  "project_id": "OFFICIAL_TIPSY_TV_STARFRAME_PILOT_001",
+  "company": "OFFICIAL TIPSY TV",
+  "location": "Kumasi, Ghana",
+  "creative_title": "BEYOND THE FRAME \u2014 THE IMPOSSIBLE PERSPECTIVE",
+  "brand_reference": "01_APPROVED_BRAND_REFERENCE/OFFICIAL_TIPSY_TV_SELECTED_CONCEPT_REFERENCE.png",
+  "reference_is_editable_master": false,
+  "brand_geometry_lock_status": "not_yet_verified",
+  "historical_reference": "07_HISTORICAL_REFERENCE/ORIGINAL_TIPSY_SCREEN_RECORDING_reference_only.mp4",
+  "full_film": {
+    "fps": 24,
+    "frames": 504,
+    "duration_seconds": 21,
+    "aspect": "16:9",
+    "delivery_goal": "3840x2160 after approval"
+  },
+  "paid_generation_authorized": false,
+  "final_4k_render_authorized": false,
+  "director_approval_required": true,
+  "tools": [
+    "Claude Code",
+    "STARFRAME",
+    "Blender",
+    "COOK",
+    "FFmpeg"
+  ],
+  "pack_version": "V2",
+  "storyboard": "03_SHOT_PLAN/STORYBOARD_V2_IMPOSSIBLE_PERSPECTIVE.png",
+  "first_recognition_global_seconds": 11.0,
+  "first_recognition_global_frame": 264,
+  "proof_01_v2": {
+    "fps": 24,
+    "frames": 168,
+    "duration_seconds": 7,
+    "full_film_global_start_frame": 144,
+    "full_film_global_end_frame": 311,
+    "preview_width": 960,
+    "preview_height": 540,
+    "target": "fixed 3D TIPSY letters first recognized through camera perspective at around global 11 seconds"
+  }
+}

@@ -1,0 +1,25 @@
+{
+ "src": "productions/tipsy_pilot001/delivery/PROOF_01_V2/PROOF_01_V2_7S_LIT_24FPS.mp4",
+ "fps": 24.0,
+ "frames": 168,
+ "title": "TIPSY Proof 01 V2 - LIT (v8 path), global 144-311",
+ "strips": [
+  "productions/tipsy_pilot001/review/proof01_v8_lit/strips/strip_01.png",
+  "productions/tipsy_pilot001/review/proof01_v8_lit/strips/strip_02.png"
+ ],
+ "onion_frames": [
+  1,
+  20,
+  38,
+  57,
+  75,
+  94,
+  112,
+  131,
+  149,
+  168
+ ],
+ "cuts": [],
+ "qc": [],
+ "compare": "productions/tipsy_pilot001/delivery/PROOF_01_V2/PROOF_01_V2_7S_CLAY_24FPS.mp4"
+}

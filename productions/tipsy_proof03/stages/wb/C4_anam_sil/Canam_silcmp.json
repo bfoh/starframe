@@ -1,0 +1,51 @@
+{
+ "title": "Final-frame silhouette vs authoritative logo",
+ "subject": "stages/wb/C4_anam_sil/Canam_letters_rgba.png vs stages/wb/C4_anam_sil/target_mask.png",
+ "created": "2026-11-22T06:01:47",
+ "passed": true,
+ "checks": [
+  {
+   "id": "SIL-IOU",
+   "value": 0.99723,
+   "op": ">=",
+   "threshold": 0.98,
+   "passed": true,
+   "severity": "fail",
+   "why": "final frame must reproduce the approved silhouette",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SIL-BOUNDARY-P95",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "fail",
+   "why": "95 % of the outline within 0.5 % of logo height (0.00 px)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SIL-PRECISION",
+   "value": 0.99916,
+   "op": ">=",
+   "threshold": 0.98,
+   "passed": true,
+   "severity": "fail",
+   "why": "extra pixels: visible extrusion sides, glow, bloom",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SIL-RECALL",
+   "value": 0.99807,
+   "op": ">=",
+   "threshold": 0.98,
+   "passed": true,
+   "severity": "fail",
+   "why": "missing pixels: bevel rounding, occlusion, wrong pose",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "boundary px: mean 0.03, p95 0.00, max (Hausdorff) 2.00; logo height 144 px"
+ ]
+}

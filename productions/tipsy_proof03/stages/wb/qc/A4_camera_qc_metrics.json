@@ -1,0 +1,17 @@
+{
+ "camera": {
+  "path_length": 225.0137946729023,
+  "max_speed": 48.97066852907125,
+  "max_accel": 62.627448868745994,
+  "max_jerk": 222.5292813159202,
+  "jerk_spike_frames": [],
+  "jerk_spike_threshold": 17.802342505273618,
+  "accel_spike_frames": [],
+  "max_ang_speed_deg_s": 13.691500739707028,
+  "ang_acc_spike_frames": [],
+  "max_abs_roll_deg": 1.2150026060037868e-05,
+  "min_crossing_time_s": 3.539092723077572,
+  "start_speed": 38.938987081023214,
+  "end_speed": 0.0
+ }
+}

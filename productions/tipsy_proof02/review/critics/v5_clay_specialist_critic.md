@@ -1,0 +1,20 @@
+# v5 CLAY — zero-context specialist critic (22 Nov 2026, ~01:10)
+Saved verbatim by the main session (the critic cannot write files). AI critic evidence; not Director approval.
+Inputs: review/v5_clay/CRITIC_BRIEF.md, strips, onion.png, motion.png, contact.png. Frame numbers are LOCAL (1 = global 144).
+
+**(a) Sections**
+- 0–1.2 s (f1–29): OBSERVED a low close view of several forms: a light grooved column centre, a dark overhang top-right with a diagonal edge, a rounded dark slab right, thin diagonal bars top-left. Frame change ~zero until ~f20; frames nearly identical. Against intent: reads sculptural (not a flat wall) but almost frozen. Needs normal speed to judge whether the drift feels alive.
+- 1.2–2.5 s (f29–60): OBSERVED the column grows until a single light plane fills ~85–90 % of frame (f43–55; mean luma peaks ~f52). Other forms leave the frame; a dark slit enters right only at f56. No receding forms, no opening, almost no parallax. Against intent: this is one featureless slab, not a canyon. Severity: blocks. Test: render f40–60 with ID mattes; count distinct forms per frame and their relative motion.
+- 2.5–4.0 s (f61–96): OBSERVED slab slides left, gap widens (f61–72); first real depth f73–84 (slab, open blue-grey space, column); crossbar underside overhead f83–89 (≈0.3 s); then f89–93 the view swings up/around to a frontal T within ~4–5 frames. Pan speed climbs to ~63 by ~f63 then drops to ~0 at f64 with no matching frame-change spike. INFERRED the f64 drop is estimator failure on a textureless slab or a real hitch; needs normal speed. Against intent: crossbar present but brief; the "rising turn" reads as a snap, not a turn. Severity: weakens. Test: plot camera pitch/yaw angular velocity f80–100.
+- 4.0–5.33 s (f97–128): OBSERVED fast rising pull-back revealing letters left to right; T first, Y last. Against intent: the T does not arrive late, but the Y does; the discovery is a wipe, not one coherent read. Severity: blocks.
+- 5.33–7.0 s (f129–168): OBSERVED word keeps shrinking from ~95 % to ~78 % of frame width, most of it f126–140 (~0.6 s right after the first full read); pan → ~0 near f136, frame change → ~0 near f150; no overshoot in onion. Against intent: soft end-settle, but a clearly visible size change immediately after recognition; "dramatic" must be judged at normal speed. Severity: weakens. Test: word bbox width per frame f120–168.
+
+**(b) Partial readings before the whole word (OBSERVED)**: f85–92 crossbar/stem fragments; f93–98 "T" + two bars ("TII"); f99–104 "TIF" (P bowl cropped); f105–107 "TIP"; f108–116 "TIPS" (S whole by ~f112); f117–122 "TIPS" + Y fragment. First whole-word frame f121 (Y arm clipped by frame edge); fully inside with margin ~f125–126 (5.17–5.21 s). "TIPS" is a real word and is readable for ~0.5 s. Matches LEG-EARLY-PARTIAL.
+
+**(c) I vs 1, T as fragment**: OBSERVED the I is a plain bar, no flag; in the final frames it does not read as 1. At f93–98 the I next to the P stem reads as "II"/"11" at frame edge. OBSERVED T reads as fragment f85–92. From f99–f120 the T stem visibly leans (top right, bottom left) while I and P are vertical; final frames: T stem still shows a slanted lighter face on its left. INFERRED keystone from a wide lens tilted upward (T at the left edge) or T geometry differing from the logo. Test: silhouette_compare f168 vs logo; T-stem angle vs I-stem angle.
+
+**(d) Final frame f168 (OBSERVED)**: roughly centred horizontally (margins ~10 % L, ~12 % R), slightly above centre; horizon level; letters upright except the T-stem question. The ground line runs behind the letters at ~70 % of their height, cutting across the lower third (polish). Side faces visible on the right of S and Y but on the left of T — inconsistency to check at full resolution.
+
+**Needs normal speed**: near-static opening; possible hitch f63–64; speed of the f89–93 turn; whether the settle feels gentle.
+
+**Most important single problem**: the word is revealed as a left-to-right wipe that reads "TIF" then the real word "TIPS" (f99–120) before the Y completes TIPSY at ~f125, so there is no single coherent discovery and the brand name is misread first.

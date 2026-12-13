@@ -1,0 +1,32 @@
+{
+ "src": "productions/bench_homemade/stages/motion/c2_emblem_reveal_v6/frames/f%04d.png",
+ "fps": 24.0,
+ "frames": 180,
+ "title": "C2 emblem reveal v6 (HOME MADE, back first from 180 degrees, rig rises from black, motion 480x270)",
+ "strips": [
+  "productions/bench_homemade/stages/motion/c2_emblem_reveal_v6/review/strips/strip_01.png",
+  "productions/bench_homemade/stages/motion/c2_emblem_reveal_v6/review/strips/strip_02.png"
+ ],
+ "onion_frames": [
+  1,
+  21,
+  41,
+  61,
+  81,
+  100,
+  120,
+  140,
+  160,
+  180
+ ],
+ "cuts": [],
+ "qc": [
+  "productions/bench_homemade/stages/motion/c2_emblem_reveal_v6/qc_views.json",
+  "productions/bench_homemade/stages/motion/c2_emblem_reveal_v6/qc_camera.json",
+  "productions/bench_homemade/stages/motion/c2_emblem_reveal_v6/qc_motion.json",
+  "productions/bench_homemade/stages/motion/c2_emblem_reveal_v6/qc_silhouette.json",
+  "productions/bench_homemade/stages/motion/c2_emblem_reveal_v6/qc_light_final.json",
+  "productions/bench_homemade/stages/motion/c2_emblem_reveal_v6/qc_sequence_light.json"
+ ],
+ "compare": "productions/bench_homemade/stages/motion/c2_emblem_reveal_v5/review/review.mp4"
+}

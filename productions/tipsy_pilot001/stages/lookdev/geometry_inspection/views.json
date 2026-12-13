@@ -1,0 +1,113 @@
+{
+ "cameras": {
+  "v1_front": {
+   "kind": "ORTHO",
+   "loc": [
+    0.0,
+    -300.0,
+    10.0
+   ],
+   "target": [
+    0.0,
+    0.0,
+    10.0
+   ],
+   "lens_or_ortho_scale": 95.648
+  },
+  "v2_high_oblique": {
+   "kind": "PERSP",
+   "loc": [
+    -106.74999999999999,
+    -222.04,
+    162.25999999999996
+   ],
+   "target": [
+    0.0,
+    4.0,
+    6.0
+   ],
+   "lens_or_ortho_scale": 35.0
+  },
+  "v3_side": {
+   "kind": "ORTHO",
+   "loc": [
+    -300.0,
+    4.0,
+    10.0
+   ],
+   "target": [
+    0.0,
+    4.0,
+    10.0
+   ],
+   "lens_or_ortho_scale": 42.0
+  },
+  "v4_top": {
+   "kind": "ORTHO",
+   "loc": [
+    0.0,
+    4.0,
+    300.0
+   ],
+   "target": [
+    0.0,
+    4.0,
+    0.0
+   ],
+   "lens_or_ortho_scale": 95.648
+  },
+  "v5_back": {
+   "kind": "ORTHO",
+   "loc": [
+    0.0,
+    300.0,
+    10.0
+   ],
+   "target": [
+    0.0,
+    0.0,
+    10.0
+   ],
+   "lens_or_ortho_scale": 95.648
+  },
+  "v6_wire": {
+   "kind": "PERSP",
+   "loc": [
+    -76.86,
+    -145.17999999999998,
+    46.97
+   ],
+   "target": [
+    0.0,
+    4.0,
+    9.0
+   ],
+   "lens_or_ortho_scale": 35.0
+  }
+ },
+ "cap_height_m": 20.0,
+ "depth_m": 8.0,
+ "bevel_m": 0.24,
+ "logo": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_pilot001/brand/tipsy_clean.json",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   960,
+   540
+  ],
+  "samples": 32,
+  "bounces": [
+   4,
+   2,
+   2,
+   2,
+   0
+  ],
+  "denoise": true,
+  "blur": true,
+  "clay": false,
+  "volume_step": 2.0,
+  "stage": "motion",
+  "blender": "3.6.23"
+ }
+}

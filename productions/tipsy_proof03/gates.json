@@ -1,0 +1,158 @@
+{
+  "title": "OFFICIAL TIPSY TV Pilot 001 Proof 03: The Convergence (perspective-convergence studies A, B, C)",
+  "created": "2026-11-22T05:11:53",
+  "updated": "2026-11-22T06:00:26",
+  "order": [
+    "blocking",
+    "motion",
+    "lookdev",
+    "final"
+  ],
+  "stages": {
+    "blocking": {
+      "qc": [
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof03/stages/wb/qc/A4_camera_qc.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-11-22T05:54:46",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof03/stages/wb/qc/B4_camera_qc.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-11-22T05:54:46",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof03/stages/wb/qc/C4_camera_qc.json",
+          "title": "Camera path QC",
+          "passed": true,
+          "recorded": "2026-11-22T05:54:46",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof03/stages/wb/qc/A4_media.json",
+          "title": "Media inspection",
+          "passed": true,
+          "recorded": "2026-11-22T05:54:46",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof03/stages/wb/qc/B4_media.json",
+          "title": "Media inspection",
+          "passed": true,
+          "recorded": "2026-11-22T05:54:46",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof03/stages/wb/qc/C4_media.json",
+          "title": "Media inspection",
+          "passed": true,
+          "recorded": "2026-11-22T05:54:46",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof03/stages/wb/qc/A4_video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-11-22T05:54:46",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof03/stages/wb/qc/B4_video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-11-22T05:54:46",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof03/stages/wb/qc/C4_video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-11-22T05:54:46",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof03/review/silhouette/A_silcmp.json",
+          "title": "Final-frame silhouette vs authoritative logo",
+          "passed": true,
+          "recorded": "2026-11-22T05:54:46",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof03/review/silhouette/B_silcmp.json",
+          "title": "Final-frame silhouette vs authoritative logo",
+          "passed": true,
+          "recorded": "2026-11-22T05:54:46",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof03/review/silhouette/C_silcmp.json",
+          "title": "Final-frame silhouette vs authoritative logo",
+          "passed": true,
+          "recorded": "2026-11-22T05:54:46",
+          "fails": []
+        }
+      ],
+      "critic": [
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof03/review/critics/A4_critic.md",
+          "recorded": "2026-11-22T06:00:25",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof03/review/critics/B4_critic.md",
+          "recorded": "2026-11-22T06:00:25",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof03/review/critics/C4_critic.md",
+          "recorded": "2026-11-22T06:00:26",
+          "note": "critic evidence only; never approval"
+        }
+      ],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    },
+    "motion": {
+      "qc": [],
+      "critic": [],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    },
+    "lookdev": {
+      "qc": [],
+      "critic": [],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    },
+    "final": {
+      "qc": [],
+      "critic": [],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    }
+  }
+}

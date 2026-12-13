@@ -1,0 +1,141 @@
+{
+ "title": "Letter arrival QC",
+ "subject": "productions/bench_homemade/stages/motion/c1_letter_arrival_v2/track.json",
+ "created": "2026-11-20T20:43:48",
+ "passed": false,
+ "checks": [
+  {
+   "id": "LA-LOCK-ON-TIME",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.0005,
+   "passed": true,
+   "severity": "fail",
+   "why": "seated by its planned lock frame (worst G00)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LA-NO-DRIFT",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "no motion after lock (worst G00)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LA-OVERSHOOT",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.0002,
+   "passed": true,
+   "severity": "fail",
+   "why": "never passes the seat: kerning gaps are millimetres (worst G00)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LA-SEAT-DIRECTION",
+   "value": 14.57,
+   "op": "<=",
+   "threshold": 35.0,
+   "passed": true,
+   "severity": "fail",
+   "why": "sets down onto the baseline (worst G18)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LA-LANDING-DEPTH",
+   "value": 1.6e-05,
+   "op": "<=",
+   "threshold": 0.002,
+   "passed": true,
+   "severity": "fail",
+   "why": "no zoom while seating (worst G25)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LA-BASELINE-DIP",
+   "value": 0.0,
+   "op": ">=",
+   "threshold": -0.0002,
+   "passed": true,
+   "severity": "fail",
+   "why": "never sinks below its seat (worst G00)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LA-DECEL-SHARE",
+   "value": 0.792,
+   "op": ">=",
+   "threshold": 0.55,
+   "passed": true,
+   "severity": "fail",
+   "why": "most of the move is braking (worst G03)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LA-SCREEN-TRAVEL",
+   "value": 0.0397,
+   "op": ">=",
+   "threshold": 0.08,
+   "passed": false,
+   "severity": "warn",
+   "why": "visible travel in the frame, not a depth fade (worst G21)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LA-PEAK-SCREEN-SPEED",
+   "value": 0.0258,
+   "op": "<=",
+   "threshold": 0.05,
+   "passed": true,
+   "severity": "fail",
+   "why": "readable at 24 fps (worst G00)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LA-ORDER",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "letters seat in reading order",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LA-VISIBLE-GROWTH",
+   "value": 0.0227,
+   "op": ">=",
+   "threshold": 0.15,
+   "passed": false,
+   "severity": "fail",
+   "why": "the approach in depth is SEEN, not hidden behind the gate (worst G21; practice value)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LA-PREROLL",
+   "value": 0.02,
+   "op": "<=",
+   "threshold": 0.02,
+   "passed": true,
+   "severity": "fail",
+   "why": "no letter waits visibly before it moves (worst G03)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LA-HOLD",
+   "value": 1.583,
+   "op": ">=",
+   "threshold": 1.5,
+   "passed": true,
+   "severity": "fail",
+   "why": "the resolved logo holds still long enough to read",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "Per letter (name: lock planned/measured, decel share, screen travel, seat angle): G00: 44/44, 0.79, 0.076, 9.8; G02: 49/49, 0.79, 0.075, 9.8; G06: 54/54, 0.79, 0.074, 9.8; G11: 58/58, 0.79, 0.074, 9.8; G16: 62/62, 0.79, 0.073, 9.8; G20: 65/65, 0.79, 0.072, 9.8; G22: 69/69, 0.79, 0.072, 9.8; G25: 72/72, 0.79, 0.070, 9.8; G03: 82/82, 0.79, 0.060, 14.6; G05: 84/84, 0.79, 0.042, 14.6; G07: 86/86, 0.79, 0.059, 14.6; G10: 89/89, 0.79, 0.041, 14.6; G12: 91/91, 0.79, 0.058, 14.6; G15: 93/93, 0.79, 0.041, 14.6; G17: 95/95, 0.79, 0.057, 14.6; G18: 97/97, 0.79, 0.040, 14.6; G19: 100/100, 0.79, 0.057, 14.6; G21: 102/102, 0.79, 0.040, 14.6; G23: 104/104, 0.79, 0.056, 14.6"
+ ]
+}

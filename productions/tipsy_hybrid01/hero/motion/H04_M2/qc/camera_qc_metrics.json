@@ -1,0 +1,50 @@
+{
+ "camera": {
+  "path_length": 199.12057242921742,
+  "max_speed": 53.70292628293876,
+  "max_accel": 92.32708807235228,
+  "max_jerk": 416.0587744909146,
+  "jerk_spike_frames": [],
+  "jerk_spike_threshold": 33.284701959273164,
+  "accel_spike_frames": [],
+  "max_ang_speed_deg_s": 56.36103684622552,
+  "ang_acc_spike_frames": [
+   66,
+   67
+  ],
+  "max_abs_roll_deg": 2.762525060960879e-05,
+  "min_crossing_time_s": 1.161626119882139,
+  "start_speed": 0.05936453603153974,
+  "end_speed": 0.0
+ },
+ "subject": {
+  "max_screen_speed_pctW_s": 56.9334825544885,
+  "frames_outside_frame": [
+   32,
+   33,
+   34,
+   35
+  ],
+  "frames_outside_safe": [
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38
+  ],
+  "start_xy": [
+   0.5569537878036499,
+   0.6276015043258667
+  ],
+  "end_xy": [
+   0.4505355954170227,
+   0.5552513599395752
+  ]
+ }
+}

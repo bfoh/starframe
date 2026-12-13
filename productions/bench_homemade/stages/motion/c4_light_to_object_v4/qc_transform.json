@@ -1,0 +1,81 @@
+{
+ "title": "Light-to-object transformation QC",
+ "subject": "productions/bench_homemade/stages/motion/c4_light_to_object_v4/frames",
+ "created": "2026-11-20T23:51:02",
+ "passed": true,
+ "checks": [
+  {
+   "id": "TX-SOLID-MONOTONIC",
+   "value": 0.0,
+   "op": ">=",
+   "threshold": -1e-09,
+   "passed": true,
+   "severity": "fail",
+   "why": "metal never turns back into light",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "TX-DURATION",
+   "value": 2.5,
+   "op": ">=",
+   "threshold": 2.0,
+   "passed": true,
+   "severity": "fail",
+   "why": "the transformation is seen, not hidden",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "TX-WHITEOUT",
+   "value": 0.0007,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "worst frame f0111.png",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "TX-FLASH",
+   "value": 0.00227,
+   "op": "<=",
+   "threshold": 0.03,
+   "passed": true,
+   "severity": "fail",
+   "why": "worst between f0032.png and next",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "TX-FLASH-SUBJECT",
+   "value": 0.05156,
+   "op": "<=",
+   "threshold": 0.08,
+   "passed": true,
+   "severity": "fail",
+   "why": "worst subject-region jump between f0073.png and next (practice value)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "TX-HOLD",
+   "value": 1.583,
+   "op": ">=",
+   "threshold": 1.5,
+   "passed": true,
+   "severity": "fail",
+   "why": "still after the last change (frame 169)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "TX-HOLD-STILL",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "mean abs frame difference during the hold",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "solid share 5 % at frame 75, 95 % at 135; mean luma range 0.003-0.034"
+ ]
+}

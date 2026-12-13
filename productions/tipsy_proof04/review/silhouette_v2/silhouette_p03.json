@@ -1,0 +1,264 @@
+{
+ "frame_px": [
+  960,
+  540
+ ],
+ "target": "C2_PRESTIGE_WIDE_REFINED fronts projected from the hero camera",
+ "target_vector_gaps_H": {
+  "TI": 0.1,
+  "IP": 0.1314,
+  "PS": 0.0619,
+  "SY": 0.1058
+ },
+ "target_cap_px": 140.0,
+ "candidates": {
+  "A1_A2": {
+   "id_frame": "stages/wb/hero_W4v2_id/frames/f0001.png",
+   "studio_check": {
+    "title": "Final-frame silhouette vs authoritative logo",
+    "subject": "review/silhouette_v2/A1_A2_letters_rgba.png vs review/silhouette_v2/target_mask.png",
+    "created": "2026-11-22T07:24:23",
+    "passed": true,
+    "checks": [
+     {
+      "id": "SIL-IOU",
+      "value": 0.99606,
+      "op": ">=",
+      "threshold": 0.98,
+      "passed": true,
+      "severity": "fail",
+      "why": "final frame must reproduce the approved silhouette",
+      "kind": "MEASURED"
+     },
+     {
+      "id": "SIL-BOUNDARY-P95",
+      "value": 0.0,
+      "op": "<=",
+      "threshold": 0.5,
+      "passed": true,
+      "severity": "fail",
+      "why": "95 % of the outline within 0.5 % of logo height (0.00 px)",
+      "kind": "MEASURED"
+     },
+     {
+      "id": "SIL-PRECISION",
+      "value": 0.99918,
+      "op": ">=",
+      "threshold": 0.98,
+      "passed": true,
+      "severity": "fail",
+      "why": "extra pixels: visible extrusion sides, glow, bloom",
+      "kind": "MEASURED"
+     },
+     {
+      "id": "SIL-RECALL",
+      "value": 0.99687,
+      "op": ">=",
+      "threshold": 0.98,
+      "passed": true,
+      "severity": "fail",
+      "why": "missing pixels: bevel rounding, occlusion, wrong pose",
+      "kind": "MEASURED"
+     }
+    ],
+    "notes": [
+     "boundary px: mean 0.05, p95 0.00, max (Hausdorff) 2.00; logo height 144 px"
+    ]
+   },
+   "studio_stdout": "PASS IoU 0.9961 review/silhouette_v2/A1_A2_silcmp.md",
+   "whole_word_iou": 0.9961,
+   "per_letter": {
+    "T": {
+     "iou": 0.9938,
+     "height_px": 140,
+     "area_px": 6808,
+     "target_area_px": 6800
+    },
+    "I": {
+     "iou": 0.9967,
+     "height_px": 140,
+     "area_px": 4186,
+     "target_area_px": 4200
+    },
+    "P": {
+     "iou": 0.9976,
+     "height_px": 140,
+     "area_px": 9252,
+     "target_area_px": 9274
+    },
+    "S": {
+     "iou": 0.9951,
+     "height_px": 142,
+     "area_px": 9296,
+     "target_area_px": 9342
+    },
+    "Y": {
+     "iou": 0.9971,
+     "height_px": 140,
+     "area_px": 7111,
+     "target_area_px": 7122
+    }
+   },
+   "side_or_back_px_visible": 0,
+   "pier_px_visible": 239380,
+   "gaps": {
+    "TI": {
+     "px": 14.0,
+     "cap_H": 0.1
+    },
+    "IP": {
+     "px": 18.0,
+     "cap_H": 0.1286
+    },
+    "PS": {
+     "px": 9.0,
+     "cap_H": 0.0643
+    },
+    "SY": {
+     "px": 14.26,
+     "cap_H": 0.1019
+    }
+   },
+   "flat_letter_height_px": [
+    140,
+    140,
+    140,
+    140
+   ],
+   "flat_letter_height_spread": 1.0,
+   "word_width_frac": 0.6188,
+   "word_centre_offset_frac": [
+    -0.001,
+    -0.0019
+   ],
+   "margins_frac_left_right": [
+    0.1896,
+    0.1917
+   ]
+  },
+  "A3": {
+   "id_frame": "stages/wb/hero_W5v2_id/frames/f0001.png",
+   "studio_check": {
+    "title": "Final-frame silhouette vs authoritative logo",
+    "subject": "review/silhouette_v2/A3_letters_rgba.png vs review/silhouette_v2/target_mask.png",
+    "created": "2026-11-22T07:24:24",
+    "passed": true,
+    "checks": [
+     {
+      "id": "SIL-IOU",
+      "value": 0.99606,
+      "op": ">=",
+      "threshold": 0.98,
+      "passed": true,
+      "severity": "fail",
+      "why": "final frame must reproduce the approved silhouette",
+      "kind": "MEASURED"
+     },
+     {
+      "id": "SIL-BOUNDARY-P95",
+      "value": 0.0,
+      "op": "<=",
+      "threshold": 0.5,
+      "passed": true,
+      "severity": "fail",
+      "why": "95 % of the outline within 0.5 % of logo height (0.00 px)",
+      "kind": "MEASURED"
+     },
+     {
+      "id": "SIL-PRECISION",
+      "value": 0.99918,
+      "op": ">=",
+      "threshold": 0.98,
+      "passed": true,
+      "severity": "fail",
+      "why": "extra pixels: visible extrusion sides, glow, bloom",
+      "kind": "MEASURED"
+     },
+     {
+      "id": "SIL-RECALL",
+      "value": 0.99687,
+      "op": ">=",
+      "threshold": 0.98,
+      "passed": true,
+      "severity": "fail",
+      "why": "missing pixels: bevel rounding, occlusion, wrong pose",
+      "kind": "MEASURED"
+     }
+    ],
+    "notes": [
+     "boundary px: mean 0.05, p95 0.00, max (Hausdorff) 2.00; logo height 144 px"
+    ]
+   },
+   "studio_stdout": "PASS IoU 0.9961 review/silhouette_v2/A3_silcmp.md",
+   "whole_word_iou": 0.9961,
+   "per_letter": {
+    "T": {
+     "iou": 0.9938,
+     "height_px": 140,
+     "area_px": 6808,
+     "target_area_px": 6800
+    },
+    "I": {
+     "iou": 0.9967,
+     "height_px": 140,
+     "area_px": 4186,
+     "target_area_px": 4200
+    },
+    "P": {
+     "iou": 0.9976,
+     "height_px": 140,
+     "area_px": 9252,
+     "target_area_px": 9274
+    },
+    "S": {
+     "iou": 0.9951,
+     "height_px": 142,
+     "area_px": 9296,
+     "target_area_px": 9342
+    },
+    "Y": {
+     "iou": 0.9971,
+     "height_px": 140,
+     "area_px": 7111,
+     "target_area_px": 7122
+    }
+   },
+   "side_or_back_px_visible": 0,
+   "pier_px_visible": 252285,
+   "gaps": {
+    "TI": {
+     "px": 14.0,
+     "cap_H": 0.1
+    },
+    "IP": {
+     "px": 18.0,
+     "cap_H": 0.1286
+    },
+    "PS": {
+     "px": 9.0,
+     "cap_H": 0.0643
+    },
+    "SY": {
+     "px": 14.26,
+     "cap_H": 0.1019
+    }
+   },
+   "flat_letter_height_px": [
+    140,
+    140,
+    140,
+    140
+   ],
+   "flat_letter_height_spread": 1.0,
+   "word_width_frac": 0.6188,
+   "word_centre_offset_frac": [
+    -0.001,
+    -0.0019
+   ],
+   "margins_frac_left_right": [
+    0.1896,
+    0.1917
+   ]
+  }
+ }
+}

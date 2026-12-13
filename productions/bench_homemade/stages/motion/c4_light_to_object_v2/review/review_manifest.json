@@ -1,0 +1,29 @@
+{
+ "src": "productions/bench_homemade/stages/motion/c4_light_to_object_v2/frames/f%04d.png",
+ "fps": 24.0,
+ "frames": 188,
+ "title": "C4 light-to-object v2 (revised gold look)",
+ "strips": [
+  "productions/bench_homemade/stages/motion/c4_light_to_object_v2/review/strips/strip_01.png",
+  "productions/bench_homemade/stages/motion/c4_light_to_object_v2/review/strips/strip_02.png"
+ ],
+ "onion_frames": [
+  1,
+  22,
+  43,
+  63,
+  84,
+  105,
+  126,
+  146,
+  167,
+  188
+ ],
+ "cuts": [],
+ "qc": [
+  "productions/bench_homemade/stages/motion/c4_light_to_object_v2/qc_transform.json",
+  "productions/bench_homemade/stages/motion/c4_light_to_object_v2/qc_camera.json",
+  "productions/bench_homemade/stages/motion/c4_light_to_object_v2/qc_silhouette.json"
+ ],
+ "compare": "productions/bench_homemade/stages/motion/c4_light_to_object_v1/review/review.mp4"
+}

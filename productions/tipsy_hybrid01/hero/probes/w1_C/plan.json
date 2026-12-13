@@ -1,0 +1,216 @@
+{
+ "world": "H03 shared world v3",
+ "comp": "C",
+ "look": "lit",
+ "res": [
+  480,
+  270
+ ],
+ "word_x_m": [
+  -42.393497467041016,
+  42.17240524291992
+ ],
+ "geometry": {
+  "geometry": "C2 master",
+  "path": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof02/brand/candidates/C2_PRESTIGE_WIDE_REFINED/word_3d.json",
+  "sha256": "aae8658bd320bd433cfa626d21bb33781cb1d7f7da19b3ca98498580a46b39f9"
+ },
+ "opts": {},
+ "camera": {
+  "name": "Cam",
+  "type": "CAMERA",
+  "location": [
+   -0.11054611206054688,
+   -82.21685028076172,
+   1.5
+  ],
+  "direction": [
+   0.0,
+   1.0,
+   4.371138828673793e-08
+  ],
+  "lens": 28.0,
+  "sensor": 36.0,
+  "shift": [
+   0.0,
+   0.0466606579720974
+  ],
+  "fstop": null,
+  "focus": null,
+  "distance_m": 82.21684985690646,
+  "shift_y": 0.04666065940397075,
+  "pitch_deg": 0.0
+ },
+ "lights": [
+  {
+   "name": "Fill",
+   "type": "LIGHT",
+   "location": [
+    -70.0,
+    -55.0,
+    35.0
+   ],
+   "direction": [
+    0.7524707317352295,
+    0.5912269949913025,
+    -0.29023876786231995
+   ],
+   "energy": 120000.0,
+   "color": [
+    0.8500000238418579,
+    0.8999999761581421,
+    1.0
+   ],
+   "light_type": "AREA",
+   "size": 60.0,
+   "size_y": 30.0,
+   "spread_deg": 69.99999967119774
+  },
+  {
+   "name": "Glow",
+   "type": "LIGHT",
+   "location": [
+    0.0,
+    170.0,
+    22.0
+   ],
+   "direction": [
+    -1.2552494647551961e-14,
+    -0.9988945722579956,
+    0.04700682312250137
+   ],
+   "energy": 4000000.0,
+   "color": [
+    0.2632734179496765,
+    0.3931231200695038,
+    0.8900054097175598
+   ],
+   "light_type": "AREA",
+   "size": 160.0,
+   "size_y": 50.0,
+   "spread_deg": 180.00000500895632
+  },
+  {
+   "name": "Key",
+   "type": "LIGHT",
+   "location": [
+    45.0,
+    -50.0,
+    60.0
+   ],
+   "direction": [
+    -0.5330765247344971,
+    0.5923072695732117,
+    -0.604153573513031
+   ],
+   "energy": 260000.0,
+   "color": [
+    1.0,
+    0.949999988079071,
+    0.8799999952316284
+   ],
+   "light_type": "AREA",
+   "size": 30.0,
+   "size_y": 16.0,
+   "spread_deg": 180.00000500895632
+  },
+  {
+   "name": "Rim_champ",
+   "type": "LIGHT",
+   "location": [
+    87.17240905761719,
+    1.0,
+    10.0
+   ],
+   "direction": [
+    -1.0,
+    5.960463766996327e-08,
+    1.1920928955078125e-07
+   ],
+   "energy": 200000.0,
+   "color": [
+    0.7599923014640808,
+    0.5334928035736084,
+    0.23497197031974792
+   ],
+   "light_type": "AREA",
+   "size": 3.0,
+   "size_y": 24.0,
+   "spread_deg": 39.99999883637168
+  },
+  {
+   "name": "Rim_red",
+   "type": "LIGHT",
+   "location": [
+    -87.39349365234375,
+    1.0,
+    10.0
+   ],
+   "direction": [
+    1.0,
+    0.0,
+    2.220446049250313e-16
+   ],
+   "energy": 140000.0,
+   "color": [
+    0.8073459267616272,
+    0.01592842862010002,
+    0.03696759045124054
+   ],
+   "light_type": "AREA",
+   "size": 3.0,
+   "size_y": 24.0,
+   "spread_deg": 39.99999883637168
+  },
+  {
+   "name": "Top",
+   "type": "LIGHT",
+   "location": [
+    0.0,
+    -1.0,
+    46.0
+   ],
+   "direction": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy": 140000.0,
+   "color": [
+    1.0,
+    0.9599999785423279,
+    0.8999999761581421
+   ],
+   "light_type": "AREA",
+   "size": 104.56590270996094,
+   "size_y": 6.0,
+   "spread_deg": 180.00000500895632
+  }
+ ],
+ "haze": {
+  "density": 0.0016,
+  "height_m": 90.0
+ },
+ "exposure": 0.0,
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   480,
+   270
+  ],
+  "samples": 16,
+  "bounces": [
+   8,
+   3,
+   4,
+   4,
+   1
+  ],
+  "denoise": true,
+  "blur": true,
+  "clay": false,
+  "volume_step": 1.0,
+  "stage": "lookdev",
+  "blender": "3.6.23"
+ }
+}

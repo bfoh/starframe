@@ -1,0 +1,49 @@
+{
+ "example": "tipsy_proof02",
+ "stage": "blocking",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   320,
+   180
+  ],
+  "samples": 8,
+  "bounces": [
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "denoise": true,
+  "blur": false,
+  "clay": true,
+  "volume_step": 4.0,
+  "stage": "blocking",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  144,
+  311
+ ],
+ "build_seconds": 2.08,
+ "blender": "3.6.23",
+ "qc": [],
+ "render": {
+  "total_seconds": 44.44,
+  "median_s_per_frame": 0.75,
+  "first_frame_s": 1.466,
+  "stopped": null,
+  "load_start": [
+   6.361328125,
+   18.30712890625,
+   28.7529296875
+  ],
+  "load_end": [
+   13.982421875,
+   18.984375,
+   28.48388671875
+  ],
+  "frames_rendered": 57
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "example": "tipsy_proof04_W4_chamber",
+ "stage": "blocking_wb",
+ "settings": {
+  "engine": "BLENDER_WORKBENCH",
+  "res": [
+   640,
+   360
+  ],
+  "samples": 8,
+  "bounces": null,
+  "denoise": false,
+  "blur": false,
+  "clay": true,
+  "volume_step": null,
+  "stage": "blocking_wb",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  8
+ ],
+ "build_seconds": 0.25,
+ "blender": "3.6.23",
+ "qc": [],
+ "render": {
+  "total_seconds": 2.02,
+  "median_s_per_frame": 0.078,
+  "first_frame_s": 1.448,
+  "stopped": null,
+  "load_start": [
+   6.83349609375,
+   7.412109375,
+   5.64453125
+  ],
+  "load_end": [
+   6.5263671875,
+   7.33837890625,
+   5.62890625
+  ],
+  "frames_rendered": 8
+ }
+}

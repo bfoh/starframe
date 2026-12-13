@@ -1,0 +1,23 @@
+{
+  "project": "OFFICIAL_TIPSY_TV_STARFRAME_PILOT_001",
+  "pack_version": "V2",
+  "proof_id": "PROOF_01_V2_7S_IMPOSSIBLE_PERSPECTIVE",
+  "status": "template_only_not_rendered",
+  "full_film_duration_seconds": 21,
+  "full_film_frames": 504,
+  "global_proof_frames": [
+    144,
+    311
+  ],
+  "expected_outputs": [
+    "PROOF_01_V2_7S_CLAY_24FPS.mp4",
+    "PROOF_01_V2_7S_LIT_24FPS.mp4",
+    "PROOF_01_V2_CAMERA_PATH.png",
+    "PROOF_01_V2_LEGIBILITY_CONTACT_SHEET.png",
+    "PROOF_01_V2_LETTER_GEOMETRY_INSPECTION.png",
+    "PROOF_01_V2_scene.blend",
+    "PROOF_01_V2_qc_report.md",
+    "PROOF_01_V2_director_review.md"
+  ],
+  "approval_required": true
+}

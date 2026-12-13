@@ -1,0 +1,142 @@
+{
+ "A0_DESLANTED_TRACE_reference": {
+  "word_width_H": 4.068,
+  "stem_angle_deg_max_abs": 0.247,
+  "flat_top_dev_H": 0.0002,
+  "flat_base_dev_H": 0.0003,
+  "S_overshoot_top_bottom_H": [
+   0.0136,
+   0.0116
+  ],
+  "stem_I_H": 0.2036,
+  "bar_T_H": 0.1653,
+  "widths_H": {
+   "T": 0.93,
+   "I": 0.204,
+   "P": 0.858,
+   "S": 0.889,
+   "Y": 1.008
+  },
+  "bbox_gaps_H": {
+   "TI": 0.055,
+   "IP": 0.098,
+   "PS": 0.043,
+   "SY": -0.016
+  },
+  "P_counter_area_H2": 0.1286,
+  "ink_area_H2": 1.757,
+  "ink_density": 0.432
+ },
+ "A_LOGO_PROPORTIONED": {
+  "word_width_H": 4.039,
+  "stem_angle_deg_max_abs": 0.114,
+  "flat_top_dev_H": 0.0001,
+  "flat_base_dev_H": 0.0003,
+  "S_overshoot_top_bottom_H": [
+   0.0119,
+   0.0119
+  ],
+  "stem_I_H": 0.2042,
+  "bar_T_H": 0.165,
+  "widths_H": {
+   "T": 0.93,
+   "I": 0.204,
+   "P": 0.858,
+   "S": 0.881,
+   "Y": 1.009
+  },
+  "bbox_gaps_H": {
+   "TI": 0.052,
+   "IP": 0.094,
+   "PS": 0.028,
+   "SY": -0.018
+  },
+  "P_counter_area_H2": 0.1307,
+  "ink_area_H2": 1.776,
+  "ink_density": 0.44
+ },
+ "B_MONUMENT_GROTESK": {
+  "word_width_H": 3.707,
+  "stem_angle_deg_max_abs": 0.087,
+  "flat_top_dev_H": 0.0001,
+  "flat_base_dev_H": 0.0003,
+  "S_overshoot_top_bottom_H": [
+   0.0119,
+   0.0119
+  ],
+  "stem_I_H": 0.235,
+  "bar_T_H": 0.205,
+  "widths_H": {
+   "T": 0.9,
+   "I": 0.235,
+   "P": 0.75,
+   "S": 0.757,
+   "Y": 0.94
+  },
+  "bbox_gaps_H": {
+   "TI": 0.043,
+   "IP": 0.085,
+   "PS": 0.018,
+   "SY": -0.022
+  },
+  "P_counter_area_H2": 0.052,
+  "ink_area_H2": 1.907,
+  "ink_density": 0.514
+ },
+ "C2_PRESTIGE_WIDE_REFINED": {
+  "word_width_H": 4.241,
+  "stem_angle_deg_max_abs": 0.09,
+  "flat_top_dev_H": 0.0001,
+  "flat_base_dev_H": 0.0003,
+  "S_overshoot_top_bottom_H": [
+   0.0119,
+   0.0119
+  ],
+  "stem_I_H": 0.215,
+  "bar_T_H": 0.18,
+  "widths_H": {
+   "T": 0.96,
+   "I": 0.215,
+   "P": 0.87,
+   "S": 0.873,
+   "Y": 1.071
+  },
+  "bbox_gaps_H": {
+   "TI": 0.1,
+   "IP": 0.128,
+   "PS": 0.057,
+   "SY": -0.033
+  },
+  "P_counter_area_H2": 0.1024,
+  "ink_area_H2": 1.868,
+  "ink_density": 0.441
+ },
+ "C_PRESTIGE_WIDE": {
+  "word_width_H": 4.372,
+  "stem_angle_deg_max_abs": 0.087,
+  "flat_top_dev_H": 0.0001,
+  "flat_base_dev_H": 0.0003,
+  "S_overshoot_top_bottom_H": [
+   0.0119,
+   0.0119
+  ],
+  "stem_I_H": 0.2,
+  "bar_T_H": 0.17,
+  "widths_H": {
+   "T": 1.04,
+   "I": 0.2,
+   "P": 0.86,
+   "S": 0.869,
+   "Y": 1.081
+  },
+  "bbox_gaps_H": {
+   "TI": 0.097,
+   "IP": 0.14,
+   "PS": 0.062,
+   "SY": 0.024
+  },
+  "P_counter_area_H2": 0.111,
+  "ink_area_H2": 1.766,
+  "ink_density": 0.404
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "name": "C4",
+ "H_m": 20.0,
+ "beats": [
+  {
+   "beat": "mystery",
+   "frames": [
+    144,
+    199
+   ],
+   "speed_H_s": [
+    1.446,
+    1.926
+   ],
+   "accel_max_H_s2": 0.688,
+   "jerk_max_H_s3": 1.274,
+   "view_ang_vel_max_dps": 12.09,
+   "view_ang_acc_max_dps2": 1.1,
+   "heading_deg": [
+    -48.0,
+    -21.0
+   ],
+   "pitch_deg": [
+    6.3,
+    10.0
+   ],
+   "height_H": [
+    -0.7,
+    -0.42
+   ],
+   "clearance_min_H": 4.709
+  },
+  {
+   "beat": "concealed relationship",
+   "frames": [
+    200,
+    249
+   ],
+   "speed_H_s": [
+    1.599,
+    1.94
+   ],
+   "accel_max_H_s2": 0.617,
+   "jerk_max_H_s3": 2.35,
+   "view_ang_vel_max_dps": 11.38,
+   "view_ang_acc_max_dps2": 3.7,
+   "heading_deg": [
+    -20.5,
+    -3.1
+   ],
+   "pitch_deg": [
+    1.4,
+    6.2
+   ],
+   "height_H": [
+    -0.41,
+    0.21
+   ],
+   "clearance_min_H": 5.379
+  },
+  {
+   "beat": "convergence",
+   "frames": [
+    250,
+    279
+   ],
+   "speed_H_s": [
+    0.116,
+    1.581
+   ],
+   "accel_max_H_s2": 2.698,
+   "jerk_max_H_s3": 9.459,
+   "view_ang_vel_max_dps": 5.28,
+   "view_ang_acc_max_dps2": 4.8,
+   "heading_deg": [
+    -2.9,
+    -0.0
+   ],
+   "pitch_deg": [
+    0.0,
+    1.4
+   ],
+   "height_H": [
+    0.22,
+    0.5
+   ],
+   "clearance_min_H": 6.222
+  },
+  {
+   "beat": "hold",
+   "frames": [
+    280,
+    311
+   ],
+   "speed_H_s": [
+    0.0,
+    0.071
+   ],
+   "accel_max_H_s2": 0.92,
+   "jerk_max_H_s3": 8.43,
+   "view_ang_vel_max_dps": 0.04,
+   "view_ang_acc_max_dps2": 0.9,
+   "heading_deg": [
+    -0.0,
+    0.0
+   ],
+   "pitch_deg": [
+    0.0,
+    0.0
+   ],
+   "height_H": [
+    0.5,
+    0.5
+   ],
+   "clearance_min_H": 6.499
+  }
+ ],
+ "totals": {
+  "path_length_H": 9.03,
+  "speed_max_H_s": 1.94,
+  "accel_max_H_s2": 2.698,
+  "view_ang_vel_max_dps": 12.09,
+  "view_ang_vel_max_frame": 157,
+  "view_ang_acc_max_dps2": 4.8,
+  "heading_total_turn_deg": 48.0,
+  "clearance_min_H": 4.709,
+  "clearance_min_frame": 150,
+  "inside_or_touching_frames": [],
+  "at_hero_within_0.02m_from_frame": 282,
+  "lens_mm": [
+   40.0,
+   40.0
+  ]
+ }
+}

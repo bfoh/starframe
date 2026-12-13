@@ -1,0 +1,27 @@
+{
+ "roof": {
+  "passed": true,
+  "failed": []
+ },
+ "chimney": {
+  "passed": true,
+  "failed": []
+ },
+ "side_arc": {
+  "passed": false,
+  "failed": [
+   "GEO-DOUBLES"
+  ]
+ },
+ "reel": {
+  "passed": false,
+  "failed": [
+   "GEO-DOUBLES",
+   "GEO-SELF-INTERSECT"
+  ]
+ },
+ "play": {
+  "passed": true,
+  "failed": []
+ }
+}

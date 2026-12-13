@@ -1,0 +1,10 @@
+{"fps": 24, "f0": 144, "f1": 311,
+ "note": "Proposed sound timing for Proof 02 path v5. Cue text quotes the Director's sound lines; frames are proposals. The recognition hit is placed at the proxy's first sustained full-word frame (LEG-FIRST) and must be re-timed to the blind reviewers' answer.",
+ "cues": [
+  {"f": 144, "shot": "01", "label": "deep restrained tonal vibration; distant metallic resonance", "director": "A deep, restrained tonal vibration, with distant metallic resonance."},
+  {"f": 173, "shot": "02", "label": "low strings begin to expand (gold opening brightens 172-212)", "director": "Low orchestral strings begin to expand."},
+  {"f": 204, "shot": "03", "label": "harmonic anticipation; crossbar overhead ~216-234", "director": "The score develops harmonic anticipation."},
+  {"f": 240, "shot": "04", "label": "build under the rising arc; fronts begin to light at 256", "director": ""},
+  {"f": 267, "shot": "04", "label": "HIT: orchestral expansion on first unmistakable recognition", "director": "A powerful but sophisticated orchestral expansion coincides with the first unmistakable recognition."},
+  {"f": 272, "shot": "05", "label": "resolves into a sustained, confident harmonic phrase", "director": "The orchestral expansion resolves into a sustained, confident harmonic phrase."}
+ ]}

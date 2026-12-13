@@ -1,0 +1,211 @@
+{
+ "title": "Object motion QC",
+ "subject": "productions/bench_homemade/stages/motion/c2_emblem_reveal_v5/track.json",
+ "created": "2026-11-20T23:00:22",
+ "passed": true,
+ "checks": [
+  {
+   "id": "MOT-FINAL-POS:roof",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-ROT:roof",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK:roof",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jump outside a designed impact",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-DEPTH-SHARE:roof",
+   "value": 0.643,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": false,
+   "severity": "warn",
+   "why": "travel along the lens axis reads as a lift / scale change",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-POS:chimney",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-ROT:chimney",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK:chimney",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jump outside a designed impact",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-DEPTH-SHARE:chimney",
+   "value": 0.532,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": false,
+   "severity": "warn",
+   "why": "travel along the lens axis reads as a lift / scale change",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-POS:side_arc",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-ROT:side_arc",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK:side_arc",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jump outside a designed impact",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-DEPTH-SHARE:side_arc",
+   "value": 0.494,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "warn",
+   "why": "travel along the lens axis reads as a lift / scale change",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-POS:reel",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-ROT:reel",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK:reel",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jump outside a designed impact",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-DEPTH-SHARE:reel",
+   "value": 0.382,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "warn",
+   "why": "travel along the lens axis reads as a lift / scale change",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-POS:play",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 1e-05,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-FINAL-ROT:play",
+   "value": 6.830189170012755e-06,
+   "op": "<=",
+   "threshold": 0.01,
+   "passed": true,
+   "severity": "fail",
+   "why": "lock-up must land exactly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-ACCEL-KICK:play",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "velocity jump outside a designed impact",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "MOT-DEPTH-SHARE:play",
+   "value": 0.489,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "warn",
+   "why": "travel along the lens axis reads as a lift / scale change",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "settle frames (within 1 % of travel): {\"roof\": 127, \"chimney\": 127, \"side_arc\": 127, \"reel\": 127, \"play\": 127}"
+ ]
+}

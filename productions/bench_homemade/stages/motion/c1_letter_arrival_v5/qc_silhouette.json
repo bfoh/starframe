@@ -1,0 +1,51 @@
+{
+ "title": "Final-frame silhouette vs authoritative logo",
+ "subject": "productions/bench_homemade/stages/motion/c1_letter_arrival_v5/final_mask.png vs productions/bench_homemade/brand/ref_logo_1600x900_trace.png",
+ "created": "2026-11-20T23:21:34",
+ "passed": true,
+ "checks": [
+  {
+   "id": "SIL-IOU",
+   "value": 0.98405,
+   "op": ">=",
+   "threshold": 0.98,
+   "passed": true,
+   "severity": "fail",
+   "why": "final frame must reproduce the approved silhouette",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SIL-BOUNDARY-P95",
+   "value": 0.223,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "fail",
+   "why": "95 % of the outline within 0.5 % of logo height (1.00 px)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SIL-PRECISION",
+   "value": 0.99777,
+   "op": ">=",
+   "threshold": 0.98,
+   "passed": true,
+   "severity": "fail",
+   "why": "extra pixels: visible extrusion sides, glow, bloom",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SIL-RECALL",
+   "value": 0.98622,
+   "op": ">=",
+   "threshold": 0.98,
+   "passed": true,
+   "severity": "fail",
+   "why": "missing pixels: bevel rounding, occlusion, wrong pose",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "boundary px: mean 0.12, p95 1.00, max (Hausdorff) 1.00; logo height 448 px"
+ ]
+}

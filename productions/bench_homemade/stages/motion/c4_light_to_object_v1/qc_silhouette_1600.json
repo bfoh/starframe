@@ -1,0 +1,51 @@
+{
+ "title": "Final-frame silhouette vs authoritative logo",
+ "subject": "/private/tmp/claude-501/-Users-ebenezerbarning-Desktop-STARFRAME/89dff3f8-eaf7-47d1-b32e-0a08cd450a06/scratchpad/reel_mask_1600.png vs /private/tmp/claude-501/-Users-ebenezerbarning-Desktop-STARFRAME/89dff3f8-eaf7-47d1-b32e-0a08cd450a06/scratchpad/ref_reel_1600.png",
+ "created": "2026-11-20T18:56:54",
+ "passed": false,
+ "checks": [
+  {
+   "id": "SIL-IOU",
+   "value": 0.99002,
+   "op": ">=",
+   "threshold": 0.98,
+   "passed": true,
+   "severity": "fail",
+   "why": "final frame must reproduce the approved silhouette",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SIL-BOUNDARY-P95",
+   "value": 0.513,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": false,
+   "severity": "fail",
+   "why": "95 % of the outline within 0.5 % of logo height (1.00 px)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SIL-PRECISION",
+   "value": 0.99789,
+   "op": ">=",
+   "threshold": 0.98,
+   "passed": true,
+   "severity": "fail",
+   "why": "extra pixels: visible extrusion sides, glow, bloom",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SIL-RECALL",
+   "value": 0.9921,
+   "op": ">=",
+   "threshold": 0.98,
+   "passed": true,
+   "severity": "fail",
+   "why": "missing pixels: bevel rounding, occlusion, wrong pose",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "boundary px: mean 0.10, p95 1.00, max (Hausdorff) 1.00; logo height 195 px"
+ ]
+}

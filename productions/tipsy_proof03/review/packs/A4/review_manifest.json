@@ -1,0 +1,25 @@
+{
+ "src": "review/previews/P03_A_clay_640x360.mp4",
+ "fps": 24.0,
+ "frames": 168,
+ "title": "Proof 03 candidate A blocking (Workbench clay) - review frame 1 = global 144",
+ "strips": [
+  "review/packs/A4/strips/strip_01.png",
+  "review/packs/A4/strips/strip_02.png"
+ ],
+ "onion_frames": [
+  1,
+  20,
+  38,
+  57,
+  75,
+  94,
+  112,
+  131,
+  149,
+  168
+ ],
+ "cuts": [],
+ "qc": [],
+ "compare": null
+}

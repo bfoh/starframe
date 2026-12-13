@@ -1,0 +1,52 @@
+{
+ "title": "Sequence light QC",
+ "subject": "productions/bench_homemade/stages/motion/c2_emblem_reveal_v6/frames",
+ "created": "2026-11-21T00:01:46",
+ "passed": true,
+ "checks": [
+  {
+   "id": "SEQ-MASK-AREA",
+   "value": 0.02379,
+   "op": ">=",
+   "threshold": 0.001,
+   "passed": true,
+   "severity": "fail",
+   "why": "3083 px of 129600 (alpha channel when it carries information)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SEQ-CLIP",
+   "value": 2.3e-05,
+   "op": "<=",
+   "threshold": 0.001,
+   "passed": true,
+   "severity": "fail",
+   "why": "worst frame f139 (0.00 % of pixels)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SEQ-LEGIBLE",
+   "value": 0.4976,
+   "op": ">=",
+   "threshold": 0.25,
+   "passed": true,
+   "severity": "fail",
+   "why": "dimmest frame in f30-f144: f74 (p99.9 luma)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SEQ-SETTLE",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.002,
+   "passed": true,
+   "severity": "fail",
+   "why": "largest mean-luma step from f145",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "subject mean luma 0.002-0.634; halo peak 0.026 at f51",
+  "180 frames f1-f180; p99.9 luma range 0.004-0.850"
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "title": "Camera path QC",
+ "subject": "productions/tipsy_proof02/stages/v5/id/track.json",
+ "created": "2026-11-22T00:29:06",
+ "passed": true,
+ "checks": [
+  {
+   "id": "CAM-ACCEL-KICK",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "isolated acceleration spike = velocity jump (mismatched keys, uneven path points)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-STEP-JUMP",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "per-frame move changes > 2x between frames while moving: frozen/duplicated frame or teleport",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-JERK-KICK",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "isolated jerk spike = acceleration jump (linear key meets eased key)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-ANG-KICK",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "fail",
+   "why": "aim whips: the view direction changes speed abruptly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-ROLL",
+   "value": 1.3017553259508805e-05,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "fail",
+   "why": "unintended roll tilts the horizon",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "CAM-CROSSING",
+   "value": 2.7283106672247412,
+   "op": ">=",
+   "threshold": 7.0,
+   "passed": false,
+   "severity": "warn",
+   "why": "RED rule of thumb: <= 1 frame width per 7 s at 24 fps/180 deg; rotation-only estimate",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "PARALLAX-CROSSING",
+   "value": 1.114241753772451,
+   "op": ">=",
+   "threshold": 7.0,
+   "passed": false,
+   "severity": "warn",
+   "why": "static layers crossing the frame faster than 1 width per 7 s judder like a fast pan (RED rule applied to screen motion; foreground layers are expected to be faster)",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "layer T: max 30.30 %W/s, crossing 3.30 s (168 frames in frame)",
+  "layer I: max 53.99 %W/s, crossing 1.85 s (168 frames in frame)",
+  "layer P: max 89.75 %W/s, crossing 1.11 s (67 frames in frame)",
+  "layer S: max 73.40 %W/s, crossing 1.36 s (56 frames in frame)",
+  "layer Y: max 55.19 %W/s, crossing 1.81 s (47 frames in frame)",
+  "path length 119.544, max speed 49.633/s, max view rotation 19.95 deg/s"
+ ]
+}

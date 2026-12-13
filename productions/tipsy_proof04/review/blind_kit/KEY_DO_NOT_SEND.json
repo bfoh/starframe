@@ -1,0 +1,17 @@
+{
+ "P4_sequence_N": {
+  "variant": "A3v2",
+  "path": "camera/A3v2",
+  "local_frame_1_is_global": 144
+ },
+ "P4_sequence_R": {
+  "variant": "A1v2",
+  "path": "camera/A1v2",
+  "local_frame_1_is_global": 144
+ },
+ "P4_sequence_W": {
+  "variant": "A2v2",
+  "path": "camera/A2v2",
+  "local_frame_1_is_global": 144
+ }
+}

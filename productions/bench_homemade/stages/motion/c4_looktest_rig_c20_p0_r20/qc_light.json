@@ -1,0 +1,77 @@
+{
+ "title": "Lighting QC (measured)",
+ "subject": "productions/bench_homemade/stages/motion/c4_looktest_rig_c20_p0_r20/frames/f0188.png",
+ "created": "2026-11-20T19:38:18",
+ "passed": false,
+ "checks": [
+  {
+   "id": "LIGHT-CLIP",
+   "value": 0.0006,
+   "op": "<=",
+   "threshold": 0.02,
+   "passed": true,
+   "severity": "fail",
+   "why": "clipped highlights lose the subject's colour",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LIGHT-HIGHLIGHTS",
+   "value": 0.6809,
+   "op": "in",
+   "threshold": [
+    0.03,
+    0.4
+   ],
+   "passed": false,
+   "severity": "fail",
+   "why": "metal needs some highlights to read as metal, not so many it reads blown",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LIGHT-FORM-RANGE",
+   "value": 0.5886,
+   "op": ">=",
+   "threshold": 0.35,
+   "passed": true,
+   "severity": "fail",
+   "why": "tonal range across the subject models its form",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LIGHT-SEPARATION",
+   "value": 0.7175,
+   "op": ">=",
+   "threshold": 0.12,
+   "passed": true,
+   "severity": "fail",
+   "why": "subject separates from its surround",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "GOLD-HUE",
+   "value": 49.1,
+   "op": "in",
+   "threshold": [
+    25,
+    60
+   ],
+   "passed": true,
+   "severity": "fail",
+   "why": "gold hue window (deg)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "GOLD-SAT",
+   "value": 0.271,
+   "op": ">=",
+   "threshold": 0.3,
+   "passed": false,
+   "severity": "fail",
+   "why": "gold must stay saturated, not beige/white",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "raw: subject_px=1727, clip_frac=0.000579, highlight_frac=0.6809, form_range=0.5886, subject_luma=0.7503, surround_luma=0.03284, separation=0.7175, gold_hue_median=49.09, gold_sat_median=0.2706"
+ ]
+}

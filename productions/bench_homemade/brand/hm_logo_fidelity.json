@@ -1,0 +1,31 @@
+{
+ "title": "Logo trace fidelity (trace rasterised back vs source mask)",
+ "subject": "/Users/ebenezerbarning/Desktop/homemade/HOME_MADE_HOUSE_OF_A_THOUSAND_STORIES_V3/01_BRAND/APPROVED_VISUAL_REFERENCE.png",
+ "created": "2026-11-20T17:13:59",
+ "passed": true,
+ "checks": [
+  {
+   "id": "TRACE-IOU",
+   "value": 0.99056,
+   "op": ">=",
+   "threshold": 0.99,
+   "passed": true,
+   "severity": "fail",
+   "why": "the trace must reproduce its own source",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "TRACE-BOUNDARY-P95-PX",
+   "value": 1.0,
+   "op": "<=",
+   "threshold": 1.0,
+   "passed": true,
+   "severity": "fail",
+   "why": "95 % of the outline within 1 source pixel",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "26 glyph groups, 9 holes, 1155 vertices; image 1774x887 (upscale 1)"
+ ]
+}

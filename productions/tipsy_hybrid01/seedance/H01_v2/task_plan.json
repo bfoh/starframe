@@ -1,0 +1,113 @@
+{
+ "shot": "OFFICIAL TIPSY TV Hybrid Pilot 01, shot H01 (5 s sculptural lock-up)",
+ "kit": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/kit/H01_v2",
+ "kit_status": "DRAFT: not approved by the Director; not for submission",
+ "model": "dreamina-seedance-2-5-260628",
+ "submitted": false,
+ "modes": {
+  "B1": {
+   "arguments": {
+    "resolution": "720p",
+    "generate_audio": false,
+    "watermark": false,
+    "return_last_frame": true,
+    "prompt": "Edit @Video 1. Replace its plain preview surfaces and empty sky with a finished cinematic look: the sky: a richer blue-hour sky with soft, slow high cloud and a faint warm glow low on the horizon behind the word; the plaza: real polished dark stone with subtle veining and wet-looking reflections; gentle low ground haze far behind the letters; fine film-like light quality and soft atmospheric depth. Use @Image 1 only as the look reference for light and material. Keep exactly as in @Video 1: the five letters T I P S Y: their shapes, proportions, spacing, positions and count; the warm-white letter fronts, graphite sides and gold bevel edges; the camera path, framing and timing of the guide video, frame for frame; the final frontal framing of the word, centred. Keep the camera path, framing, timing and every object's position identical to @Video 1, frame for frame. Lighting and atmosphere: Blue hour. A soft warm key from the front left lights the letter fronts; a red rim from behind left and a gold rim from behind right touch the letter sides; navy sky; restrained contrast; no bloom, no lens flares, no smoke.. Motion: Only the camera moves: it starts low and close at the base of the T, arcs to the right and rises in one smooth continuous move, slows to a stop on the frontal view of the whole word and holds still for the last second. The letters never move.. Do not: redesigning, re-lettering, adding or removing letters; changing letter proportions, spacing or colours; adding any text, logo, sign or symbol; warping, melting, bending or morphing the letters; people, vehicles or animals; cuts or scene changes; changing the camera path or speed; bloom, lens flares, smoke or particles.",
+    "video_references": [
+     "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/kit/H01_v2/04_camera_guide.mp4"
+    ],
+    "image_references": [
+     "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/kit/H01_v2/03_hero.png"
+    ],
+    "omni_reference_task_type": "edit",
+    "ratio": "adaptive",
+    "duration": -1,
+    "model": "dreamina-seedance-2-5-260628"
+   },
+   "errors": [
+    "reference video /Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/kit/H01_v2/04_camera_guide.mp4 is a local file: our connection takes only a public https URL or asset:// ID (hosting it = sending client material outside: Director decision)"
+   ],
+   "warnings": [],
+   "cost": {
+    "resolution": "720p",
+    "ratio": "16:9",
+    "size": [
+     1280,
+     720
+    ],
+    "seconds": 5.0,
+    "video_input_s": 5.0,
+    "tokens": 217800,
+    "usd": 1.394,
+    "basis": "(1280x720x(24x5.0+1) + 1280x720x(24x5.0+1))/1024 tokens x $6.4/M (UNVERIFIED rate and input billing)"
+   },
+   "ready": false
+  },
+  "B2": {
+   "arguments": {
+    "resolution": "720p",
+    "generate_audio": false,
+    "watermark": false,
+    "return_last_frame": true,
+    "prompt": "A monumental reveal of the word TIPSY: five white sculptural letters on a dark polished plaza at blue hour; the camera discovers them from the foot of the T and settles on the frontal lock-up. Follow the camera movement of @Video 1 exactly: same path, speed, framing and timing. @Image 1 shows the intended appearance. 5 seconds, one continuous shot, no cuts. Start: Low, close, looking up at the T: its white front, gold edge and red-lit side fill the right of frame; the next letters recede in steep perspective. End: Frontal, level view of the whole word TIPSY centred, about 60 percent of the frame width, its reflection on the plaza below, navy sky above. Keep unchanged: the five letters T I P S Y: their shapes, proportions, spacing, positions and count; the warm-white letter fronts, graphite sides and gold bevel edges; the camera path, framing and timing of the guide video, frame for frame; the final frontal framing of the word, centred. You may enhance: the sky: a richer blue-hour sky with soft, slow high cloud and a faint warm glow low on the horizon behind the word; the plaza: real polished dark stone with subtle veining and wet-looking reflections; gentle low ground haze far behind the letters; fine film-like light quality and soft atmospheric depth. Lighting and atmosphere: Blue hour. A soft warm key from the front left lights the letter fronts; a red rim from behind left and a gold rim from behind right touch the letter sides; navy sky; restrained contrast; no bloom, no lens flares, no smoke.. Motion: Only the camera moves: it starts low and close at the base of the T, arcs to the right and rises in one smooth continuous move, slows to a stop on the frontal view of the whole word and holds still for the last second. The letters never move.. Do not: redesigning, re-lettering, adding or removing letters; changing letter proportions, spacing or colours; adding any text, logo, sign or symbol; warping, melting, bending or morphing the letters; people, vehicles or animals; cuts or scene changes; changing the camera path or speed; bloom, lens flares, smoke or particles.",
+    "video_references": [
+     "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/kit/H01_v2/04_camera_guide.mp4"
+    ],
+    "image_references": [
+     "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/kit/H01_v2/03_hero.png"
+    ],
+    "ratio": "16:9",
+    "duration": 5,
+    "model": "dreamina-seedance-2-5-260628"
+   },
+   "errors": [
+    "reference video /Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/kit/H01_v2/04_camera_guide.mp4 is a local file: our connection takes only a public https URL or asset:// ID (hosting it = sending client material outside: Director decision)"
+   ],
+   "warnings": [],
+   "cost": {
+    "resolution": "720p",
+    "ratio": "16:9",
+    "size": [
+     1280,
+     720
+    ],
+    "seconds": 5,
+    "video_input_s": 5.0,
+    "tokens": 217800,
+    "usd": 1.394,
+    "basis": "(1280x720x(24x5+1) + 1280x720x(24x5.0+1))/1024 tokens x $6.4/M (UNVERIFIED rate and input billing)"
+   },
+   "ready": false
+  },
+  "B3": {
+   "arguments": {
+    "resolution": "720p",
+    "generate_audio": false,
+    "watermark": false,
+    "return_last_frame": true,
+    "prompt": "A monumental reveal of the word TIPSY: five white sculptural letters on a dark polished plaza at blue hour; the camera discovers them from the foot of the T and settles on the frontal lock-up. 5 seconds, one continuous shot, no cuts. The video starts exactly on the first frame image and ends exactly on the last frame image. Camera: Only the camera moves: it starts low and close at the base of the T, arcs to the right and rises in one smooth continuous move, slows to a stop on the frontal view of the whole word and holds still for the last second. The letters never move. Start: Low, close, looking up at the T: its white front, gold edge and red-lit side fill the right of frame; the next letters recede in steep perspective. End: Frontal, level view of the whole word TIPSY centred, about 60 percent of the frame width, its reflection on the plaza below, navy sky above. Keep unchanged: the five letters T I P S Y: their shapes, proportions, spacing, positions and count; the warm-white letter fronts, graphite sides and gold bevel edges; the camera path, framing and timing of the guide video, frame for frame; the final frontal framing of the word, centred. You may enhance: the sky: a richer blue-hour sky with soft, slow high cloud and a faint warm glow low on the horizon behind the word; the plaza: real polished dark stone with subtle veining and wet-looking reflections; gentle low ground haze far behind the letters; fine film-like light quality and soft atmospheric depth. Lighting and atmosphere: Blue hour. A soft warm key from the front left lights the letter fronts; a red rim from behind left and a gold rim from behind right touch the letter sides; navy sky; restrained contrast; no bloom, no lens flares, no smoke.. Do not: redesigning, re-lettering, adding or removing letters; changing letter proportions, spacing or colours; adding any text, logo, sign or symbol; warping, melting, bending or morphing the letters; people, vehicles or animals; cuts or scene changes; changing the camera path or speed; bloom, lens flares, smoke or particles.",
+    "first_frame": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/kit/H01_v2/01_opening.png",
+    "last_frame": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/kit/H01_v2/02_ending.png",
+    "ratio": "adaptive",
+    "duration": 5,
+    "model": "dreamina-seedance-2-5-260628"
+   },
+   "errors": [],
+   "warnings": [],
+   "cost": {
+    "resolution": "720p",
+    "ratio": "16:9",
+    "size": [
+     1280,
+     720
+    ],
+    "seconds": 5,
+    "video_input_s": 0.0,
+    "tokens": 108900,
+    "usd": 1.165,
+    "basis": "1280x720x(24x5+1)/1024 tokens x $10.7/M (UNVERIFIED rate)"
+   },
+   "ready": false
+  }
+ },
+ "recommended": "B1"
+}

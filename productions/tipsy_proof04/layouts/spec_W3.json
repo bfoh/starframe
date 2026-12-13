@@ -1,0 +1,45 @@
+{
+ "H": 20.0,
+ "ref": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof02/stages/v6c/id/letters_world.json",
+ "hero": {
+  "x_H": 0.0,
+  "dist_H": 7.6,
+  "height_H": -0.6,
+  "lens": 40.0,
+  "shift_y": 0.16082
+ },
+ "bevel_H": 0.03,
+ "k": {
+  "T": 1.0,
+  "I": 2.7,
+  "P": 1.55,
+  "S": 3.4,
+  "Y": 2.05
+ },
+ "extrusion": "cone",
+ "depth_gain": 0.45,
+ "pier": null,
+ "name": "W3_podium",
+ "env": {
+  "floor_z": -60.0,
+  "plaza": {
+   "x": [
+    -500,
+    500
+   ],
+   "y_edge": -3.0,
+   "y_far": 900.0
+  },
+  "forecourt": {
+   "r0": 5.0,
+   "below_m": 0.541,
+   "r_end": 95.0,
+   "half_w": 60.0
+  },
+  "ascent": {
+   "n": 24,
+   "half_w": 45.0,
+   "half_w_far": 48.0
+  }
+ }
+}

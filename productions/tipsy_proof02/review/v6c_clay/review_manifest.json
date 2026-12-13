@@ -1,0 +1,28 @@
+{
+ "src": "productions/tipsy_proof02/stages/v6c/PROOF02_v6c_CLAY_7S_24FPS.mp4",
+ "fps": 24.0,
+ "frames": 168,
+ "title": "OFFICIAL TIPSY TV Proof 02 path v6c CLAY (local frame 0 = global 144)",
+ "strips": [
+  "productions/tipsy_proof02/review/v6c_clay/strips/strip_01.png",
+  "productions/tipsy_proof02/review/v6c_clay/strips/strip_02.png"
+ ],
+ "onion_frames": [
+  1,
+  20,
+  38,
+  57,
+  75,
+  94,
+  112,
+  131,
+  149,
+  168
+ ],
+ "cuts": [],
+ "qc": [
+  "productions/tipsy_proof02/stages/v6c/camera_qc.json",
+  "productions/tipsy_proof02/stages/v6c/id/legibility.json"
+ ],
+ "compare": "productions/tipsy_proof02/stages/v5/PROOF02_v5_CLAY_7S_24FPS.mp4"
+}

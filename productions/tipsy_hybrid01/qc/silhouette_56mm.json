@@ -1,0 +1,53 @@
+{
+ "title": "Final-frame silhouette vs authoritative logo",
+ "subject": "qc/lockup_identity_rgba_56mm.png vs ../tipsy_proof02/brand/candidates/C2_PRESTIGE_WIDE_REFINED/word_mask.png",
+ "created": "2026-11-22T12:10:24",
+ "passed": false,
+ "checks": [
+  {
+   "id": "SIL-IOU",
+   "value": 0.96189,
+   "op": ">=",
+   "threshold": 0.98,
+   "passed": false,
+   "severity": "fail",
+   "why": "final frame must reproduce the approved silhouette",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SIL-BOUNDARY-P95",
+   "value": 0.946,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": false,
+   "severity": "fail",
+   "why": "95 % of the outline within 0.5 % of logo height (2.83 px)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SIL-PRECISION",
+   "value": 0.97361,
+   "op": ">=",
+   "threshold": 0.98,
+   "passed": false,
+   "severity": "fail",
+   "why": "extra pixels: visible extrusion sides, glow, bloom",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SIL-RECALL",
+   "value": 0.98763,
+   "op": ">=",
+   "threshold": 0.98,
+   "passed": true,
+   "severity": "fail",
+   "why": "missing pixels: bevel rounding, occlusion, wrong pose",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "aspect mismatch: reference 3024x1020, render 1280x720",
+  "bbox alignment needed: scale x1.1541 / y0.6889, offset (-46, 66) px",
+  "boundary px: mean 1.03, p95 2.83, max (Hausdorff) 6.40; logo height 299 px"
+ ]
+}

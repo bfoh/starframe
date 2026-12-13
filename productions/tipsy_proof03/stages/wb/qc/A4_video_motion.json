@@ -1,0 +1,64 @@
+{
+ "title": "Video motion & continuity (pixel-based)",
+ "subject": "review/previews/P03_A_clay_640x360.mp4",
+ "created": "2026-11-22T05:48:00",
+ "passed": true,
+ "checks": [
+  {
+   "id": "VID-PAN-SPEED",
+   "value": 11.82,
+   "op": "<=",
+   "threshold": 14.3,
+   "passed": true,
+   "severity": "warn",
+   "why": "RED rule of thumb: <= 1 frame width per 7 s (14.3 %W/s) at 24 fps",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "VID-PAN-KICK",
+   "value": [
+    4,
+    82
+   ],
+   "op": "empty",
+   "threshold": null,
+   "passed": false,
+   "severity": "warn",
+   "why": "global motion changes speed abruptly (bump / hitch)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "VID-JITTER",
+   "value": 0.006,
+   "op": "<=",
+   "threshold": 0.05,
+   "passed": true,
+   "severity": "warn",
+   "why": "share of frames where small motion reverses direction (hunting / shake)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "VID-CUT-LUMA",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "warn",
+   "why": "brightness jump > 0.15 across a cut reads as a continuity break (unless intended)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "VID-POPS",
+   "value": [],
+   "op": "empty",
+   "threshold": null,
+   "passed": true,
+   "severity": "warn",
+   "why": "one-frame change spikes that are not cuts: pops, flicker, missing frames",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "168 frames analysed at 192px; cuts at frames []; cut luma: []"
+ ]
+}

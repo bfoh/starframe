@@ -1,0 +1,103 @@
+{
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   480,
+   270
+  ],
+  "samples": 24,
+  "bounces": [
+   8,
+   3,
+   4,
+   4,
+   1
+  ],
+  "denoise": true,
+  "blur": true,
+  "clay": false,
+  "volume_step": 1.0,
+  "stage": "lookdev",
+  "blender": "3.6.23"
+ },
+ "look": "lit",
+ "opts": {
+  "cams": "../camera/scout_v5.json",
+  "red": "0.6",
+  "gold": "0.8"
+ },
+ "layout": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof05/layouts/W6c/layout.json",
+ "shots": {
+  "K1b": {
+   "seconds": 5.6,
+   "loc": [
+    -32.5,
+    160.0,
+    13.823999999999998
+   ],
+   "target": [
+    -38.0,
+    168.0,
+    60.0
+   ],
+   "lens": 18,
+   "roll_deg": -8
+  },
+  "K2e": {
+   "seconds": 8.7,
+   "loc": [
+    -14.0,
+    30.0,
+    4.067
+   ],
+   "target": [
+    -62.0,
+    72.0,
+    20.0
+   ],
+   "lens": 20
+  },
+  "K2f": {
+   "seconds": 8.4,
+   "loc": [
+    -18.0,
+    14.0,
+    2.8045999999999998
+   ],
+   "target": [
+    -60.0,
+    90.0,
+    26.0
+   ],
+   "lens": 16
+  },
+  "K3c": {
+   "seconds": 9.5,
+   "loc": [
+    25.0,
+    200.0,
+    40.78
+   ],
+   "target": [
+    0.0,
+    -152.0,
+    -12.0
+   ],
+   "lens": 20
+  },
+  "K3d": {
+   "seconds": 9.8,
+   "loc": [
+    28.0,
+    215.0,
+    25.9635
+   ],
+   "target": [
+    0.0,
+    -152.0,
+    -12.0
+   ],
+   "lens": 20
+  }
+ }
+}

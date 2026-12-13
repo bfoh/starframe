@@ -1,0 +1,31 @@
+{
+ "title": "Logo trace fidelity (trace rasterised back vs source mask)",
+ "subject": "brand/candidates/C_PRESTIGE_WIDE/word_mask.png",
+ "created": "2026-11-21T22:58:10",
+ "passed": true,
+ "checks": [
+  {
+   "id": "TRACE-IOU",
+   "value": 0.99919,
+   "op": ">=",
+   "threshold": 0.99,
+   "passed": true,
+   "severity": "fail",
+   "why": "the trace must reproduce its own source",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "TRACE-BOUNDARY-P95-PX",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 1.0,
+   "passed": true,
+   "severity": "fail",
+   "why": "95 % of the outline within 1 source pixel",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "5 glyph groups, 1 holes, 351 vertices; image 3103x1020 (upscale 1)"
+ ]
+}

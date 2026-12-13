@@ -1,0 +1,25 @@
+{
+ "src": "review/previews/P04_A1_clay_640x360.mp4",
+ "fps": 24.0,
+ "frames": 168,
+ "title": "Proof 04 A1 Workbench clay blocking",
+ "strips": [
+  "review/packs/A1/strips/strip_01.png",
+  "review/packs/A1/strips/strip_02.png"
+ ],
+ "onion_frames": [
+  1,
+  20,
+  38,
+  57,
+  75,
+  94,
+  112,
+  131,
+  149,
+  168
+ ],
+ "cuts": [],
+ "qc": [],
+ "compare": "../tipsy_proof03/review/previews/P03_A_clay_640x360.mp4"
+}

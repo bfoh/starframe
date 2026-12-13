@@ -1,0 +1,49 @@
+{
+ "example": "letter_arrival",
+ "stage": "motion",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   480,
+   270
+  ],
+  "samples": 12,
+  "bounces": [
+   4,
+   2,
+   2,
+   2,
+   0
+  ],
+  "denoise": true,
+  "blur": true,
+  "clay": false,
+  "volume_step": 2.0,
+  "stage": "motion",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  150
+ ],
+ "build_seconds": 40.1,
+ "blender": "3.6.23",
+ "qc": [],
+ "render": {
+  "total_seconds": 1118.51,
+  "median_s_per_frame": 7.678,
+  "first_frame_s": 4.747,
+  "stopped": null,
+  "load_start": [
+   164.29931640625,
+   191.3134765625,
+   188.36279296875
+  ],
+  "load_end": [
+   122.98291015625,
+   128.66845703125,
+   145.21044921875
+  ],
+  "frames_rendered": 150
+ }
+}

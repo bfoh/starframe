@@ -1,0 +1,125 @@
+{
+  "title": "OFFICIAL TIPSY TV Pilot 001 Proof 04: The Revelation Chamber (A1 Integrated Sculpture, A2 Occlusion Reveal, A3 Camera Chamber)",
+  "created": "2026-11-22T06:32:26",
+  "updated": "2026-11-22T07:38:58",
+  "order": [
+    "blocking",
+    "motion",
+    "lookdev",
+    "final"
+  ],
+  "stages": {
+    "blocking": {
+      "qc": [
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof04/review/silhouette_v2/A1_A2_silcmp.json",
+          "title": "Final-frame silhouette vs authoritative logo",
+          "passed": true,
+          "recorded": "2026-11-22T07:38:58",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof04/review/silhouette_v2/A3_silcmp.json",
+          "title": "Final-frame silhouette vs authoritative logo",
+          "passed": true,
+          "recorded": "2026-11-22T07:38:58",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof04/review/packs/A1v2/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-11-22T07:38:58",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof04/review/packs/A2v2/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-11-22T07:38:58",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof04/review/packs/A3v2/video_motion.json",
+          "title": "Video motion & continuity (pixel-based)",
+          "passed": true,
+          "recorded": "2026-11-22T07:38:58",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof04/review/packs/A1v2/media.json",
+          "title": "Media inspection",
+          "passed": true,
+          "recorded": "2026-11-22T07:38:58",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof04/review/packs/A2v2/media.json",
+          "title": "Media inspection",
+          "passed": true,
+          "recorded": "2026-11-22T07:38:58",
+          "fails": []
+        },
+        {
+          "report": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof04/review/packs/A3v2/media.json",
+          "title": "Media inspection",
+          "passed": true,
+          "recorded": "2026-11-22T07:38:58",
+          "fails": []
+        }
+      ],
+      "critic": [
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof04/review/critics/v1_A1_A2_A3_critics.md",
+          "recorded": "2026-11-22T07:38:58",
+          "note": "critic evidence only; never approval"
+        },
+        {
+          "notes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof04/review/critics/v2_A1_A2_A3_critics.md",
+          "recorded": "2026-11-22T07:38:58",
+          "note": "critic evidence only; never approval"
+        }
+      ],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    },
+    "motion": {
+      "qc": [],
+      "critic": [],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    },
+    "lookdev": {
+      "qc": [],
+      "critic": [],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    },
+    "final": {
+      "qc": [],
+      "critic": [],
+      "director_approval": {
+        "approved": false,
+        "quote": "",
+        "source": "",
+        "recorded": ""
+      },
+      "history": []
+    }
+  }
+}

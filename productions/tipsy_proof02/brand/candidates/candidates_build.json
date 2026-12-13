@@ -1,0 +1,206 @@
+{
+ "A0_DESLANTED_TRACE_reference": {
+  "title": "A0 reference: the traced logo with its italic shear removed (not a candidate)",
+  "gap_ref": 0.1,
+  "shear_deg": 10.418438564106454,
+  "offsets_H": [
+   0.0,
+   0.9855,
+   1.287,
+   2.1861,
+   3.0599
+  ],
+  "pairs": [
+   {
+    "pair": "TI",
+    "rule": "area",
+    "min_gap_H": 0.0568,
+    "clipped_area_H2": 0.092
+   },
+   {
+    "pair": "IP",
+    "rule": "area",
+    "min_gap_H": 0.0981,
+    "clipped_area_H2": 0.092
+   },
+   {
+    "pair": "PS",
+    "rule": "min_gap",
+    "min_gap_H": 0.045,
+    "clipped_area_H2": 0.1019
+   },
+   {
+    "pair": "SY",
+    "rule": "area",
+    "min_gap_H": 0.1062,
+    "clipped_area_H2": 0.092
+   }
+  ]
+ },
+ "A_LOGO_PROPORTIONED": {
+  "title": "A  Logo-proportioned upright (constructed from the approved logo's measured widths and weights)",
+  "gap_ref": 0.095,
+  "s": 0.204,
+  "h": 0.165,
+  "n": 2.3,
+  "offsets_H": [
+   0.0,
+   0.9814,
+   1.2801,
+   2.1579,
+   3.0304
+  ],
+  "pairs": [
+   {
+    "pair": "TI",
+    "rule": "area",
+    "min_gap_H": 0.0518,
+    "clipped_area_H2": 0.0874
+   },
+   {
+    "pair": "IP",
+    "rule": "area",
+    "min_gap_H": 0.095,
+    "clipped_area_H2": 0.0874
+   },
+   {
+    "pair": "PS",
+    "rule": "min_gap",
+    "min_gap_H": 0.0427,
+    "clipped_area_H2": 0.0942
+   },
+   {
+    "pair": "SY",
+    "rule": "area",
+    "min_gap_H": 0.1346,
+    "clipped_area_H2": 0.0874
+   }
+  ]
+ },
+ "B_MONUMENT_GROTESK": {
+  "title": "B  Monument grotesk (constructed, heavy)",
+  "gap_ref": 0.085,
+  "s": 0.235,
+  "h": 0.205,
+  "n": 2.4,
+  "offsets_H": [
+   0.0,
+   0.9436,
+   1.2631,
+   2.0281,
+   2.767
+  ],
+  "pairs": [
+   {
+    "pair": "TI",
+    "rule": "area",
+    "min_gap_H": 0.044,
+    "clipped_area_H2": 0.0782
+   },
+   {
+    "pair": "IP",
+    "rule": "area",
+    "min_gap_H": 0.085,
+    "clipped_area_H2": 0.0782
+   },
+   {
+    "pair": "PS",
+    "rule": "min_gap",
+    "min_gap_H": 0.0382,
+    "clipped_area_H2": 0.0842
+   },
+   {
+    "pair": "SY",
+    "rule": "area",
+    "min_gap_H": 0.1144,
+    "clipped_area_H2": 0.0782
+   }
+  ]
+ },
+ "C_PRESTIGE_WIDE": {
+  "title": "C  Prestige wide (constructed, extended)",
+  "gap_ref": 0.14,
+  "s": 0.2,
+  "h": 0.17,
+  "n": 2.1,
+  "offsets_H": [
+   0.0,
+   1.1366,
+   1.4762,
+   2.3885,
+   3.2913
+  ],
+  "pairs": [
+   {
+    "pair": "TI",
+    "rule": "area",
+    "min_gap_H": 0.0971,
+    "clipped_area_H2": 0.1288
+   },
+   {
+    "pair": "IP",
+    "rule": "area",
+    "min_gap_H": 0.14,
+    "clipped_area_H2": 0.1288
+   },
+   {
+    "pair": "PS",
+    "rule": "area",
+    "min_gap_H": 0.0748,
+    "clipped_area_H2": 0.1288
+   },
+   {
+    "pair": "SY",
+    "rule": "area",
+    "min_gap_H": 0.1958,
+    "clipped_area_H2": 0.1288
+   }
+  ]
+ },
+ "C2_PRESTIGE_WIDE_REFINED": {
+  "title": "C2 Prestige wide, refined after the Gate A critic",
+  "gap_ref": 0.13,
+  "s": 0.215,
+  "h": 0.18,
+  "n": 2.1,
+  "pair_min": {
+   "TI": 0.1
+  },
+  "pair_kern": {
+   "SY": -0.05
+  },
+  "offsets_H": [
+   0.0,
+   1.0596,
+   1.4042,
+   2.3127,
+   3.1696
+  ],
+  "pairs": [
+   {
+    "pair": "TI",
+    "rule": "min_gap",
+    "min_gap_H": 0.1,
+    "clipped_area_H2": 0.131
+   },
+   {
+    "pair": "IP",
+    "rule": "area",
+    "min_gap_H": 0.13,
+    "clipped_area_H2": 0.1196
+   },
+   {
+    "pair": "PS",
+    "rule": "area",
+    "min_gap_H": 0.0614,
+    "clipped_area_H2": 0.1196
+   },
+   {
+    "pair": "SY",
+    "rule": "area",
+    "min_gap_H": 0.1273,
+    "clipped_area_H2": 0.0736
+   }
+  ]
+ }
+}

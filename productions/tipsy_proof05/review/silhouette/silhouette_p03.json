@@ -1,0 +1,140 @@
+{
+ "frame_px": [
+  960,
+  540
+ ],
+ "target": "C2_PRESTIGE_WIDE_REFINED fronts projected from the hero camera",
+ "target_vector_gaps_H": {
+  "TI": 0.1,
+  "IP": 0.1314,
+  "PS": 0.0619,
+  "SY": 0.1058
+ },
+ "target_cap_px": 140.0,
+ "candidates": {
+  "W6c": {
+   "id_frame": "../tipsy_proof05/stages/id/HID.png",
+   "studio_check": {
+    "title": "Final-frame silhouette vs authoritative logo",
+    "subject": "../tipsy_proof05/review/silhouette/W6c_letters_rgba.png vs ../tipsy_proof05/review/silhouette/target_mask.png",
+    "created": "2026-11-22T09:21:28",
+    "passed": true,
+    "checks": [
+     {
+      "id": "SIL-IOU",
+      "value": 0.99858,
+      "op": ">=",
+      "threshold": 0.98,
+      "passed": true,
+      "severity": "fail",
+      "why": "final frame must reproduce the approved silhouette",
+      "kind": "MEASURED"
+     },
+     {
+      "id": "SIL-BOUNDARY-P95",
+      "value": 0.0,
+      "op": "<=",
+      "threshold": 0.5,
+      "passed": true,
+      "severity": "fail",
+      "why": "95 % of the outline within 0.5 % of logo height (0.00 px)",
+      "kind": "MEASURED"
+     },
+     {
+      "id": "SIL-PRECISION",
+      "value": 0.99986,
+      "op": ">=",
+      "threshold": 0.98,
+      "passed": true,
+      "severity": "fail",
+      "why": "extra pixels: visible extrusion sides, glow, bloom",
+      "kind": "MEASURED"
+     },
+     {
+      "id": "SIL-RECALL",
+      "value": 0.99872,
+      "op": ">=",
+      "threshold": 0.98,
+      "passed": true,
+      "severity": "fail",
+      "why": "missing pixels: bevel rounding, occlusion, wrong pose",
+      "kind": "MEASURED"
+     }
+    ],
+    "notes": [
+     "boundary px: mean 0.06, p95 0.00, max (Hausdorff) 122.02; logo height 144 px"
+    ]
+   },
+   "studio_stdout": "PASS IoU 0.9986 ../tipsy_proof05/review/silhouette/W6c_silcmp.md",
+   "whole_word_iou": 0.9986,
+   "per_letter": {
+    "T": {
+     "iou": 0.9999,
+     "height_px": 140,
+     "area_px": 6801,
+     "target_area_px": 6800
+    },
+    "I": {
+     "iou": 1.0,
+     "height_px": 140,
+     "area_px": 4200,
+     "target_area_px": 4200
+    },
+    "P": {
+     "iou": 1.0,
+     "height_px": 140,
+     "area_px": 9274,
+     "target_area_px": 9274
+    },
+    "S": {
+     "iou": 0.9951,
+     "height_px": 142,
+     "area_px": 9296,
+     "target_area_px": 9342
+    },
+    "Y": {
+     "iou": 0.9997,
+     "height_px": 140,
+     "area_px": 7122,
+     "target_area_px": 7122
+    }
+   },
+   "side_or_back_px_visible": 3,
+   "pier_px_visible": 252210,
+   "gaps": {
+    "TI": {
+     "px": 14.0,
+     "cap_H": 0.1
+    },
+    "IP": {
+     "px": 18.0,
+     "cap_H": 0.1286
+    },
+    "PS": {
+     "px": 9.0,
+     "cap_H": 0.0643
+    },
+    "SY": {
+     "px": 14.26,
+     "cap_H": 0.1019
+    }
+   },
+   "flat_letter_height_px": [
+    140,
+    140,
+    140,
+    140
+   ],
+   "flat_letter_height_spread": 1.0,
+   "word_width_frac": 0.701,
+   "word_centre_offset_frac": [
+    -0.0411,
+    -0.0861
+   ],
+   "margins_frac_left_right": [
+    0.1083,
+    0.1906
+   ]
+  }
+ }
+}

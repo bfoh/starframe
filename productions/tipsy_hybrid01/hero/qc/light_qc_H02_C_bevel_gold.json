@@ -1,0 +1,77 @@
+{
+ "title": "Lighting QC (measured)",
+ "subject": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/hero/renders/C_v3/C_0001.png",
+ "created": "2026-11-22T17:40:54",
+ "passed": false,
+ "checks": [
+  {
+   "id": "LIGHT-CLIP",
+   "value": 0.0695,
+   "op": "<=",
+   "threshold": 0.02,
+   "passed": false,
+   "severity": "fail",
+   "why": "clipped highlights lose the subject's colour",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LIGHT-HIGHLIGHTS",
+   "value": 0.279,
+   "op": "in",
+   "threshold": [
+    0.03,
+    0.4
+   ],
+   "passed": true,
+   "severity": "fail",
+   "why": "metal needs some highlights to read as metal, not so many it reads blown",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LIGHT-FORM-RANGE",
+   "value": 0.9393,
+   "op": ">=",
+   "threshold": 0.35,
+   "passed": true,
+   "severity": "fail",
+   "why": "tonal range across the subject models its form",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LIGHT-SEPARATION",
+   "value": 0.2065,
+   "op": ">=",
+   "threshold": 0.12,
+   "passed": true,
+   "severity": "fail",
+   "why": "subject separates from its surround",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "GOLD-HUE",
+   "value": 37.8,
+   "op": "in",
+   "threshold": [
+    25,
+    60
+   ],
+   "passed": true,
+   "severity": "fail",
+   "why": "gold hue window (deg)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "GOLD-SAT",
+   "value": 0.428,
+   "op": ">=",
+   "threshold": 0.3,
+   "passed": true,
+   "severity": "fail",
+   "why": "gold must stay saturated, not beige/white",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "raw: subject_px=37925, clip_frac=0.06948, highlight_frac=0.279, form_range=0.9393, subject_luma=0.4022, surround_luma=0.1957, separation=0.2065, gold_hue_median=37.81, gold_sat_median=0.428"
+ ]
+}

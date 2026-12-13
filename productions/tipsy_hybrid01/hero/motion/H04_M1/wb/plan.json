@@ -1,0 +1,28 @@
+{
+ "route": "H04_M1",
+ "look": "wb",
+ "res": [
+  640,
+  360
+ ],
+ "settings": {
+  "engine": "BLENDER_WORKBENCH",
+  "res": [
+   640,
+   360
+  ],
+  "samples": 8,
+  "bounces": null,
+  "denoise": false,
+  "blur": false,
+  "clay": true,
+  "volume_step": null,
+  "stage": "blocking_wb",
+  "blender": "3.6.23",
+  "note": "Workbench: value-coded colours, studio light + cast shadows; not the lit look"
+ },
+ "geometry": {
+  "path": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof02/brand/candidates/C2_PRESTIGE_WIDE_REFINED/word_3d.json",
+  "sha256": "aae8658bd320bd433cfa626d21bb33781cb1d7f7da19b3ca98498580a46b39f9"
+ }
+}

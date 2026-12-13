@@ -1,0 +1,51 @@
+{
+ "title": "Letter emergence on screen (pixels)",
+ "subject": "productions/bench_homemade/stages/motion/c1_letter_arrival_v5/frames",
+ "created": "2026-11-20T23:47:32",
+ "passed": false,
+ "checks": [
+  {
+   "id": "LA-EMERGE-PX",
+   "value": 1,
+   "op": ">=",
+   "threshold": 6,
+   "passed": false,
+   "severity": "fail",
+   "why": "fastest on screen (box mean): G05 (largest one-frame step 1.01 of its range at f64); 19 letters measured",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LA-EMERGE-PX-PEAK",
+   "value": 1,
+   "op": ">=",
+   "threshold": 3,
+   "passed": false,
+   "severity": "warn",
+   "why": "fastest bright part (box p95): G03; practice value, half of LA-EMERGE-PX",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LA-VISIBLE-GROWTH-PX",
+   "value": 0.242,
+   "op": ">=",
+   "threshold": 0.15,
+   "passed": true,
+   "severity": "fail",
+   "why": "G25: screen-height growth still to come when the letter is first half-seen ON SCREEN (f46); same threshold as letter_qc LA-VISIBLE-GROWTH",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LA-ARRIVAL-FLASH",
+   "value": 4.576,
+   "op": "<=",
+   "threshold": 0.25,
+   "passed": false,
+   "severity": "fail",
+   "why": "G19: brightest arrival frame above its landed level, share of its rise (glints while turning)",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "display = mean luma of the letter's own final screen box, 0 at the frame before its key, 1 five frames after full key. A neighbour or the emblem inside the box biases it; the box excludes other letters' boxes."
+ ]
+}

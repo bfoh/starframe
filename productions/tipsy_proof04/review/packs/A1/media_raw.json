@@ -1,0 +1,24 @@
+{
+ "probe": {
+  "path": "review/previews/P04_A1_clay_640x360.mp4",
+  "via": "ffmpeg -i (ffprobe missing)",
+  "duration_s": 7.0,
+  "video_codec": "h264",
+  "pix_fmt": "yuv420p",
+  "width": 640,
+  "height": 360,
+  "fps": 24.0,
+  "has_audio": false,
+  "decoded_frames": 168,
+  "decode_errors": []
+ },
+ "detect": {
+  "black": [],
+  "freeze": [
+   {
+    "start": 5.875,
+    "end": null
+   }
+  ]
+ }
+}

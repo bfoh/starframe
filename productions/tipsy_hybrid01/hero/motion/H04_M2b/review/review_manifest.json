@@ -1,0 +1,29 @@
+{
+ "src": "H04_M2b/wb/f%04d.png",
+ "fps": 24.0,
+ "frames": 240,
+ "title": "H04 M2b motion proof: A - crane up and over - float/reveal - descend to C (Workbench blocking, 28 mm, 10 s)",
+ "strips": [
+  "H04_M2b/review/strips/strip_01.png",
+  "H04_M2b/review/strips/strip_02.png",
+  "H04_M2b/review/strips/strip_03.png"
+ ],
+ "onion_frames": [
+  1,
+  28,
+  54,
+  81,
+  107,
+  134,
+  160,
+  187,
+  213,
+  240
+ ],
+ "cuts": [],
+ "qc": [
+  "H04_M2b/qc/camera_qc.json",
+  "H04_M2b/qc/legibility.json"
+ ],
+ "compare": "H04_M1/review/review.mp4"
+}

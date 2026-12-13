@@ -1,0 +1,247 @@
+{
+ "name": "p02_path_v2",
+ "H_m": 20.0,
+ "units": {
+  "speed": "m/s and H/s",
+  "angles": "deg, deg/s, deg/s^2"
+ },
+ "beats": [
+  {
+   "beat": "01 forbidden edge",
+   "frames": [
+    144,
+    172
+   ],
+   "speed_H_s": [
+    0.271,
+    0.419
+   ],
+   "accel_max_H_s2": 0.345,
+   "jerk_max_H_s3": 0.509,
+   "heading_deg": [
+    50.0,
+    47.0
+   ],
+   "heading_rate_max_dps": 5.04,
+   "pitch_deg": [
+    26.0,
+    28.0
+   ],
+   "pitch_rate_max_dps": 1.83,
+   "view_ang_vel_max_dps": 4.89,
+   "view_ang_acc_max_dps2": 6.3,
+   "clearance_min_H": 0.6,
+   "height_H": [
+    0.1,
+    0.11
+   ],
+   "word_dist_H": [
+    2.57,
+    2.22
+   ],
+   "word_dist_lograte_max_per_s": 0.181,
+   "lens_mm": [
+    35.0,
+    35.0
+   ],
+   "lens_lograte_max_per_s": 0.0
+  },
+  {
+   "beat": "02 cathedral of forms",
+   "frames": [
+    173,
+    203
+   ],
+   "speed_H_s": [
+    0.433,
+    0.724
+   ],
+   "accel_max_H_s2": 0.345,
+   "jerk_max_H_s3": 0.684,
+   "heading_deg": [
+    46.8,
+    35.5
+   ],
+   "heading_rate_max_dps": 13.05,
+   "pitch_deg": [
+    23.2,
+    25.9
+   ],
+   "pitch_rate_max_dps": 2.81,
+   "view_ang_vel_max_dps": 12.31,
+   "view_ang_acc_max_dps2": 8.9,
+   "clearance_min_H": 0.471,
+   "height_H": [
+    0.111,
+    0.137
+   ],
+   "word_dist_H": [
+    2.2,
+    1.52
+   ],
+   "word_dist_lograte_max_per_s": 0.42,
+   "lens_mm": [
+    35.0,
+    35.0
+   ],
+   "lens_lograte_max_per_s": 0.0
+  },
+  {
+   "beat": "03 discovery",
+   "frames": [
+    204,
+    239
+   ],
+   "speed_H_s": [
+    0.734,
+    1.764
+   ],
+   "accel_max_H_s2": 3.613,
+   "jerk_max_H_s3": 7.291,
+   "heading_deg": [
+    35.0,
+    11.2
+   ],
+   "heading_rate_max_dps": 17.71,
+   "pitch_deg": [
+    16.5,
+    23.1
+   ],
+   "pitch_rate_max_dps": 11.86,
+   "view_ang_vel_max_dps": 19.57,
+   "view_ang_acc_max_dps2": 10.4,
+   "clearance_min_H": 0.443,
+   "height_H": [
+    0.138,
+    0.208
+   ],
+   "word_dist_H": [
+    1.5,
+    1.31
+   ],
+   "word_dist_lograte_max_per_s": 1.196,
+   "lens_mm": [
+    35.0,
+    35.0
+   ],
+   "lens_lograte_max_per_s": 0.0
+  },
+  {
+   "beat": "04 impossible alignment",
+   "frames": [
+    240,
+    271
+   ],
+   "speed_H_s": [
+    1.609,
+    2.642
+   ],
+   "accel_max_H_s2": 3.748,
+   "jerk_max_H_s3": 16.245,
+   "heading_deg": [
+    10.5,
+    1.1
+   ],
+   "heading_rate_max_dps": 15.44,
+   "pitch_deg": [
+    2.8,
+    16.0
+   ],
+   "pitch_rate_max_dps": 13.56,
+   "view_ang_vel_max_dps": 19.17,
+   "view_ang_acc_max_dps2": 17.4,
+   "clearance_min_H": 1.099,
+   "height_H": [
+    0.212,
+    0.347
+   ],
+   "word_dist_H": [
+    1.38,
+    4.35
+   ],
+   "word_dist_lograte_max_per_s": 1.366,
+   "lens_mm": [
+    35.0,
+    35.0
+   ],
+   "lens_lograte_max_per_s": 0.0
+  },
+  {
+   "beat": "05 monument",
+   "frames": [
+    272,
+    311
+   ],
+   "speed_H_s": [
+    0.169,
+    1.527
+   ],
+   "accel_max_H_s2": 1.93,
+   "jerk_max_H_s3": 4.446,
+   "heading_deg": [
+    1.0,
+    0.8
+   ],
+   "heading_rate_max_dps": 0.84,
+   "pitch_deg": [
+    0.4,
+    2.7
+   ],
+   "pitch_rate_max_dps": 4.15,
+   "view_ang_vel_max_dps": 4.24,
+   "view_ang_acc_max_dps2": 8.3,
+   "clearance_min_H": 4.163,
+   "height_H": [
+    0.349,
+    0.39
+   ],
+   "word_dist_H": [
+    4.42,
+    5.5
+   ],
+   "word_dist_lograte_max_per_s": 0.345,
+   "lens_mm": [
+    35.0,
+    35.0
+   ],
+   "lens_lograte_max_per_s": 0.0
+  }
+ ],
+ "recognition_window": {
+  "frames": [
+   266,
+   278
+  ],
+  "view_ang_vel_max_dps": 7.24,
+  "view_ang_acc_max_dps2": 13.5,
+  "heading_acc_max_dps2": 7.4,
+  "speed_H_s_max": 2.068,
+  "word_dist_lograte_max_per_s": 0.52
+ },
+ "framing": {
+  "first_frame_all_letters_in_frame": 272,
+  "all_in_from_then_on": true,
+  "word_width_frac_at": {
+   "266": 1.1,
+   "311": 0.784
+  },
+  "end_word_box_ndc": [
+   -0.786,
+   0.782,
+   -0.288,
+   0.385
+  ]
+ },
+ "totals": {
+  "heading_total_turn_deg": 49.2,
+  "heading_range_deg": [
+   0.8,
+   50.0
+  ],
+  "path_length_H": 6.78,
+  "clearance_min_H": 0.443,
+  "clearance_min_frame": 220,
+  "nearest_at_min": "P",
+  "inside_solid_frames": []
+ }
+}

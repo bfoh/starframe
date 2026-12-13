@@ -1,0 +1,41 @@
+{
+ "title": "Sequence light QC",
+ "subject": "productions/bench_homemade/stages/motion/c2_emblem_reveal_v3/frames",
+ "created": "2026-11-20T22:19:16",
+ "passed": false,
+ "checks": [
+  {
+   "id": "SEQ-CLIP",
+   "value": 0.01875,
+   "op": "<=",
+   "threshold": 0.001,
+   "passed": false,
+   "severity": "fail",
+   "why": "worst frame f79 (1.88 % of pixels)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SEQ-LEGIBLE",
+   "value": 0.4937,
+   "op": ">=",
+   "threshold": 0.25,
+   "passed": true,
+   "severity": "fail",
+   "why": "dimmest frame in f30-f144: f106 (p99.9 luma)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SEQ-SETTLE",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.002,
+   "passed": true,
+   "severity": "fail",
+   "why": "largest mean-luma step from f145",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "180 frames f1-f180; p99.9 luma range 0.494-1.000"
+ ]
+}

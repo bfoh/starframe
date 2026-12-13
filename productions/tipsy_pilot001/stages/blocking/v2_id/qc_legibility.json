@@ -1,0 +1,64 @@
+{
+ "title": "Word legibility proxy (fixed 3D letters, moving camera)",
+ "subject": "productions/tipsy_pilot001/stages/blocking/v2_id/frames",
+ "created": "2026-11-21T20:22:55",
+ "passed": false,
+ "checks": [
+  {
+   "id": "LEG-EARLY-WORD",
+   "value": 0.659,
+   "op": "<=",
+   "threshold": 0.2,
+   "passed": false,
+   "severity": "fail",
+   "why": "highest word score before f240 (at f239)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LEG-EARLY-PARTIAL",
+   "value": 5,
+   "op": "<=",
+   "threshold": 1,
+   "passed": false,
+   "severity": "warn",
+   "why": "longest run of adjacent readable letters before f240 (at f232): a partial word",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LEG-EARLY-MIRROR",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.2,
+   "passed": true,
+   "severity": "fail",
+   "why": "mirrored word score before f240 (f144)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LEG-FIRST",
+   "value": 232,
+   "op": "in",
+   "threshold": [
+    252,
+    276
+   ],
+   "passed": false,
+   "severity": "fail",
+   "why": "first frame of a run of >= 12 frames with word score >= 0.5 (sampled every 4; None = never)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "LEG-LATE",
+   "value": 1.0,
+   "op": ">=",
+   "threshold": 0.6,
+   "passed": true,
+   "severity": "fail",
+   "why": "lowest word score from f288 (at f288)",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "PROXY, not a reading test: thresholds are practice values (21 Nov 2026) to be calibrated against the Director's and independent viewers' unlabelled 24 fps viewing. A letter cropped by the frame scores 0 even if a viewer could guess it; italic and bold shapes may read at steeper angles than the ramp assumes."
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "title": "Final-frame silhouette vs authoritative logo",
+ "subject": "productions/tipsy_pilot001/stages/lookdev/geometry_inspection/views/sil_front/f0001.png vs productions/tipsy_pilot001/brand/tipsy_crop.png",
+ "created": "2026-11-21T20:55:05",
+ "passed": true,
+ "checks": [
+  {
+   "id": "SIL-IOU",
+   "value": 0.98949,
+   "op": ">=",
+   "threshold": 0.98,
+   "passed": true,
+   "severity": "fail",
+   "why": "final frame must reproduce the approved silhouette",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SIL-BOUNDARY-P95",
+   "value": 0.485,
+   "op": "<=",
+   "threshold": 0.5,
+   "passed": true,
+   "severity": "fail",
+   "why": "95 % of the outline within 0.5 % of logo height (1.00 px)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SIL-PRECISION",
+   "value": 0.99487,
+   "op": ">=",
+   "threshold": 0.98,
+   "passed": true,
+   "severity": "fail",
+   "why": "extra pixels: visible extrusion sides, glow, bloom",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "SIL-RECALL",
+   "value": 0.99456,
+   "op": ">=",
+   "threshold": 0.98,
+   "passed": true,
+   "severity": "fail",
+   "why": "missing pixels: bevel rounding, occlusion, wrong pose",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "aspect mismatch: reference 612x170, render 960x540",
+  "bbox alignment needed: scale x0.9274 / y0.4578, offset (28, 119) px",
+  "boundary px: mean 0.19, p95 1.00, max (Hausdorff) 1.41; logo height 206 px"
+ ]
+}

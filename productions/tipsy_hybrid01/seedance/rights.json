@@ -1,0 +1,5 @@
+{
+ "identity-critical": {"owner": "OFFICIAL TIPSY TV (client)", "source": "approved static logo (italic) OFFICIAL_TIPSY_TV_SELECTED_CONCEPT_REFERENCE.png sha256 118c3ec9...; upright letterforms C2 PRESTIGE WIDE REFINED word_3d.json sha256 aae8658b... (STARFRAME proposal traced and engineered from the client's reference, approval D-P3-2 open)", "usage": "STARFRAME Pilot 001 for OFFICIAL TIPSY TV; NOT authorised for transmission to Seedance or any external service"},
+ "creative": {"owner": "STARFRAME (STARBOY MOVIES / HOME MADE PRODUCTIONS)", "source": "productions/tipsy_hybrid01/scripts/h01_scene.py materials and lighting (brand working swatches: white #F7F6F2, red #E82236, gold #E7AF55, navy #080E27, which the brand bible calls working values)", "usage": "commissioned pilot work for the client"},
+ "environmental": {"owner": "STARFRAME; any generated portion subject to BytePlus ModelArk service terms", "source": "Blender plaza and sky (h01_scene.py); Seedance output only after authorisation", "usage": "pilot test; confirm the provider's output-use terms before any delivery"}
+}

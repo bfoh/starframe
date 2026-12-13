@@ -1,0 +1,135 @@
+{
+ "G00": {
+  "passed": false,
+  "failed": [
+   "GEO-DEGENERATE"
+  ]
+ },
+ "G01": {
+  "passed": true,
+  "failed": []
+ },
+ "G02": {
+  "passed": true,
+  "failed": []
+ },
+ "G03": {
+  "passed": true,
+  "failed": []
+ },
+ "G04": {
+  "passed": false,
+  "failed": [
+   "GEO-SELF-INTERSECT"
+  ]
+ },
+ "G05": {
+  "passed": true,
+  "failed": []
+ },
+ "G06": {
+  "passed": false,
+  "failed": [
+   "GEO-DEGENERATE",
+   "GEO-DOUBLES"
+  ]
+ },
+ "G07": {
+  "passed": true,
+  "failed": []
+ },
+ "G08": {
+  "passed": false,
+  "failed": [
+   "GEO-DOUBLES"
+  ]
+ },
+ "G09": {
+  "passed": false,
+  "failed": [
+   "GEO-DOUBLES",
+   "GEO-SELF-INTERSECT"
+  ]
+ },
+ "G10": {
+  "passed": false,
+  "failed": [
+   "GEO-SELF-INTERSECT"
+  ]
+ },
+ "G11": {
+  "passed": false,
+  "failed": [
+   "GEO-DEGENERATE"
+  ]
+ },
+ "G12": {
+  "passed": false,
+  "failed": [
+   "GEO-DOUBLES"
+  ]
+ },
+ "G13": {
+  "passed": true,
+  "failed": []
+ },
+ "G14": {
+  "passed": true,
+  "failed": []
+ },
+ "G15": {
+  "passed": true,
+  "failed": []
+ },
+ "G16": {
+  "passed": true,
+  "failed": []
+ },
+ "G17": {
+  "passed": true,
+  "failed": []
+ },
+ "G18": {
+  "passed": true,
+  "failed": []
+ },
+ "G19": {
+  "passed": false,
+  "failed": [
+   "GEO-SELF-INTERSECT"
+  ]
+ },
+ "G20": {
+  "passed": false,
+  "failed": [
+   "GEO-DOUBLES",
+   "GEO-SELF-INTERSECT"
+  ]
+ },
+ "G21": {
+  "passed": false,
+  "failed": [
+   "GEO-SELF-INTERSECT"
+  ]
+ },
+ "G22": {
+  "passed": false,
+  "failed": [
+   "GEO-DEGENERATE"
+  ]
+ },
+ "G23": {
+  "passed": false,
+  "failed": [
+   "GEO-SELF-INTERSECT"
+  ]
+ },
+ "G24": {
+  "passed": true,
+  "failed": []
+ },
+ "G25": {
+  "passed": true,
+  "failed": []
+ }
+}

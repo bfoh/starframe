@@ -1,0 +1,15 @@
+{
+ "frames": 120,
+ "layer": "letters",
+ "alpha": "soft render (stages/testA_alpha_v1)",
+ "feather_sigma_px": null,
+ "clean_ring_px": 0,
+ "COMP-IDENTITY-EXACT": {
+  "result": "PASS",
+  "max_abs_8bit_diff_in_identity_core": 0
+ },
+ "creative_gain": {
+  "min": 1.0751584768295288,
+  "max": 1.149999976158142
+ }
+}

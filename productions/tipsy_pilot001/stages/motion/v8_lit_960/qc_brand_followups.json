@@ -1,0 +1,111 @@
+{
+ "logo_fill_rgb_median": [
+  254.0,
+  250.0,
+  244.0
+ ],
+ "id_size": [
+  320,
+  180
+ ],
+ "front_face_bbox_f311_id320": {
+  "T": {
+   "x0": 17,
+   "x1": 105,
+   "y0": 41,
+   "y1": 131,
+   "h_px": 91,
+   "w_px": 89,
+   "area": 2599
+  },
+  "I": {
+   "x0": 102,
+   "x1": 130,
+   "y0": 52,
+   "y1": 126,
+   "h_px": 75,
+   "w_px": 29,
+   "area": 1118
+  },
+  "P": {
+   "x0": 132,
+   "x1": 192,
+   "y0": 53,
+   "y1": 125,
+   "h_px": 73,
+   "w_px": 61,
+   "area": 1959
+  },
+  "S": {
+   "x0": 191,
+   "x1": 237,
+   "y0": 59,
+   "y1": 121,
+   "h_px": 63,
+   "w_px": 47,
+   "area": 1370
+  },
+  "Y": {
+   "x0": 241,
+   "x1": 277,
+   "y0": 63,
+   "y1": 118,
+   "h_px": 56,
+   "w_px": 37,
+   "area": 607
+  }
+ },
+ "T_to_Y_front_height_ratio": 1.625,
+ "word_span_frac_of_width": [
+  0.053,
+  0.869
+ ],
+ "T_front_rgb_clay": [
+  157.0,
+  158.0,
+  159.0
+ ],
+ "T_front_dE2000_vs_logo_fill_clay": 22.99,
+ "T_front_Lab_clay": [
+  65.1,
+  -0.2,
+  -0.6
+ ],
+ "T_front_rgb_lit": [
+  162.0,
+  157.0,
+  152.0
+ ],
+ "T_front_dE2000_vs_logo_fill_lit": 22.73,
+ "T_front_Lab_lit": [
+  65.0,
+  0.9,
+  3.3
+ ],
+ "T_front_rgb_testC_finish": [
+  187.0,
+  179.0,
+  169.0
+ ],
+ "T_front_dE2000_vs_logo_fill_testC_finish": 16.54,
+ "T_front_Lab_testC_finish": [
+  73.3,
+  1.1,
+  6.1
+ ],
+ "logo_fill_Lab": [
+  98.4,
+  0.3,
+  3.3
+ ],
+ "lit_clip_share_max": 0.0,
+ "lit_clip_frame_of_max": 144,
+ "lit_any_channel_255_share_max": null,
+ "lit_mean_luma": {
+  "f144": 52.7,
+  "max": 95.4,
+  "max_at": 248,
+  "f311": 56.7
+ },
+ "lit_max_luma_change_per_frame": 3.22
+}

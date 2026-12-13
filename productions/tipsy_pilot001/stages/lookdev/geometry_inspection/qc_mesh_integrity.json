@@ -1,0 +1,356 @@
+{
+ "title": "Mesh integrity, 5 TIPSY letters (from mesh_integrity.json)",
+ "passed": true,
+ "checks": [
+  {
+   "id": "MESH-T-NON-MANIFOLD-EDGES",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-T-BOUNDARY-EDGES",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-T-LOOSE-EDGES",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-T-LOOSE-VERTS",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-T-DEGENERATE-FACES",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-T-DUPLICATE-VERTS",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-T-WINDING-CONFLICTS",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-T-SELF-INTERSECTIONS",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-T-VOLUME-POSITIVE",
+   "value": 1029.0687199746187,
+   "rule": "> 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-T-SCALE-APPLIED",
+   "value": true,
+   "rule": "== True",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-I-NON-MANIFOLD-EDGES",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-I-BOUNDARY-EDGES",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-I-LOOSE-EDGES",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-I-LOOSE-VERTS",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-I-DEGENERATE-FACES",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-I-DUPLICATE-VERTS",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-I-WINDING-CONFLICTS",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-I-SELF-INTERSECTIONS",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-I-VOLUME-POSITIVE",
+   "value": 650.0346958160941,
+   "rule": "> 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-I-SCALE-APPLIED",
+   "value": true,
+   "rule": "== True",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-P-NON-MANIFOLD-EDGES",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-P-BOUNDARY-EDGES",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-P-LOOSE-EDGES",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-P-LOOSE-VERTS",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-P-DEGENERATE-FACES",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-P-DUPLICATE-VERTS",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-P-WINDING-CONFLICTS",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-P-SELF-INTERSECTIONS",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-P-VOLUME-POSITIVE",
+   "value": 1424.5105442201263,
+   "rule": "> 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-P-SCALE-APPLIED",
+   "value": true,
+   "rule": "== True",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-S-NON-MANIFOLD-EDGES",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-S-BOUNDARY-EDGES",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-S-LOOSE-EDGES",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-S-LOOSE-VERTS",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-S-DEGENERATE-FACES",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-S-DUPLICATE-VERTS",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-S-WINDING-CONFLICTS",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-S-SELF-INTERSECTIONS",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-S-VOLUME-POSITIVE",
+   "value": 1484.4135624986177,
+   "rule": "> 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-S-SCALE-APPLIED",
+   "value": true,
+   "rule": "== True",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-Y-NON-MANIFOLD-EDGES",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-Y-BOUNDARY-EDGES",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-Y-LOOSE-EDGES",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-Y-LOOSE-VERTS",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-Y-DEGENERATE-FACES",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-Y-DUPLICATE-VERTS",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-Y-WINDING-CONFLICTS",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-Y-SELF-INTERSECTIONS",
+   "value": 0,
+   "rule": "== 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-Y-VOLUME-POSITIVE",
+   "value": 1026.4834303700575,
+   "rule": "> 0",
+   "passed": true,
+   "severity": "fail"
+  },
+  {
+   "id": "MESH-Y-SCALE-APPLIED",
+   "value": true,
+   "rule": "== True",
+   "passed": true,
+   "severity": "fail"
+  }
+ ]
+}

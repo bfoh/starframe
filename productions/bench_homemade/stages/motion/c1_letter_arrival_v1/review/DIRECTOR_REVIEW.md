@@ -1,0 +1,28 @@
+# Director review: C1 HOME MADE letter arrival v1 (motion proof 480x270)
+
+Watch `review.mp4` at normal speed, full screen, at least twice, before
+looking at anything else. 
+
+| Question | Your answer |
+|---|---|
+| Does the movement do what you intended? Where does it not? | |
+| Does anything look like flat motion graphics rather than objects in a world? | |
+| Do camera and transitions feel continuous? | |
+| Do materials, light and contacts (water, air, surfaces) convince? | |
+| Anything to change before the next stage? | |
+
+## Decision (your words are recorded verbatim)
+- [ ] Approved for the next stage: ______________________
+- [ ] Revise (notes above)
+- [ ] Reject this direction
+
+Approval is recorded only from your own words:
+`python3 .claude/skills/film-quality-production/scripts/gate.py approve PRODUCTION STAGE --quote "<your exact words>"`
+Automated QC results and critic notes are evidence for you, never a substitute
+for this decision.
+
+## Evidence in this pack
+- review.mp4 (normal speed, 24 fps), strips/ (every frame), onion.png, motion.png, contact.png
+- Letter arrival QC: PASS (`productions/bench_homemade/stages/motion/c1_letter_arrival_v1/qc_letters.json`)
+- Camera path QC: PASS (`productions/bench_homemade/stages/motion/c1_letter_arrival_v1/qc_camera.json`)
+- Final-frame silhouette vs authoritative logo: PASS (`productions/bench_homemade/stages/motion/c1_letter_arrival_v1/qc_silhouette.json`)

@@ -1,0 +1,32 @@
+{
+ "src": "productions/bench_homemade/stages/motion/c4_light_to_object_v4/frames/f%04d.png",
+ "fps": 24.0,
+ "frames": 208,
+ "title": "C4 light-to-object v4 (HOME MADE reel, studio lights the gold as it forms, beam unchanged, motion 480x270)",
+ "strips": [
+  "productions/bench_homemade/stages/motion/c4_light_to_object_v4/review/strips/strip_01.png",
+  "productions/bench_homemade/stages/motion/c4_light_to_object_v4/review/strips/strip_02.png",
+  "productions/bench_homemade/stages/motion/c4_light_to_object_v4/review/strips/strip_03.png"
+ ],
+ "onion_frames": [
+  1,
+  24,
+  47,
+  70,
+  93,
+  116,
+  139,
+  162,
+  185,
+  208
+ ],
+ "cuts": [],
+ "qc": [
+  "productions/bench_homemade/stages/motion/c4_light_to_object_v4/qc_transform.json",
+  "productions/bench_homemade/stages/motion/c4_light_to_object_v4/qc_camera.json",
+  "productions/bench_homemade/stages/motion/c4_light_to_object_v4/qc_silhouette.json",
+  "productions/bench_homemade/stages/motion/c4_light_to_object_v4/qc_light_final.json",
+  "productions/bench_homemade/stages/motion/c4_light_to_object_v4/qc_sequence_light.json"
+ ],
+ "compare": "productions/bench_homemade/stages/motion/c4_light_to_object_v3/review/review.mp4"
+}

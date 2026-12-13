@@ -1,0 +1,167 @@
+{
+ "shot": "H01 sculptural lock-up",
+ "production": "tipsy_hybrid01",
+ "created": "2026-11-22T11:58:31",
+ "status": "DRAFT: not approved by the Director; not for submission",
+ "fps": 24,
+ "frames": [
+  1,
+  120
+ ],
+ "files": {
+  "01_opening.png": {
+   "role": "opening image",
+   "class": "composite of all classes",
+   "sha256": "6cc5e06cd311bb4f151a2cbf1920a1753e8b6db7af64738ea849e58acb46c7b1",
+   "mb": 0.874,
+   "size": [
+    1280,
+    720
+   ],
+   "frame": 1,
+   "source": "stages/keyframes_v1/f0001.png"
+  },
+  "02_ending.png": {
+   "role": "ending image",
+   "class": "composite of all classes",
+   "sha256": "84581f90eba9bd7c9ed12faac35727b5b5a6bb72cd46281110500bdae299248a",
+   "mb": 0.809,
+   "size": [
+    1280,
+    720
+   ],
+   "frame": 120,
+   "source": "stages/keyframes_v1/f0120.png"
+  },
+  "03_hero.png": {
+   "role": "cinematic hero image",
+   "class": "composite of all classes",
+   "sha256": "19aa2f843f3c693bcf4a126454e347e7759b022aa22a1157793b77b4be6f5a62",
+   "mb": 0.86,
+   "size": [
+    1280,
+    720
+   ],
+   "frame": 40,
+   "source": "stages/keyframes_v1/f0040.png"
+  },
+  "04_camera_guide.mp4": {
+   "role": "camera-motion guide video",
+   "class": "composite of all classes",
+   "sha256": "df163064a723d2993e37687670ac420a5983ccf62e6c0891f7c76b6ae57546c8",
+   "mb": 1.363,
+   "size": [
+    1280,
+    720
+   ],
+   "fps": 24.0,
+   "frames": 120,
+   "crf": 16,
+   "codec": "h264 yuv420p",
+   "bt709": true
+  },
+  "05_beauty_pass.mp4": {
+   "role": "basic Blender beauty pass",
+   "class": "composite of all classes",
+   "sha256": "55a185a8ccd55ebf2f14345cced4cf344e93ade93a1bcafcbca9b601514368eb",
+   "mb": 6.623,
+   "size": [
+    1280,
+    720
+   ],
+   "fps": 24.0,
+   "frames": 120,
+   "crf": 8,
+   "codec": "h264 yuv420p",
+   "bt709": true
+  },
+  "07_identity_reference.png": {
+   "role": "authoritative logo reference (exact identity mask at the ending frame, #F7F6F2 on #080E27)",
+   "class": "identity-critical",
+   "sha256": "7c79d2d17eba756e73160236d36508aa30506992a594e85cee34c9c56393fe5b",
+   "mb": 0.007,
+   "size": [
+    1280,
+    720
+   ],
+   "frame": 120,
+   "derived_from": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof02/brand/candidates/C2_PRESTIGE_WIDE_REFINED/word_3d.json"
+  }
+ },
+ "masks": {
+  "identity": {
+   "class": "identity-critical",
+   "frames": 120,
+   "dir": "06_masks/identity",
+   "size": [
+    1280,
+    720
+   ],
+   "decode": "ID R > 20",
+   "ending_pixels": 64463
+  },
+  "letters": {
+   "class": "creative",
+   "frames": 120,
+   "dir": "06_masks/letters",
+   "size": [
+    1280,
+    720
+   ],
+   "decode": "ID R > 20 or G > 20"
+  },
+  "set": {
+   "class": "environmental",
+   "frames": 120,
+   "dir": "06_masks/set",
+   "size": [
+    1280,
+    720
+   ],
+   "decode": "not letters and ID B > 64"
+  }
+ },
+ "colour_management": {
+  "look": "lit",
+  "view_transform": "Filmic",
+  "look_contrast": "Medium High Contrast"
+ },
+ "rights": {
+  "identity-critical": {
+   "owner": "OFFICIAL TIPSY TV (client)",
+   "source": "approved static logo (italic) OFFICIAL_TIPSY_TV_SELECTED_CONCEPT_REFERENCE.png sha256 118c3ec9...; upright letterforms C2 PRESTIGE WIDE REFINED word_3d.json sha256 aae8658b... (STARFRAME proposal traced and engineered from the client's reference, approval D-P3-2 open)",
+   "usage": "STARFRAME Pilot 001 for OFFICIAL TIPSY TV; NOT authorised for transmission to Seedance or any external service"
+  },
+  "creative": {
+   "owner": "STARFRAME (STARBOY MOVIES / HOME MADE PRODUCTIONS)",
+   "source": "productions/tipsy_hybrid01/scripts/h01_scene.py materials and lighting (brand working swatches: white #F7F6F2, red #E82236, gold #E7AF55, navy #080E27, which the brand bible calls working values)",
+   "usage": "commissioned pilot work for the client"
+  },
+  "environmental": {
+   "owner": "STARFRAME; any generated portion subject to BytePlus ModelArk service terms",
+   "source": "Blender plaza and sky (h01_scene.py); Seedance output only after authorisation",
+   "usage": "pilot test; confirm the provider's output-use terms before any delivery"
+  }
+ },
+ "sources": {
+  "beauty": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/stages/testA_beauty_v1",
+  "id": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/stages/testA_id_v1",
+  "depth": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/stages/testA_id_v1/depth",
+  "keyframes": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/stages/keyframes_v1"
+ },
+ "identity_asset": {
+  "path": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof02/brand/candidates/C2_PRESTIGE_WIDE_REFINED/word_3d.json",
+  "sha256": "aae8658bd320bd433cfa626d21bb33781cb1d7f7da19b3ca98498580a46b39f9",
+  "class": "identity-critical",
+  "copied": false
+ },
+ "depth": {
+  "dir": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_hybrid01/stages/testA_id_v1/depth",
+  "frames": 120,
+  "encoding": null
+ },
+ "size": [
+  1280,
+  720
+ ]
+}

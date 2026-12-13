@@ -1,0 +1,18 @@
+{
+ "settings": null,
+ "blender": "3.6.23",
+ "machine": "i386",
+ "load_start": [
+  39.11669921875,
+  27.1650390625,
+  24.2041015625
+ ],
+ "frames": [],
+ "stopped": "free disk 3.0 GB < 3.0 GB at frame 1",
+ "total_seconds": 0.0,
+ "load_end": [
+  39.11669921875,
+  27.1650390625,
+  24.2041015625
+ ]
+}

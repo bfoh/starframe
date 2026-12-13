@@ -1,0 +1,49 @@
+{
+ "example": "light_to_object",
+ "stage": "motion",
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   480,
+   270
+  ],
+  "samples": 12,
+  "bounces": [
+   4,
+   2,
+   2,
+   2,
+   0
+  ],
+  "denoise": true,
+  "blur": true,
+  "clay": false,
+  "volume_step": 2.0,
+  "stage": "motion",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  188
+ ],
+ "build_seconds": 7.13,
+ "blender": "3.6.23",
+ "qc": [],
+ "render": {
+  "total_seconds": 18.15,
+  "median_s_per_frame": 12.328,
+  "first_frame_s": 12.328,
+  "stopped": null,
+  "load_start": [
+   271.01123046875,
+   250.92724609375,
+   207.54833984375
+  ],
+  "load_end": [
+   258.65380859375,
+   249.32470703125,
+   207.7431640625
+  ],
+  "frames_rendered": 2
+ }
+}

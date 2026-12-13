@@ -1,0 +1,68 @@
+{
+ "comp": "C",
+ "look": "lit",
+ "res": [
+  480,
+  270
+ ],
+ "word_x_m": [
+  -42.393497467041016,
+  42.17240524291992
+ ],
+ "identity_asset": {
+  "path": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof02/brand/candidates/C2_PRESTIGE_WIDE_REFINED/word_3d.json",
+  "sha256": "aae8658bd320bd433cfa626d21bb33781cb1d7f7da19b3ca98498580a46b39f9",
+  "status": "C2 upright proposal (D-P3-2 open)"
+ },
+ "camera": {
+  "lens_mm": 24.0,
+  "camera": [
+   -0.11054611206054688,
+   -70.47158559163412,
+   1.5
+  ],
+  "shift_y": 0.046660659403970774,
+  "pitch_deg": 0.0,
+  "yaw_deg": 0.0,
+  "distance_m": 70.47158559163412,
+  "target_width_frac": 0.8
+ },
+ "opts": {
+  "lens": "24",
+  "cam_z": "1.5",
+  "mid": "0.56",
+  "pool": "0.6",
+  "floor_col": "0.004,0.0045,0.007",
+  "refl": "0.06",
+  "floor_rough": "0.25",
+  "key_loc": "40,-45,60",
+  "key_size": "30",
+  "key_size_y": "15",
+  "key": "0.1",
+  "top": "0.5",
+  "fill": "0.2",
+  "rim": "1",
+  "exposure": "-0.4"
+ },
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   480,
+   270
+  ],
+  "samples": 24,
+  "bounces": [
+   8,
+   3,
+   4,
+   4,
+   1
+  ],
+  "denoise": true,
+  "blur": true,
+  "clay": false,
+  "volume_step": 1.0,
+  "stage": "lookdev",
+  "blender": "3.6.23"
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "result": "PASS",
+ "checks": [
+  {
+   "id": "KIT-SIZE-CONSISTENT",
+   "result": "PASS",
+   "value": [
+    "(1280, 720)"
+   ],
+   "rule": "every image, video and mask 1280x720",
+   "why": "compositing needs pixel-for-pixel registration"
+  },
+  {
+   "id": "KIT-ASPECT",
+   "result": "PASS",
+   "value": 1.7778,
+   "rule": "16:9 (= Seedance ratio 16:9)",
+   "why": "one aspect ratio end to end"
+  },
+  {
+   "id": "KIT-FPS",
+   "result": "PASS",
+   "value": 24.0,
+   "rule": "= plan 24",
+   "why": "frame-accurate comparison and compositing"
+  },
+  {
+   "id": "KIT-FRAMES",
+   "result": "PASS",
+   "value": {
+    "04_camera_guide.mp4": 120,
+    "05_beauty_pass.mp4": 120,
+    "06_masks/identity": 120,
+    "06_masks/letters": 120,
+    "06_masks/set": 120
+   },
+   "rule": "= 120",
+   "why": "every pass covers the same frames"
+  },
+  {
+   "id": "KIT-COLOR",
+   "result": "PASS",
+   "value": {
+    "view_transform": "Filmic",
+    "bt709_tagged": true
+   },
+   "rule": "view transform recorded; videos tagged BT.709 yuv420p",
+   "why": "consistent colour management across passes"
+  },
+  {
+   "id": "KIT-SEEDANCE-VIDEO",
+   "result": "PASS",
+   "value": {
+    "pixels": 921600,
+    "fps": 24.0,
+    "seconds": 5.0,
+    "mb": 1.363
+   },
+   "rule": ">= 407696 px, fps 24-60, 4-30 s (edit-compatible), <= 200 MB",
+   "why": "the guide must be usable as a Seedance reference or edit video"
+  },
+  {
+   "id": "KIT-SEEDANCE-IMAGE",
+   "result": "PASS",
+   "value": {
+    "01_opening.png": [
+     1280,
+     720
+    ],
+    "02_ending.png": [
+     1280,
+     720
+    ],
+    "03_hero.png": [
+     1280,
+     720
+    ],
+    "07_identity_reference.png": [
+     1280,
+     720
+    ]
+   },
+   "rule": "300-6000 px per side, <= 30 MB",
+   "why": "usable as first/last frame or image reference"
+  },
+  {
+   "id": "KIT-IDENTITY-MASK",
+   "result": "PASS",
+   "value": 63653,
+   "rule": "> 0 identity pixels on the ending frame",
+   "why": "the lock-up must carry the authoritative geometry"
+  },
+  {
+   "id": "KIT-IDENTITY-SOURCE",
+   "result": "PASS",
+   "value": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof02/brand/candidates/C2_PRESTIGE_WIDE_REFINED/word_3d.json",
+   "rule": "authoritative geometry recorded by path + sha256",
+   "why": "provenance of the brand geometry"
+  },
+  {
+   "id": "KIT-RIGHTS",
+   "result": "PASS",
+   "value": [
+    "creative",
+    "environmental",
+    "identity-critical"
+   ],
+   "rule": "owner/source/usage for each asset class",
+   "why": "the Director's Phase 3: record source ownership and usage rights"
+  },
+  {
+   "id": "KIT-STATUS",
+   "result": "PASS",
+   "value": "DRAFT: not approved by the Director; not for submission",
+   "rule": "DRAFT until gate.py records the Director's approval",
+   "why": "a draft kit is never submitted"
+  }
+ ]
+}

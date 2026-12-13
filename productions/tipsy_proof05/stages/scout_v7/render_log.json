@@ -1,0 +1,127 @@
+{
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   480,
+   270
+  ],
+  "samples": 24,
+  "bounces": [
+   8,
+   3,
+   4,
+   4,
+   1
+  ],
+  "denoise": true,
+  "blur": true,
+  "clay": false,
+  "volume_step": 1.0,
+  "stage": "lookdev",
+  "blender": "3.6.23"
+ },
+ "look": "lit",
+ "opts": {
+  "red": "0.6",
+  "gold": "0.8"
+ },
+ "layout": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof05/layouts/W6c/layout.json",
+ "shots": {
+  "K1": {
+   "seconds": 5.9,
+   "beat": "Mystery",
+   "loc": [
+    -32.5,
+    160.0,
+    13.823999999999998
+   ],
+   "target": [
+    -38.0,
+    168.0,
+    60.0
+   ],
+   "lens": 18,
+   "roll_deg": -8,
+   "key": 0.25
+  },
+  "K3": {
+   "seconds": 6.9,
+   "beat": "Architectural discovery",
+   "loc": [
+    -19.0,
+    6.0,
+    20.0
+   ],
+   "target": [
+    2.0,
+    -150.0,
+    -16.0
+   ],
+   "lens": 18,
+   "key": 0.4
+  },
+  "K4": {
+   "seconds": 5.2,
+   "beat": "Concealment",
+   "loc": [
+    0.0,
+    -156.0,
+    -14.9
+   ],
+   "target": [
+    0,
+    0,
+    0
+   ],
+   "rot_deg": [
+    0.0,
+    0.0
+   ],
+   "lens": 28,
+   "shift_y": 0.25,
+   "key": 0.65
+  },
+  "K5": {
+   "seconds": 3.6,
+   "beat": "Complete TIPSY recognition",
+   "loc": [
+    -0.6,
+    -153.9,
+    -13.05
+   ],
+   "target": [
+    0,
+    0,
+    0
+   ],
+   "rot_deg": [
+    0.0,
+    0.0
+   ],
+   "lens": 24,
+   "shift_y": 0.3,
+   "key": 1.0
+  },
+  "K6": {
+   "seconds": 5.9,
+   "beat": "Prestige and final hero composition",
+   "loc": [
+    0.0,
+    -152.0,
+    -12.0
+   ],
+   "target": [
+    0,
+    0,
+    0
+   ],
+   "rot_deg": [
+    0.0,
+    0.0
+   ],
+   "lens": 32,
+   "shift_y": 0.1286,
+   "key": 1.0
+  }
+ }
+}

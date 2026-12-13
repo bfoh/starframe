@@ -1,0 +1,122 @@
+{
+ "production": "tipsy_hybrid01",
+ "shot": "H01 sculptural lock-up",
+ "fps": 24,
+ "frames": [
+  1,
+  120
+ ],
+ "duration_s": 5.0,
+ "res": [
+  1280,
+  720
+ ],
+ "look": {
+  "look": "lit",
+  "view_transform": "Filmic",
+  "look_contrast": "Medium High Contrast"
+ },
+ "identity_asset": {
+  "path": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof02/brand/candidates/C2_PRESTIGE_WIDE_REFINED/word_3d.json",
+  "sha256": "aae8658bd320bd433cfa626d21bb33781cb1d7f7da19b3ca98498580a46b39f9",
+  "class": "identity-critical",
+  "status": "upright proposal C2 (decision D-P3-2 open); approved brand reference is the italic concept PNG"
+ },
+ "letters": {
+  "cap_height_m": 20.0,
+  "depth_m": 10.0,
+  "bevel_m": 0.6,
+  "centres_x_m": [
+   -32.796,
+   -19.05,
+   -7.753,
+   12.864,
+   31.689
+  ]
+ },
+ "camera": {
+  "lens_mm": 35.0,
+  "sensor_mm": 36.0,
+  "bezier": [
+   [
+    -52.0,
+    -16.0,
+    2.0
+   ],
+   [
+    -52.0,
+    -50.0,
+    3.0
+   ],
+   [
+    -22.0,
+    -120.0,
+    8.0
+   ],
+   [
+    0.0,
+    -135.0,
+    10.0
+   ]
+  ],
+  "target": [
+   [
+    -36.0,
+    0.0,
+    13.0
+   ],
+   [
+    0.0,
+    0.0,
+    10.0
+   ]
+  ],
+  "timing": "min-jerk frames 1-100, locked hold 101-120",
+  "roll_deg": 0.0,
+  "end_pitch_deg": 0.0
+ },
+ "beats": [
+  [
+   1,
+   24,
+   "low and close on the T's edge: a monumental white slab, gold bevel, red rim on its side"
+  ],
+  [
+   25,
+   84,
+   "the camera arcs right and rises; the word assembles left to right in perspective"
+  ],
+  [
+   85,
+   100,
+   "settles frontal at mid-letter height: the front faces project as the exact wordmark"
+  ],
+  [
+   101,
+   120,
+   "locked hold on the lock-up"
+  ]
+ ],
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   1280,
+   720
+  ],
+  "samples": 12,
+  "bounces": [
+   4,
+   2,
+   2,
+   2,
+   0
+  ],
+  "denoise": true,
+  "blur": true,
+  "clay": false,
+  "volume_step": 2.0,
+  "stage": "motion",
+  "blender": "3.6.23"
+ },
+ "opts": {}
+}

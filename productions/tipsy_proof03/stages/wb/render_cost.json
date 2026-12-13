@@ -1,0 +1,329 @@
+{
+ "jobs": [
+  {
+   "job": "A1_clay",
+   "frames": 22,
+   "render_s": 4.39,
+   "median_s_per_frame": 0.05,
+   "res": null
+  },
+  {
+   "job": "A1c_clay",
+   "frames": 22,
+   "render_s": 3.53,
+   "median_s_per_frame": 0.077,
+   "res": null
+  },
+  {
+   "job": "A2_clay",
+   "frames": 29,
+   "render_s": 7.23,
+   "median_s_per_frame": 0.092,
+   "res": null
+  },
+  {
+   "job": "A2_id",
+   "frames": 85,
+   "render_s": 6.82,
+   "median_s_per_frame": 0.05,
+   "res": null
+  },
+  {
+   "job": "A3_clay",
+   "frames": 29,
+   "render_s": 6.22,
+   "median_s_per_frame": 0.099,
+   "res": null
+  },
+  {
+   "job": "A3_id",
+   "frames": 85,
+   "render_s": 8.0,
+   "median_s_per_frame": 0.06,
+   "res": null
+  },
+  {
+   "job": "A4_clay",
+   "frames": 168,
+   "render_s": 22.83,
+   "median_s_per_frame": 0.127,
+   "res": null
+  },
+  {
+   "job": "A4_id",
+   "frames": 168,
+   "render_s": 8.12,
+   "median_s_per_frame": 0.037,
+   "res": null
+  },
+  {
+   "job": "B1_clay",
+   "frames": 22,
+   "render_s": 3.54,
+   "median_s_per_frame": 0.08,
+   "res": null
+  },
+  {
+   "job": "B1c_clay",
+   "frames": 22,
+   "render_s": 3.59,
+   "median_s_per_frame": 0.079,
+   "res": null
+  },
+  {
+   "job": "B2_clay",
+   "frames": 29,
+   "render_s": 7.01,
+   "median_s_per_frame": 0.089,
+   "res": null
+  },
+  {
+   "job": "B2_id",
+   "frames": 85,
+   "render_s": 6.8,
+   "median_s_per_frame": 0.048,
+   "res": null
+  },
+  {
+   "job": "B3_clay",
+   "frames": 29,
+   "render_s": 6.32,
+   "median_s_per_frame": 0.103,
+   "res": null
+  },
+  {
+   "job": "B3_id",
+   "frames": 85,
+   "render_s": 8.03,
+   "median_s_per_frame": 0.06,
+   "res": null
+  },
+  {
+   "job": "B4_clay",
+   "frames": 168,
+   "render_s": 23.17,
+   "median_s_per_frame": 0.128,
+   "res": null
+  },
+  {
+   "job": "B4_id",
+   "frames": 168,
+   "render_s": 8.1,
+   "median_s_per_frame": 0.037,
+   "res": null
+  },
+  {
+   "job": "C1_clay",
+   "frames": 22,
+   "render_s": 3.5,
+   "median_s_per_frame": 0.078,
+   "res": null
+  },
+  {
+   "job": "C1c_clay",
+   "frames": 22,
+   "render_s": 3.51,
+   "median_s_per_frame": 0.073,
+   "res": null
+  },
+  {
+   "job": "C2_clay",
+   "frames": 29,
+   "render_s": 5.41,
+   "median_s_per_frame": 0.087,
+   "res": null
+  },
+  {
+   "job": "C2_id",
+   "frames": 85,
+   "render_s": 7.72,
+   "median_s_per_frame": 0.049,
+   "res": null
+  },
+  {
+   "job": "C3_clay",
+   "frames": 29,
+   "render_s": 6.34,
+   "median_s_per_frame": 0.11,
+   "res": null
+  },
+  {
+   "job": "C3_id",
+   "frames": 85,
+   "render_s": 8.0,
+   "median_s_per_frame": 0.057,
+   "res": null
+  },
+  {
+   "job": "C4_clay",
+   "frames": 168,
+   "render_s": 23.09,
+   "median_s_per_frame": 0.127,
+   "res": null
+  },
+  {
+   "job": "C4_id",
+   "frames": 168,
+   "render_s": 8.2,
+   "median_s_per_frame": 0.037,
+   "res": null
+  },
+  {
+   "job": "depthstudy_A",
+   "frames": 3,
+   "render_s": 4.69,
+   "median_s_per_frame": 0.286,
+   "res": null
+  },
+  {
+   "job": "depthstudy_B",
+   "frames": 3,
+   "render_s": 4.82,
+   "median_s_per_frame": 0.274,
+   "res": null
+  },
+  {
+   "job": "depthstudy_C",
+   "frames": 3,
+   "render_s": 4.56,
+   "median_s_per_frame": 0.202,
+   "res": null
+  },
+  {
+   "job": "hero_A_nopiers",
+   "frames": 1,
+   "render_s": 3.85,
+   "median_s_per_frame": 3.85,
+   "res": null
+  },
+  {
+   "job": "hero_A_wb_clay",
+   "frames": 1,
+   "render_s": 3.48,
+   "median_s_per_frame": 3.478,
+   "res": null
+  },
+  {
+   "job": "hero_A_wb_id",
+   "frames": 1,
+   "render_s": 2.72,
+   "median_s_per_frame": 2.711,
+   "res": null
+  },
+  {
+   "job": "hero_B_nopiers",
+   "frames": 1,
+   "render_s": 4.29,
+   "median_s_per_frame": 4.287,
+   "res": null
+  },
+  {
+   "job": "hero_B_wb_clay",
+   "frames": 1,
+   "render_s": 3.46,
+   "median_s_per_frame": 3.452,
+   "res": null
+  },
+  {
+   "job": "hero_B_wb_id",
+   "frames": 1,
+   "render_s": 2.65,
+   "median_s_per_frame": 2.646,
+   "res": null
+  },
+  {
+   "job": "hero_C_nopiers",
+   "frames": 1,
+   "render_s": 4.3,
+   "median_s_per_frame": 4.295,
+   "res": null
+  },
+  {
+   "job": "hero_C_wb_clay",
+   "frames": 1,
+   "render_s": 3.28,
+   "median_s_per_frame": 3.281,
+   "res": null
+  },
+  {
+   "job": "hero_C_wb_id",
+   "frames": 1,
+   "render_s": 2.82,
+   "median_s_per_frame": 2.813,
+   "res": null
+  },
+  {
+   "job": "portal_zoom_A",
+   "frames": 1,
+   "render_s": 1.62,
+   "median_s_per_frame": 1.616,
+   "res": null
+  },
+  {
+   "job": "portal_zoom_A_id",
+   "frames": 1,
+   "render_s": 1.21,
+   "median_s_per_frame": 1.21,
+   "res": null
+  },
+  {
+   "job": "portal_zoom_A_nopiers",
+   "frames": 1,
+   "render_s": 1.58,
+   "median_s_per_frame": 1.581,
+   "res": null
+  },
+  {
+   "job": "scout_A",
+   "frames": 12,
+   "render_s": 1.94,
+   "median_s_per_frame": 0.046,
+   "res": null
+  },
+  {
+   "job": "scout_B",
+   "frames": 12,
+   "render_s": 2.04,
+   "median_s_per_frame": 0.048,
+   "res": null
+  },
+  {
+   "job": "scout_C",
+   "frames": 12,
+   "render_s": 2.05,
+   "median_s_per_frame": 0.046,
+   "res": null
+  },
+  {
+   "job": "test_hero_A",
+   "frames": 1,
+   "render_s": 1.94,
+   "median_s_per_frame": 1.94,
+   "res": null
+  },
+  {
+   "job": "test_hero_A_id",
+   "frames": 1,
+   "render_s": 1.41,
+   "median_s_per_frame": 1.412,
+   "res": null
+  },
+  {
+   "job": "test_hero_A_wb_clay",
+   "frames": 1,
+   "render_s": 1.67,
+   "median_s_per_frame": 1.672,
+   "res": null
+  },
+  {
+   "job": "test_hero_A_wb_id",
+   "frames": 1,
+   "render_s": 1.2,
+   "median_s_per_frame": 1.199,
+   "res": null
+  }
+ ],
+ "total_render_s": 261.1,
+ "total_frames": 1885,
+ "jobs_count": 46
+}

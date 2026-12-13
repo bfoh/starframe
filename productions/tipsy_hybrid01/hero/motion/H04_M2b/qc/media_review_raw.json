@@ -1,0 +1,24 @@
+{
+ "probe": {
+  "path": "productions/tipsy_hybrid01/hero/motion/H04_M2b/review/review.mp4",
+  "via": "ffmpeg -i (ffprobe missing)",
+  "duration_s": 10.0,
+  "video_codec": "h264",
+  "pix_fmt": "yuv420p",
+  "width": 640,
+  "height": 408,
+  "fps": 24.0,
+  "has_audio": false,
+  "decoded_frames": 240,
+  "decode_errors": []
+ },
+ "detect": {
+  "black": [],
+  "freeze": [
+   {
+    "start": 8.083333,
+    "end": 8.666667
+   }
+  ]
+ }
+}

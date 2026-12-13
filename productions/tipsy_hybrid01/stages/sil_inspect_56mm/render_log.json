@@ -1,0 +1,45 @@
+{
+ "settings": {
+  "engine": "CYCLES",
+  "res": [
+   1280,
+   720
+  ],
+  "samples": 32,
+  "bounces": [
+   4,
+   2,
+   2,
+   2,
+   0
+  ],
+  "denoise": true,
+  "blur": true,
+  "clay": false,
+  "volume_step": 2.0,
+  "stage": "motion",
+  "blender": "3.6.23"
+ },
+ "blender": "3.6.23",
+ "machine": "i386",
+ "load_start": [
+  6.24951171875,
+  10.80419921875,
+  22.1982421875
+ ],
+ "frames": [
+  {
+   "frame": 120,
+   "seconds": 3.741
+  }
+ ],
+ "stopped": null,
+ "total_seconds": 3.74,
+ "load_end": [
+  8.9521484375,
+  11.28857421875,
+  22.30224609375
+ ],
+ "median_s_per_frame": 3.741,
+ "first_frame_s": 3.741
+}

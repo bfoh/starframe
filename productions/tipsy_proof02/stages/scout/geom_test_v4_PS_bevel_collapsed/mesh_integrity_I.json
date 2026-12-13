@@ -1,0 +1,101 @@
+{
+ "title": "Geometry integrity: I",
+ "subject": "I",
+ "created": "2026-11-21T23:06:34",
+ "passed": true,
+ "checks": [
+  {
+   "id": "GEO-MANIFOLD",
+   "value": 0,
+   "op": "==",
+   "threshold": 0,
+   "passed": true,
+   "severity": "fail",
+   "why": "closed solids must be watertight (bevels, booleans, 3D print)",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "GEO-LOOSE",
+   "value": 0,
+   "op": "==",
+   "threshold": 0,
+   "passed": true,
+   "severity": "fail",
+   "why": "stray vertices break bounds, origins and exports",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "GEO-DEGENERATE",
+   "value": 0,
+   "op": "==",
+   "threshold": 0,
+   "passed": true,
+   "severity": "fail",
+   "why": "zero-area faces shade black and break bevels",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "GEO-DOUBLES",
+   "value": 0,
+   "op": "==",
+   "threshold": 0,
+   "passed": true,
+   "severity": "fail",
+   "why": "doubled vertices = seams that catch light as cracks",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "GEO-WINDING",
+   "value": 0,
+   "op": "==",
+   "threshold": 0,
+   "passed": true,
+   "severity": "fail",
+   "why": "inconsistent normals flip shading across an edge",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "GEO-SELF-INTERSECT",
+   "value": 0,
+   "op": "==",
+   "threshold": 0,
+   "passed": true,
+   "severity": "fail",
+   "why": "interpenetrating faces flicker and bevel badly",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "GEO-VOLUME-SIGN",
+   "value": 848.743402109473,
+   "op": ">",
+   "threshold": 0,
+   "passed": true,
+   "severity": "fail",
+   "why": "negative volume = normals point inward",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "GEO-SCALE",
+   "value": false,
+   "op": "==",
+   "threshold": false,
+   "passed": true,
+   "severity": "warn",
+   "why": "apply scale before bevels / measurements",
+   "kind": "MEASURED"
+  },
+  {
+   "id": "GEO-BEVEL-HIGHLIGHT",
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.05,
+   "passed": true,
+   "severity": "fail",
+   "why": "share of edge length with dihedral > 60 deg; polished metal needs bevels to carry highlights",
+   "kind": "MEASURED"
+  }
+ ],
+ "notes": [
+  "verts 152, faces 150 (tris 0, ngons 0), dims [4.300009, 20.0, 10.0], flat_face_frac 0.533 on X"
+ ]
+}

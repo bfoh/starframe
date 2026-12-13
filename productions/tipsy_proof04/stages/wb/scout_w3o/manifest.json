@@ -1,0 +1,43 @@
+{
+ "example": "tipsy_proof04_W3_podium",
+ "stage": "blocking_wb",
+ "settings": {
+  "engine": "BLENDER_WORKBENCH",
+  "res": [
+   640,
+   360
+  ],
+  "samples": 8,
+  "bounces": null,
+  "denoise": false,
+  "blur": false,
+  "clay": true,
+  "volume_step": null,
+  "stage": "blocking_wb",
+  "blender": "3.6.23"
+ },
+ "frames": [
+  1,
+  3
+ ],
+ "build_seconds": 0.29,
+ "blender": "3.6.23",
+ "qc": [],
+ "render": {
+  "total_seconds": 1.63,
+  "median_s_per_frame": 0.091,
+  "first_frame_s": 1.45,
+  "stopped": null,
+  "load_start": [
+   3.63720703125,
+   3.71337890625,
+   3.5537109375
+  ],
+  "load_end": [
+   3.505859375,
+   3.6845703125,
+   3.54443359375
+  ],
+  "frames_rendered": 3
+ }
+}

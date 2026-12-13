@@ -1,0 +1,90 @@
+{
+ "master": "/Users/ebenezerbarning/Desktop/STARFRAME/productions/tipsy_proof02/brand/candidates/C2_PRESTIGE_WIDE_REFINED/word_3d.json",
+ "master_sha256": "22f36e18563f36e362ecf9896402940e36c62c6894d49291ea9b5e422c4e482b",
+ "tol_h": 0.0003,
+ "step_h": 0.005,
+ "cap_units": 0.602567581621392,
+ "glyphs": {
+  "P": {
+   "outlines": [
+    {
+     "poly": 0,
+     "points_master": 343,
+     "points_smooth": 669,
+     "deviation": {
+      "p50_h": 0.00013285973569571703,
+      "p95_h": 0.0005413412428423246,
+      "max_h": 0.0009569172573241752
+     },
+     "deviation_m_at_H20": {
+      "p50_m": 0.0026571947139143407,
+      "p95_m": 0.010826824856846492,
+      "max_m": 0.019138345146483503
+     },
+     "hf_curvature_noise_deg_rms": [
+      2.368769495597208,
+      0.5864151102695196
+     ],
+     "hf_curvature_noise_deg_p95": [
+      5.538821161359096,
+      1.0840946841866683
+     ]
+    },
+    {
+     "poly": 1,
+     "points_master": 126,
+     "points_smooth": 245,
+     "deviation": {
+      "p50_h": 0.0001268073518083725,
+      "p95_h": 0.0004983331218685946,
+      "max_h": 0.0007391547455514756
+     },
+     "deviation_m_at_H20": {
+      "p50_m": 0.00253614703616745,
+      "p95_m": 0.009966662437371893,
+      "max_m": 0.014783094911029512
+     },
+     "hf_curvature_noise_deg_rms": [
+      2.984056301805916,
+      0.5629558162206127
+     ],
+     "hf_curvature_noise_deg_p95": [
+      5.968593184840499,
+      1.075063099291272
+     ]
+    }
+   ],
+   "filled_iou_4000px_per_H": 0.9982374515334033,
+   "area_change_pct": 0.0076484610961305485
+  },
+  "S": {
+   "outlines": [
+    {
+     "poly": 0,
+     "points_master": 532,
+     "points_smooth": 1034,
+     "deviation": {
+      "p50_h": 0.00018260762216676024,
+      "p95_h": 0.0005105376046405456,
+      "max_h": 0.0008514400534337612
+     },
+     "deviation_m_at_H20": {
+      "p50_m": 0.003652152443335205,
+      "p95_m": 0.010210752092810912,
+      "max_m": 0.017028801068675225
+     },
+     "hf_curvature_noise_deg_rms": [
+      2.6903327710681366,
+      0.3118237416708075
+     ],
+     "hf_curvature_noise_deg_p95": [
+      5.396449672392624,
+      0.29291845766008007
+     ]
+    }
+   ],
+   "filled_iou_4000px_per_H": 0.997468340818896,
+   "area_change_pct": -0.003009109596188535
+  }
+ }
+}
